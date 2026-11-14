@@ -1,0 +1,42 @@
+{
+  "id": "SSC-002-A",
+  "title": "Silver Chloride Precipitation",
+  "title_bn": "সিলভার ক্লোরাইডের অধঃক্ষেপণ",
+  "curriculum": "nctb-ssc-chemistry-2017-2018",
+  "chapter": 7,
+  "textbook_page": 155,
+  "reaction_type": "precipitation",
+  "reactants": [
+    {
+      "name": "Sodium chloride",
+      "formula": "NaCl",
+      "state": "aqueous",
+      "label": "Solution A"
+    },
+    {
+      "name": "Silver nitrate",
+      "formula": "AgNO3",
+      "state": "aqueous",
+      "label": "Solution B"
+    }
+  ],
+  "products": [
+    {
+      "name": "Silver chloride",
+      "formula": "AgCl",
+      "state": "solid",
+      "appearance": "white precipitate"
+    },
+    {
+      "name": "Sodium nitrate",
+      "formula": "NaNO3",
+      "state": "aqueous"
+    }
+  ],
+  "equation": "NaCl(aq) + AgNO3(aq) → AgCl(s) + NaNO3(aq)",
+  "net_ionic_equation": "Ag+(aq) + Cl−(aq) → AgCl(s)",
+  "observation": "A white solid precipitate forms when the two solutions are mixed.",
+  "observation_bn": "দুটি দ্রবণ মেশালে সাদা কঠিন অধঃক্ষেপ তৈরি হয়।",
+  "explanation_bn": "সোডিয়াম ক্লোরাইড দ্রবণ থেকে ক্লোরাইড আয়ন (Cl−) এবং সিলভার নাইট্রেট দ্রবণ থেকে সিলভার আয়ন (Ag+) পাওয়া যায়। এই আয়ন দুটি যুক্ত হয়ে পানিতে অদ্রবণীয় সিলভার ক্লোরাইড (AgCl) তৈরি করে।",
+  "scientific_note": "Na+ and NO3− ions remain dissolved as spectator ions. The simulation is qualitative and does not represent concentration or reaction yield."
+}
