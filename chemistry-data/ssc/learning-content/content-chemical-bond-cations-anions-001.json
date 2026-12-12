@@ -1,0 +1,223 @@
+{
+  "content_id": "content-chemical-bond-cations-anions-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Formation of Cations and Anions",
+  "title_bn": "ক্যাটায়ন ও অ্যানায়ন",
+  "content_en": {
+    "definition": "A cation is a positively charged ion formed when an atom loses one or more electrons. An anion is a negatively charged ion formed when an atom gains one or more electrons.",
+    "explanation": [
+      "In a neutral atom, the number of protons equals the number of electrons. Removing electrons leaves more protons than electrons, so the resulting ion has a positive charge.",
+      "An atom that gains electrons has more electrons than protons and becomes negatively charged.",
+      "The textbook uses lithium and sodium as examples of atoms that lose one electron. Lithium forms Li⁺ and sodium forms Na⁺.",
+      "Chlorine is used as an example of an atom that gains one electron and forms a chloride ion, Cl⁻.",
+      "In the introductory periodic trend described by the textbook, metals on the left side of a period commonly lose one or more outer-shell electrons, while many non-metals on the right side commonly gain electrons. These are general tendencies, not exception-free rules.",
+      "The charge on an ion depends on the number of electrons transferred. The number of protons in the nucleus does not change during ordinary ion formation."
+    ],
+    "examples": [
+      {
+        "example": "Lithium: Li → Li⁺ + e⁻",
+        "explanation": "A lithium atom loses one electron and forms a singly positively charged cation."
+      },
+      {
+        "example": "Sodium: Na → Na⁺ + e⁻",
+        "explanation": "A sodium atom loses one electron and forms a sodium cation."
+      },
+      {
+        "example": "Chlorine: Cl + e⁻ → Cl⁻",
+        "explanation": "A chlorine atom gains one electron and forms a chloride anion."
+      }
+    ],
+    "summary": "Cations form by electron loss and carry positive charge. Anions form by electron gain and carry negative charge. Li, Na and Cl illustrate these processes.",
+    "sections": [
+      {
+        "id": "cations-anions",
+        "title": "Formation of Cations and Anions",
+        "paragraphs": [
+          "In a neutral atom, the number of protons equals the number of electrons. Removing electrons leaves more protons than electrons, so the resulting ion has a positive charge.",
+          "An atom that gains electrons has more electrons than protons and becomes negatively charged.",
+          "The textbook uses lithium and sodium as examples of atoms that lose one electron. Lithium forms Li⁺ and sodium forms Na⁺.",
+          "Chlorine is used as an example of an atom that gains one electron and forms a chloride ion, Cl⁻.",
+          "In the introductory periodic trend described by the textbook, metals on the left side of a period commonly lose one or more outer-shell electrons, while many non-metals on the right side commonly gain electrons. These are general tendencies, not exception-free rules.",
+          "The charge on an ion depends on the number of electrons transferred. The number of protons in the nucleus does not change during ordinary ion formation."
+        ],
+        "tables": [
+          {
+            "id": "table-5-09-cation-anion-formation",
+            "title": "Textbook Ion Formation Examples (Figures 5.03, 5.04, 5.05)",
+            "columns": [
+              "Atom & Shell Config",
+              "Process",
+              "Ion Formed & Config",
+              "Nearest Inert Gas",
+              "Ion Type"
+            ],
+            "rows": [
+              [
+                "Lithium, Li(3): 2, 1",
+                "Donates 1 valence electron (Fig 5.03)",
+                "Li⁺: 2 (3p⁺, 2e⁻)",
+                "Helium, He(2)",
+                "Cation (+1)"
+              ],
+              [
+                "Sodium, Na(11): 2, 8, 1",
+                "Donates 1 valence electron (Fig 5.04)",
+                "Na⁺: 2, 8 (11p⁺, 10e⁻)",
+                "Neon, Ne(10)",
+                "Cation (+1)"
+              ],
+              [
+                "Chlorine, Cl(17): 2, 8, 7",
+                "Accepts 1 valence electron (Fig 5.05)",
+                "Cl⁻: 2, 8, 8 (17p⁺, 18e⁻)",
+                "Argon, Ar(18)",
+                "Anion (−1)"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "Lithium: Li → Li⁺ + e⁻",
+            "explanation": "A lithium atom loses one electron and forms a singly positively charged cation."
+          },
+          {
+            "example": "Sodium: Na → Na⁺ + e⁻",
+            "explanation": "A sodium atom loses one electron and forms a sodium cation."
+          },
+          {
+            "example": "Chlorine: Cl + e⁻ → Cl⁻",
+            "explanation": "A chlorine atom gains one electron and forms a chloride anion."
+          }
+        ],
+        "bullet_points": [
+          "Why metals form cations: Metals sit on the left of a period, have larger atomic radii, hold 1–3 valence electrons weakly, and have low ionization energy, so they easily lose electrons.",
+          "Why non-metals form anions: Non-metals sit on the right of a period, have smaller atomic radii, hold 5–7 valence electrons strongly (high ionization energy), and have high electron affinity, so they gain 1–3 electrons to complete an octet."
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "Define cations and anions.",
+      "Explain how electron loss and gain produce ionic charge.",
+      "Write the formation equations for Li⁺, Na⁺ and Cl⁻.",
+      "Describe the general periodic tendencies discussed in the textbook."
+    ]
+  },
+  "content_bn": {
+    "definition": "কোনো পরমাণু এক বা একাধিক ইলেকট্রন বর্জন করলে ধনাত্মক আধানযুক্ত যে আয়ন তৈরি হয় তাকে ক্যাটায়ন বলে। কোনো পরমাণু এক বা একাধিক ইলেকট্রন গ্রহণ করলে ঋণাত্মক আধানযুক্ত যে আয়ন তৈরি হয় তাকে অ্যানায়ন বলে।",
+    "explanation": [
+      "একটি আধান-নিরপেক্ষ পরমাণুতে প্রোটন ও ইলেকট্রনের সংখ্যা সমান থাকে। ইলেকট্রন বর্জন করলে প্রোটনের সংখ্যা ইলেকট্রনের চেয়ে বেশি হয়, ফলে উৎপন্ন আয়ন ধনাত্মক আধানযুক্ত হয়।",
+      "কোনো পরমাণু ইলেকট্রন গ্রহণ করলে তার ইলেকট্রনের সংখ্যা প্রোটনের চেয়ে বেশি হয় এবং পরমাণুটি ঋণাত্মক আধানযুক্ত হয়।",
+      "পাঠ্যবইয়ে লিথিয়াম ও সোডিয়ামকে একটি করে ইলেকট্রন বর্জনকারী পরমাণুর উদাহরণ হিসেবে দেখানো হয়েছে। লিথিয়াম Li⁺ এবং সোডিয়াম Na⁺ ক্যাটায়ন গঠন করে।",
+      "ক্লোরিনকে একটি ইলেকট্রন গ্রহণকারী পরমাণুর উদাহরণ হিসেবে দেখানো হয়েছে। এটি ক্লোরাইড আয়ন Cl⁻ গঠন করে।",
+      "পাঠ্যবইয়ে আলোচিত প্রাথমিক পর্যায়বৃত্ত প্রবণতা অনুসারে, পর্যায়ের বাম দিকের ধাতুগুলো সাধারণত বহিঃস্থ স্তর থেকে এক বা একাধিক ইলেকট্রন বর্জন করে। ডান দিকের অনেক অধাতু সাধারণত ইলেকট্রন গ্রহণ করে। এগুলো সাধারণ প্রবণতা, ব্যতিক্রমহীন নিয়ম নয়।",
+      "আয়নের আধান নির্ভর করে কতটি ইলেকট্রন স্থানান্তরিত হয়েছে তার ওপর। সাধারণ আয়ন গঠনের সময় নিউক্লিয়াসের প্রোটন সংখ্যা পরিবর্তিত হয় না।"
+    ],
+    "examples": [
+      {
+        "example": "লিথিয়াম: Li → Li⁺ + e⁻",
+        "explanation": "একটি লিথিয়াম পরমাণু একটি ইলেকট্রন বর্জন করে এক আধানবিশিষ্ট ধনাত্মক ক্যাটায়ন গঠন করে।"
+      },
+      {
+        "example": "সোডিয়াম: Na → Na⁺ + e⁻",
+        "explanation": "একটি সোডিয়াম পরমাণু একটি ইলেকট্রন বর্জন করে সোডিয়াম ক্যাটায়ন গঠন করে।"
+      },
+      {
+        "example": "ক্লোরিন: Cl + e⁻ → Cl⁻",
+        "explanation": "একটি ক্লোরিন পরমাণু একটি ইলেকট্রন গ্রহণ করে ক্লোরাইড অ্যানায়ন গঠন করে।"
+      }
+    ],
+    "summary": "ইলেকট্রন বর্জনের ফলে ধনাত্মক আধানযুক্ত ক্যাটায়ন এবং ইলেকট্রন গ্রহণের ফলে ঋণাত্মক আধানযুক্ত অ্যানায়ন তৈরি হয়। Li, Na ও Cl এই প্রক্রিয়ার উদাহরণ।",
+    "sections": [
+      {
+        "id": "cations-anions",
+        "title": "ক্যাটায়ন ও অ্যানায়ন",
+        "paragraphs": [
+          "একটি আধান-নিরপেক্ষ পরমাণুতে প্রোটন ও ইলেকট্রনের সংখ্যা সমান থাকে। ইলেকট্রন বর্জন করলে প্রোটনের সংখ্যা ইলেকট্রনের চেয়ে বেশি হয়, ফলে উৎপন্ন আয়ন ধনাত্মক আধানযুক্ত হয়।",
+          "কোনো পরমাণু ইলেকট্রন গ্রহণ করলে তার ইলেকট্রনের সংখ্যা প্রোটনের চেয়ে বেশি হয় এবং পরমাণুটি ঋণাত্মক আধানযুক্ত হয়।",
+          "পাঠ্যবইয়ে লিথিয়াম ও সোডিয়ামকে একটি করে ইলেকট্রন বর্জনকারী পরমাণুর উদাহরণ হিসেবে দেখানো হয়েছে। লিথিয়াম Li⁺ এবং সোডিয়াম Na⁺ ক্যাটায়ন গঠন করে।",
+          "ক্লোরিনকে একটি ইলেকট্রন গ্রহণকারী পরমাণুর উদাহরণ হিসেবে দেখানো হয়েছে। এটি ক্লোরাইড আয়ন Cl⁻ গঠন করে।",
+          "পাঠ্যবইয়ে আলোচিত প্রাথমিক পর্যায়বৃত্ত প্রবণতা অনুসারে, পর্যায়ের বাম দিকের ধাতুগুলো সাধারণত বহিঃস্থ স্তর থেকে এক বা একাধিক ইলেকট্রন বর্জন করে। ডান দিকের অনেক অধাতু সাধারণত ইলেকট্রন গ্রহণ করে। এগুলো সাধারণ প্রবণতা, ব্যতিক্রমহীন নিয়ম নয়।",
+          "আয়নের আধান নির্ভর করে কতটি ইলেকট্রন স্থানান্তরিত হয়েছে তার ওপর। সাধারণ আয়ন গঠনের সময় নিউক্লিয়াসের প্রোটন সংখ্যা পরিবর্তিত হয় না।"
+        ],
+        "tables": [
+          {
+            "id": "table-5-09-cation-anion-formation",
+            "title": "পাঠ্যবইয়ের আয়ন গঠনের উদাহরণসমূহ (চিত্র ৫.০৩, ৫.০৪, ৫.০৫)",
+            "columns": [
+              "পরমাণু ও ইলেকট্রন বিন্যাস",
+              "প্রক্রিয়া",
+              "উৎপন্ন আয়ন ও বিন্যাস",
+              "নিকটবর্তী নিষ্ক্রিয় গ্যাস",
+              "আয়নের ধরন"
+            ],
+            "rows": [
+              [
+                "লিথিয়াম, Li(3): 2, 1",
+                "১টি যোজ্যতা ইলেকট্রন ত্যাগ (চিত্র ৫.০৩)",
+                "Li⁺: 2 (৩টি প্রোটন, ২টি ইলেকট্রন)",
+                "হিলিয়াম, He(2)",
+                "ক্যাটায়ন (+1)"
+              ],
+              [
+                "সোডিয়াম, Na(11): 2, 8, 1",
+                "১টি যোজ্যতা ইলেকট্রন ত্যাগ (চিত্র ৫.০৪)",
+                "Na⁺: 2, 8 (১১টি প্রোটন, ১০টি ইলেকট্রন)",
+                "নিয়ন, Ne(10)",
+                "ক্যাটায়ন (+1)"
+              ],
+              [
+                "ক্লোরিন, Cl(17): 2, 8, 7",
+                "১টি ইলেকট্রন গ্রহণ (চিত্র ৫.০৫)",
+                "Cl⁻: 2, 8, 8 (১৭টি প্রোটন, ১৮টি ইলেকট্রন)",
+                "আর্গন, Ar(18)",
+                "অ্যানায়ন (−1)"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "লিথিয়াম: Li → Li⁺ + e⁻",
+            "explanation": "একটি লিথিয়াম পরমাণু একটি ইলেকট্রন বর্জন করে এক আধানবিশিষ্ট ধনাত্মক ক্যাটায়ন গঠন করে।"
+          },
+          {
+            "example": "সোডিয়াম: Na → Na⁺ + e⁻",
+            "explanation": "একটি সোডিয়াম পরমাণু একটি ইলেকট্রন বর্জন করে সোডিয়াম ক্যাটায়ন গঠন করে।"
+          },
+          {
+            "example": "ক্লোরিন: Cl + e⁻ → Cl⁻",
+            "explanation": "একটি ক্লোরিন পরমাণু একটি ইলেকট্রন গ্রহণ করে ক্লোরাইড অ্যানায়ন গঠন করে।"
+          }
+        ],
+        "bullet_points": [
+          "ধাতু কেন ক্যাটায়ন তৈরি করে: পর্যায় সারণির বামে অবস্থিত ধাতুর আকার বড় এবং সর্বশেষ স্তরে ১–৩টি ইলেকট্রন নিউক্লিয়াস থেকে দূরে থাকায় এদের আয়নীকরণ শক্তি অনেক কম; তাই সহজেই ইলেকট্রন ত্যাগ করে ক্যাটায়ন হয়।",
+          "অধাতু কেন অ্যানায়ন তৈরি করে: পর্যায় সারণির ডানে অবস্থিত অধাতুর আকার ছোট হওয়ায় আয়নীকরণ শক্তি অনেক বেশি (ইলেকট্রন ত্যাগ করে না), কিন্তু ইলেকট্রন আসক্তি বেশি হওয়ায় ১–৩টি ইলেকট্রন গ্রহণ করে অ্যানায়ন তৈরি করে।"
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "ক্যাটায়ন ও অ্যানায়নের সংজ্ঞা দিতে পারা।",
+      "ইলেকট্রন বর্জন ও গ্রহণের ফলে কীভাবে আয়নিক আধান তৈরি হয় তা ব্যাখ্যা করতে পারা।",
+      "Li⁺, Na⁺ ও Cl⁻ গঠনের সমীকরণ লিখতে পারা।",
+      "পাঠ্যবইয়ে আলোচিত সাধারণ পর্যায়বৃত্ত প্রবণতা বর্ণনা করতে পারা।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": "92-94",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 5, Section cations-anions. Original supplementary explanation; textbook used for coverage and verification."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": "92-94",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, অধ্যায় ৫, Section cations-anions. Original supplementary explanation; textbook used for coverage and verification."
+    }
+  ],
+  "verification_status": "image_verification_pending",
+  "publication_status": "draft"
+}

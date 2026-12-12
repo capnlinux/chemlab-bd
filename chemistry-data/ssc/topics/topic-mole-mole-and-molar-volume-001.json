@@ -1,0 +1,32 @@
+{
+  "topic_id": "topic-mole-mole-and-molar-volume-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-006",
+  "concept_id": "concept-mole-mole-and-molar-volume-001",
+  "title_en": "Mole and Molar Volume of Gases",
+  "title_bn": "মোল ও গ্যাসের মোলার আয়তন",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "A mole is the amount of substance containing Avogadro's number (6.023 × 10²³) of particles; at STP, 1 mole of any gas occupies 22.4 L."
+  ],
+  "prerequisites": [],
+  "content_status": "complete",
+  "learning_content_ids": [
+    "content-mole-mole-and-molar-volume-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 109–141."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 109–141."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

@@ -1,0 +1,567 @@
+{
+  "content_id": "content-chemical-bond-valency-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Valency",
+  "title_bn": "যোজনী বা যোজ্যতা",
+  "content_en": {
+    "definition": "Valency is the combining capacity of an atom of an element when it combines with atoms of another element.",
+    "explanation": [
+      "Valency describes the combining capacity of an atom. It is expressed as a number and does not carry a positive or negative sign.",
+      "The valency of an element can be related to the number of electrons an atom loses, gains or shares when forming a chemical bond in the introductory model used here.",
+      "Some elements show more than one valency. This is called variable valency. The textbook gives iron as an example with valencies 2 and 3, and copper with valencies 1 and 2.",
+      "The textbook also distinguishes active and latent valency in discussing variable valency. These terms should be understood in the context of the examples and explanations in this section; they are not separate kinds of electric charge.",
+      "Valency can also be determined from oxygen: the number of oxygen atoms that combine with one atom of an element multiplied by 2 equals its valency. For example, one calcium (Ca) atom combines with one oxygen (O) atom to form CaO, so the valency of calcium is 1 × 2 = 2.",
+      "The difference between the highest valency of an element and its active valency in a compound is called latent valency. For example, iron has a highest valency of 3. In FeCl₂, the active valency of Fe is 2, so its latent valency is 3 − 2 = 1. In FeCl₃, the active valency of Fe is 3, so its latent valency is 3 − 3 = 0."
+    ],
+    "examples": [
+      {
+        "example": "Hydrogen chloride (HCl)",
+        "explanation": "Hydrogen and chlorine each have valency 1, so they combine in a 1:1 ratio."
+      },
+      {
+        "example": "Magnesium chloride (MgCl₂)",
+        "explanation": "Magnesium has valency 2 and chlorine has valency 1. One magnesium combines with two chlorine atoms."
+      },
+      {
+        "example": "Iron(II) chloride (FeCl₂) and iron(III) chloride (FeCl₃)",
+        "explanation": "Iron shows variable valency: 2 in FeCl₂ and 3 in FeCl₃."
+      },
+      {
+        "example": "Copper(I) chloride (CuCl) and copper(II) chloride (CuCl₂)",
+        "explanation": "Copper shows valencies 1 and 2 in these compounds."
+      }
+    ],
+    "summary": "Valency expresses combining capacity. Some elements have fixed valency, while others show variable valency, such as iron and copper.",
+    "sections": [
+      {
+        "id": "valency",
+        "title": "Valency",
+        "paragraphs": [
+          "Valency describes the combining capacity of an atom. It is expressed as a number and does not carry a positive or negative sign.",
+          "The valency of an element can be related to the number of electrons an atom loses, gains or shares when forming a chemical bond in the introductory model used here.",
+          "Some elements show more than one valency. This is called variable valency. The textbook gives iron as an example with valencies 2 and 3, and copper with valencies 1 and 2.",
+          "The textbook also distinguishes active and latent valency in discussing variable valency. These terms should be understood in the context of the examples and explanations in this section; they are not separate kinds of electric charge.",
+          "Valency can also be determined from oxygen: the number of oxygen atoms that combine with one atom of an element multiplied by 2 equals its valency. For example, one calcium (Ca) atom combines with one oxygen (O) atom to form CaO, so the valency of calcium is 1 × 2 = 2.",
+          "The difference between the highest valency of an element and its active valency in a compound is called latent valency. For example, iron has a highest valency of 3. In FeCl₂, the active valency of Fe is 2, so its latent valency is 3 − 2 = 1. In FeCl₃, the active valency of Fe is 3, so its latent valency is 3 − 3 = 0."
+        ],
+        "tables": [
+          {
+            "id": "table-5-02-valency",
+            "title": "Table 5.02: Valencies of selected elements",
+            "columns": [
+              "Element",
+              "Symbol",
+              "Valency"
+            ],
+            "rows": [
+              [
+                "Hydrogen",
+                "H",
+                "1"
+              ],
+              [
+                "Fluorine",
+                "F",
+                "1"
+              ],
+              [
+                "Chlorine",
+                "Cl",
+                "1"
+              ],
+              [
+                "Bromine",
+                "Br",
+                "1"
+              ],
+              [
+                "Iodine",
+                "I",
+                "1"
+              ],
+              [
+                "Sodium",
+                "Na",
+                "1"
+              ],
+              [
+                "Potassium",
+                "K",
+                "1"
+              ],
+              [
+                "Carbon",
+                "C",
+                "2, 4"
+              ],
+              [
+                "Magnesium",
+                "Mg",
+                "2"
+              ],
+              [
+                "Aluminium",
+                "Al",
+                "3"
+              ],
+              [
+                "Iron",
+                "Fe",
+                "2, 3"
+              ],
+              [
+                "Copper",
+                "Cu",
+                "1, 2"
+              ],
+              [
+                "Zinc",
+                "Zn",
+                "2"
+              ]
+            ]
+          },
+          {
+            "id": "table-5-03-element-valency-compounds",
+            "title": "Table 5.03: Element valencies and example compounds",
+            "columns": [
+              "Element",
+              "Symbol",
+              "Valency",
+              "Example compound(s)"
+            ],
+            "rows": [
+              [
+                "Hydrogen",
+                "H",
+                "1",
+                "HCl"
+              ],
+              [
+                "Lithium",
+                "Li",
+                "1",
+                "LiCl"
+              ],
+              [
+                "Sodium",
+                "Na",
+                "1",
+                "NaCl"
+              ],
+              [
+                "Potassium",
+                "K",
+                "1",
+                "KCl"
+              ],
+              [
+                "Magnesium",
+                "Mg",
+                "2",
+                "MgCl₂"
+              ],
+              [
+                "Calcium",
+                "Ca",
+                "2",
+                "CaCl₂"
+              ],
+              [
+                "Aluminium",
+                "Al",
+                "3",
+                "AlCl₃"
+              ],
+              [
+                "Iron",
+                "Fe",
+                "2; 3",
+                "FeCl₂; FeCl₃"
+              ],
+              [
+                "Zinc",
+                "Zn",
+                "2",
+                "ZnCl₂"
+              ],
+              [
+                "Lead",
+                "Pb",
+                "2; 4",
+                "PbCl₂; PbCl₄"
+              ],
+              [
+                "Nitrogen",
+                "N",
+                "3; 5",
+                "NH₃; N₂O₅"
+              ],
+              [
+                "Silver",
+                "Ag",
+                "1",
+                "AgCl"
+              ],
+              [
+                "Fluorine",
+                "F",
+                "1",
+                "NaF"
+              ],
+              [
+                "Chlorine",
+                "Cl",
+                "1",
+                "NaCl"
+              ],
+              [
+                "Bromine",
+                "Br",
+                "1",
+                "NaBr"
+              ],
+              [
+                "Iodine",
+                "I",
+                "1",
+                "NaI"
+              ],
+              [
+                "Boron",
+                "B",
+                "3",
+                "BCl₃"
+              ],
+              [
+                "Phosphorus",
+                "P",
+                "3; 5",
+                "PCl₃; PCl₅"
+              ],
+              [
+                "Copper",
+                "Cu",
+                "1; 2",
+                "CuCl; CuCl₂"
+              ],
+              [
+                "Oxygen",
+                "O",
+                "2",
+                "H₂O"
+              ],
+              [
+                "Carbon",
+                "C",
+                "2; 4",
+                "CO; CH₄"
+              ],
+              [
+                "Sulfur",
+                "S",
+                "2; 4; 6",
+                "H₂S; SO₂; SO₃"
+              ]
+            ]
+          }
+        ],
+        "examples": []
+      }
+    ],
+    "learning_objectives": [
+      "Define valency.",
+      "Distinguish valency from valence-electron count.",
+      "Identify elements with variable valency using the textbook examples."
+    ]
+  },
+  "content_bn": {
+    "definition": "একটি মৌলের পরমাণু অন্য মৌলের পরমাণুর সঙ্গে যুক্ত হওয়ার যে ক্ষমতা প্রকাশ করে, তাকে ওই মৌলের যোজনী বা যোজ্যতা বলে।",
+    "explanation": [
+      "যোজনী বা যোজ্যতা কোনো পরমাণুর সংযোজন ক্ষমতা প্রকাশ করে। এটি একটি সংখ্যার সাহায্যে প্রকাশ করা হয় এবং এর সঙ্গে ধনাত্মক বা ঋণাত্মক চিহ্ন যুক্ত থাকে না।",
+      "প্রাথমিক পর্যায়ের এই মডেলে রাসায়নিক বন্ধন গঠনের সময় পরমাণু কতটি ইলেকট্রন বর্জন, গ্রহণ বা ভাগাভাগি করে, তার সঙ্গে যোজনীর সম্পর্ক বোঝানো হয়।",
+      "কিছু মৌল একাধিক যোজনী প্রদর্শন করে। একে পরিবর্তনশীল যোজনী বলে। পাঠ্যবইয়ে লোহার যোজনী ২ ও ৩ এবং তামার যোজনী ১ ও ২ উদাহরণ হিসেবে দেওয়া হয়েছে।",
+      "পরিবর্তনশীল যোজনী আলোচনায় পাঠ্যবই সক্রিয় ও সুপ্ত যোজনীর কথাও উল্লেখ করে। এই পরিভাষাগুলো সংশ্লিষ্ট উদাহরণ ও ব্যাখ্যার প্রেক্ষিতে বুঝতে হবে; এগুলো বৈদ্যুতিক আধানের আলাদা ধরন নয়।",
+      "অক্সিজেনের মাধ্যমেও যোজনী নির্ণয় করা যায়: কোনো মৌলের একটি পরমাণুর সাথে যতটি অক্সিজেন পরমাণু যুক্ত হয়, সেই সংখ্যাকে 2 দ্বারা গুণ করলে ওই মৌলের যোজনী পাওয়া যায়। যেমন— ক্যালসিয়াম (Ca)-এর একটি পরমাণু একটি অক্সিজেন (O) পরমাণুর সাথে যুক্ত হয়ে CaO তৈরি করে; তাই ক্যালসিয়ামের যোজনী 1 × 2 = 2।",
+      "কোনো মৌলের সর্বোচ্চ যোজনী এবং কোনো যৌগে তার সক্রিয় যোজনীর পার্থক্যকে ওই মৌলের সুপ্ত যোজনী বলে। যেমন— লোহার (Fe) সর্বোচ্চ যোজনী 3। FeCl₂ যৌগে Fe-এর সক্রিয় যোজনী 2 হওয়ায় এর সুপ্ত যোজনী 3 − 2 = 1। আবার FeCl₃ যৌগে Fe-এর সক্রিয় যোজনী 3 হওয়ায় এর সুপ্ত যোজনী 3 − 3 = 0।"
+    ],
+    "examples": [
+      {
+        "example": "হাইড্রোজেন ক্লোরাইড (HCl)",
+        "explanation": "হাইড্রোজেন ও ক্লোরিন উভয়ের যোজনী ১, তাই তারা ১:১ অনুপাতে যুক্ত হয়।"
+      },
+      {
+        "example": "ম্যাগনেসিয়াম ক্লোরাইড (MgCl₂)",
+        "explanation": "ম্যাগনেসিয়ামের যোজনী ২ এবং ক্লোরিনের যোজনী ১। একটি ম্যাগনেসিয়ামের সঙ্গে দুটি ক্লোরিন পরমাণু যুক্ত হয়।"
+      },
+      {
+        "example": "আয়রন(II) ক্লোরাইড (FeCl₂) ও আয়রন(III) ক্লোরাইড (FeCl₃)",
+        "explanation": "লোহা পরিবর্তনশীল যোজনী প্রদর্শন করে: FeCl₂-এ ২ এবং FeCl₃-এ ৩।"
+      },
+      {
+        "example": "কপার(I) ক্লোরাইড (CuCl) ও কপার(II) ক্লোরাইড (CuCl₂)",
+        "explanation": "এই যৌগ দুটিতে তামার যোজনী যথাক্রমে ১ ও ২।"
+      }
+    ],
+    "summary": "যোজনী সংযোজন ক্ষমতা প্রকাশ করে। কিছু মৌলের যোজনী নির্দিষ্ট, আবার লোহা ও তামার মতো কিছু মৌল পরিবর্তনশীল যোজনী প্রদর্শন করে।",
+    "sections": [
+      {
+        "id": "valency",
+        "title": "যোজনী বা যোজ্যতা",
+        "paragraphs": [
+          "যোজনী বা যোজ্যতা কোনো পরমাণুর সংযোজন ক্ষমতা প্রকাশ করে। এটি একটি সংখ্যার সাহায্যে প্রকাশ করা হয় এবং এর সঙ্গে ধনাত্মক বা ঋণাত্মক চিহ্ন যুক্ত থাকে না।",
+          "প্রাথমিক পর্যায়ের এই মডেলে রাসায়নিক বন্ধন গঠনের সময় পরমাণু কতটি ইলেকট্রন বর্জন, গ্রহণ বা ভাগাভাগি করে, তার সঙ্গে যোজনীর সম্পর্ক বোঝানো হয়।",
+          "কিছু মৌল একাধিক যোজনী প্রদর্শন করে। একে পরিবর্তনশীল যোজনী বলে। পাঠ্যবইয়ে লোহার যোজনী ২ ও ৩ এবং তামার যোজনী ১ ও ২ উদাহরণ হিসেবে দেওয়া হয়েছে।",
+          "পরিবর্তনশীল যোজনী আলোচনায় পাঠ্যবই সক্রিয় ও সুপ্ত যোজনীর কথাও উল্লেখ করে। এই পরিভাষাগুলো সংশ্লিষ্ট উদাহরণ ও ব্যাখ্যার প্রেক্ষিতে বুঝতে হবে; এগুলো বৈদ্যুতিক আধানের আলাদা ধরন নয়।",
+          "অক্সিজেনের মাধ্যমেও যোজনী নির্ণয় করা যায়: কোনো মৌলের একটি পরমাণুর সাথে যতটি অক্সিজেন পরমাণু যুক্ত হয়, সেই সংখ্যাকে 2 দ্বারা গুণ করলে ওই মৌলের যোজনী পাওয়া যায়। যেমন— ক্যালসিয়াম (Ca)-এর একটি পরমাণু একটি অক্সিজেন (O) পরমাণুর সাথে যুক্ত হয়ে CaO তৈরি করে; তাই ক্যালসিয়ামের যোজনী 1 × 2 = 2।",
+          "কোনো মৌলের সর্বোচ্চ যোজনী এবং কোনো যৌগে তার সক্রিয় যোজনীর পার্থক্যকে ওই মৌলের সুপ্ত যোজনী বলে। যেমন— লোহার (Fe) সর্বোচ্চ যোজনী 3। FeCl₂ যৌগে Fe-এর সক্রিয় যোজনী 2 হওয়ায় এর সুপ্ত যোজনী 3 − 2 = 1। আবার FeCl₃ যৌগে Fe-এর সক্রিয় যোজনী 3 হওয়ায় এর সুপ্ত যোজনী 3 − 3 = 0।"
+        ],
+        "tables": [
+          {
+            "id": "table-5-02-valency",
+            "title": "টেবিল ৫.০২: কয়েকটি মৌলের যোজনী",
+            "columns": [
+              "মৌল",
+              "প্রতীক",
+              "যোজনী"
+            ],
+            "rows": [
+              [
+                "হাইড্রোজেন",
+                "H",
+                "1"
+              ],
+              [
+                "ফ্লোরিন",
+                "F",
+                "1"
+              ],
+              [
+                "ক্লোরিন",
+                "Cl",
+                "1"
+              ],
+              [
+                "ব্রোমিন",
+                "Br",
+                "1"
+              ],
+              [
+                "আয়োডিন",
+                "I",
+                "1"
+              ],
+              [
+                "সোডিয়াম",
+                "Na",
+                "1"
+              ],
+              [
+                "পটাশিয়াম",
+                "K",
+                "1"
+              ],
+              [
+                "কার্বন",
+                "C",
+                "2, 4"
+              ],
+              [
+                "ম্যাগনেসিয়াম",
+                "Mg",
+                "2"
+              ],
+              [
+                "অ্যালুমিনিয়াম",
+                "Al",
+                "3"
+              ],
+              [
+                "লোহা",
+                "Fe",
+                "2, 3"
+              ],
+              [
+                "তামা",
+                "Cu",
+                "1, 2"
+              ],
+              [
+                "দস্তা",
+                "Zn",
+                "2"
+              ]
+            ]
+          },
+          {
+            "id": "table-5-03-element-valency-compounds",
+            "title": "টেবিল ৫.০৩: মৌলের যোজনী ও উদাহরণ যৌগ",
+            "columns": [
+              "মৌল",
+              "প্রতীক",
+              "যোজনী",
+              "উদাহরণ যৌগ"
+            ],
+            "rows": [
+              [
+                "হাইড্রোজেন",
+                "H",
+                "1",
+                "HCl"
+              ],
+              [
+                "লিথিয়াম",
+                "Li",
+                "1",
+                "LiCl"
+              ],
+              [
+                "সোডিয়াম",
+                "Na",
+                "1",
+                "NaCl"
+              ],
+              [
+                "পটাশিয়াম",
+                "K",
+                "1",
+                "KCl"
+              ],
+              [
+                "ম্যাগনেসিয়াম",
+                "Mg",
+                "2",
+                "MgCl₂"
+              ],
+              [
+                "ক্যালসিয়াম",
+                "Ca",
+                "2",
+                "CaCl₂"
+              ],
+              [
+                "অ্যালুমিনিয়াম",
+                "Al",
+                "3",
+                "AlCl₃"
+              ],
+              [
+                "লোহা",
+                "Fe",
+                "2; 3",
+                "FeCl₂; FeCl₃"
+              ],
+              [
+                "দস্তা",
+                "Zn",
+                "2",
+                "ZnCl₂"
+              ],
+              [
+                "সিসা",
+                "Pb",
+                "2; 4",
+                "PbCl₂; PbCl₄"
+              ],
+              [
+                "নাইট্রোজেন",
+                "N",
+                "3; 5",
+                "NH₃; N₂O₅"
+              ],
+              [
+                "রূপা",
+                "Ag",
+                "1",
+                "AgCl"
+              ],
+              [
+                "ফ্লোরিন",
+                "F",
+                "1",
+                "NaF"
+              ],
+              [
+                "ক্লোরিন",
+                "Cl",
+                "1",
+                "NaCl"
+              ],
+              [
+                "ব্রোমিন",
+                "Br",
+                "1",
+                "NaBr"
+              ],
+              [
+                "আয়োডিন",
+                "I",
+                "1",
+                "NaI"
+              ],
+              [
+                "বোরন",
+                "B",
+                "3",
+                "BCl₃"
+              ],
+              [
+                "ফসফরাস",
+                "P",
+                "3; 5",
+                "PCl₃; PCl₅"
+              ],
+              [
+                "তামা",
+                "Cu",
+                "1; 2",
+                "CuCl; CuCl₂"
+              ],
+              [
+                "অক্সিজেন",
+                "O",
+                "2",
+                "H₂O"
+              ],
+              [
+                "কার্বন",
+                "C",
+                "2; 4",
+                "CO; CH₄"
+              ],
+              [
+                "সালফার",
+                "S",
+                "2; 4; 6",
+                "H₂S; SO₂; SO₃"
+              ]
+            ]
+          }
+        ],
+        "examples": []
+      }
+    ],
+    "learning_objectives": [
+      "যোজনীর সংজ্ঞা দিতে পারা।",
+      "যোজনী ও যোজ্যতা ইলেকট্রনের সংখ্যার পার্থক্য বুঝতে পারা।",
+      "পাঠ্যবইয়ের উদাহরণ থেকে পরিবর্তনশীল যোজনীযুক্ত মৌল শনাক্ত করতে পারা।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 5, Section 5.2. Original bilingual explanation; textbook used for curriculum coverage and verification.",
+      "printed_page": "85-86"
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, অধ্যায় ৫, ৫.২. Original bilingual explanation; textbook used for curriculum coverage and verification.",
+      "printed_page": "85-86"
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

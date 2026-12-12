@@ -1,0 +1,400 @@
+{
+  "profile_id": "element-005-profile",
+  "element_id": "element-005",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "boron-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "conditions": "At 20 °C; pressure condition is not specified by the RSC source.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-boron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "boron-appearance-amorphous",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Dark amorphous powder",
+      "value_type": "qualitative",
+      "conditions": "Amorphous allotrope; other crystalline allotropes have different appearances.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-boron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "boron-density-amorphous",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "2350",
+      "value_type": "quantitative",
+      "conditions": "Amorphous allotrope; measurement temperature and pressure are not specified by ATSDR.",
+      "source_references": [
+        {
+          "source_id": "src-atsdr-boron-toxicological-profile-2010",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "kg/m3",
+      "notes": "Converted from 2.350 g/cm³ reported by ATSDR."
+    },
+    {
+      "property_id": "boron-density-alpha-rhombohedral",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "2460",
+      "value_type": "quantitative",
+      "conditions": "α-rhombohedral allotrope; measurement temperature and pressure are not specified by ATSDR.",
+      "source_references": [
+        {
+          "source_id": "src-atsdr-boron-toxicological-profile-2010",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "kg/m3",
+      "notes": "Converted from 2.46 g/cm³ reported by ATSDR."
+    },
+    {
+      "property_id": "boron-density-alpha-tetragonal",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "2310",
+      "value_type": "quantitative",
+      "conditions": "α-tetragonal allotrope; measurement temperature and pressure are not specified by ATSDR.",
+      "source_references": [
+        {
+          "source_id": "src-atsdr-boron-toxicological-profile-2010",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "kg/m3",
+      "notes": "Converted from 2.31 g/cm³ reported by ATSDR."
+    },
+    {
+      "property_id": "boron-density-beta-rhombohedral",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "2350",
+      "value_type": "quantitative",
+      "conditions": "β-rhombohedral allotrope; measurement temperature and pressure are not specified by ATSDR.",
+      "source_references": [
+        {
+          "source_id": "src-atsdr-boron-toxicological-profile-2010",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "kg/m3",
+      "notes": "Converted from 2.35 g/cm³ reported by ATSDR."
+    },
+    {
+      "property_id": "boron-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "2350",
+      "value_type": "quantitative",
+      "conditions": "RSC-reported value; pressure and allotrope conditions are not specified on the source page.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-boron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "K",
+      "notes": "RSC reports 2077 °C, equivalent to approximately 2350 K."
+    },
+    {
+      "property_id": "boron-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "4273",
+      "value_type": "quantitative",
+      "conditions": "RSC-reported value; pressure and material conditions are not specified on the source page.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-boron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "K",
+      "notes": "RSC reports 4000 °C, equivalent to approximately 4273 K."
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "boron-common-oxidation-state",
+      "title_en": "Common oxidation state",
+      "content_en": "Boron commonly exhibits the +3 oxidation state in its compounds. This is consistent with its position in Group 13 and its three valence electrons.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-boron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সাধারণ জারণ অবস্থা",
+      "content_bn": "বোরন তার যৌগে সাধারণত +3 জারণ অবস্থা প্রদর্শন করে। পর্যায় সারণির ১৩ নম্বর গ্রুপে এর অবস্থান এবং তিনটি যোজ্যতা ইলেকট্রনের সঙ্গে এই বৈশিষ্ট্য সামঞ্জস্যপূর্ণ।"
+    },
+    {
+      "claim_id": "boron-covalent-bonding",
+      "title_en": "Covalent bonding",
+      "content_en": "Boron forms many covalent compounds. Some boron compounds have electron-deficient bonding structures, in which ordinary two-centre, two-electron bonds alone do not adequately describe the bonding.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-boron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সমযোজী বন্ধন গঠন",
+      "content_bn": "বোরন অনেক ধরনের সমযোজী যৌগ গঠন করে। বোরনের কিছু যৌগে ইলেকট্রন-স্বল্প বন্ধন কাঠামো দেখা যায়, যেখানে শুধু সাধারণ দ্বি-কেন্দ্রিক, দুই-ইলেকট্রন বন্ধন দিয়ে বন্ধনকে যথাযথভাবে ব্যাখ্যা করা যায় না।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "boron-application-borosilicate-glass",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "boron-use-borosilicate-glass",
+        "title_en": "Borosilicate glass",
+        "content_en": "Boron oxide is used in borosilicate glass. It helps give this glass useful toughness and heat resistance. Borosilicate glass is used in glassware and fibreglass products.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-boron-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "বোরোসিলিকেট কাচ",
+        "content_bn": "বোরন অক্সাইড বোরোসিলিকেট কাচ তৈরিতে ব্যবহৃত হয়। এটি কাচকে ভালো দৃঢ়তা ও তাপসহনশীলতা দিতে সাহায্য করে। বোরোসিলিকেট কাচ পরীক্ষাগারের কাচের সামগ্রী এবং ফাইবারগ্লাসজাত পণ্য তৈরিতে ব্যবহৃত হয়।"
+      }
+    },
+    {
+      "application_id": "boron-application-borate-products",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "boron-use-borate-products",
+        "title_en": "Borate compounds",
+        "content_en": "Boron compounds such as borax and other borates are used in products including washing powders and tile glazes. These applications use boron compounds rather than pure elemental boron.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-boron-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "বোরেট যৌগের ব্যবহার",
+        "content_bn": "বোরাক্স ও অন্যান্য বোরেটের মতো বোরন যৌগ কাপড় ধোয়ার গুঁড়া এবং টাইলসের গ্লেজসহ বিভিন্ন পণ্য তৈরিতে ব্যবহৃত হয়। এসব ক্ষেত্রে বিশুদ্ধ মৌলিক বোরন নয়, বরং বোরনের যৌগ ব্যবহার করা হয়।"
+      }
+    },
+    {
+      "application_id": "boron-application-neutron-detection",
+      "application_category": "scientific",
+      "material_scope": "multiple_forms",
+      "claim": {
+        "claim_id": "boron-use-neutron-detection",
+        "title_en": "Neutron detection",
+        "content_en": "The isotope boron-10 absorbs neutrons effectively. Boron-containing materials are therefore used in some instruments for neutron detection.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-boron-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "নিউট্রন শনাক্তকরণ",
+        "content_bn": "বোরন-১০ আইসোটোপ কার্যকরভাবে নিউট্রন শোষণ করতে পারে। এ কারণে নিউট্রন শনাক্তকরণের কিছু যন্ত্রে বোরনযুক্ত পদার্থ ব্যবহার করা হয়।"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "boron-discovery-1808",
+      "title_en": "Early extraction attempts in 1808",
+      "content_en": "In 1808, Joseph Louis Gay-Lussac and Louis Jacques Thénard in France, and Humphry Davy in England, independently obtained impure boron. Their work did not produce pure elemental boron.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-boron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "১৮০৮ সালে প্রাথমিক নিষ্কাশনের প্রচেষ্টা",
+      "content_bn": "১৮০৮ সালে ফ্রান্সের জোসেফ লুই গে-লুসাক ও লুই জাক থেনার এবং ইংল্যান্ডের হামফ্রি ডেভি স্বাধীনভাবে অপদ্রব্যযুক্ত বোরন সংগ্রহ করেন। তাঁদের কাজ থেকে বিশুদ্ধ মৌলিক বোরন পাওয়া যায়নি।"
+    },
+    {
+      "claim_id": "boron-purification-1892",
+      "title_en": "Isolation of a purer form",
+      "content_en": "Henri Moissan isolated a purer form of boron in 1892. Obtaining highly pure boron remained difficult.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-boron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "অধিক বিশুদ্ধ বোরন পৃথকীকরণ",
+      "content_bn": "১৮৯২ সালে অঁরি মোয়াসাঁ তুলনামূলকভাবে অধিক বিশুদ্ধ বোরন পৃথক করেন। তবে অত্যন্ত বিশুদ্ধ বোরন পাওয়া দীর্ঘদিন কঠিন ছিল।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "boron-name-origin",
+      "title_en": "Origin of the name",
+      "content_en": "The name boron is derived from borax, a naturally occurring borate mineral that was known and used long before the element was isolated.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-boron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "বোরন নামের উৎপত্তি",
+      "content_bn": "বোরন নামটি এসেছে বোরাক্স থেকে। বোরাক্স একটি প্রাকৃতিক বোরেট খনিজ, যা বোরন মৌল পৃথক করার অনেক আগে থেকেই পরিচিত ছিল এবং ব্যবহৃত হতো।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "boron-plant-biological-role",
+      "title_en": "Biological role in plants",
+      "content_en": "Boron is essential for the cell walls of plants and plays an important role in plant growth. However, this does not establish that boron is an essential nutrient for humans.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-boron-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-atsdr-boron-toxicological-profile-2010",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "উদ্ভিদের জন্য জৈবিক ভূমিকা",
+      "content_bn": "বোরন উদ্ভিদের কোষপ্রাচীরের জন্য অপরিহার্য এবং উদ্ভিদের বৃদ্ধিতে গুরুত্বপূর্ণ ভূমিকা পালন করে। তবে এই তথ্য থেকে প্রমাণিত হয় না যে বোরন মানুষের জন্যও অপরিহার্য পুষ্টি উপাদান।"
+    },
+    {
+      "claim_id": "boron-human-essentiality",
+      "title_en": "Essentiality in humans",
+      "content_en": "The ATSDR toxicological profile states that boron essentiality has not been established in humans. Its biological importance in plants should not be confused with a proven essential role in people.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-atsdr-boron-toxicological-profile-2010",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "মানুষের জন্য অপরিহার্যতা",
+      "content_bn": "ATSDR-এর বিষতাত্ত্বিক প্রোফাইল অনুযায়ী, মানুষের জন্য বোরনের অপরিহার্যতা এখনো প্রতিষ্ঠিত হয়নি। উদ্ভিদের জন্য বোরনের জৈবিক গুরুত্বকে মানুষের শরীরে এর প্রমাণিত অপরিহার্য ভূমিকার সঙ্গে গুলিয়ে ফেলা উচিত নয়।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "boron-natural-occurrence",
+      "title_en": "Natural occurrence",
+      "content_en": "Boron occurs naturally in some volcanic spring waters as boric acid and in minerals as borates. Important boron-containing minerals include borax and colemanite. Large deposits occur in several regions of the world.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-boron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রাকৃতিকভাবে প্রাপ্তি",
+      "content_bn": "প্রকৃতিতে কিছু আগ্নেয় প্রস্রবণের পানিতে বোরিক অ্যাসিড হিসেবে এবং বিভিন্ন খনিজে বোরেট হিসেবে বোরন পাওয়া যায়। বোরনযুক্ত গুরুত্বপূর্ণ খনিজের মধ্যে রয়েছে বোরাক্স ও কোলেমানাইট। বিশ্বের বিভিন্ন অঞ্চলে বোরনের বড় মজুত রয়েছে।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "boron-isotope-neutron-absorption",
+      "title_en": "An isotope with strong neutron absorption",
+      "content_en": "Boron-10 has a strong ability to absorb neutrons. This property makes the isotope useful in scientific neutron-detection applications.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-boron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "নিউট্রন শোষণে সক্ষম একটি আইসোটোপ",
+      "content_bn": "বোরন-১০ আইসোটোপের নিউট্রন শোষণ করার ক্ষমতা অনেক বেশি। এই বৈশিষ্ট্যের কারণে বৈজ্ঞানিক কাজে নিউট্রন শনাক্তকরণের ক্ষেত্রে আইসোটোপটি ব্যবহারযোগ্য।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "boron-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "বোরনের ইলেকট্রন বিন্যাস ও রাসায়নিক ধর্ম",
+      "content_bn": "বোরনের পারমাণবিক সংখ্যা ৫। তাই একটি নিরপেক্ষ বোরন পরমাণুতে ৫টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস ১s² ২s² ২p¹ এবং শক্তিস্তর বিন্যাস ২, ৩। বহিঃস্থ শক্তিস্তরে ৩টি ইলেকট্রন থাকায় বোরন সাধারণত +৩ জারণ অবস্থা প্রদর্শন করে। বোরন পর্যায় সারণির ১৩তম গ্রুপের একটি উপধাতু। এটি বিভিন্ন সমযোজী যৌগ গঠন করে। বোরনের যৌগ বোরোসিলিকেট কাচ তৈরিতে ব্যবহৃত হয়।",
+      "content_en": "Boron has atomic number 5 and five electrons. Its electron configuration is 1s² 2s² 2p¹, with shell distribution 2,3. It belongs to Group 13 and is classified as a metalloid. Boron commonly exhibits the +3 oxidation state and forms many covalent compounds. Boron oxide is used in borosilicate glass.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-boron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "shell_distribution",
+        "group_13",
+        "metalloid",
+        "oxidation_state",
+        "covalent_bonding"
+      ]
+    }
+  ]
+}

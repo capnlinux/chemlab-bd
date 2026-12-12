@@ -1,0 +1,50 @@
+{
+  "element_id": "element-019",
+  "atomic_number": 19,
+  "symbol": "K",
+  "name_en": "Potassium",
+  "name_bn": "পটাশিয়াম",
+  "group": 1,
+  "period": 4,
+  "block": "s",
+  "element_category": "alkali_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "39.0983"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ar] 4s1"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    8,
+    1
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-potassium-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and classification."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 39.0983(1), with parenthetical uncertainty ±0.0001.",
+    "Scientific record requires review before publication."
+  ]
+}

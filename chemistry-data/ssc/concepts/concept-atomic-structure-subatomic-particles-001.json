@@ -1,0 +1,31 @@
+{
+  "concept_id": "concept-atomic-structure-subatomic-particles-001",
+  "title_en": "Atomic Structure and Subatomic Particles",
+  "title_bn": "পরমাণুর গঠন ও উপপরমাণুক কণা",
+  "description_en": "The internal structure of an atom, including its nucleus, protons, neutrons and electrons, and the introductory arrangement of electrons in energy levels.",
+  "description_bn": "পরমাণুর অভ্যন্তরীণ গঠন, নিউক্লিয়াস, প্রোটন, নিউট্রন ও ইলেকট্রন এবং শক্তিস্তরে ইলেকট্রনের প্রাথমিক বিন্যাস।",
+  "source_references": [
+    {
+      "source_id": "src-openstax-chemistry-2e-atomic-theory-2019",
+      "reference_role": "supporting_source",
+      "notes": "OpenStax Chemistry 2e, Section 2.2. Supports historical atomic models and discoveries of subatomic particles."
+    },
+    {
+      "source_id": "src-openstax-chemistry-2e-atoms-molecules-ions-2019",
+      "reference_role": "supporting_source",
+      "notes": "OpenStax Chemistry 2e, Section 2.3. Supports atomic structure, nucleus and subatomic particles."
+    },
+    {
+      "source_id": "src-openstax-chemistry-2e-electron-configuration-2019",
+      "reference_role": "supporting_source",
+      "notes": "OpenStax Chemistry 2e, Section 6.4. Scientific background for electron arrangement; advanced orbital configurations are outside this lesson's scope."
+    },
+    {
+      "source_id": "src-openstax-chemistry-2e-quantum-theory-2019",
+      "reference_role": "supporting_source",
+      "notes": "OpenStax Chemistry 2e, Section 6.3, Example 6.8. Directly supports the maximum shell-capacity rule, 2n², derived from the number of orbitals per shell and two electrons per orbital."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

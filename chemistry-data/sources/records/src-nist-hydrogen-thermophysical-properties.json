@@ -1,0 +1,12 @@
+{
+  "source_id": "src-nist-hydrogen-thermophysical-properties",
+  "source_title": "Heats of Combustion and Related Properties of Pure Substances",
+  "source_reference_type": "scientific_reference",
+  "author": "Donald R. Burgess, Jr.; Anthony P. Hamins",
+  "publisher": "National Institute of Standards and Technology",
+  "publication_year": 2026,
+  "edition": "NIST Technical Note 2126-upd1, February 2026",
+  "url": "https://doi.org/10.6028/NIST.TN.2126-upd1",
+  "access_date": "2026-11-19",
+  "notes": "Section 2 defines normal melting and boiling points at 1 atm (101.325 kPa). Section 2.2, Table 2-1, reports distinct boiling points for equilibrium hydrogen (e-H2), normal hydrogen (n-H2) and orthohydrogen (o-H2). The table reports 20.271 K for e-H2 and 20.369 K for n-H2. It does not provide a hydrogen melting-point value in that table."
+}

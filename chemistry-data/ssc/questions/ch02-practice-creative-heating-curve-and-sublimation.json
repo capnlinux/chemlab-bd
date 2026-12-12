@@ -1,0 +1,86 @@
+{
+  "question_id": "ch02-practice-creative-heating-curve-and-sublimation",
+  "topic_ids": [
+    "topic-states-of-matter-001",
+    "topic-states-of-matter-001-bengali"
+  ],
+  "question_type": "creative",
+  "difficulty": "challenging",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 30
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 30
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "Study the scenario and answer the four questions.",
+    "bn": "উদ্দীপকটি পড়ে চারটি প্রশ্নের উত্তর দাও।"
+  },
+  "explanation": {
+    "en": "Tests effusion, purity via melting point, heating curve plateaus, and sublimation.",
+    "bn": "নিঃসরণ, গলনাঙ্কের বিশুদ্ধতা, তাপ প্রদানের লেখচিত্র ও ঊর্ধ্বপাতন যাচাই করে।"
+  },
+  "scenario": {
+    "en": "A student heated pure ice from −20°C to 120°C, recording horizontal plateaus at 0°C and 100°C, and later separated a mixture of NaCl and solid NH₄Cl.",
+    "bn": "একজন শিক্ষার্থী −20°C-এর বরফকে 120°C পর্যন্ত তাপ দিয়ে 0°C ও 100°C-এ দুটি আনুভূমিক রেখা পেল এবং পরে NaCl ও কঠিন NH₄Cl-এর মিশ্রণ পৃথক করল।"
+  },
+  "subquestions": [
+    {
+      "label": "a",
+      "suggested_marks": 1,
+      "question_text": {
+        "en": "What is effusion?",
+        "bn": "নিঃসরণ কাকে বলে?"
+      },
+      "model_answer": {
+        "en": "The rapid escape of gas molecules from high pressure to low pressure through a fine pinhole.",
+        "bn": "সরু ছিদ্রপথে উচ্চচাপ থেকে নিম্নচাপের দিকে গ্যাসের সজোরে বেরিয়ে আসাকে নিঃসরণ বলে।"
+      }
+    },
+    {
+      "label": "b",
+      "suggested_marks": 2,
+      "question_text": {
+        "en": "How do you test if a sample of urea is pure?",
+        "bn": "ইউরিয়ার নমুনা বিশুদ্ধ কি না তা কীভাবে পরীক্ষা করবে?"
+      },
+      "model_answer": {
+        "en": "Pure urea melts sharply at 133°C; if it melts over a lower range, impurities are present.",
+        "bn": "বিশুদ্ধ ইউরিয়া ঠিক 133°C তাপমাত্রায় গলে; এর চেয়ে কম পরিসরে গললে ভেজাল আছে।"
+      }
+    },
+    {
+      "label": "c",
+      "suggested_marks": 3,
+      "question_text": {
+        "en": "Explain the states and energy changes at the two plateaus of the heating curve.",
+        "bn": "লেখচিত্রের দুটি আনুভূমিক রেখায় ভৌত অবস্থা ও শক্তির পরিবর্তন ব্যাখ্যা করো।"
+      },
+      "model_answer": {
+        "en": "At 0°C (solid + liquid) and 100°C (liquid + gas), supplied heat is absorbed as latent heat to break intermolecular attractions without raising temperature.",
+        "bn": "0°C (কঠিন + তরল) ও 100°C (তরল + বাষ্প) রেখায় প্রদত্ত তাপ সুপ্ততাপ হিসেবে আন্তঃআণবিক আকর্ষণ বল ভাঙতে ব্যয় হয়, তাই তাপমাত্রা বাড়ে না।"
+      }
+    },
+    {
+      "label": "d",
+      "suggested_marks": 4,
+      "question_text": {
+        "en": "How can NaCl and NH₄Cl be separated from their mixture?",
+        "bn": "NaCl ও NH₄Cl-এর মিশ্রণ থেকে উপাদান দুটি কীভাবে পৃথক করা যায়?"
+      },
+      "model_answer": {
+        "en": "Heating the mixture in a covered beaker causes NH₄Cl to sublime directly to gas and re-condense on the cold lid, leaving pure NaCl behind.",
+        "bn": "ঢাকনাযুক্ত বিকারে মিশ্রণটিকে তাপ দিলে NH₄Cl সরাসরি বাষ্প হয়ে ঠান্ডা ঢাকনায় জমা হয় এবং নিচে বিশুদ্ধ NaCl থেকে যায়।"
+      }
+    }
+  ]
+}

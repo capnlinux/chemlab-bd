@@ -1,0 +1,53 @@
+{
+  "element_id": "element-054",
+  "atomic_number": 54,
+  "symbol": "Xe",
+  "name_en": "Xenon",
+  "name_bn": "জেনন",
+  "group": 18,
+  "period": 5,
+  "block": "p",
+  "element_category": "noble_gas",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "131.293"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Kr] 4d10 5s2 5p6"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    18,
+    8
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for standard atomic weight and its uncertainty."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-xenon-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 131.293, uncertainty ±0.006.",
+    "CIAAW footnote g: geological and biological materials may have isotope compositions outside normal limits; deviations may exceed the stated uncertainty.",
+    "CIAAW footnote m: commercially available materials may have modified isotope compositions due to undisclosed or inadvertent isotopic fractionation.",
+    "Scientific record requires review before publication."
+  ]
+}

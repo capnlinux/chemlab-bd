@@ -1,0 +1,315 @@
+{
+  "profile_id": "element-004-profile",
+  "element_id": "element-004",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "beryllium-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "conditions": "At 20 °C; pressure condition not specified by the source.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-beryllium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "beryllium-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Silvery-white metal",
+      "value_type": "qualitative",
+      "conditions": "Metallic form; surface condition not specified by the source.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-beryllium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "beryllium-density",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "1850",
+      "value_type": "quantitative",
+      "unit": "kg/m3",
+      "conditions": "RSC reports 1.85 g/cm³; measurement temperature and pressure are not specified.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-beryllium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "notes": "Converted from the RSC-reported value of 1.85 g/cm³. The converted value retains the source's reported precision.",
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "beryllium-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "1560",
+      "value_type": "quantitative",
+      "unit": "K",
+      "conditions": "Pressure condition is not specified on the RSC source page.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-beryllium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "beryllium-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "2741",
+      "value_type": "quantitative",
+      "unit": "K",
+      "conditions": "Pressure condition is not specified on the RSC source page.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-beryllium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "beryllium-common-oxidation-state",
+      "content_en": "Beryllium commonly exhibits the +2 oxidation state in its compounds. This is consistent with its position in Group 2 and its two outer-shell electrons.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-beryllium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_en": "Common oxidation state",
+      "title_bn": "সাধারণ জারণ অবস্থা",
+      "content_bn": "বেরিলিয়াম তার যৌগে সাধারণত +2 জারণ অবস্থা প্রদর্শন করে। পর্যায় সারণির ২ নম্বর গ্রুপে এর অবস্থান এবং সর্ববহিঃস্থ শক্তিস্তরে দুটি ইলেকট্রন থাকার সঙ্গে এই বৈশিষ্ট্য সামঞ্জস্যপূর্ণ।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "beryllium-application-copper-nickel-alloys",
+      "application_category": "technological",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "beryllium-use-copper-nickel-alloys",
+        "content_en": "Beryllium is alloyed with copper or nickel for applications including springs, electrical contacts and gyroscopes. These alloys can combine useful mechanical properties with improved electrical or thermal conductivity.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-beryllium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_en": "Copper and nickel alloys",
+        "title_bn": "তামা ও নিকেলের সংকর ধাতু",
+        "content_bn": "স্প্রিং, বৈদ্যুতিক সংযোগকারী এবং জাইরোস্কোপ তৈরিসহ বিভিন্ন কাজে তামা বা নিকেলের সঙ্গে বেরিলিয়াম মিশিয়ে সংকর ধাতু তৈরি করা হয়। এসব সংকর ধাতুতে উন্নত যান্ত্রিক বৈশিষ্ট্যের পাশাপাশি ভালো বৈদ্যুতিক বা তাপ পরিবাহিতা পাওয়া যায়।"
+      }
+    },
+    {
+      "application_id": "beryllium-application-xray-technology",
+      "application_category": "scientific",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "beryllium-use-xray-technology",
+        "content_en": "Thin beryllium foil is used in X-ray technology because beryllium is relatively transparent to X-rays. The RSC also identifies its use in X-ray lithography.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-beryllium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_en": "X-ray technology",
+        "title_bn": "এক্স-রে প্রযুক্তিতে ব্যবহার",
+        "content_bn": "এক্স-রে প্রযুক্তিতে পাতলা বেরিলিয়াম ফয়েল ব্যবহার করা হয়, কারণ বেরিলিয়াম এক্স-রের অধিকাংশই অতিক্রম করতে দেয়। রয়্যাল সোসাইটি অব কেমিস্ট্রি (RSC) এক্স-রে লিথোগ্রাফিতেও এর ব্যবহারের কথা উল্লেখ করেছে।"
+      }
+    },
+    {
+      "application_id": "beryllium-application-ceramics",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "beryllium-use-oxide-ceramics",
+        "content_en": "Beryllium oxide has a very high melting point and is used in specialised ceramic applications.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-beryllium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_en": "Beryllium oxide ceramics",
+        "title_bn": "বেরিলিয়াম অক্সাইডের সিরামিক",
+        "content_bn": "বেরিলিয়াম অক্সাইডের গলনাঙ্ক অত্যন্ত বেশি। এ কারণে এটি বিশেষায়িত সিরামিক সামগ্রী তৈরিতে ব্যবহৃত হয়।"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "beryllium-discovery-identification-1798",
+      "content_en": "After mineralogist Abbé René-Just Haüy suggested that beryl and emerald might contain a new element, Nicolas-Louis Vauquelin investigated these minerals. In February 1798, he announced the discovery of a new element. He identified the new element but did not isolate metallic beryllium.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-beryllium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_en": "Identification in 1798",
+      "title_bn": "১৭৯৮ সালে শনাক্তকরণ",
+      "content_bn": "খনিজবিদ অ্যাবে রেনে-জুস্ত আয়ুই ধারণা করেছিলেন যে বেরিল ও পান্নায় একটি নতুন মৌল থাকতে পারে। এরপর নিকোলা-লুই ভোকলাঁ এই খনিজগুলো নিয়ে গবেষণা করেন। ১৭৯৮ সালের ফেব্রুয়ারিতে তিনি একটি নতুন মৌল আবিষ্কারের ঘোষণা দেন। তিনি নতুন মৌলটি শনাক্ত করেছিলেন, তবে ধাতব বেরিলিয়ামকে পৃথক করতে পারেননি।"
+    },
+    {
+      "claim_id": "beryllium-metal-isolation-1828",
+      "content_en": "Metallic beryllium was independently isolated in 1828 by Friedrich Wöhler in Berlin and Antoine-Alexandre-Brutus Bussy in Paris.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-beryllium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_en": "Isolation of the metal",
+      "title_bn": "ধাতব বেরিলিয়ামের পৃথকীকরণ",
+      "content_bn": "১৮২৮ সালে বার্লিনের ফ্রিডরিখ ভোলার এবং প্যারিসের আঁতোয়ান-আলেকজান্দ্র-ব্রুটুস বুসি স্বাধীনভাবে ধাতব বেরিলিয়াম পৃথক করেন।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "beryllium-name-origin",
+      "content_en": "The name beryllium comes from beryl, the mineral in which the element was identified. The name connects the element to the gemstone mineral family that includes emerald and aquamarine.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-beryllium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_en": "Origin of the name",
+      "title_bn": "বেরিলিয়াম নামের উৎপত্তি",
+      "content_bn": "বেরিলিয়াম নামটি এসেছে বেরিল খনিজের নাম থেকে। এই খনিজ থেকেই মৌলটি শনাক্ত করা হয়েছিল। পান্না ও অ্যাকুয়ামারিনসহ বিভিন্ন রত্নপাথরের সঙ্গে সম্পর্কিত খনিজ পরিবারের পরিচয় এই নামের মাধ্যমে ফুটে ওঠে।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "beryllium-natural-occurrence",
+      "content_en": "Beryllium occurs naturally in around 30 mineral species. Important sources include beryl and bertrandite. Emerald and aquamarine are gemstone varieties of beryl.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-beryllium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_en": "Natural occurrence",
+      "title_bn": "প্রাকৃতিকভাবে প্রাপ্তি",
+      "content_bn": "প্রকৃতিতে প্রায় ৩০ ধরনের খনিজে বেরিলিয়াম পাওয়া যায়। এর গুরুত্বপূর্ণ উৎস হলো বেরিল ও বেরট্রান্ডাইট। পান্না ও অ্যাকুয়ামারিন হলো বেরিল খনিজের রত্নপাথর-জাতীয় রূপ।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "beryllium-health-effects",
+      "content_en": "Beryllium has no established beneficial biological role. Exposure to beryllium and its compounds can be harmful. Inhaling beryllium can cause respiratory disease, and exposure can lead to beryllium sensitization. Public-health authorities also identify beryllium as a human carcinogenic hazard.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-beryllium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-atsdr-beryllium-toxicity",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_en": "Toxicity and health effects",
+      "title_bn": "বিষাক্ততা ও স্বাস্থ্যের ওপর প্রভাব",
+      "content_bn": "বেরিলিয়ামের কোনো প্রতিষ্ঠিত উপকারী জৈবিক ভূমিকা নেই। বেরিলিয়াম ও এর যৌগের সংস্পর্শ স্বাস্থ্যের জন্য ক্ষতিকর হতে পারে। বেরিলিয়াম শ্বাসের সঙ্গে শরীরে প্রবেশ করলে শ্বাসতন্ত্রের রোগ হতে পারে এবং এর সংস্পর্শে শরীরে বেরিলিয়াম-সংবেদনশীলতা তৈরি হতে পারে। জনস্বাস্থ্যবিষয়ক কর্তৃপক্ষ বেরিলিয়ামকে মানুষের জন্য ক্যানসার সৃষ্টির ঝুঁকিসম্পন্ন পদার্থ হিসেবেও চিহ্নিত করেছে।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "beryllium-gemstone-connection",
+      "content_en": "Emerald and aquamarine are not separate elements: they are gemstone varieties of beryl, a mineral that contains beryllium.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-beryllium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_en": "Connection to gemstones",
+      "title_bn": "রত্নপাথরের সঙ্গে সম্পর্ক",
+      "content_bn": "পান্না ও অ্যাকুয়ামারিন আলাদা কোনো মৌল নয়। এগুলো বেরিল খনিজের রত্নপাথর-জাতীয় রূপ, আর বেরিল খনিজে বেরিলিয়াম থাকে।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "beryllium-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "বেরিলিয়ামের পরিচয়",
+      "content_bn": "বেরিলিয়াম একটি রাসায়নিক মৌল। এর পারমাণবিক সংখ্যা ৪। এটি পর্যায় সারণির ২ নম্বর গ্রুপের ক্ষারীয় মৃত্তিকা ধাতু। এর ইলেকট্রন বিন্যাস [He] 2s² এবং খোলক বিন্যাস ২, ২। বহিঃস্থ স্তরে দুটি ইলেকট্রন থাকায় এটি যৌগে সাধারণত +২ জারণ অবস্থা প্রদর্শন করে। বেরিলিয়াম ও এর যৌগ বিষাক্ত হতে পারে; বিশেষ করে এর ধূলিকণা শ্বাসের সঙ্গে শরীরে প্রবেশ করলে ফুসফুসের ক্ষতি হতে পারে।",
+      "content_en": "Beryllium is a Group 2 element with atomic number 4. Its electron configuration is [He] 2s2 and its shell distribution is 2,2. It commonly exhibits the +2 oxidation state. Beryllium and its compounds can be toxic.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic_number",
+        "periodic_table_group",
+        "electron_configuration",
+        "electron_shell",
+        "oxidation_state",
+        "alkaline_earth_metal"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-beryllium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-atsdr-beryllium-toxicity",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ]
+}

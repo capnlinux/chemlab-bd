@@ -1,0 +1,395 @@
+{
+  "profile_id": "element-024-profile",
+  "element_id": "element-024",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "chromium-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chromium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "At 20 °C."
+    },
+    {
+      "property_id": "chromium-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Hard, silvery metal with a blue tinge",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chromium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "Elemental metallic chromium."
+    },
+    {
+      "property_id": "chromium-density",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "7150",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chromium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; measurement temperature and pressure are not specified in the fact box.",
+      "unit": "kg/m3",
+      "notes": "Converted from 7.15 g/cm³ to 7150 kg/m³."
+    },
+    {
+      "property_id": "chromium-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "2180",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chromium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated.",
+      "unit": "K"
+    },
+    {
+      "property_id": "chromium-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "2944",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chromium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated. Do not assume a confirmed normal boiling point.",
+      "unit": "K"
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "chromium-oxidation-states",
+      "title_en": "Common oxidation states",
+      "title_bn": "সাধারণ জারণ অবস্থা",
+      "content_en": "Chromium exhibits several oxidation states in its compounds. Common examples include +2, +3 and +6. The chemical properties of a chromium compound depend partly on its oxidation state and overall chemical structure.",
+      "content_bn": "ক্রোমিয়াম বিভিন্ন যৌগে একাধিক জারণ অবস্থা প্রদর্শন করে। সাধারণ উদাহরণ হলো +২, +৩ ও +৬। কোনো ক্রোমিয়াম যৌগের রাসায়নিক ধর্ম তার জারণ অবস্থা ও সামগ্রিক রাসায়নিক গঠনের ওপর নির্ভর করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chromium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "chromium-corrosion-resistance",
+      "title_en": "Corrosion resistance",
+      "title_bn": "ক্ষয় প্রতিরোধ ক্ষমতা",
+      "content_en": "Chromium contributes to corrosion resistance by forming a thin protective oxide layer at a metal surface. This property is important in stainless steel and chromium-coated materials.",
+      "content_bn": "ধাতব পৃষ্ঠে পাতলা সুরক্ষামূলক অক্সাইড স্তর তৈরির মাধ্যমে ক্রোমিয়াম ক্ষয় প্রতিরোধে ভূমিকা রাখে। স্টেইনলেস স্টিল ও ক্রোমিয়াম-আবৃত সামগ্রীতে এই ধর্ম গুরুত্বপূর্ণ।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chromium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-chromium-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "chromium-oxidation-state-safety-distinction",
+      "title_en": "Different chromium forms",
+      "title_bn": "ক্রোমিয়ামের বিভিন্ন রাসায়নিক রূপ",
+      "content_en": "Chromium compounds do not all have the same properties. Trivalent chromium, Cr(III), and hexavalent chromium, Cr(VI), are chemically different forms. Cr(VI) compounds are highly toxic. Information about one chromium form must not be applied automatically to another.",
+      "content_bn": "ক্রোমিয়ামের সব যৌগের ধর্ম এক নয়। ত্রিযোজী ক্রোমিয়াম Cr(III) এবং ষড়যোজী ক্রোমিয়াম Cr(VI) রাসায়নিকভাবে ভিন্ন রূপ। Cr(VI)-এর যৌগ অত্যন্ত বিষাক্ত। ক্রোমিয়ামের একটি রূপ সম্পর্কে তথ্য অন্য রূপের ক্ষেত্রে সরাসরি প্রয়োগ করা উচিত নয়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-nih-chromium-biological-role",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "chromium-application-stainless-steel",
+      "application_category": "industrial",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "chromium-use-stainless-steel",
+        "title_en": "Stainless steel production",
+        "title_bn": "স্টেইনলেস স্টিল উৎপাদন",
+        "content_en": "Chromium is an important component of stainless steel and other corrosion-resistant alloys. It helps improve resistance to corrosion and is also used in specialised steel alloys.",
+        "content_bn": "স্টেইনলেস স্টিল ও অন্যান্য ক্ষয়-প্রতিরোধী সংকর ধাতুর একটি গুরুত্বপূর্ণ উপাদান হলো ক্রোমিয়াম। এটি ক্ষয় প্রতিরোধ ক্ষমতা বাড়াতে সাহায্য করে এবং বিশেষ ধরনের ইস্পাত সংকর ধাতুতেও ব্যবহৃত হয়।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-chromium-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-chromium-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "chromium-application-plating",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "chromium-use-plating",
+        "title_en": "Chromium plating",
+        "title_bn": "ক্রোমিয়াম প্রলেপ",
+        "content_en": "Chromium coatings are used on some metal and plastic products to provide a polished, reflective appearance and surface protection. The finished coating and the chemical materials used in industrial processes are different forms of material.",
+        "content_bn": "কিছু ধাতব ও প্লাস্টিক পণ্যের ওপর ক্রোমিয়ামের প্রলেপ দেওয়া হয়, যাতে চকচকে প্রতিফলক পৃষ্ঠ ও সুরক্ষা পাওয়া যায়। তৈরি হওয়া প্রলেপ এবং শিল্পপ্রক্রিয়ায় ব্যবহৃত রাসায়নিক পদার্থ একই রূপের উপাদান নয়।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-chromium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "chromium-application-pigments",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "chromium-use-coloured-compounds",
+        "title_en": "Coloured chromium compounds",
+        "title_bn": "রঙিন ক্রোমিয়াম যৌগ",
+        "content_en": "Some chromium compounds are used as pigments and in coloured glass and ceramics. Different chromium compounds can produce different colours. These applications involve compounds, not pure chromium metal.",
+        "content_bn": "কিছু ক্রোমিয়াম যৌগ রঞ্জক এবং রঙিন কাচ ও সিরামিক তৈরিতে ব্যবহৃত হয়। বিভিন্ন ক্রোমিয়াম যৌগ বিভিন্ন রং দিতে পারে। এসব ব্যবহারে বিশুদ্ধ ক্রোমিয়াম ধাতু নয়, বরং ক্রোমিয়ামের যৌগ ব্যবহৃত হয়।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-chromium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "chromium-discovery-history",
+      "title_en": "Discovery and isolation",
+      "title_bn": "আবিষ্কার ও পৃথকীকরণ",
+      "content_en": "French chemist and pharmacist Nicolas-Louis Vauquelin discovered chromium in 1797 while studying a mineral then known as Siberian red lead. He isolated the element in 1798. The discovery helped establish chromium as a distinct chemical element.",
+      "content_bn": "ফরাসি রসায়নবিদ ও ফার্মাসিস্ট নিকোলা-লুই ভোকলাঁ ১৭৯৭ সালে সাইবেরিয়ান রেড লিড নামে পরিচিত একটি খনিজ নিয়ে গবেষণার সময় ক্রোমিয়াম আবিষ্কার করেন। ১৭৯৮ সালে তিনি মৌলটিকে পৃথক করেন। এই আবিষ্কারের মাধ্যমে ক্রোমিয়াম একটি স্বতন্ত্র রাসায়নিক মৌল হিসেবে প্রতিষ্ঠিত হয়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chromium-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-ciaaw-chromium-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "chromium-name-origin",
+      "title_en": "Name derived from colour",
+      "title_bn": "রং থেকে নামের উৎপত্তি",
+      "content_en": "The name chromium comes from the Greek word chroma, meaning colour. The name refers to the many colours shown by chromium compounds.",
+      "content_bn": "ক্রোমিয়াম নামটি গ্রিক শব্দ chroma থেকে এসেছে, যার অর্থ রং। ক্রোমিয়ামের বিভিন্ন যৌগে নানা রং দেখা যায় বলে এই নামকরণ করা হয়েছে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-chromium-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-rsc-chromium-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "chromium-biological-role",
+      "title_en": "Uncertainty about biological essentiality",
+      "title_bn": "জীবদেহে অপরিহার্যতা সম্পর্কে অনিশ্চয়তা",
+      "content_en": "Trivalent chromium (Cr(III)) occurs in foods and has been studied for possible roles in human metabolism. However, whether chromium is essential for humans remains scientifically disputed. The NIH fact sheet describes differing scientific assessments. This discussion concerns Cr(III) and must not be confused with the toxic properties of Cr(VI) compounds.",
+      "content_bn": "ত্রিযোজী ক্রোমিয়াম Cr(III) খাবারে পাওয়া যায় এবং মানবদেহের বিপাকে এর সম্ভাব্য ভূমিকা নিয়ে গবেষণা হয়েছে। তবে মানুষের জন্য ক্রোমিয়াম অপরিহার্য কি না, তা নিয়ে বৈজ্ঞানিক মতভেদ রয়েছে। NIH-এর তথ্যপত্রে বিভিন্ন বৈজ্ঞানিক মূল্যায়নের কথা উল্লেখ করা হয়েছে। এই আলোচনা Cr(III) সম্পর্কে; একে Cr(VI) যৌগের বিষাক্ত বৈশিষ্ট্যের সঙ্গে গুলিয়ে ফেলা যাবে না।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-nih-chromium-biological-role",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "chromium-natural-occurrence",
+      "title_en": "Occurrence in chromite",
+      "title_bn": "ক্রোমাইট খনিজে উপস্থিতি",
+      "content_en": "Chromium occurs naturally mainly in the mineral chromite. Chromium-bearing minerals are important natural resources for industrial chromium materials. Chromium can also enter the environment through natural processes and human industrial activities.",
+      "content_bn": "ক্রোমিয়াম প্রাকৃতিকভাবে প্রধানত ক্রোমাইট খনিজে পাওয়া যায়। ক্রোমিয়ামযুক্ত খনিজ শিল্পে ব্যবহৃত ক্রোমিয়ামজাত পদার্থের গুরুত্বপূর্ণ প্রাকৃতিক উৎস। প্রাকৃতিক প্রক্রিয়া এবং মানুষের শিল্পকার্য—উভয়ের মাধ্যমেই ক্রোমিয়াম পরিবেশে প্রবেশ করতে পারে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chromium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-chromium-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "chromium-natural-isotopes",
+      "title_en": "Four naturally occurring isotopes",
+      "title_bn": "প্রকৃতিতে চারটি আইসোটোপ",
+      "content_en": "Natural chromium has four stable isotopes: chromium-50, chromium-52, chromium-53 and chromium-54. Chromium-52 is the most abundant, accounting for approximately 83.789% of natural chromium.",
+      "content_bn": "প্রাকৃতিক ক্রোমিয়ামের চারটি স্থিতিশীল আইসোটোপ হলো ক্রোমিয়াম-৫০, ক্রোমিয়াম-৫২, ক্রোমিয়াম-৫৩ ও ক্রোমিয়াম-৫৪। এদের মধ্যে ক্রোমিয়াম-৫২ সবচেয়ে বেশি, যা প্রাকৃতিক ক্রোমিয়ামের প্রায় ৮৩.৭৮৯ শতাংশ।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-chromium-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "chromium-standard-atomic-weight",
+      "title_en": "Standard atomic weight",
+      "title_bn": "প্রমাণ পারমাণবিক ভর",
+      "content_en": "The standard atomic weight of chromium is 51.9961(6). The number in parentheses indicates an uncertainty of 0.0006.",
+      "content_bn": "ক্রোমিয়ামের প্রমাণ পারমাণবিক ভর 51.9961(6)। বন্ধনীর ভেতরের সংখ্যাটি 0.0006 অনিশ্চয়তা নির্দেশ করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-chromium-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-ciaaw-standard-atomic-weights-2024",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "chromium-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "ক্রোমিয়ামের পারমাণবিক গঠন ও ব্যবহার",
+      "content_bn": "ক্রোমিয়ামের পারমাণবিক সংখ্যা ২৪। তাই একটি নিরপেক্ষ ক্রোমিয়াম পরমাণুতে ২৪টি প্রোটন ও ২৪টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস [Ar] 3d⁵ 4s¹ এবং শক্তিস্তর বিন্যাস ২, ৮, ১৩, ১। এটি পর্যায় সারণির ৬ষ্ঠ গ্রুপ ও ৪র্থ পর্যায়ের d-ব্লকের একটি অবস্থান্তর ধাতু। ক্রোমিয়াম +২, +৩ ও +৬ জারণ অবস্থা প্রদর্শন করতে পারে। স্টেইনলেস স্টিল ও বিভিন্ন সংকর ধাতু তৈরিতে ক্রোমিয়াম গুরুত্বপূর্ণ। ক্রোমিয়ামের বিভিন্ন যৌগ বিভিন্ন রং দিতে পারে। মনে রাখতে হবে, ক্রোমিয়ামের সব রাসায়নিক রূপের ধর্ম ও ঝুঁকি এক নয়।",
+      "content_en": "Chromium has atomic number 24, so a neutral chromium atom contains 24 protons and 24 electrons. Its electron configuration is [Ar] 3d⁵ 4s¹ and its shell distribution is 2,8,13,1. It is a d-block transition metal in Group 6 and Period 4. Chromium can exhibit +2, +3 and +6 oxidation states. It is important in stainless steel and other alloys. Different chromium compounds can produce different colours. The chemical properties and hazards of chromium depend on its chemical form.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "electron_shell",
+        "periodic_table_group",
+        "periodic_table_period",
+        "transition_metal",
+        "oxidation_state",
+        "chemical_compound",
+        "alloy",
+        "isotope"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-chromium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-usgs-chromium-statistics",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-ciaaw-chromium-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-nih-chromium-biological-role",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "notes": [
+    "All profile content remains draft and requires scientific review.",
+    "CIAAW reports the standard atomic weight as 51.9961(6).",
+    "Chromium has four naturally occurring stable isotopes; chromium-52 has an abundance of approximately 83.789%.",
+    "RSC tabulates density as 7.15 g/cm³; the profile converts this to 7150 kg/m³.",
+    "RSC melting and boiling values are recorded without assuming an unstated pressure condition.",
+    "Chromium's common oxidation states include +2, +3 and +6.",
+    "Cr(III) and Cr(VI) are chemically distinct forms and must not be treated as interchangeable in educational or safety statements.",
+    "The essentiality of chromium in human nutrition remains scientifically disputed; the profile avoids presenting it as settled fact.",
+    "Chromium metal, chromium-containing alloys and chromium compounds are distinct material scopes.",
+    "Bengali terminology and curriculum alignment require review against the relevant NCTB textbook."
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "profile_id": "element-014-profile",
+  "element_id": "element-014",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "silicon-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "At 20 °C; pressure is not specified in the RSC fact box."
+    },
+    {
+      "property_id": "silicon-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Ultrapure silicon is a solid with a blue-grey metallic sheen.",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "The description refers specifically to ultrapure silicon."
+    },
+    {
+      "property_id": "silicon-density",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "2329.6",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "kg/m3",
+      "conditions": "RSC reports 2.3296 g/cm³ and defines its density values at room temperature; pressure is not stated in the displayed fact box.",
+      "notes": "Converted from 2.3296 g/cm³ to 2329.6 kg/m³."
+    },
+    {
+      "property_id": "silicon-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "1687",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "K",
+      "conditions": "RSC tabulated value; pressure and material-form qualifications are not specified in the displayed fact box."
+    },
+    {
+      "property_id": "silicon-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "3538",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "K",
+      "conditions": "RSC tabulated value; pressure is not specified in the displayed fact box. Do not label this as a confirmed normal boiling point."
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "silicon-common-oxidation-states",
+      "title_en": "Common oxidation states",
+      "content_en": "Silicon commonly exhibits the +4 oxidation state in many of its compounds. The −4 oxidation state also occurs in some compounds. These values describe oxidation states in chemical substances, not free silicon ions existing independently in ordinary conditions.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সাধারণ জারণ অবস্থা",
+      "content_bn": "সিলিকন তার অনেক যৌগে সাধারণত +৪ জারণ অবস্থা প্রদর্শন করে। কিছু যৌগে −৪ জারণ অবস্থাও দেখা যায়। এই মানগুলো রাসায়নিক পদার্থে সিলিকনের জারণ অবস্থা বোঝায়; সাধারণ অবস্থায় স্বাধীনভাবে বিদ্যমান মুক্ত সিলিকন আয়নকে বোঝায় না।"
+    },
+    {
+      "claim_id": "silicon-covalent-bonding",
+      "title_en": "Covalent bonding",
+      "content_en": "Silicon commonly forms covalent bonds with other elements. Its compounds include silicon dioxide and many silicates, in which silicon is chemically bonded to oxygen.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সমযোজী বন্ধন",
+      "content_bn": "সিলিকন সাধারণত অন্যান্য মৌলের সঙ্গে সমযোজী বন্ধন গঠন করে। সিলিকন ডাইঅক্সাইড ও বিভিন্ন সিলিকেট এর যৌগের উদাহরণ, যেখানে সিলিকন রাসায়নিকভাবে অক্সিজেনের সঙ্গে যুক্ত থাকে।"
+    },
+    {
+      "claim_id": "silicon-semiconductor-behaviour",
+      "title_en": "Semiconductor behaviour",
+      "content_en": "Elemental silicon is a semiconductor. Its electrical behaviour can be modified by introducing small, controlled amounts of other elements, a process known as doping. This property is important in modern electronic devices.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "অর্ধপরিবাহী বৈশিষ্ট্য",
+      "content_bn": "মৌলিক সিলিকন একটি অর্ধপরিবাহী। এতে নিয়ন্ত্রিতভাবে অল্প পরিমাণে অন্য মৌল যোগ করে এর বৈদ্যুতিক বৈশিষ্ট্য পরিবর্তন করা যায়। এই প্রক্রিয়াকে ডোপিং বলে। আধুনিক ইলেকট্রনিক যন্ত্রে এই বৈশিষ্ট্য অত্যন্ত গুরুত্বপূর্ণ।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "silicon-application-semiconductors",
+      "application_category": "technological",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "silicon-use-semiconductors",
+        "title_en": "Semiconductors and microelectronics",
+        "content_en": "High-purity elemental silicon is used in the semiconductor industry to manufacture components for computers and other electronic devices. Its electrical properties can be controlled for particular electronic applications.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-silicon-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-silicon-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "অর্ধপরিবাহী ও মাইক্রোইলেকট্রনিক্স",
+        "content_bn": "উচ্চ বিশুদ্ধতার মৌলিক সিলিকন কম্পিউটার ও অন্যান্য ইলেকট্রনিক যন্ত্রের উপাদান তৈরিতে অর্ধপরিবাহী শিল্পে ব্যবহৃত হয়। নির্দিষ্ট ইলেকট্রনিক কাজে এর বৈদ্যুতিক বৈশিষ্ট্য নিয়ন্ত্রণ করা যায়।"
+      }
+    },
+    {
+      "application_id": "silicon-application-ferrosilicon",
+      "application_category": "industrial",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "silicon-use-ferrosilicon",
+        "title_en": "Ferrosilicon in iron and steel production",
+        "content_en": "Silicon is used in ferrosilicon, an iron-silicon alloy employed in iron and steel production. Ferrosilicon is an industrial alloy and should not be confused with pure elemental silicon.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-usgs-silicon-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "লোহা ও ইস্পাত উৎপাদনে ফেরোসিলিকন",
+        "content_bn": "লোহা-সিলিকন সংকর ধাতু ফেরোসিলিকনে সিলিকন ব্যবহৃত হয়। লোহা ও ইস্পাত উৎপাদনে এই সংকর ধাতুর ব্যবহার রয়েছে। ফেরোসিলিকন একটি শিল্পজাত সংকর ধাতু; একে বিশুদ্ধ মৌলিক সিলিকন মনে করা উচিত নয়।"
+      }
+    },
+    {
+      "application_id": "silicon-application-aluminium-alloys",
+      "application_category": "industrial",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "silicon-use-aluminium-alloys",
+        "title_en": "Aluminium-silicon alloys",
+        "content_en": "Silicon is combined with aluminium to produce aluminium-silicon alloys used in industrial applications. These materials are alloys rather than pure silicon.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-silicon-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-silicon-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "অ্যালুমিনিয়াম-সিলিকন সংকর ধাতু",
+        "content_bn": "শিল্পক্ষেত্রে ব্যবহৃত অ্যালুমিনিয়াম-সিলিকন সংকর ধাতু তৈরিতে অ্যালুমিনিয়ামের সঙ্গে সিলিকন মেশানো হয়। এসব পদার্থ সংকর ধাতু, বিশুদ্ধ সিলিকন নয়।"
+      }
+    },
+    {
+      "application_id": "silicon-application-silicones",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "silicon-use-silicones",
+        "title_en": "Silicone materials",
+        "content_en": "Silicon-containing compounds are used to manufacture silicones, a family of silicon-oxygen-based polymers. Silicone materials include oils and rubbers. Silicone is not another name for the element silicon.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-silicon-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-silicon-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "সিলিকন পলিমার বা সিলিকন উপাদান",
+        "content_bn": "সিলিকনযুক্ত যৌগ ব্যবহার করে সিলিকন (silicone) নামের একধরনের সিলিকন-অক্সিজেনভিত্তিক পলিমার তৈরি করা হয়। সিলিকন উপাদানের মধ্যে তেল ও রাবার রয়েছে। Silicone হলো না মৌল silicon-এর আরেকটি নাম।"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "silicon-history-gay-lussac-thenard-1811",
+      "title_en": "Early impure silicon in 1811",
+      "content_en": "In 1811, Joseph Louis Gay-Lussac and Louis Jacques Thénard obtained an impure form of silicon during their investigations of silicon compounds. This early work preceded Berzelius's more successful identification and isolation of the element.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-ciaaw-silicon-element-history",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "১৮১১ সালে প্রাথমিক অপবিত্র সিলিকন",
+      "content_bn": "১৮১১ সালে জোসেফ লুই গে-লুসাক ও লুই জ্যাক থেনার্ড সিলিকনের যৌগ নিয়ে গবেষণার সময় অপবিত্র সিলিকন প্রস্তুত করেন। এই প্রাথমিক কাজের পর ইয়ন্স ইয়াকব বেরজেলিয়াস আরও সফলভাবে মৌলটি শনাক্ত ও পৃথক করেন।"
+    },
+    {
+      "claim_id": "silicon-history-berzelius-1824",
+      "title_en": "Berzelius and the identification of silicon",
+      "content_en": "In 1824, Swedish chemist Jöns Jacob Berzelius produced a relatively pure amorphous form of silicon. His work is commonly associated with the successful isolation and recognition of silicon as an element.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-ciaaw-silicon-element-history",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "বেরজেলিয়াস ও সিলিকনের শনাক্তকরণ",
+      "content_bn": "১৮২৪ সালে সুইডিশ রসায়নবিদ ইয়ন্স ইয়াকব বেরজেলিয়াস তুলনামূলকভাবে বিশুদ্ধ নিরাকার সিলিকন প্রস্তুত করেন। তাঁর কাজকে সাধারণত সিলিকনকে সফলভাবে পৃথক ও মৌল হিসেবে শনাক্ত করার সঙ্গে যুক্ত করা হয়।"
+    },
+    {
+      "claim_id": "silicon-history-deville-1854",
+      "title_en": "Crystalline silicon",
+      "content_en": "In 1854, French chemist Henri Étienne Sainte-Claire Deville prepared crystalline silicon. This was a later development distinct from Berzelius's earlier production of amorphous silicon.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-silicon-element-history",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "স্ফটিকাকার সিলিকন",
+      "content_bn": "১৮৫৪ সালে ফরাসি রসায়নবিদ অঁরি এতিয়েন সাঁত-ক্লেয়ার দেভিল স্ফটিকাকার সিলিকন প্রস্তুত করেন। এটি বেরজেলিয়াসের আগের নিরাকার সিলিকন উৎপাদন থেকে পৃথক একটি পরবর্তী অগ্রগতি।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "silicon-name-origin",
+      "title_en": "Latin origin of the name",
+      "content_en": "The name silicon derives from the Latin words silex and silicis, meaning flint. The name reflects the historical connection between silicon and flint-rich minerals.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-silicon-element-history",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সিলিকন নামের লাতিন উৎস",
+      "content_bn": "সিলিকন নামটি লাতিন silex ও silicis শব্দ থেকে এসেছে, যার অর্থ চকমকি পাথর। সিলিকন ও চকমকি পাথরসমৃদ্ধ খনিজের ঐতিহাসিক সম্পর্ক এই নামের মধ্যে প্রতিফলিত হয়েছে।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "silicon-biological-role-plants",
+      "title_en": "Silicon and plant life",
+      "content_en": "Silicon is important in plant biology. Some plants take up silicon and deposit it as silica particles called phytoliths in their tissues. The biological importance of silicon varies among plant species.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "উদ্ভিদজীবনে সিলিকন",
+      "content_bn": "উদ্ভিদের জীববিজ্ঞানে সিলিকনের গুরুত্ব রয়েছে। কিছু উদ্ভিদ সিলিকন শোষণ করে এবং তাদের টিস্যুতে ফাইটোলিথ নামে পরিচিত সিলিকা কণা হিসেবে জমা করে। বিভিন্ন উদ্ভিদ প্রজাতিতে সিলিকনের জৈবিক গুরুত্ব ভিন্ন হতে পারে।"
+    },
+    {
+      "claim_id": "silicon-biological-role-humans",
+      "title_en": "Silicon and human biology",
+      "content_en": "A specific essential biological function for silicon in humans has not been established in the cited Institute of Medicine review. The report found insufficient evidence to set an Estimated Average Requirement or Adequate Intake for silicon. This conclusion should not be interpreted as proof that silicon has no biological interactions in humans.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-national-academies-silicon-biological-role",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "মানবদেহে সিলিকন",
+      "content_bn": "উদ্ধৃত ইনস্টিটিউট অব মেডিসিনের পর্যালোচনায় মানুষের জন্য সিলিকনের কোনো নির্দিষ্ট অপরিহার্য জৈবিক কাজ প্রতিষ্ঠিত হয়নি। প্রতিবেদনে সিলিকনের জন্য আনুমানিক গড় চাহিদা বা পর্যাপ্ত গ্রহণমাত্রা নির্ধারণের মতো পর্যাপ্ত প্রমাণ পাওয়া যায়নি। তবে এই সিদ্ধান্তের অর্থ এই নয় যে মানুষের দেহে সিলিকনের কোনো জৈবিক মিথস্ক্রিয়া নেই।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "silicon-natural-occurrence",
+      "title_en": "Silicon in Earth's crust",
+      "content_en": "Silicon is one of the most abundant elements in Earth's crust, accounting for approximately 27.7% of its mass according to the Royal Society of Chemistry. It occurs mainly in compounds such as silica and silicate minerals rather than as uncombined elemental silicon.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-silicon-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পৃথিবীর ভূত্বকে সিলিকন",
+      "content_bn": "রয়্যাল সোসাইটি অব কেমিস্ট্রির তথ্য অনুযায়ী, ভর অনুযায়ী সিলিকন পৃথিবীর ভূত্বকের অন্যতম প্রাচুর্যপূর্ণ মৌল; ভূত্বকের প্রায় ২৭.৭ শতাংশ এটি গঠন করে। এটি প্রধানত সিলিকা ও সিলিকেট খনিজের মতো যৌগে থাকে, মুক্ত মৌল হিসেবে নয়।"
+    },
+    {
+      "claim_id": "silicon-silica-silicate-distinction",
+      "title_en": "Silica and silicate minerals",
+      "content_en": "Silica and silicate minerals are major natural forms in which silicon occurs in Earth's crust. Silica is silicon dioxide, while silicates are a broad group of compounds containing silicon and oxygen, often with other elements. These compounds are chemically distinct from elemental silicon.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-silicon-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সিলিকা ও সিলিকেট খনিজের পার্থক্য",
+      "content_bn": "পৃথিবীর ভূত্বকে সিলিকনের প্রাকৃতিক উপস্থিতির প্রধান রূপ হলো সিলিকা ও সিলিকেট খনিজ। সিলিকা হলো সিলিকন ডাইঅক্সাইড, আর সিলিকেট হলো সিলিকন ও অক্সিজেনযুক্ত বিস্তৃত একদল যৌগ, যেগুলোতে অন্যান্য মৌলও থাকতে পারে। এসব যৌগ মৌলিক সিলিকন থেকে রাসায়নিকভাবে ভিন্ন।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "silicon-three-stable-isotopes",
+      "title_en": "Three stable natural isotopes",
+      "content_en": "Naturally occurring silicon has three stable isotopes: silicon-28, silicon-29 and silicon-30. Silicon-28 is the most abundant of the three.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-silicon-element-history",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "তিনটি স্থিতিশীল প্রাকৃতিক আইসোটোপ",
+      "content_bn": "প্রাকৃতিক সিলিকনের তিনটি স্থিতিশীল আইসোটোপ রয়েছে: সিলিকন-২৮, সিলিকন-২৯ ও সিলিকন-৩০। এদের মধ্যে সিলিকন-২৮ সবচেয়ে বেশি প্রাচুর্যপূর্ণ।"
+    },
+    {
+      "claim_id": "silicon-semiconductor-technology",
+      "title_en": "A foundation of modern electronics",
+      "content_en": "The semiconductor properties of high-purity silicon make it a major material in modern microelectronics. The silicon used in electronic components must meet demanding purity and material-quality requirements.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-silicon-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "আধুনিক ইলেকট্রনিক্সের অন্যতম ভিত্তি",
+      "content_bn": "উচ্চ বিশুদ্ধতার সিলিকনের অর্ধপরিবাহী বৈশিষ্ট্য একে আধুনিক মাইক্রোইলেকট্রনিক্সের গুরুত্বপূর্ণ উপাদানে পরিণত করেছে। ইলেকট্রনিক উপাদানে ব্যবহৃত সিলিকনকে অত্যন্ত কঠোর বিশুদ্ধতা ও উপাদানগত মান পূরণ করতে হয়।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "silicon-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "সিলিকনের ইলেকট্রন বিন্যাস ও ধর্ম",
+      "content_bn": "সিলিকনের পারমাণবিক সংখ্যা ১৪। তাই একটি নিরপেক্ষ সিলিকন পরমাণুতে ১৪টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস ১s² ২s² ২p⁶ ৩s² ৩p² এবং শক্তিস্তর বিন্যাস ২, ৮, ৪। বহিঃস্থ শক্তিস্তরে চারটি ইলেকট্রন থাকায় সিলিকন পর্যায় সারণির ১৪তম গ্রুপে অবস্থান করে। এটি তৃতীয় পর্যায়ের একটি উপধাতু। সিলিকন একটি অর্ধপরিবাহী পদার্থ, তাই আধুনিক ইলেকট্রনিক যন্ত্র তৈরিতে বিশুদ্ধ সিলিকন গুরুত্বপূর্ণ। মনে রাখতে হবে, সিলিকা বা সিলিকেট সিলিকনের যৌগ; এগুলো মৌলিক সিলিকন নয়।",
+      "content_en": "Silicon has atomic number 14, so a neutral silicon atom contains 14 electrons. Its electron configuration is 1s² 2s² 2p⁶ 3s² 3p², and its shell distribution is 2,8,4. Four electrons occupy its outermost shell. Silicon is in Group 14 and Period 3 of the periodic table and is classified as a metalloid. It is a semiconductor and high-purity silicon is important in modern electronics. Silica and silicates are silicon compounds, not elemental silicon.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "electron_shell",
+        "valence_electron",
+        "periodic_table_group",
+        "periodic_table_period",
+        "metalloid",
+        "semiconductor"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-silicon-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "notes": [
+    "All profile content remains draft and requires scientific review before publication.",
+    "The density value was converted from the RSC value of 2.3296 g/cm³ to the catalogue's canonical unit, kg/m3.",
+    "The RSC fact box does not state pressure for its melting-point and boiling-point values; neither value is labelled as a confirmed normal-pressure value.",
+    "Silicon, silica, silicates and silicones are distinct terms and must not be treated as interchangeable.",
+    "The human biological-role statement is limited to the findings of the cited 2001 Institute of Medicine review.",
+    "Bengali terminology and curriculum alignment require review against the relevant NCTB textbook."
+  ]
+}

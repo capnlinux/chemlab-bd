@@ -1,0 +1,64 @@
+{
+  "element_id": "element-092",
+  "atomic_number": 92,
+  "symbol": "U",
+  "name_en": "Uranium",
+  "name_bn": "ইউরেনিয়াম",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "element_category": "actinoid",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "238.02891"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Rn] 5f3 6d1 7s2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    32,
+    21,
+    9,
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for standard atomic weight and assignment status."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-uranium-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and representative mass number where applicable."
+    },
+    {
+      "source_id": "src-doe-uranium-natural-occurrence",
+      "reference_role": "scientific_clarification",
+      "notes": "Documents uranium's natural occurrence in soil, rock, water and uranium-bearing minerals."
+    },
+    {
+      "source_id": "src-isotek-uranium-233-history",
+      "reference_role": "scientific_clarification",
+      "notes": "Historical reference identifying uranium-233 as a man-made isotope."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 238.02891(3); uncertainty ±0.00003. CIAAW footnotes g and m apply.",
+    "Scientific record requires review before publication."
+  ],
+  "natural_occurrence_status": "established"
+}

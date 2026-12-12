@@ -1,0 +1,81 @@
+{
+  "content_id": "content-mole-stoichiometry-and-limiting-reactant-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Stoichiometry and Limiting Reactant",
+  "title_bn": "স্টয়কিওমিতি ও লিমিটিং বিক্রিয়ক",
+  "content_en": {
+    "definition": "Stoichiometry calculates quantitative relationships between reactants and products, while the limiting reactant is consumed completely first and limits product formation.",
+    "explanation": [
+      "From 2Mg(s) + O₂(g) → 2MgO(s): 2 mol Mg (48 g) reacts with 1 mol O₂ (32 g) to form 2 mol MgO (80 g).",
+      "When 4 Mg atoms react with 4 O₂ molecules (Fig 6.02), 4 Mg atoms consume 2 O₂ molecules to form 4 MgO units, leaving 2 O₂ molecules in excess; thus Mg is the limiting reactant.",
+      "When 5 g H₂ is mixed with 75 g Cl₂ (H₂ + Cl₂ → 2HCl), 5 g H₂ needs 177.5 g Cl₂; since only 75 g Cl₂ is supplied, Cl₂ is the limiting reactant."
+    ],
+    "examples": [
+      {
+        "example": "5 g Mg + excess O₂",
+        "explanation": "(32 × 5) / 48 = 3.33 g O₂ reacts."
+      },
+      {
+        "example": "5 N₂ molecules + excess H₂",
+        "explanation": "Produces 2 × 5 = 10 NH₃ molecules."
+      }
+    ],
+    "summary": "Always identify the limiting reactant first before calculating theoretical product yield.",
+    "sections": [
+      {
+        "id": "stoichiometry-and-limiting-reactant",
+        "title": "Stoichiometry and Limiting Reactant",
+        "paragraphs": [
+          "From 2Mg(s) + O₂(g) → 2MgO(s): 2 mol Mg (48 g) reacts with 1 mol O₂ (32 g) to form 2 mol MgO (80 g).",
+          "When 4 Mg atoms react with 4 O₂ molecules (Fig 6.02), 4 Mg atoms consume 2 O₂ molecules to form 4 MgO units, leaving 2 O₂ molecules in excess; thus Mg is the limiting reactant.",
+          "When 5 g H₂ is mixed with 75 g Cl₂ (H₂ + Cl₂ → 2HCl), 5 g H₂ needs 177.5 g Cl₂; since only 75 g Cl₂ is supplied, Cl₂ is the limiting reactant."
+        ]
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "বিক্রিয়ক ও উৎপাদের পরিমাণগত হিসাবকে স্টয়কিওমিতি বলে এবং একাধিক বিক্রিয়কের মধ্যে যেটি আগে শেষ হয়ে যায় তাকে লিমিটিং বিক্রিয়ক বলে।",
+    "explanation": [
+      "2Mg(s) + O₂(g) → 2MgO(s) সমীকরণ অনুযায়ী 2 mol Mg (48 g) এবং 1 mol O₂ (32 g) বিক্রিয়া করে 2 mol MgO (80 g) উৎপন্ন করে।",
+      "৪টি Mg পরমাণুর সাথে ৪টি O₂ অণু মেশালে (চিত্র ৬.০২) ২টি O₂ অণু বিক্রিয়া করে এবং ২টি O₂ অণু উদ্বৃত্ত থাকে; তাই Mg লিমিটিং বিক্রিয়ক।",
+      "5 g H₂ ও 75 g Cl₂ মেশালে 5 g H₂-এর জন্য 177.5 g Cl₂ প্রয়োজন; কম থাকায় Cl₂ লিমিটিং বিক্রিয়ক।"
+    ],
+    "examples": [
+      {
+        "example": "5 g Mg দহনে প্রয়োজনীয় O₂",
+        "explanation": "(32 × 5) / 48 = 3.33 g O₂।"
+      },
+      {
+        "example": "৫টি N₂ অণু থেকে উৎপন্ন NH₃",
+        "explanation": "2 × 5 = 10 টি NH₃ অণু।"
+      }
+    ],
+    "summary": "উৎপাদের পরিমাণ হিসাব করার আগে সর্বদা লিমিটিং বিক্রিয়ক নির্ণয় করতে হয়।",
+    "sections": [
+      {
+        "id": "stoichiometry-and-limiting-reactant",
+        "title": "স্টয়কিওমিতি ও লিমিটিং বিক্রিয়ক",
+        "paragraphs": [
+          "2Mg(s) + O₂(g) → 2MgO(s) সমীকরণ অনুযায়ী 2 mol Mg (48 g) এবং 1 mol O₂ (32 g) বিক্রিয়া করে 2 mol MgO (80 g) উৎপন্ন করে।",
+          "৪টি Mg পরমাণুর সাথে ৪টি O₂ অণু মেশালে (চিত্র ৬.০২) ২টি O₂ অণু বিক্রিয়া করে এবং ২টি O₂ অণু উদ্বৃত্ত থাকে; তাই Mg লিমিটিং বিক্রিয়ক।",
+          "5 g H₂ ও 75 g Cl₂ মেশালে 5 g H₂-এর জন্য 177.5 g Cl₂ প্রয়োজন; কম থাকায় Cl₂ লিমিটিং বিক্রিয়ক।"
+        ]
+      }
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 125–139."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 125–139."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

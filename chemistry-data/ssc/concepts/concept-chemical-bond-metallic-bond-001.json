@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-chemical-bond-metallic-bond-001",
+  "title_en": "Metallic Bond",
+  "title_bn": "ধাতব বন্ধন",
+  "description_en": "Metallic bonding involves attraction between positive metal ions and delocalised electrons in a metal structure.",
+  "description_bn": "ধাতব কাঠামোয় ধনাত্মক ধাতব আয়ন ও বিস্তৃতভাবে চলাচলকারী ইলেকট্রনের মধ্যকার আকর্ষণ ধাতব বন্ধনের সঙ্গে সম্পর্কিত।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, printed pages 82–108."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, corresponding chapter section."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

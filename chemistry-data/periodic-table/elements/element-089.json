@@ -1,0 +1,53 @@
+{
+  "element_id": "element-089",
+  "atomic_number": 89,
+  "symbol": "Ac",
+  "name_en": "Actinium",
+  "name_bn": "অ্যাক্টিনিয়াম",
+  "group": null,
+  "period": 7,
+  "block": "d",
+  "element_category": "actinoid",
+  "standard_atomic_weight": {
+    "status": "not_assigned"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Rn] 6d1 7s2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    9,
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-isotopic-compositions-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for representative isotope mass number; no standard atomic weight is assigned."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-actinium-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW assigns no standard atomic weight. Representative mass number [227] is recorded separately. RSC places actinium in the d-block and labels its group Actinides.",
+    "Scientific record requires review before publication."
+  ],
+  "representative_mass_number": 227
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "ch03-practice-numerical-chlorine-35-particles",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-005",
+    "topic-chemistry-fundamentals-005-bengali"
+  ],
+  "question_type": "numerical",
+  "question_text": {
+    "en": "A neutral chlorine-35 atom has atomic number 17. Calculate its numbers of protons, electrons and neutrons.",
+    "bn": "একটি নিরপেক্ষ ক্লোরিন-৩৫ পরমাণুর পারমাণবিক সংখ্যা ১৭। এর প্রোটন, ইলেকট্রন ও নিউট্রন সংখ্যা নির্ণয় করো।"
+  },
+  "explanation": {
+    "en": "Atomic number gives the proton count. In a neutral atom, proton and electron counts are equal. Neutrons are found by subtracting atomic number from mass number.",
+    "bn": "পারমাণবিক সংখ্যা প্রোটন সংখ্যা নির্দেশ করে। নিরপেক্ষ পরমাণুতে প্রোটন ও ইলেকট্রন সংখ্যা সমান। ভরসংখ্যা থেকে পারমাণবিক সংখ্যা বিয়োগ করলে নিউট্রন সংখ্যা পাওয়া যায়।"
+  },
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 41
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 41
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "model_answer": {
+    "en": "Protons = atomic number = 17. A neutral atom has 17 electrons. Neutrons = mass number − atomic number = 35 − 17 = 18.",
+    "bn": "প্রোটন সংখ্যা = পারমাণবিক সংখ্যা = ১৭। নিরপেক্ষ পরমাণুতে ইলেকট্রন সংখ্যা ১৭। নিউট্রন সংখ্যা = ভরসংখ্যা − পারমাণবিক সংখ্যা = ৩৫ − ১৭ = ১৮।"
+  },
+  "suggested_marks": 3
+}

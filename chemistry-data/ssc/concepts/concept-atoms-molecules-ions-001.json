@@ -1,0 +1,16 @@
+{
+  "concept_id": "concept-atoms-molecules-ions-001",
+  "title_en": "Atoms, Molecules and Ions",
+  "title_bn": "পরমাণু, অণু ও আয়ন",
+  "description_en": "Atoms are the basic units that retain the chemical identity of elements. Molecules are neutral groups of chemically bonded atoms, while ions are atoms or groups of atoms with a net electrical charge.",
+  "description_bn": "পরমাণু হলো মৌলের রাসায়নিক পরিচয় বজায় রাখা মৌলিক একক। অণু হলো রাসায়নিক বন্ধনে যুক্ত পরমাণুর একটি সামগ্রিকভাবে আধান-নিরপেক্ষ গোষ্ঠী। অন্যদিকে, আয়ন হলো এমন পরমাণু বা পরমাণুগোষ্ঠী যার মোট বৈদ্যুতিক আধান রয়েছে।",
+  "source_references": [
+    {
+      "source_id": "src-openstax-chemistry-2e-atoms-molecules-ions-2019",
+      "reference_role": "supporting_source",
+      "notes": "OpenStax Chemistry 2e, Chapter 2, Sections 2.3 and 2.4. Supports explanations of atoms, molecules, ions, cations, anions and chemical formulas."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

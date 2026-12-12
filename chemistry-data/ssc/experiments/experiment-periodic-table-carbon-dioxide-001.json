@@ -1,0 +1,106 @@
+{
+  "experiment_id": "experiment-periodic-table-carbon-dioxide-001",
+  "title_en": "Identification of Carbon Dioxide from Calcium Carbonate",
+  "title_bn": "ক্যালসিয়াম কার্বনেট থেকে উৎপন্ন কার্বন ডাই-অক্সাইড শনাক্তকরণ",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "simulation_type": "qualitative_virtual_lab",
+  "objective": {
+    "en": "Understand the formation of carbon dioxide in the reaction of calcium carbonate with hydrochloric acid and interpret the textbook observations used to identify the gas.",
+    "bn": "ক্যালসিয়াম কার্বনেটের সঙ্গে হাইড্রোক্লোরিক অ্যাসিডের বিক্রিয়ায় কার্বন ডাই-অক্সাইড উৎপন্ন হওয়া এবং গ্যাসটি শনাক্ত করার পাঠ্যবইয়ের পর্যবেক্ষণ ব্যাখ্যা করা।"
+  },
+  "textbook_observations": {
+    "en": [
+      "The textbook describes carbon dioxide being produced in the reaction represented by CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂.",
+      "The gas is described as colourless.",
+      "The textbook reports that carbon dioxide extinguishes a flame.",
+      "Limewater becomes cloudy when calcium carbonate forms. With excess carbon dioxide, soluble calcium hydrogencarbonate forms and the solution becomes clear again."
+    ],
+    "bn": [
+      "পাঠ্যবইয়ে CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ বিক্রিয়ার মাধ্যমে কার্বন ডাই-অক্সাইড উৎপন্ন হওয়ার কথা বলা হয়েছে।",
+      "গ্যাসটিকে বর্ণহীন হিসেবে বর্ণনা করা হয়েছে।",
+      "পাঠ্যবইয়ে উল্লেখ করা হয়েছে যে কার্বন ডাই-অক্সাইড শিখা নির্বাপিত করে।",
+      "ক্যালসিয়াম কার্বনেট তৈরি হলে চুনপানি ঘোলা হয়। অতিরিক্ত কার্বন ডাই-অক্সাইডের উপস্থিতিতে দ্রবণীয় ক্যালসিয়াম হাইড্রোজেনকার্বনেট তৈরি হয় এবং দ্রবণ আবার স্বচ্ছ হয়।"
+    ]
+  },
+  "simulated_observations": {
+    "en": [
+      "A labelled virtual model represents carbon dioxide formation; it does not generate or release a real gas.",
+      "The model identifies carbon dioxide as colourless.",
+      "A symbolic indicator represents the textbook observation that carbon dioxide does not support combustion; no real flame is used.",
+      "A limewater indicator changes from clear to cloudy, then returns to clear in the excess-carbon-dioxide state."
+    ],
+    "bn": [
+      "লেবেলযুক্ত ভার্চুয়াল মডেলে কার্বন ডাই-অক্সাইড উৎপন্ন হওয়ার ধারণা দেখানো হয়; এতে বাস্তবে কোনো গ্যাস উৎপন্ন বা নির্গত হয় না।",
+      "মডেলে কার্বন ডাই-অক্সাইডকে বর্ণহীন হিসেবে দেখানো হয়।",
+      "প্রতীকী নির্দেশকের মাধ্যমে দহনকে সহায়তা না করার পাঠ্যবইয়ের পর্যবেক্ষণ বোঝানো হয়; কোনো বাস্তব শিখা ব্যবহার করা হয় না।",
+      "চুনপানির নির্দেশক প্রথমে স্বচ্ছ থেকে ঘোলা এবং অতিরিক্ত কার্বন ডাই-অক্সাইডের অবস্থায় আবার স্বচ্ছ হয়।"
+    ]
+  },
+  "simulation_assumptions": {
+    "en": [
+      "The simulation is qualitative and does not calculate gas volume, reaction rate, concentration or yield.",
+      "The cloudy state represents suspended calcium carbonate; the final clear state represents formation of soluble calcium hydrogencarbonate.",
+      "The displayed states are conceptual model outputs, not measured laboratory data."
+    ],
+    "bn": [
+      "সিমুলেশনটি গুণগত; এতে গ্যাসের আয়তন, বিক্রিয়ার হার, ঘনমাত্রা বা উৎপাদনের পরিমাণ গণনা করা হয় না।",
+      "ঘোলা অবস্থা দ্বারা ক্যালসিয়াম কার্বনেটের উপস্থিতি এবং শেষের স্বচ্ছ অবস্থা দ্বারা দ্রবণীয় ক্যালসিয়াম হাইড্রোজেনকার্বনেট তৈরি হওয়া বোঝানো হয়।",
+      "প্রদর্শিত অবস্থাগুলো ধারণাভিত্তিক মডেলের ফল; এগুলো পরীক্ষাগারে পরিমাপ করা তথ্য নয়।"
+    ]
+  },
+  "explanation": {
+    "en": [
+      "Calcium carbonate reacts with hydrochloric acid to form calcium chloride, water and carbon dioxide: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂.",
+      "Carbon dioxide reacts with calcium hydroxide in limewater to form insoluble calcium carbonate, which makes the limewater cloudy: CO₂ + Ca(OH)₂ → CaCO₃ + H₂O.",
+      "When excess carbon dioxide is present, calcium carbonate reacts further with carbon dioxide and water to form soluble calcium hydrogencarbonate: CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂."
+    ],
+    "bn": [
+      "ক্যালসিয়াম কার্বনেট হাইড্রোক্লোরিক অ্যাসিডের সঙ্গে বিক্রিয়া করে ক্যালসিয়াম ক্লোরাইড, পানি ও কার্বন ডাই-অক্সাইড তৈরি করে: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂।",
+      "কার্বন ডাই-অক্সাইড চুনপানির ক্যালসিয়াম হাইড্রোক্সাইডের সঙ্গে বিক্রিয়া করে অদ্রবণীয় ক্যালসিয়াম কার্বনেট তৈরি করে, ফলে চুনপানি ঘোলা হয়: CO₂ + Ca(OH)₂ → CaCO₃ + H₂O।",
+      "অতিরিক্ত কার্বন ডাই-অক্সাইড থাকলে ক্যালসিয়াম কার্বনেট পানি ও কার্বন ডাই-অক্সাইডের সঙ্গে আরও বিক্রিয়া করে দ্রবণীয় ক্যালসিয়াম হাইড্রোজেনকার্বনেট তৈরি করে: CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂।"
+    ]
+  },
+  "scientific_notes": {
+    "en": [
+      "All three displayed equations are balanced.",
+      "The limewater clearing effect depends on excess dissolved carbon dioxide forming soluble calcium hydrogencarbonate.",
+      "The flame observation is represented symbolically only; the simulation must not instruct students to test gases using fire."
+    ],
+    "bn": [
+      "প্রদর্শিত তিনটি রাসায়নিক সমীকরণই সমতাযুক্ত।",
+      "দ্রবীভূত অতিরিক্ত কার্বন ডাই-অক্সাইডের সঙ্গে বিক্রিয়ায় দ্রবণীয় ক্যালসিয়াম হাইড্রোজেনকার্বনেট তৈরি হওয়ার কারণে চুনপানির ঘোলাভাব দূর হয়।",
+      "শিখা-সংক্রান্ত পর্যবেক্ষণ কেবল প্রতীকীভাবে দেখানো হবে; আগুন ব্যবহার করে গ্যাস পরীক্ষার কোনো নির্দেশনা সিমুলেশনে থাকবে না।"
+    ]
+  },
+  "safety_notes": {
+    "en": [
+      "This is a virtual educational model, not a home experiment or a laboratory operating procedure.",
+      "Do not provide instructions for handling hydrochloric acid, preparing reagents, assembling gas-generation apparatus or testing gases with a flame.",
+      "Do not simulate explosions, pressure build-up, splashing or hazardous handling.",
+      "Clearly label all simulated observations as model outputs rather than real experimental results."
+    ],
+    "bn": [
+      "এটি শিক্ষামূলক ভার্চুয়াল মডেল; বাড়িতে পরীক্ষা বা পরীক্ষাগার পরিচালনার নির্দেশনা নয়।",
+      "হাইড্রোক্লোরিক অ্যাসিড ব্যবহার, রাসায়নিক দ্রবণ প্রস্তুত, গ্যাস উৎপাদনের যন্ত্রপাতি সংযোজন বা শিখা দিয়ে গ্যাস পরীক্ষার নির্দেশনা দেওয়া যাবে না।",
+      "বিস্ফোরণ, চাপ জমা, রাসায়নিক ছিটকে পড়া বা বিপজ্জনক ব্যবহার সিমুলেট করা যাবে না।",
+      "সব সিমুলেটেড পর্যবেক্ষণকে বাস্তব পরীক্ষার ফল নয়, মডেলের ফল হিসেবে স্পষ্টভাবে চিহ্নিত করতে হবে।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 4, printed pages 77–79."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 4, printed pages 77–79."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "ch04-practice-short-answer-similar-group-properties",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "question_type": "short_answer",
+  "question_text": {
+    "en": "Why do elements in the same group of the periodic table often have similar chemical properties?",
+    "bn": "পর্যায় সারণির একই গ্রুপের মৌলগুলোর রাসায়নিক ধর্ম প্রায়ই একই রকম হয় কেন?"
+  },
+  "explanation": {
+    "en": "Elements in the same group have related outermost electron configurations.",
+    "bn": "একই গ্রুপের মৌলগুলোর সর্ববহিঃস্থ শক্তিস্তরের ইলেকট্রন বিন্যাসে সাদৃশ্য থাকে।"
+  },
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 76
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 76
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "model_answer": {
+    "en": "Elements in the same group generally have the same number of outer-shell electrons or a related outer-shell configuration. These electrons strongly influence chemical behaviour, so the elements often show similar chemical properties.",
+    "bn": "একই গ্রুপের মৌলগুলোর সাধারণত বহিঃস্থ শক্তিস্তরে সমানসংখ্যক ইলেকট্রন বা সম্পর্কিত ইলেকট্রন বিন্যাস থাকে। এই ইলেকট্রনগুলো রাসায়নিক আচরণকে প্রভাবিত করে, তাই মৌলগুলোর রাসায়নিক ধর্মে প্রায়ই সাদৃশ্য দেখা যায়।"
+  },
+  "suggested_marks": 2
+}

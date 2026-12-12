@@ -1,0 +1,32 @@
+{
+  "topic_id": "topic-chemistry-fundamentals-001-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-001",
+  "title_en": "What Is Chemistry?",
+  "title_bn": "রসায়ন কী?",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "রসায়নে কী অধ্যয়ন করা হয় তা ব্যাখ্যা করতে এবং বৈজ্ঞানিক অর্থে পদার্থের সংজ্ঞা দিতে পারা।",
+    "পদার্থের উপাদানগত গঠন, কাঠামো ও ধর্ম বর্ণনা করতে পারা।",
+    "উদাহরণের সাহায্যে ভৌত ও রাসায়নিক পরিবর্তনের পার্থক্য নির্ণয় করতে পারা।",
+    "রসায়নের প্রধান ক্ষেত্র ও প্রয়োগগুলো শনাক্ত করতে পারা।",
+    "পদার্থবিজ্ঞান, জীববিজ্ঞান, গণিত, ভূতত্ত্ব ও পরিবেশবিজ্ঞানের সঙ্গে রসায়নের সম্পর্ক ব্যাখ্যা করতে পারা।",
+    "দৈনন্দিন জীবন, স্বাস্থ্যসেবা, কৃষি, শিল্প ও পরিবেশ সংরক্ষণে রসায়নের গুরুত্ব ব্যাখ্যা করতে পারা।",
+    "রসায়নে বৈজ্ঞানিক গবেষণার প্রধান ধাপগুলো ক্রমানুসারে বর্ণনা করতে পারা।",
+    "পরীক্ষাগারের সাধারণ ঝুঁকি শনাক্ত করতে এবং মৌলিক নিরাপত্তাবিধি ও বিপদসংকেতের উদ্দেশ্য ব্যাখ্যা করতে পারা।"
+  ],
+  "prerequisites": [],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-chemistry-fundamentals-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 1, printed pages 1–16."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "concept_id": "concept-chemistry-fundamentals-001"
+}

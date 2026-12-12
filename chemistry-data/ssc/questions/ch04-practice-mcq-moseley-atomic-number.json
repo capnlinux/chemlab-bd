@@ -1,0 +1,79 @@
+{
+  "question_id": "ch04-practice-mcq-moseley-atomic-number",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "Which scientist established atomic number as the correct basis for arranging elements in the modern periodic table?",
+    "bn": "আধুনিক পর্যায় সারণিতে মৌল সাজানোর সঠিক ভিত্তি হিসেবে পারমাণবিক সংখ্যা প্রতিষ্ঠা করেন কোন বিজ্ঞানী?"
+  },
+  "explanation": {
+    "en": "Henry Moseley's work established atomic number as the basis of the modern periodic table.",
+    "bn": "হেনরি মোসেলির গবেষণায় আধুনিক পর্যায় সারণির ভিত্তি হিসেবে পারমাণবিক সংখ্যা প্রতিষ্ঠিত হয়।"
+  },
+  "difficulty": "easy",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 64
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 64
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "options": [
+    {
+      "option_id": "ch04-practice-mcq-moseley-atomic-number-option-a",
+      "text": {
+        "en": "Döbereiner",
+        "bn": "ডোবেরাইনার"
+      },
+      "explanation": {
+        "en": "He grouped certain elements into triads.",
+        "bn": "তিনি কিছু মৌলকে ত্রয়ী গোষ্ঠীতে সাজিয়েছিলেন।"
+      }
+    },
+    {
+      "option_id": "ch04-practice-mcq-moseley-atomic-number-option-b",
+      "text": {
+        "en": "Newlands",
+        "bn": "নিউল্যান্ডস"
+      },
+      "explanation": {
+        "en": "He proposed the Law of Octaves.",
+        "bn": "তিনি অষ্টক সূত্র প্রস্তাব করেছিলেন।"
+      }
+    },
+    {
+      "option_id": "ch04-practice-mcq-moseley-atomic-number-option-c",
+      "text": {
+        "en": "Mendeleev",
+        "bn": "মেন্ডেলিফ"
+      },
+      "explanation": {
+        "en": "He arranged elements mainly by atomic mass and properties.",
+        "bn": "তিনি প্রধানত পারমাণবিক ভর ও ধর্মের ভিত্তিতে মৌল সাজিয়েছিলেন।"
+      }
+    },
+    {
+      "option_id": "ch04-practice-mcq-moseley-atomic-number-option-d",
+      "text": {
+        "en": "Moseley",
+        "bn": "মোসেলি"
+      },
+      "explanation": {
+        "en": "Correct. He established atomic number as the organising basis.",
+        "bn": "সঠিক। তিনি মৌল সাজানোর ভিত্তি হিসেবে পারমাণবিক সংখ্যা প্রতিষ্ঠা করেন।"
+      }
+    }
+  ],
+  "correct_answer": "ch04-practice-mcq-moseley-atomic-number-option-d"
+}

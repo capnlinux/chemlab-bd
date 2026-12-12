@@ -1,0 +1,79 @@
+{
+  "question_id": "ch06-practice-mcq-chlorine-atoms-in-75g",
+  "topic_ids": [
+    "topic-mole-mole-and-molar-volume-001",
+    "topic-mole-mole-and-molar-volume-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 140
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 140
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "How many chlorine atoms are present in 75 g of chlorine gas (Cl₂)?",
+    "bn": "75 গ্রাম ক্লোরিন গ্যাসে (Cl₂) ক্লোরিন পরমাণুর সংখ্যা কতটি?"
+  },
+  "explanation": {
+    "en": "n(Cl₂) = 75 / 71 = 1.0563 mol; atoms = 2 × 1.0563 × 6.023 × 10²³ = 1.27 × 10²⁴.",
+    "bn": "n(Cl₂) = 75 / 71 = 1.0563 মোল; পরমাণু = 2 × 1.0563 × 6.023 × 10²³ = 1.27 × 10²⁴ টি।"
+  },
+  "options": [
+    {
+      "option_id": "ch06-practice-mcq-chlorine-atoms-in-75g-a",
+      "text": {
+        "en": "1.27 × 10²⁴",
+        "bn": "1.27 × 10²⁴"
+      },
+      "explanation": {
+        "en": "n(Cl₂) = 75 / 71 = 1.0563 mol; atoms = 2 × 1.0563 × 6.023 × 10²³ = 1.27 × 10²⁴.",
+        "bn": "n(Cl₂) = 75 / 71 = 1.0563 মোল; পরমাণু = 2 × 1.0563 × 6.023 × 10²³ = 1.27 × 10²⁴ টি।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-chlorine-atoms-in-75g-b",
+      "text": {
+        "en": "2.54 × 10²⁴",
+        "bn": "2.54 × 10²⁴"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-chlorine-atoms-in-75g-c",
+      "text": {
+        "en": "6.02 × 10²³",
+        "bn": "6.02 × 10²³"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-chlorine-atoms-in-75g-d",
+      "text": {
+        "en": "6.36 × 10²³",
+        "bn": "6.36 × 10²³"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    }
+  ],
+  "correct_answer": "ch06-practice-mcq-chlorine-atoms-in-75g-a"
+}

@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-chemical-bond-chemical-bond-formation-001",
+  "title_en": "Chemical Bonds and the Causes of Their Formation",
+  "title_bn": "রাসায়নিক বন্ধন ও রাসায়নিক বন্ধন গঠনের কারণ",
+  "description_en": "A chemical bond is an attractive interaction that holds atoms or ions together in a stable chemical arrangement.",
+  "description_bn": "রাসায়নিক বন্ধন হলো এমন আকর্ষণীয় পারস্পরিক ক্রিয়া, যা পরমাণু বা আয়নকে স্থিতিশীল রাসায়নিক বিন্যাসে একত্রে ধরে রাখে।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, printed pages 82–108."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, corresponding chapter section."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

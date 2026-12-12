@@ -1,0 +1,166 @@
+{
+  "experiment_id": "experiment-states-of-matter-003",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-002",
+  "sequence": 3,
+  "experiment_type": "gas_diffusion",
+  "title_en": "Diffusion of ammonia and hydrogen chloride gases",
+  "title_bn": "অ্যামোনিয়া ও হাইড্রোজেন ক্লোরাইড গ্যাসের ব্যাপন",
+  "textbook_pages": {
+    "start": 23,
+    "end": 23
+  },
+  "content_en": {
+    "purpose": "To understand that gases diffuse at different rates and compare the diffusion of ammonia with hydrogen chloride.",
+    "scientific_principle": [
+      "Gas particles move randomly and diffuse through the surrounding gaseous medium.",
+      "At the same temperature, gases with lower molar mass generally diffuse faster than gases with higher molar mass.",
+      "Ammonia (NH₃) has a relative molecular mass of 17, while hydrogen chloride (HCl) has a relative molecular mass of 36.5.",
+      "Ammonia therefore diffuses faster and travels farther in the same interval. The two gases react to form solid ammonium chloride (NH₄Cl), which appears as a white band.",
+      "The white band forms closer to the hydrogen chloride end because ammonia travels farther before the gases meet."
+    ],
+    "apparatus": [
+      {
+        "name": "Diffusion tube (conceptual representation)",
+        "purpose": "Represents the path along which the two gases diffuse toward each other."
+      },
+      {
+        "name": "Ammonia source label (NH₃)",
+        "purpose": "Identifies the end from which ammonia is represented as diffusing."
+      },
+      {
+        "name": "Hydrogen chloride source label (HCl)",
+        "purpose": "Identifies the end from which hydrogen chloride is represented as diffusing."
+      },
+      {
+        "name": "Ammonium chloride band (NH₄Cl)",
+        "purpose": "Represents the visible white solid formed where the gases meet and react."
+      }
+    ],
+    "method": [
+      "The textbook diagram represents ammonia and hydrogen chloride diffusing toward each other through a tube.",
+      "In the virtual model, the two gases are represented by separate particle groups moving from opposite ends.",
+      "Observe that the ammonia particles travel farther than the hydrogen chloride particles during the same interval.",
+      "Observe the position of the conceptual white ammonium chloride band where the gases meet.",
+      "Compare the band's position with the two ends of the tube."
+    ],
+    "observation": {
+      "description": "A white ammonium chloride band forms closer to the hydrogen chloride end of the tube rather than at its midpoint.",
+      "comparison": [
+        {
+          "condition": "Ammonia (NH₃)",
+          "result": "Its lower relative molecular mass (17) means it diffuses faster and travels farther."
+        },
+        {
+          "condition": "Hydrogen chloride (HCl)",
+          "result": "Its higher relative molecular mass (36.5) means it diffuses more slowly."
+        },
+        {
+          "condition": "Where the gases meet",
+          "result": "A white ammonium chloride (NH₄Cl) band forms closer to the HCl end."
+        }
+      ]
+    },
+    "scientific_explanation": [
+      "Ammonia and hydrogen chloride diffuse through the gaseous medium and meet inside the tube.",
+      "They react to form solid ammonium chloride, which appears as a white band.",
+      "The relative molecular mass of NH₃ is 17, whereas that of HCl is 36.5. The lower-mass ammonia molecules diffuse faster under the same conditions.",
+      "Because ammonia travels farther before meeting hydrogen chloride, the white band forms closer to the HCl end.",
+      "The reaction equation is: NH₃(g) + HCl(g) → NH₄Cl(s).",
+      "The simulation is qualitative. Particle animation speed and distance are illustrative, not measured experimental values."
+    ],
+    "conclusion": "Ammonia diffuses faster than hydrogen chloride because its relative molecular mass is lower. The gases form a white ammonium chloride band closer to the hydrogen chloride end.",
+    "safety": [
+      "This is a conceptual virtual demonstration, not a practical laboratory guide.",
+      "Ammonia and hydrogen chloride sources used in the textbook demonstration involve hazardous chemicals. Students must not attempt to reproduce this setup or prepare, release or handle these substances.",
+      "The virtual model does not provide chemical quantities, concentrations, preparation steps or handling instructions.",
+      "The animation does not represent a real laboratory measurement or a safe home experiment."
+    ]
+  },
+  "content_bn": {
+    "purpose": "গ্যাসের ব্যাপন হার যে ভিন্ন হতে পারে তা বোঝা এবং অ্যামোনিয়া ও হাইড্রোজেন ক্লোরাইডের ব্যাপনের তুলনা করা।",
+    "scientific_principle": [
+      "গ্যাসের কণাগুলো এলোমেলোভাবে চলাচল করে এবং চারপাশের গ্যাসীয় মাধ্যমে ব্যাপিত হয়।",
+      "একই তাপমাত্রায় কম মোলার ভরের গ্যাস সাধারণত বেশি মোলার ভরের গ্যাসের তুলনায় দ্রুত ব্যাপিত হয়।",
+      "অ্যামোনিয়া (NH₃)-এর আপেক্ষিক আণবিক ভর ১৭ এবং হাইড্রোজেন ক্লোরাইড (HCl)-এর আপেক্ষিক আণবিক ভর ৩৬.৫।",
+      "তাই একই সময়ে অ্যামোনিয়া দ্রুত ব্যাপিত হয়ে বেশি দূরত্ব অতিক্রম করে। দুটি গ্যাস বিক্রিয়া করে কঠিন অ্যামোনিয়াম ক্লোরাইড (NH₄Cl) তৈরি করে, যা সাদা বলয় হিসেবে দেখা যায়।",
+      "অ্যামোনিয়া বেশি দূরত্ব অতিক্রম করে মিলিত হওয়ায় সাদা বলয়টি হাইড্রোজেন ক্লোরাইড প্রান্তের কাছাকাছি তৈরি হয়।"
+    ],
+    "apparatus": [
+      {
+        "name": "ব্যাপন নল (ধারণাগত উপস্থাপনা)",
+        "purpose": "যে পথ ধরে দুটি গ্যাস পরস্পরের দিকে ব্যাপিত হয় তা নির্দেশ করে।"
+      },
+      {
+        "name": "অ্যামোনিয়া উৎসের চিহ্ন (NH₃)",
+        "purpose": "যে প্রান্ত থেকে অ্যামোনিয়ার ব্যাপন দেখানো হয় তা শনাক্ত করে।"
+      },
+      {
+        "name": "হাইড্রোজেন ক্লোরাইড উৎসের চিহ্ন (HCl)",
+        "purpose": "যে প্রান্ত থেকে হাইড্রোজেন ক্লোরাইডের ব্যাপন দেখানো হয় তা শনাক্ত করে।"
+      },
+      {
+        "name": "অ্যামোনিয়াম ক্লোরাইডের বলয় (NH₄Cl)",
+        "purpose": "গ্যাস দুটি মিলিত হয়ে বিক্রিয়া করলে যে সাদা কঠিন পদার্থ তৈরি হয় তা নির্দেশ করে।"
+      }
+    ],
+    "method": [
+      "পাঠ্যবইয়ের চিত্রে একটি নলের মধ্যে অ্যামোনিয়া ও হাইড্রোজেন ক্লোরাইডকে পরস্পরের দিকে ব্যাপিত হতে দেখানো হয়েছে।",
+      "ভার্চুয়াল মডেলে দুটি গ্যাসকে পৃথক কণাগুচ্ছ হিসেবে নলের বিপরীত প্রান্ত থেকে চলতে দেখা যায়।",
+      "একই সময়ে অ্যামোনিয়ার কণাগুলো হাইড্রোজেন ক্লোরাইডের কণার তুলনায় বেশি দূরত্ব অতিক্রম করে তা পর্যবেক্ষণ করো।",
+      "গ্যাস দুটি যেখানে মিলিত হয়, সেখানে ধারণাগত সাদা অ্যামোনিয়াম ক্লোরাইডের বলয়ের অবস্থান লক্ষ করো।",
+      "নলের দুই প্রান্তের তুলনায় বলয়টির অবস্থান নির্ণয় করো।"
+    ],
+    "observation": {
+      "description": "নলের মাঝখানে নয়, হাইড্রোজেন ক্লোরাইড প্রান্তের কাছাকাছি সাদা অ্যামোনিয়াম ক্লোরাইডের বলয় তৈরি হয়।",
+      "comparison": [
+        {
+          "condition": "অ্যামোনিয়া (NH₃)",
+          "result": "আপেক্ষিক আণবিক ভর ১৭ হওয়ায় এটি দ্রুত ব্যাপিত হয়ে বেশি দূরত্ব অতিক্রম করে।"
+        },
+        {
+          "condition": "হাইড্রোজেন ক্লোরাইড (HCl)",
+          "result": "আপেক্ষিক আণবিক ভর ৩৬.৫ হওয়ায় এটি তুলনামূলকভাবে ধীরে ব্যাপিত হয়।"
+        },
+        {
+          "condition": "গ্যাস দুটির মিলনস্থল",
+          "result": "HCl প্রান্তের কাছাকাছি সাদা অ্যামোনিয়াম ক্লোরাইডের (NH₄Cl) বলয় তৈরি হয়।"
+        }
+      ]
+    },
+    "scientific_explanation": [
+      "অ্যামোনিয়া ও হাইড্রোজেন ক্লোরাইড গ্যাসীয় মাধ্যমে ব্যাপন করে নলের ভেতরে মিলিত হয়।",
+      "গ্যাস দুটি বিক্রিয়া করে কঠিন অ্যামোনিয়াম ক্লোরাইড তৈরি করে, যা সাদা বলয় হিসেবে দেখা যায়।",
+      "NH₃-এর আপেক্ষিক আণবিক ভর ১৭ এবং HCl-এর আপেক্ষিক আণবিক ভর ৩৬.৫। একই অবস্থায় কম আণবিক ভরের অ্যামোনিয়া দ্রুত ব্যাপিত হয়।",
+      "অ্যামোনিয়া বেশি দূরত্ব অতিক্রম করে মিলিত হয় বলে সাদা বলয়টি HCl প্রান্তের কাছাকাছি তৈরি হয়।",
+      "বিক্রিয়ার সমীকরণ: NH₃(g) + HCl(g) → NH₄Cl(s)।",
+      "সিমুলেশনটি গুণগত ধারণা দেয়। কণার অ্যানিমেশনের গতি ও দূরত্ব বাস্তব পরীক্ষায় পরিমাপ করা মান নয়।"
+    ],
+    "conclusion": "আপেক্ষিক আণবিক ভর কম হওয়ায় অ্যামোনিয়া হাইড্রোজেন ক্লোরাইডের তুলনায় দ্রুত ব্যাপিত হয়। গ্যাস দুটি বিক্রিয়া করে HCl প্রান্তের কাছাকাছি সাদা অ্যামোনিয়াম ক্লোরাইডের বলয় তৈরি করে।",
+    "safety": [
+      "এটি ধারণাগত ভার্চুয়াল প্রদর্শনী; বাস্তব পরীক্ষাগারে কাজ করার নির্দেশনা নয়।",
+      "পাঠ্যবইয়ের প্রদর্শনীতে ব্যবহৃত অ্যামোনিয়া ও হাইড্রোজেন ক্লোরাইডের উৎস বিপজ্জনক রাসায়নিকের সঙ্গে সম্পর্কিত। শিক্ষার্থীদের এই ব্যবস্থা তৈরি করা বা এসব পদার্থ প্রস্তুত, নির্গত কিংবা ব্যবহার করার চেষ্টা করা উচিত নয়।",
+      "ভার্চুয়াল মডেলে রাসায়নিকের পরিমাণ, ঘনত্ব, প্রস্তুতির ধাপ বা ব্যবহারের নির্দেশনা দেওয়া হয় না।",
+      "অ্যানিমেশনটি বাস্তব পরীক্ষাগারের পরিমাপ বা নিরাপদ ঘরোয়া পরীক্ষা নয়।"
+    ]
+  },
+  "simulation": {
+    "simulation_id": "ammonia-hydrogen-chloride-diffusion",
+    "component": "GasDiffusionSimulation",
+    "mode": "qualitative",
+    "status": "existing"
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 2, printed page 23. Used for experiment coverage and fact verification."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 2, printed page 23. Used for experiment coverage and fact verification."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

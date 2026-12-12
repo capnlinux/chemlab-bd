@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-chemical-bond-molecular-structural-formulae-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-005",
+  "concept_id": "concept-chemical-bond-molecular-structural-formulae-001",
+  "title_en": "Molecular Formula and Structural Formula",
+  "title_bn": "আণবিক সংকেত ও গাঠনিক সংকেত",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Distinguish molecular and structural formulae.",
+    "Interpret the textbook examples of molecular and structural formulae.",
+    "Explain what structural formulae show that molecular formulae do not."
+  ],
+  "prerequisites": [],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-chemical-bond-molecular-structural-formulae-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, section 5 of 13."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

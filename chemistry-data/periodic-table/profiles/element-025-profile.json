@@ -1,0 +1,394 @@
+{
+  "profile_id": "element-025-profile",
+  "element_id": "element-025",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "manganese-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-manganese-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "At 20 °C."
+    },
+    {
+      "property_id": "manganese-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Hard, brittle, silvery-grey metal",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-manganese-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "Elemental metallic manganese."
+    },
+    {
+      "property_id": "manganese-density",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "7300",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-manganese-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; measurement temperature and pressure are not specified in the fact box.",
+      "unit": "kg/m3",
+      "notes": "Converted from 7.3 g/cm³ to 7300 kg/m³."
+    },
+    {
+      "property_id": "manganese-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "1519",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-manganese-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated.",
+      "unit": "K"
+    },
+    {
+      "property_id": "manganese-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "2334",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-manganese-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated.",
+      "unit": "K"
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "manganese-oxidation-states",
+      "title_en": "Multiple oxidation states",
+      "title_bn": "একাধিক জারণ অবস্থা",
+      "content_en": "Manganese can exhibit several oxidation states in its compounds. Common examples include +2, +3, +4, +6 and +7. The chemical properties of a manganese compound depend partly on its oxidation state and overall chemical structure.",
+      "content_bn": "ম্যাঙ্গানিজ বিভিন্ন যৌগে একাধিক জারণ অবস্থা প্রদর্শন করতে পারে। সাধারণ উদাহরণ হলো +২, +৩, +৪, +৬ ও +৭। কোনো ম্যাঙ্গানিজ যৌগের রাসায়নিক ধর্ম তার জারণ অবস্থা ও সামগ্রিক রাসায়নিক গঠনের ওপর নির্ভর করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-manganese-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "manganese-alloy-property",
+      "title_en": "Role in metal alloys",
+      "title_bn": "ধাতব সংকর পদার্থে ভূমিকা",
+      "content_en": "Manganese is used as an alloying element in steel. Its presence can influence the properties of steel, including strength and wear resistance. These properties depend on the overall alloy composition and processing.",
+      "content_bn": "ম্যাঙ্গানিজ ইস্পাতের সংকর উপাদান হিসেবে ব্যবহৃত হয়। ইস্পাতের মধ্যে এর উপস্থিতি শক্তি ও ক্ষয়-সহনশীলতার মতো বৈশিষ্ট্যে প্রভাব ফেলতে পারে। এসব বৈশিষ্ট্য সংকর ধাতুর সামগ্রিক গঠন ও প্রক্রিয়াকরণের ওপর নির্ভর করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-manganese-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-manganese-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "manganese-compound-colours",
+      "title_en": "Coloured manganese compounds",
+      "title_bn": "রঙিন ম্যাঙ্গানিজ যৌগ",
+      "content_en": "Manganese compounds can have different colours. Their appearance depends on factors such as oxidation state and chemical structure. The colours of these compounds are distinct from the appearance of elemental manganese metal.",
+      "content_bn": "ম্যাঙ্গানিজের বিভিন্ন যৌগে নানা রং দেখা যায়। এসব যৌগের রং জারণ অবস্থা ও রাসায়নিক গঠনের মতো বিষয়ের ওপর নির্ভর করে। যৌগগুলোর রং বিশুদ্ধ ম্যাঙ্গানিজ ধাতুর চেহারা থেকে আলাদা।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-manganese-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "manganese-application-steel",
+      "application_category": "industrial",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "manganese-use-steel",
+        "title_en": "Steel production",
+        "title_bn": "ইস্পাত উৎপাদন",
+        "content_en": "Manganese is widely used in steel production and in the manufacture of specialised alloys. It contributes to important properties of steel and is an important industrial raw material.",
+        "content_bn": "ইস্পাত উৎপাদন এবং বিশেষ ধরনের সংকর ধাতু তৈরিতে ম্যাঙ্গানিজ ব্যাপকভাবে ব্যবহৃত হয়। এটি ইস্পাতের গুরুত্বপূর্ণ কিছু বৈশিষ্ট্যে অবদান রাখে এবং শিল্পের একটি গুরুত্বপূর্ণ কাঁচামাল।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-manganese-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-manganese-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "manganese-application-batteries",
+      "application_category": "technological",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "manganese-use-batteries",
+        "title_en": "Battery materials",
+        "title_bn": "ব্যাটারির উপাদান",
+        "content_en": "Certain manganese compounds are used in battery materials. Their role depends on the battery's chemistry and design. These applications use manganese-containing compounds rather than pure manganese metal alone.",
+        "content_bn": "কিছু ম্যাঙ্গানিজ যৌগ ব্যাটারির উপাদান হিসেবে ব্যবহৃত হয়। ব্যাটারির রাসায়নিক গঠন ও নকশার ওপর এসব যৌগের ভূমিকা নির্ভর করে। এসব ক্ষেত্রে শুধু বিশুদ্ধ ম্যাঙ্গানিজ ধাতু নয়, ম্যাঙ্গানিজযুক্ত যৌগ ব্যবহৃত হয়।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-usgs-manganese-statistics",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-rsc-manganese-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "manganese-application-pigments",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "manganese-use-pigments",
+        "title_en": "Pigments and colouring materials",
+        "title_bn": "রঞ্জক ও রং তৈরির উপাদান",
+        "content_en": "Some manganese compounds have applications as colouring materials and pigments. The colour depends on the particular compound and its chemical properties.",
+        "content_bn": "কিছু ম্যাঙ্গানিজ যৌগ রং ও রঞ্জক তৈরির উপাদান হিসেবে ব্যবহৃত হয়। নির্দিষ্ট যৌগের রাসায়নিক ধর্মের ওপর এর রং নির্ভর করে।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-manganese-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "manganese-discovery-history",
+      "title_en": "Recognition and isolation",
+      "title_bn": "শনাক্তকরণ ও পৃথকীকরণ",
+      "content_en": "In 1774, Swedish chemist Carl Wilhelm Scheele recognised that the mineral pyrolusite contained an unknown element. Later that year, Johan Gottlieb Gahn isolated metallic manganese. These contributions established manganese as a distinct chemical element.",
+      "content_bn": "১৭৭৪ সালে সুইডিশ রসায়নবিদ কার্ল ভিলহেল্ম শেলে শনাক্ত করেন যে পাইরোলুসাইট খনিজে একটি অজানা মৌল রয়েছে। একই বছরে ইয়োহান গটলিব গ্যান ধাতব ম্যাঙ্গানিজ পৃথক করেন। তাঁদের অবদান ম্যাঙ্গানিজকে একটি স্বতন্ত্র রাসায়নিক মৌল হিসেবে প্রতিষ্ঠিত করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-manganese-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-rsc-manganese-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "manganese-name-origin",
+      "title_en": "Historical origin of the name",
+      "title_bn": "নামের ঐতিহাসিক উৎপত্তি",
+      "content_en": "The name manganese has a historical connection to the word magnes, associated with magnetism and minerals known in ancient times. The naming history reflects the long-standing confusion between different minerals with similar names and properties.",
+      "content_bn": "ম্যাঙ্গানিজ নামটির ঐতিহাসিক সম্পর্ক magnes শব্দের সঙ্গে রয়েছে, যা চুম্বকত্ব ও প্রাচীনকালে পরিচিত কিছু খনিজের সঙ্গে যুক্ত। কাছাকাছি নাম ও বৈশিষ্ট্যের বিভিন্ন খনিজের মধ্যে ঐতিহাসিক বিভ্রান্তির প্রতিফলন এই নামের ইতিহাসে দেখা যায়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-manganese-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "manganese-biological-role",
+      "title_en": "Essential trace element",
+      "title_bn": "অপরিহার্য অণুপুষ্টি উপাদান",
+      "content_en": "Manganese is an essential trace element in human nutrition and is involved in the function of several enzymes. The body requires it in small amounts. Excessive exposure, however, can be harmful. This educational summary is not dietary or medical advice.",
+      "content_bn": "মানব পুষ্টিতে ম্যাঙ্গানিজ একটি অপরিহার্য অণুপুষ্টি উপাদান এবং এটি বিভিন্ন এনজাইমের কার্যক্রমে ভূমিকা রাখে। শরীরের অল্প পরিমাণে এটি প্রয়োজন। তবে অতিরিক্ত সংস্পর্শ ক্ষতিকর হতে পারে। এই তথ্য শিক্ষামূলক, খাদ্যাভ্যাস বা চিকিৎসা-সংক্রান্ত পরামর্শ নয়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-nih-manganese-biological-role",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "manganese-natural-occurrence",
+      "title_en": "Occurrence in minerals",
+      "title_bn": "খনিজে প্রাকৃতিক উপস্থিতি",
+      "content_en": "Manganese occurs naturally in minerals including pyrolusite. Manganese-bearing ores are important natural resources for industrial uses. Manganese is also present in soil and water as part of natural environmental systems.",
+      "content_bn": "পাইরোলুসাইটসহ বিভিন্ন খনিজে প্রাকৃতিকভাবে ম্যাঙ্গানিজ পাওয়া যায়। ম্যাঙ্গানিজযুক্ত আকরিক শিল্পে ব্যবহৃত গুরুত্বপূর্ণ প্রাকৃতিক সম্পদ। প্রাকৃতিক পরিবেশের অংশ হিসেবে মাটি ও পানিতেও ম্যাঙ্গানিজ থাকে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-manganese-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-manganese-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "manganese-natural-isotope",
+      "title_en": "One stable natural isotope",
+      "title_bn": "একটি স্থিতিশীল প্রাকৃতিক আইসোটোপ",
+      "content_en": "Naturally occurring manganese consists almost entirely of one stable isotope, manganese-55. Its natural isotopic composition is effectively 100% manganese-55.",
+      "content_bn": "প্রাকৃতিক ম্যাঙ্গানিজ প্রায় সম্পূর্ণভাবে একটি স্থিতিশীল আইসোটোপ, ম্যাঙ্গানিজ-৫৫ দিয়ে গঠিত। এর প্রাকৃতিক আইসোটোপিক গঠন কার্যত ১০০ শতাংশ ম্যাঙ্গানিজ-৫৫।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-manganese-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "manganese-standard-atomic-weight",
+      "title_en": "Standard atomic weight",
+      "title_bn": "প্রমাণ পারমাণবিক ভর",
+      "content_en": "The standard atomic weight of manganese is 54.938043(2). The number in parentheses indicates an uncertainty of 0.000002.",
+      "content_bn": "ম্যাঙ্গানিজের প্রমাণ পারমাণবিক ভর 54.938043(2)। বন্ধনীর ভেতরের সংখ্যাটি 0.000002 অনিশ্চয়তা নির্দেশ করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-manganese-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-ciaaw-standard-atomic-weights-2024",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "manganese-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "ম্যাঙ্গানিজের পারমাণবিক গঠন ও ব্যবহার",
+      "content_bn": "ম্যাঙ্গানিজের পারমাণবিক সংখ্যা ২৫। তাই একটি নিরপেক্ষ ম্যাঙ্গানিজ পরমাণুতে ২৫টি প্রোটন ও ২৫টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস [Ar] 3d⁵ 4s² এবং শক্তিস্তর বিন্যাস ২, ৮, ১৩, ২। এটি পর্যায় সারণির ৭ম গ্রুপ ও ৪র্থ পর্যায়ের d-ব্লকের একটি অবস্থান্তর ধাতু। ম্যাঙ্গানিজ বিভিন্ন যৌগে একাধিক জারণ অবস্থা প্রদর্শন করে। ইস্পাত ও সংকর ধাতু তৈরিতে এটি গুরুত্বপূর্ণ। কিছু ম্যাঙ্গানিজ যৌগ ব্যাটারির উপাদান হিসেবেও ব্যবহৃত হয়। মানবদেহে অল্প পরিমাণে ম্যাঙ্গানিজ প্রয়োজন, তবে অতিরিক্ত সংস্পর্শ ক্ষতিকর হতে পারে।",
+      "content_en": "Manganese has atomic number 25, so a neutral manganese atom contains 25 protons and 25 electrons. Its electron configuration is [Ar] 3d⁵ 4s² and its shell distribution is 2,8,13,2. It is a d-block transition metal in Group 7 and Period 4. Manganese exhibits several oxidation states in its compounds. It is important in steel and alloy production, and certain manganese compounds are used in batteries. Manganese is an essential trace element in humans, although excessive exposure can be harmful.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "electron_shell",
+        "periodic_table_group",
+        "periodic_table_period",
+        "transition_metal",
+        "oxidation_state",
+        "chemical_compound",
+        "alloy",
+        "isotope"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-manganese-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-ciaaw-manganese-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-usgs-manganese-statistics",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nih-manganese-biological-role",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "notes": [
+    "All profile content remains draft and requires scientific review.",
+    "CIAAW reports the standard atomic weight as 54.938043(2).",
+    "Naturally occurring manganese consists effectively of the stable isotope manganese-55.",
+    "RSC tabulates density as 7.3 g/cm³; the profile converts this to 7300 kg/m³.",
+    "RSC melting and boiling values are recorded without assuming an unstated pressure condition.",
+    "Manganese has several oxidation states; the examples listed are not an exhaustive list.",
+    "Manganese is an essential trace element, but excessive exposure can be harmful.",
+    "Elemental manganese, manganese-containing alloys and manganese compounds are distinct material scopes.",
+    "Bengali terminology and curriculum alignment require review against the relevant NCTB textbook."
+  ]
+}

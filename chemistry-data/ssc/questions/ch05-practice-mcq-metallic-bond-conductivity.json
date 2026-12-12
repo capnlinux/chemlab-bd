@@ -1,0 +1,79 @@
+{
+  "question_id": "ch05-practice-mcq-metallic-bond-conductivity",
+  "topic_ids": [
+    "topic-chemical-bond-chemical-bond-formation-001",
+    "topic-chemical-bond-chemical-bond-formation-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "difficulty": "easy",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 104
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 104
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "What enables solid copper wire to conduct electricity efficiently?",
+    "bn": "কঠিন তামার তারের মধ্য দিয়ে দক্ষতার সাথে বিদ্যুৎ পরিবহনের কারণ কী?"
+  },
+  "explanation": {
+    "en": "Delocalized valence electrons move freely through the lattice of positive metal kernels.",
+    "bn": "ধনাত্মক পারমাণবিক শাঁসের মধ্য দিয়ে সঞ্চরণশীল যোজ্যতা ইলেকট্রন মুক্তভাবে চলাচল করে।"
+  },
+  "options": [
+    {
+      "option_id": "ch05-practice-mcq-metallic-bond-conductivity-a",
+      "text": {
+        "en": "Free mobile cations",
+        "bn": "মুক্ত চলাচলকারী ক্যাটায়ন"
+      },
+      "explanation": {
+        "en": "Cations vibrate in fixed positions.",
+        "bn": "ক্যাটায়ন নিজ অবস্থানে স্থির থাকে।"
+      }
+    },
+    {
+      "option_id": "ch05-practice-mcq-metallic-bond-conductivity-b",
+      "text": {
+        "en": "Delocalized mobile valence electrons",
+        "bn": "সঞ্চরণশীল মুক্ত যোজ্যতা ইলেকট্রন"
+      },
+      "explanation": {
+        "en": "Correct.",
+        "bn": "সঠিক।"
+      }
+    },
+    {
+      "option_id": "ch05-practice-mcq-metallic-bond-conductivity-c",
+      "text": {
+        "en": "Shared covalent electron pairs",
+        "bn": "শেয়ারকৃত সমযোজী ইলেকট্রন জোড়"
+      },
+      "explanation": {
+        "en": "Covalent bonds localize electrons.",
+        "bn": "সমযোজী ইলেকট্রন আবদ্ধ থাকে।"
+      }
+    },
+    {
+      "option_id": "ch05-practice-mcq-metallic-bond-conductivity-d",
+      "text": {
+        "en": "High van der Waals attraction",
+        "bn": "উচ্চ ভ্যান ডার ওয়ালস বল"
+      },
+      "explanation": {
+        "en": "Applies to covalent molecules.",
+        "bn": "সমযোজী অণুর ক্ষেত্রে প্রযোজ্য।"
+      }
+    }
+  ],
+  "correct_answer": "ch05-practice-mcq-metallic-bond-conductivity-b"
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "ch03-practice-numerical-relative-molecular-mass-h2so4",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-006",
+    "topic-chemistry-fundamentals-006-bengali"
+  ],
+  "question_type": "numerical",
+  "question_text": {
+    "en": "Calculate the relative molecular mass of H2SO4 using H = 1, S = 32 and O = 16.",
+    "bn": "H = ১, S = ৩২ এবং O = ১৬ ব্যবহার করে H2SO4-এর আপেক্ষিক আণবিক ভর নির্ণয় করো।"
+  },
+  "explanation": {
+    "en": "Add the relative atomic masses of all atoms represented in the formula, accounting for each subscript.",
+    "bn": "সংকেতে নির্দেশিত প্রতিটি পরমাণুর আপেক্ষিক পারমাণবিক ভর, নিচের সংখ্যার অনুপাত অনুযায়ী, যোগ করতে হয়।"
+  },
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 53
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 53
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "model_answer": {
+    "en": "Mr(H2SO4) = (2 × 1) + 32 + (4 × 16) = 2 + 32 + 64 = 98.",
+    "bn": "Mr(H2SO4) = (২ × ১) + ৩২ + (৪ × ১৬) = ২ + ৩২ + ৬৪ = ৯৮।"
+  },
+  "suggested_marks": 3
+}

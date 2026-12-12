@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-chemical-bond-inert-gas-stability-001-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-005",
+  "concept_id": "concept-chemical-bond-inert-gas-stability-001",
+  "title_en": "Inert Gases and Their Stability",
+  "title_bn": "নিষ্ক্রিয় গ্যাস ও তাদের স্থায়িত্ব",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "পাঠ্যবইয়ে আলোচিত নিষ্ক্রিয় গ্যাসগুলোর বহিঃস্থ খোলকের বিন্যাস বর্ণনা করতে পারা।",
+    "হিলিয়ামের দ্বিত্ব ও অন্যান্য নিষ্ক্রিয় গ্যাসের অষ্টক ব্যাখ্যা করতে পারা।",
+    "পূর্ণ বহিঃস্থ খোলকের সঙ্গে তাদের কম রাসায়নিক সক্রিয়তার সম্পর্ক ব্যাখ্যা করতে পারা।"
+  ],
+  "prerequisites": [],
+  "content_status": "indexed",
+  "learning_content_ids": [
+    "content-chemical-bond-inert-gas-stability-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, section 7 of 13."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

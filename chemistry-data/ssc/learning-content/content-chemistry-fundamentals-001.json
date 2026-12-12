@@ -1,0 +1,845 @@
+{
+  "content_id": "content-chemistry-fundamentals-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Concepts of Chemistry",
+  "title_bn": "রসায়নের ধারণা",
+  "content_en": {
+    "definition": "Chemistry is the branch of natural science that studies matter, including its composition, structure, properties and the changes it undergoes.",
+    "explanation": [
+      "Matter is the material that makes up physical substances. Chemistry investigates matter at different levels, from particles to materials used in everyday life.",
+      "Composition tells us what a substance contains; structure describes how its particles are arranged and connected.",
+      "Properties are characteristics that help describe and identify substances. Some properties are physical, while others describe chemical behaviour.",
+      "A physical change does not create a substance with a new chemical identity. A chemical change produces one or more substances with different chemical identities."
+    ],
+    "examples": [
+      {
+        "example": "Water molecule",
+        "explanation": "A water molecule has two hydrogen atoms bonded to one oxygen atom. Its formula is H₂O."
+      },
+      {
+        "example": "Melting ice",
+        "explanation": "Ice becomes liquid water. The physical state changes, but the molecules remain H₂O. This is a physical change."
+      },
+      {
+        "example": "Rusting iron",
+        "explanation": "Iron reacts with oxygen in the presence of moisture and forms rust, which has a different chemical composition. This is a chemical change."
+      }
+    ],
+    "sections": [
+      {
+        "id": "introduction-to-chemistry",
+        "title": "1.1 Introduction to Chemistry",
+        "paragraphs": [
+          "Chemistry is the branch of natural science concerned with matter: what it is made of, how its particles are arranged, what properties it has and how it changes.",
+          "Over many centuries, alchemy contributed to the development of laboratory techniques and knowledge about materials. Modern chemistry gradually emerged when scientists began testing explanations through careful experiments, measurements and evidence. Antoine Lavoisier was one of the important scientists in this development and helped establish quantitative approaches to chemistry.",
+          "Matter includes the materials and substances around us. Water, air, metals, food, medicines, soil and plastics can all be studied using chemical ideas.",
+          "The composition of a substance describes the elements or components it contains. Its structure describes how its particles are arranged and connected. Its properties help us describe and identify it.",
+          "A physical change alters a substance's form or state without changing its chemical identity. A chemical change produces one or more substances with different chemical identities.",
+          "The Greek philosopher Democritus proposed around 380 BC that matter could be divided into very small particles that could not be divided further. He called these particles atoms. The Indian philosopher Kanada independently proposed a similar idea. These early proposals were philosophical ideas, not conclusions based on modern experiments.",
+          "Aristotle disagreed with the atomic idea and supported the view that matter was composed of earth, fire, water and air. His influence contributed to the long acceptance of this alternative view.",
+          "During the medieval period, Arab Muslim scholars and alchemists investigated materials through experiments. Jabir Ibn Hayyan is associated with early laboratory-based chemical experimentation and is sometimes called the father of chemistry.",
+          "Antoine Lavoisier, Robert Boyle, Sir Francis Bacon and John Dalton were among the important figures in the development of modern scientific chemistry. Lavoisier is commonly known as the father of modern chemistry."
+        ],
+        "bullet_points": [
+          "Composition: what a material contains.",
+          "Structure: how its particles are arranged and connected.",
+          "Properties: characteristics such as colour, density, melting point and chemical reactivity.",
+          "Change: a physical or chemical transformation of matter."
+        ],
+        "examples": [
+          {
+            "example": "Water molecule",
+            "explanation": "A water molecule has two hydrogen atoms bonded to one oxygen atom. Its formula is H₂O."
+          },
+          {
+            "example": "Melting ice",
+            "explanation": "Ice becomes liquid water. The physical state changes, but the molecules remain H₂O. This is a physical change."
+          },
+          {
+            "example": "Rusting iron",
+            "explanation": "Iron reacts with oxygen in the presence of moisture and forms rust, which has a different chemical composition. This is a chemical change."
+          }
+        ]
+      },
+      {
+        "id": "scopes-of-chemistry",
+        "title": "1.2 The Scopes of Chemistry",
+        "paragraphs": [
+          "Chemistry has a wide scope because matter is involved in nearly every natural process and manufactured product. Chemists study substances from the smallest particles to complex materials used in everyday life.",
+          "In industry, chemical knowledge supports the development and quality control of materials, cement, glass, ceramics, polymers, textiles and many other products.",
+          "In agriculture, chemistry helps explain soil composition, plant nutrients and the chemical processes involved in crop production. The safe and responsible use of agricultural chemicals is also an important concern.",
+          "In medicine and healthcare, chemistry contributes to understanding biological substances, developing medicines, analysing samples and producing medical materials.",
+          "Environmental chemistry studies substances and chemical processes in air, water and soil. Food chemistry examines the composition, properties and changes of food."
+        ],
+        "bullet_points": [
+          "Industrial chemistry and materials science.",
+          "Agricultural and soil chemistry.",
+          "Medicinal and pharmaceutical chemistry.",
+          "Environmental chemistry.",
+          "Food chemistry and nutrition-related analysis."
+        ],
+        "examples": [
+          {
+            "example": "Materials",
+            "explanation": "Chemistry helps explain why glass, metals and polymers have different properties and uses."
+          },
+          {
+            "example": "Agriculture",
+            "explanation": "Chemical analysis can help determine whether soil contains nutrients needed by plants."
+          },
+          {
+            "example": "Healthcare",
+            "explanation": "Chemical knowledge is used to develop and analyse medicines."
+          }
+        ],
+        "tables": [
+          {
+            "id": "table-1-01-everyday-chemistry",
+            "title": "Table 1.01: Everyday events explained through chemistry",
+            "columns": [
+              "Everyday event",
+              "Chemical explanation"
+            ],
+            "rows": [
+              [
+                "A green mango is sour, while a ripe mango is sweet.",
+                "Green mango contains organic acids that contribute to its sour taste. During ripening, changes in acid and sugar content contribute to the sweeter taste."
+              ],
+              [
+                "Burning kerosene, natural gas or wax.",
+                "Combustion involves reactions with oxygen. Complete combustion of hydrocarbons produces carbon dioxide and water vapour, releasing energy as heat and light."
+              ],
+              [
+                "Taking an antacid for stomach acidity.",
+                "Stomach acid includes hydrochloric acid. Antacids containing compounds such as aluminium hydroxide or magnesium hydroxide neutralise some of this acid."
+              ]
+            ]
+          },
+          {
+            "id": "table-1-02-scopes-of-chemistry",
+            "title": "Table 1.02: Examples of the scope of chemistry",
+            "columns": [
+              "Substance",
+              "Main components",
+              "Chemical importance or application"
+            ],
+            "rows": [
+              [
+                "Air",
+                "Mainly nitrogen and oxygen",
+                "Oxygen supports respiration, in which substances from food are chemically broken down to release energy."
+              ],
+              [
+                "Drinking water",
+                "Water and dissolved mineral salts",
+                "Water participates in processes in the body and acts as a solvent. Dissolved minerals such as calcium and magnesium are also important."
+              ],
+              [
+                "Fertilizer",
+                "Plant nutrients including nitrogen, phosphorus and potassium; some fertilizers also contain calcium and magnesium.",
+                "Plants obtain essential nutrients from the soil. Fertilizers supply nutrients that can support plant growth and crop production."
+              ],
+              [
+                "Paper",
+                "Cellulose",
+                "Plant materials such as bamboo and sugarcane residues contain cellulose. Paper production processes these fibres into paper."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chemistry-and-other-sciences",
+        "title": "1.3 Relationship Between Chemistry and Other Branches of Science",
+        "paragraphs": [
+          "Chemistry is closely connected with other branches of science, including biology, physics, mathematics, environmental science and soil science. These disciplines often depend on one another, and many scientific questions are best understood by combining their knowledge.",
+          "Relationship with biology: Photosynthesis is a chemical process. Green plants use light energy and chlorophyll to help convert carbon dioxide from the air and water into glucose. Animals digest carbohydrates and proteins in food, producing substances such as glucose and amino acids. Biology studies the substances and chemical reactions that take place in living organisms.",
+          "Relationship with physics: Physics studies topics such as magnetism, electricity and machines. Batteries that provide electrical energy depend on chemical processes. Energy released by burning fuels such as oil, natural gas and coal is used in transport and electricity generation. Physical chemistry applies physical principles and mathematical relationships to chemical systems. Nuclear physics and nuclear chemistry are also closely connected.",
+          "Relationship with mathematics: Chemistry uses mathematics in many calculations, from simple arithmetic to more complex formulas. Examples include calculating the concentration of a solution, determining the composition of a compound and finding the rate of a chemical reaction."
+        ],
+        "bullet_points": [
+          "Biology: Photosynthesis, digestion and the chemical substances and reactions found in living organisms.",
+          "Physics: Batteries, electricity, energy from fuels, physical chemistry and nuclear science.",
+          "Mathematics: Solution concentration, compound composition and reaction-rate calculations.",
+          "Environmental science and soil science: These fields also use chemical knowledge to understand substances and changes in the environment and soil."
+        ],
+        "examples": [
+          {
+            "example": "Photosynthesis",
+            "explanation": "Plants use light energy to help convert carbon dioxide and water into glucose. This process involves chemical reactions and connects biology with chemistry."
+          },
+          {
+            "example": "Batteries",
+            "explanation": "A battery converts energy from chemical reactions into electrical energy, connecting chemistry with physics."
+          },
+          {
+            "example": "Solution concentration",
+            "explanation": "Mathematical calculations are used to express how much solute is present in a given amount of solution."
+          },
+          {
+            "example": "Reaction rate",
+            "explanation": "Mathematical relationships help describe how quickly the amount or concentration of a substance changes during a reaction."
+          }
+        ]
+      },
+      {
+        "id": "importance-of-studying-chemistry",
+        "title": "1.4 The Importance of Studying Chemistry",
+        "paragraphs": [
+          "Chemistry helps us understand the substances and changes involved in everyday life. Products such as toothpaste, soap, shampoo, lotion, toilet cleaners and chalk contain substances selected for their particular properties and uses.",
+          "Chemistry contributes to food production and agriculture. Fertilizers supply nutrients to plants, insecticides can help control harmful insects, and food preservatives can slow certain forms of food spoilage. These substances must be selected and used responsibly.",
+          "Chemistry plays an important role in healthcare. Chemical research supports the development and testing of medicines, diagnostic materials and other products used in medical science. Knowledge of chemistry is relevant to understanding diseases such as cholera, typhoid and tuberculosis, and to research into treatments for diseases including cancer.",
+          "Chemistry supports many industries and everyday services, including water treatment, paper production, construction, manufacturing and the development of new materials.",
+          "Chemical substances can also affect the environment. Air pollutants include carbon monoxide and sulfur dioxide. Water and soil may be contaminated by industrial waste, acids and heavy metals such as mercury, lead and arsenic. Some agricultural chemicals can reach water bodies through runoff.",
+          "Excessive or improper use and disposal of chemicals can harm human health, plants, animals and ecosystems. Studying chemistry helps us understand these effects and make more informed decisions about the safe and responsible use of chemicals.",
+          "Learning chemistry develops scientific skills such as observation, measurement, logical reasoning, interpreting data and evaluating explanations."
+        ],
+        "bullet_points": [
+          "Understanding the substances and chemical changes involved in everyday products.",
+          "Supporting agriculture, food production and food preservation.",
+          "Contributing to healthcare, medicine and disease research.",
+          "Supporting water treatment, paper production and industrial development.",
+          "Understanding air, water and soil pollution and their effects.",
+          "Promoting the responsible use and disposal of chemicals.",
+          "Developing evidence-based reasoning and problem-solving skills."
+        ],
+        "examples": [
+          {
+            "example": "Toothpaste and soap",
+            "explanation": "Chemistry helps explain the ingredients and properties of products used for everyday cleaning and personal care."
+          },
+          {
+            "example": "Fertilizers",
+            "explanation": "Fertilizers provide essential plant nutrients and can support agricultural production when used appropriately."
+          },
+          {
+            "example": "Medicines",
+            "explanation": "Chemistry helps researchers study substances, develop medicines and examine their properties."
+          },
+          {
+            "example": "Water pollution",
+            "explanation": "Chemical analysis can help identify pollutants, including harmful metals, in water and support decisions about water treatment."
+          },
+          {
+            "example": "Food preservatives",
+            "explanation": "Some preservatives slow chemical or biological processes that cause food to spoil."
+          }
+        ]
+      },
+      {
+        "id": "research-process-in-chemistry",
+        "title": "1.5 The Process of Research in Chemistry",
+        "paragraphs": [
+          "Chemical research is a systematic process for investigating questions about substances and their changes. It uses observations, evidence, measurements and logical reasoning.",
+          "A research investigation commonly begins with a question or problem. The researcher gathers relevant information and makes observations before proposing a possible explanation, called a hypothesis.",
+          "A hypothesis can be used to make a prediction. Evidence is then collected using an appropriate and safely designed investigation. The results are recorded and analysed to determine whether they support the prediction.",
+          "A conclusion is based on the evidence. If the results do not support the hypothesis, the explanation may need to be revised. Scientific findings can be communicated so that others can examine the evidence.",
+          "The stages are not always a rigid one-way sequence. Researchers may repeat observations, revise a hypothesis or collect further evidence."
+        ],
+        "bullet_points": [
+          "Select a research topic.",
+          "Collect information from books and previous research.",
+          "Plan the experiment.",
+          "Conduct the experiment.",
+          "Collect and analyse the data.",
+          "Present the results and draw a conclusion."
+        ],
+        "examples": [
+          {
+            "example": "Investigating a cooling solution",
+            "explanation": "A textbook research example considers the temperature change when ammonium chloride dissolves in water. The reported observations show the temperature falling as more ammonium chloride is added. This indicates that the dissolution process absorbs heat from the water and is endothermic. This is an example for understanding evidence and conclusions, not a home experiment."
+          }
+        ],
+        "visual_type": "research-process",
+        "tables": [
+          {
+            "id": "table-1-03-ammonium-chloride",
+            "title": "Table 1.03: Change in water temperature when ammonium chloride dissolves",
+            "columns": [
+              "Ammonium chloride added (g)",
+              "Solution temperature (°C)"
+            ],
+            "rows": [
+              [
+                "0",
+                "25"
+              ],
+              [
+                "5",
+                "20"
+              ],
+              [
+                "10",
+                "15"
+              ],
+              [
+                "15",
+                "10"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chemistry-laboratory-safety",
+        "title": "1.6 Safety Measures in Chemistry Laboratory and in Use of Chemicals",
+        "paragraphs": [
+          "Laboratory safety protects students, teachers and the surrounding environment. Chemicals and laboratory equipment must only be used in an appropriately supervised setting and according to the instructions of a qualified teacher.",
+          "Protective equipment may include a laboratory coat, suitable eye protection and gloves when specified by the teacher and the activity's safety assessment. Appropriate footwear and secure clothing also help reduce risks.",
+          "Chemical containers use hazard labels and pictograms to communicate important dangers. A symbol is a warning, not permission to handle a substance. Always follow the teacher's instructions and the information on the original label.",
+          "Never taste laboratory substances or directly smell them. Do not touch, mix or use an unknown chemical. Do not carry out chemical experiments at home using hazardous or unknown materials.",
+          "Keep the work area organised, report spills or accidents immediately to the teacher, and follow the laboratory's emergency and waste-disposal rules. Never attempt to deal with an unfamiliar hazard independently."
+        ],
+        "bullet_points": [
+          "Follow the teacher's instructions and laboratory rules.",
+          "Use required protective equipment.",
+          "Read and understand labels and hazard pictograms before an authorised activity.",
+          "Never taste chemicals or directly smell unknown substances.",
+          "Never mix unknown substances or perform unsupervised experiments.",
+          "Report spills, breakages and accidents to the teacher immediately.",
+          "Dispose of laboratory waste only as instructed."
+        ],
+        "hazard_categories": [
+          {
+            "id": "explosive",
+            "name": "Explosive",
+            "meaning": "Indicates an explosion hazard under specified conditions."
+          },
+          {
+            "id": "flammable",
+            "name": "Flammable",
+            "meaning": "Indicates that a substance can catch fire."
+          },
+          {
+            "id": "toxic",
+            "name": "Acute toxicity",
+            "meaning": "Warns that exposure may cause serious poisoning."
+          },
+          {
+            "id": "irritant",
+            "name": "Irritant or harmful",
+            "meaning": "Warns of possible irritation or harmful effects."
+          },
+          {
+            "id": "health-hazard",
+            "name": "Health hazard",
+            "meaning": "Indicates certain serious or longer-term health hazards."
+          },
+          {
+            "id": "radioactive",
+            "name": "Radioactive",
+            "meaning": "Indicates the presence of ionising-radiation hazards."
+          },
+          {
+            "id": "environmental",
+            "name": "Environmental hazard",
+            "meaning": "Warns that a substance may harm the environment, especially aquatic life."
+          },
+          {
+            "id": "corrosive",
+            "name": "Corrosive",
+            "meaning": "Warns that a substance can cause severe damage to skin, eyes or materials."
+          }
+        ],
+        "visual_type": "laboratory-safety",
+        "protective_equipment": [
+          {
+            "id": "lab-coat",
+            "name": "Laboratory coat or apron",
+            "meaning": "Helps protect clothing and skin from accidental splashes."
+          },
+          {
+            "id": "safety-goggles",
+            "name": "Safety goggles",
+            "meaning": "Protect the eyes from splashes and flying particles."
+          },
+          {
+            "id": "protective-gloves",
+            "name": "Protective gloves",
+            "meaning": "Used when required by the activity and the teacher's safety instructions."
+          },
+          {
+            "id": "face-mask",
+            "name": "Face mask",
+            "meaning": "Used when specified by the laboratory's safety rules; it is not a substitute for proper ventilation."
+          },
+          {
+            "id": "closed-shoes",
+            "name": "Closed shoes",
+            "meaning": "Help protect the feet from spills and broken materials."
+          },
+          {
+            "id": "secure-clothing",
+            "name": "Secure clothing and tied-back hair",
+            "meaning": "Reduce the risk of clothing or hair interfering with laboratory work."
+          }
+        ],
+        "symbol_note": "The seven GHS pictograms shown are representative hazard symbols. The radioactive warning is a separate radiation trefoil, not a GHS pictogram. Actual chemical labels depend on the substance’s hazard classification."
+      }
+    ],
+    "learning_objectives": [
+      "Explain what chemistry studies and define matter in a scientific context.",
+      "Describe the composition, structure and properties of matter.",
+      "Distinguish physical changes from chemical changes using examples.",
+      "Identify major fields and applications within the scope of chemistry.",
+      "Explain how chemistry is connected to physics, biology, mathematics, geology and environmental science.",
+      "Describe the importance of chemistry in everyday life, healthcare, agriculture, industry and environmental protection.",
+      "Arrange and explain the main stages of a scientific research process in chemistry.",
+      "Recognise common laboratory hazards and explain the purpose of basic safety measures and hazard symbols."
+    ],
+    "summary": "Chemistry studies matter, its composition, structure, properties and changes. It connects with many other sciences, supports everyday life and technology, and relies on evidence-based research and safe scientific practice.",
+    "key_terms": [
+      {
+        "term": "Matter",
+        "meaning": "Anything that has mass and occupies space."
+      },
+      {
+        "term": "Composition",
+        "meaning": "The substances or elements present in a material."
+      },
+      {
+        "term": "Structure",
+        "meaning": "The arrangement and connections of particles."
+      },
+      {
+        "term": "Physical change",
+        "meaning": "A change that does not create a new chemical substance."
+      },
+      {
+        "term": "Chemical change",
+        "meaning": "A change that produces one or more new chemical substances."
+      },
+      {
+        "term": "Hypothesis",
+        "meaning": "A proposed explanation that can be examined using evidence."
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "রসায়ন প্রাকৃতিক বিজ্ঞানের একটি শাখা, যেখানে পদার্থের উপাদানগত গঠন, কাঠামো, ধর্ম এবং পদার্থের বিভিন্ন পরিবর্তন অধ্যয়ন করা হয়।",
+    "explanation": [
+      "পদার্থ হলো ভর আছে এবং স্থান দখল করে এমন বস্তুগত উপাদান। রসায়নে ক্ষুদ্র কণা থেকে দৈনন্দিন জীবনের বিভিন্ন উপাদান পর্যন্ত পদার্থ অধ্যয়ন করা হয়।",
+      "উপাদানগত গঠন থেকে জানা যায় কোনো পদার্থে কী কী উপাদান রয়েছে; কাঠামো থেকে বোঝা যায় কণাগুলো কীভাবে সাজানো ও যুক্ত।",
+      "ধর্ম হলো এমন বৈশিষ্ট্য, যার সাহায্যে পদার্থকে বর্ণনা ও শনাক্ত করা যায়। কিছু ধর্ম ভৌত, আবার কিছু ধর্ম পদার্থের রাসায়নিক আচরণ বোঝায়।",
+      "ভৌত পরিবর্তনে নতুন রাসায়নিক পদার্থ তৈরি হয় না। রাসায়নিক পরিবর্তনে এক বা একাধিক নতুন রাসায়নিক পদার্থ তৈরি হয়।"
+    ],
+    "examples": [
+      {
+        "example": "পানির অণু",
+        "explanation": "পানির একটি অণুতে দুটি হাইড্রোজেন পরমাণু একটি অক্সিজেন পরমাণুর সঙ্গে যুক্ত থাকে। পানির রাসায়নিক সংকেত H₂O।"
+      },
+      {
+        "example": "বরফ গলে যাওয়া",
+        "explanation": "বরফ গলে তরল পানি হয়। ভৌত অবস্থা পরিবর্তিত হলেও পানির অণু H₂O-ই থাকে। এটি ভৌত পরিবর্তন।"
+      },
+      {
+        "example": "লোহায় মরিচা পড়া",
+        "explanation": "আর্দ্রতার উপস্থিতিতে লোহা অক্সিজেনের সঙ্গে বিক্রিয়া করে মরিচা তৈরি করে। মরিচার রাসায়নিক গঠন লোহা থেকে ভিন্ন। এটি রাসায়নিক পরিবর্তন।"
+      }
+    ],
+    "sections": [
+      {
+        "id": "introduction-to-chemistry",
+        "title": "১.১ রসায়ন পরিচিতি",
+        "paragraphs": [
+          "রসায়ন প্রাকৃতিক বিজ্ঞানের একটি শাখা। এতে পদার্থ কী দিয়ে গঠিত, এর কণাগুলো কীভাবে সাজানো, পদার্থের ধর্ম কী এবং পদার্থ কীভাবে পরিবর্তিত হয়—এসব বিষয় অনুসন্ধান করা হয়।",
+          "বহু শতাব্দী ধরে আলকেমি বা প্রাচীন রসায়নচর্চা পরীক্ষাগারের বিভিন্ন কৌশল এবং পদার্থ সম্পর্কে জ্ঞান বিকাশে ভূমিকা রাখে। পরে বিজ্ঞানীরা নিয়মিত পরীক্ষা, পরিমাপ ও প্রমাণের সাহায্যে ধারণা যাচাই করতে শুরু করেন। এভাবেই ধীরে ধীরে আধুনিক রসায়নের বিকাশ ঘটে। অ্যান্টোয়ান ল্যাভয়সিয়ে এই বিকাশের একজন গুরুত্বপূর্ণ বিজ্ঞানী ছিলেন; তিনি রসায়নে পরিমাণগত পদ্ধতির প্রতিষ্ঠায় অবদান রাখেন।",
+          "আমাদের চারপাশের পানি, বায়ু, ধাতু, খাদ্য, ওষুধ, মাটি ও প্লাস্টিক—সবই পদার্থের উদাহরণ। এসব পদার্থকে রসায়নের ধারণা ব্যবহার করে অধ্যয়ন করা যায়।",
+          "কোনো পদার্থের উপাদানগত গঠন (Composition) থেকে জানা যায়, এতে কী কী মৌল বা উপাদান রয়েছে। কাঠামো (Structure) থেকে বোঝা যায়, এর কণাগুলো কীভাবে সাজানো ও পরস্পরের সঙ্গে যুক্ত। ধর্ম (Properties) পদার্থকে বর্ণনা ও শনাক্ত করতে সাহায্য করে।",
+          "ভৌত পরিবর্তনে পদার্থের আকৃতি বা অবস্থা বদলাতে পারে, কিন্তু তার রাসায়নিক পরিচয় অপরিবর্তিত থাকে। রাসায়নিক পরিবর্তনে এক বা একাধিক নতুন পদার্থ তৈরি হয়, যাদের রাসায়নিক পরিচয় ভিন্ন।",
+          "গ্রিক দার্শনিক ডেমোক্রিটাস খ্রিষ্টপূর্ব প্রায় ৩৮০ অব্দে ধারণা দেন যে পদার্থকে ভাগ করতে থাকলে একসময় এমন অতি ক্ষুদ্র কণা পাওয়া যাবে, যাকে আর ভাগ করা যাবে না। তিনি কণাটির নাম দেন অ্যাটম। প্রায় একই সময়ে ভারতীয় দার্শনিক কণাদও অনুরূপ ধারণা প্রকাশ করেন। এগুলো ছিল দার্শনিক ধারণা; আধুনিক পরীক্ষালব্ধ সিদ্ধান্ত নয়।",
+          "অ্যারিস্টটল পরমাণুর ধারণার বিরোধিতা করেন। তাঁর মতে, পদার্থ মাটি, আগুন, পানি ও বায়ু দিয়ে গঠিত। তাঁর প্রভাবের কারণে দীর্ঘ সময় ধরে এই বিকল্প ধারণাটি গ্রহণযোগ্য ছিল।",
+          "মধ্যযুগে আরব মুসলিম দার্শনিক ও আলকেমিস্টরা বিভিন্ন পদার্থ নিয়ে পরীক্ষা-নিরীক্ষা করেন। জাবির ইবনে হাইয়ান প্রাথমিক পরীক্ষাগারভিত্তিক রসায়নচর্চার সঙ্গে যুক্ত এবং তাঁকে কখনো কখনো রসায়নের জনক বলা হয়।",
+          "অ্যান্টোয়ান ল্যাভয়সিয়ে, রবার্ট বয়েল, স্যার ফ্রান্সিস বেকন ও জন ডাল্টন আধুনিক বৈজ্ঞানিক রসায়নের বিকাশে গুরুত্বপূর্ণ অবদান রাখেন। ল্যাভয়সিয়েকে আধুনিক রসায়নের জনক বলা হয়।"
+        ],
+        "bullet_points": [
+          "উপাদানগত গঠন: কোনো পদার্থে কী কী উপাদান রয়েছে।",
+          "কাঠামো: পদার্থের কণাগুলো কীভাবে সাজানো ও যুক্ত।",
+          "ধর্ম: রং, ঘনত্ব, গলনাঙ্ক ও রাসায়নিক সক্রিয়তার মতো বৈশিষ্ট্য।",
+          "পরিবর্তন: পদার্থের ভৌত বা রাসায়নিক রূপান্তর।"
+        ],
+        "examples": [
+          {
+            "example": "পানির অণু",
+            "explanation": "পানির একটি অণুতে দুটি হাইড্রোজেন পরমাণু একটি অক্সিজেন পরমাণুর সঙ্গে যুক্ত থাকে। পানির রাসায়নিক সংকেত H₂O।"
+          },
+          {
+            "example": "বরফ গলে যাওয়া",
+            "explanation": "বরফ গলে তরল পানি হয়। ভৌত অবস্থা পরিবর্তিত হলেও পানির অণু H₂O-ই থাকে। এটি ভৌত পরিবর্তন।"
+          },
+          {
+            "example": "লোহায় মরিচা পড়া",
+            "explanation": "আর্দ্রতার উপস্থিতিতে লোহা অক্সিজেনের সঙ্গে বিক্রিয়া করে মরিচা তৈরি করে। মরিচার রাসায়নিক গঠন লোহা থেকে ভিন্ন। এটি রাসায়নিক পরিবর্তন।"
+          }
+        ]
+      },
+      {
+        "id": "scopes-of-chemistry",
+        "title": "১.২ রসায়নের পরিধি বা ক্ষেত্রসমূহ",
+        "paragraphs": [
+          "পদার্থ প্রায় সব প্রাকৃতিক প্রক্রিয়া ও তৈরি পণ্যের সঙ্গে জড়িত বলে রসায়নের ক্ষেত্র অনেক বিস্তৃত। ক্ষুদ্র কণা থেকে শুরু করে দৈনন্দিন জীবনে ব্যবহৃত জটিল উপাদান পর্যন্ত রসায়নের বিষয়বস্তু।",
+          "শিল্পক্ষেত্রে সিমেন্ট, কাচ, সিরামিক, পলিমার, বস্ত্র ও অন্যান্য উপাদান তৈরি এবং সেগুলোর গুণমান নিয়ন্ত্রণে রসায়নের জ্ঞান ব্যবহৃত হয়।",
+          "কৃষিক্ষেত্রে মাটির গঠন, উদ্ভিদের পুষ্টি এবং ফসল উৎপাদনের সঙ্গে সম্পর্কিত রাসায়নিক প্রক্রিয়া বুঝতে রসায়ন সাহায্য করে। কৃষিতে রাসায়নিক দ্রব্যের নিরাপদ ও দায়িত্বশীল ব্যবহারও গুরুত্বপূর্ণ।",
+          "চিকিৎসা ও স্বাস্থ্যসেবায় জৈব পদার্থ বোঝা, ওষুধের উন্নয়ন, নমুনা বিশ্লেষণ এবং চিকিৎসায় ব্যবহৃত উপকরণ তৈরিতে রসায়নের অবদান রয়েছে।",
+          "পরিবেশ রসায়নে বায়ু, পানি ও মাটির রাসায়নিক উপাদান ও প্রক্রিয়া অধ্যয়ন করা হয়। খাদ্য রসায়নে খাদ্যের গঠন, ধর্ম ও পরিবর্তন নিয়ে আলোচনা করা হয়।"
+        ],
+        "bullet_points": [
+          "শিল্প রসায়ন ও উপাদানবিজ্ঞান।",
+          "কৃষি ও মৃত্তিকা রসায়ন।",
+          "ঔষধি ও ফার্মাসিউটিক্যাল রসায়ন।",
+          "পরিবেশ রসায়ন।",
+          "খাদ্য রসায়ন ও পুষ্টি-সম্পর্কিত বিশ্লেষণ।"
+        ],
+        "examples": [
+          {
+            "example": "উপাদান",
+            "explanation": "কাচ, ধাতু ও পলিমারের ধর্ম ও ব্যবহার কেন আলাদা, তা বুঝতে রসায়ন সাহায্য করে।"
+          },
+          {
+            "example": "কৃষি",
+            "explanation": "রাসায়নিক বিশ্লেষণের মাধ্যমে মাটিতে উদ্ভিদের প্রয়োজনীয় পুষ্টি উপাদান আছে কি না, তা নির্ণয় করা যায়।"
+          },
+          {
+            "example": "স্বাস্থ্যসেবা",
+            "explanation": "ওষুধ তৈরি ও বিশ্লেষণে রাসায়নিক জ্ঞান ব্যবহৃত হয়।"
+          }
+        ],
+        "tables": [
+          {
+            "id": "table-1-01-everyday-chemistry",
+            "title": "সারণি ১.০১: দৈনন্দিন জীবনের ঘটনা রসায়নের দৃষ্টিকোণ থেকে",
+            "columns": [
+              "দৈনন্দিন ঘটনা",
+              "রাসায়নিক ব্যাখ্যা"
+            ],
+            "rows": [
+              [
+                "কাঁচা আম টক, কিন্তু পাকা আম মিষ্টি।",
+                "কাঁচা আমে বিভিন্ন জৈব অ্যাসিড থাকে, যা টক স্বাদের জন্য দায়ী। পাকার সময় অ্যাসিড ও শর্করার পরিমাণে পরিবর্তন ঘটে, ফলে মিষ্টি স্বাদ তৈরি হয়।"
+              ],
+              [
+                "কেরোসিন, প্রাকৃতিক গ্যাস বা মোমের দহন।",
+                "দহনে অক্সিজেনের সঙ্গে রাসায়নিক বিক্রিয়া ঘটে। হাইড্রোকার্বনের সম্পূর্ণ দহনে কার্বন ডাই-অক্সাইড ও জলীয় বাষ্প তৈরি হয় এবং তাপ ও আলো নির্গত হয়।"
+              ],
+              [
+                "পাকস্থলীর অম্লতা কমাতে অ্যান্টাসিড গ্রহণ।",
+                "পাকস্থলীর অ্যাসিডে হাইড্রোক্লোরিক অ্যাসিড থাকে। অ্যালুমিনিয়াম হাইড্রোক্সাইড বা ম্যাগনেসিয়াম হাইড্রোক্সাইডযুক্ত অ্যান্টাসিড এই অ্যাসিডের কিছু অংশ প্রশমিত করে।"
+              ]
+            ]
+          },
+          {
+            "id": "table-1-02-scopes-of-chemistry",
+            "title": "সারণি ১.০২: রসায়নের কয়েকটি ক্ষেত্র",
+            "columns": [
+              "বস্তু বা পদার্থ",
+              "প্রধান উপাদান",
+              "রাসায়নিক গুরুত্ব বা ব্যবহার"
+            ],
+            "rows": [
+              [
+                "বায়ু",
+                "প্রধানত নাইট্রোজেন ও অক্সিজেন",
+                "শ্বাস-প্রশ্বাসে অক্সিজেন খাদ্য থেকে আসা পদার্থের রাসায়নিক ভাঙনে অংশ নেয় এবং শক্তি উৎপন্ন করতে সাহায্য করে।"
+              ],
+              [
+                "খাবার পানি",
+                "পানি ও দ্রবীভূত খনিজ লবণ",
+                "পানি দেহের বিভিন্ন প্রক্রিয়ায় অংশ নেয় এবং দ্রাবক হিসেবে কাজ করে। ক্যালসিয়াম ও ম্যাগনেসিয়ামের মতো খনিজও গুরুত্বপূর্ণ।"
+              ],
+              [
+                "সার",
+                "নাইট্রোজেন, ফসফরাস ও পটাশিয়ামসহ উদ্ভিদের প্রয়োজনীয় পুষ্টি উপাদান; কিছু সারে ক্যালসিয়াম ও ম্যাগনেসিয়ামও থাকে।",
+                "উদ্ভিদ মাটি থেকে প্রয়োজনীয় পুষ্টি গ্রহণ করে। সার এসব পুষ্টি সরবরাহ করে উদ্ভিদের বৃদ্ধি ও ফসল উৎপাদনে সহায়তা করে।"
+              ],
+              [
+                "কাগজ",
+                "সেলুলোজ",
+                "বাঁশ ও আখের ছোবড়ার মতো উদ্ভিজ্জ উপাদানে সেলুলোজ থাকে। কাগজ তৈরির প্রক্রিয়ায় এসব তন্তু প্রক্রিয়াজাত করে কাগজ তৈরি করা হয়।"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chemistry-and-other-sciences",
+        "title": "১.৩ রসায়নের সঙ্গে বিজ্ঞানের অন্যান্য শাখার সম্পর্ক",
+        "paragraphs": [
+          "রসায়নের সঙ্গে জীববিজ্ঞান, পদার্থবিজ্ঞান, গণিত, পরিবেশবিজ্ঞান ও মৃত্তিকাবিজ্ঞানসহ বিজ্ঞানের বিভিন্ন শাখার ঘনিষ্ঠ সম্পর্ক রয়েছে। এসব শাখা একে অপরের জ্ঞানের ওপর নির্ভর করে এবং অনেক বৈজ্ঞানিক বিষয় বুঝতে একাধিক শাখার জ্ঞান একসঙ্গে প্রয়োজন হয়।",
+          "জীববিজ্ঞানের সঙ্গে সম্পর্ক: সালোকসংশ্লেষণ একটি রাসায়নিক প্রক্রিয়া। সবুজ উদ্ভিদ আলোকশক্তি ও ক্লোরোফিলের সাহায্যে বায়ুর কার্বন ডাই-অক্সাইড এবং পানি থেকে গ্লুকোজ তৈরি করে। প্রাণীরা খাদ্যের শর্করা ও প্রোটিন পরিপাক করে গ্লুকোজ ও অ্যামিনো অ্যাসিডের মতো পদার্থ তৈরি করে। জীবদেহে থাকা পদার্থ ও সংঘটিত রাসায়নিক বিক্রিয়া জীববিজ্ঞানের আলোচ্য বিষয়।",
+          "পদার্থবিজ্ঞানের সঙ্গে সম্পর্ক: পদার্থবিজ্ঞানে চুম্বকত্ব, বিদ্যুৎ ও বিভিন্ন যন্ত্র নিয়ে আলোচনা করা হয়। বিদ্যুৎ সরবরাহকারী ব্যাটারির কাজ রাসায়নিক প্রক্রিয়ার ওপর নির্ভরশীল। তেল, প্রাকৃতিক গ্যাস ও কয়লার দহনে নির্গত শক্তি যানবাহন চালানো এবং বিদ্যুৎ উৎপাদনে ব্যবহৃত হয়। ভৌত রসায়নে রাসায়নিক ব্যবস্থা বোঝার জন্য পদার্থবিজ্ঞানের নীতি ও গাণিতিক সম্পর্ক ব্যবহৃত হয়। নিউক্লীয় পদার্থবিজ্ঞান ও নিউক্লীয় রসায়নের মধ্যেও ঘনিষ্ঠ সম্পর্ক রয়েছে।",
+          "গণিতের সঙ্গে সম্পর্ক: রসায়নের বিভিন্ন হিসাবের ক্ষেত্রে সাধারণ গাণিতিক নিয়ম থেকে শুরু করে জটিল সূত্র পর্যন্ত ব্যবহৃত হয়। যেমন—দ্রবণের ঘনমাত্রা নির্ণয়, যৌগের গঠন বা উপাদানের অনুপাত নির্ণয় এবং রাসায়নিক বিক্রিয়ার হার নির্ণয়।"
+        ],
+        "bullet_points": [
+          "জীববিজ্ঞান: সালোকসংশ্লেষণ, পরিপাক এবং জীবদেহের রাসায়নিক পদার্থ ও বিক্রিয়া।",
+          "পদার্থবিজ্ঞান: ব্যাটারি, বিদ্যুৎ, জ্বালানির শক্তি, ভৌত রসায়ন ও নিউক্লীয় বিজ্ঞান।",
+          "গণিত: দ্রবণের ঘনমাত্রা, যৌগের গঠন এবং বিক্রিয়ার হারের হিসাব।",
+          "পরিবেশবিজ্ঞান ও মৃত্তিকাবিজ্ঞান: পরিবেশ ও মাটির পদার্থ এবং পরিবর্তন বুঝতেও রাসায়নিক জ্ঞান ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "example": "সালোকসংশ্লেষণ",
+            "explanation": "উদ্ভিদ আলোকশক্তির সাহায্যে কার্বন ডাই-অক্সাইড ও পানি থেকে গ্লুকোজ তৈরি করে। এ প্রক্রিয়ায় রাসায়নিক বিক্রিয়া ঘটে; তাই এটি জীববিজ্ঞান ও রসায়নের সম্পর্কের উদাহরণ।"
+          },
+          {
+            "example": "ব্যাটারি",
+            "explanation": "ব্যাটারি রাসায়নিক বিক্রিয়ার শক্তিকে বৈদ্যুতিক শক্তিতে রূপান্তর করে। এটি রসায়ন ও পদার্থবিজ্ঞানের সম্পর্ক দেখায়।"
+          },
+          {
+            "example": "দ্রবণের ঘনমাত্রা",
+            "explanation": "নির্দিষ্ট পরিমাণ দ্রবণে কতটুকু দ্রব পদার্থ আছে, তা প্রকাশ করতে গাণিতিক হিসাব ব্যবহার করা হয়।"
+          },
+          {
+            "example": "বিক্রিয়ার হার",
+            "explanation": "রাসায়নিক বিক্রিয়ার সময় কোনো পদার্থের পরিমাণ বা ঘনমাত্রা কত দ্রুত পরিবর্তিত হয়, তা গাণিতিক সম্পর্কের সাহায্যে বর্ণনা করা যায়।"
+          }
+        ]
+      },
+      {
+        "id": "importance-of-studying-chemistry",
+        "title": "১.৪ রসায়ন পাঠের গুরুত্ব",
+        "paragraphs": [
+          "রসায়ন আমাদের দৈনন্দিন জীবনে ব্যবহৃত বিভিন্ন পদার্থ ও তাদের পরিবর্তন সম্পর্কে বুঝতে সাহায্য করে। টুথপেস্ট, সাবান, শ্যাম্পু, লোশন, টয়লেট পরিষ্কারক এবং চক—এসব পণ্যে নির্দিষ্ট ধর্ম ও ব্যবহারের উপযোগী বিভিন্ন পদার্থ থাকে।",
+          "খাদ্য উৎপাদন ও কৃষিতে রসায়নের গুরুত্বপূর্ণ ভূমিকা রয়েছে। সার উদ্ভিদকে পুষ্টি উপাদান সরবরাহ করে, কীটনাশক ক্ষতিকর পোকামাকড় নিয়ন্ত্রণে সাহায্য করতে পারে এবং খাদ্য সংরক্ষক কিছু ক্ষেত্রে খাদ্য নষ্ট হওয়ার প্রক্রিয়া ধীর করে। এসব পদার্থ নির্বাচন ও ব্যবহারে দায়িত্বশীল হতে হয়।",
+          "চিকিৎসাক্ষেত্রেও রসায়নের গুরুত্বপূর্ণ অবদান রয়েছে। রাসায়নিক গবেষণা ওষুধ, রোগ নির্ণয়ে ব্যবহৃত উপাদান এবং চিকিৎসাবিজ্ঞানের অন্যান্য পণ্য উদ্ভাবন ও পরীক্ষায় সহায়তা করে। কলেরা, টাইফয়েড ও যক্ষ্মার মতো রোগ সম্পর্কে জানতে এবং ক্যানসারসহ বিভিন্ন রোগের চিকিৎসা নিয়ে গবেষণা করতেও রসায়ন প্রাসঙ্গিক।",
+          "পানি পরিশোধন, কাগজ উৎপাদন, নির্মাণ, শিল্পকারখানা এবং নতুন উপাদান তৈরিসহ বিভিন্ন শিল্প ও দৈনন্দিন সেবায় রসায়ন ব্যবহৃত হয়।",
+          "রাসায়নিক পদার্থ পরিবেশের ওপরও প্রভাব ফেলতে পারে। কার্বন মনোক্সাইড ও সালফার ডাই-অক্সাইড বায়ুদূষক। শিল্পবর্জ্য, অ্যাসিড এবং পারদ, সিসা ও আর্সেনিকের মতো ভারী ধাতু পানি ও মাটি দূষিত করতে পারে। কৃষিতে ব্যবহৃত কিছু রাসায়নিক পদার্থ বৃষ্টির পানির প্রবাহের সঙ্গে জলাশয়ে পৌঁছাতে পারে।",
+          "অতিরিক্ত বা অনুপযুক্তভাবে রাসায়নিক পদার্থ ব্যবহার ও ফেলে দেওয়া মানুষের স্বাস্থ্য, উদ্ভিদ, প্রাণী এবং বাস্তুতন্ত্রের ক্ষতি করতে পারে। রসায়ন অধ্যয়ন এসব প্রভাব বুঝতে এবং রাসায়নিক পদার্থের নিরাপদ ও দায়িত্বশীল ব্যবহার সম্পর্কে সচেতন সিদ্ধান্ত নিতে সাহায্য করে।",
+          "রসায়ন শেখার মাধ্যমে পর্যবেক্ষণ, পরিমাপ, যুক্তি প্রয়োগ, উপাত্ত ব্যাখ্যা এবং বৈজ্ঞানিক ব্যাখ্যা মূল্যায়নের দক্ষতা গড়ে ওঠে।"
+        ],
+        "bullet_points": [
+          "দৈনন্দিন পণ্যে ব্যবহৃত পদার্থ ও রাসায়নিক পরিবর্তন বোঝা।",
+          "কৃষি, খাদ্য উৎপাদন ও খাদ্য সংরক্ষণে সহায়তা করা।",
+          "চিকিৎসা, ওষুধ এবং রোগবিষয়ক গবেষণায় অবদান রাখা।",
+          "পানি পরিশোধন, কাগজ উৎপাদন ও শিল্পের উন্নয়নে সহায়তা করা।",
+          "বায়ু, পানি ও মাটিদূষণ এবং এর প্রভাব বোঝা।",
+          "রাসায়নিক পদার্থের দায়িত্বশীল ব্যবহার ও অপসারণে সচেতন হওয়া।",
+          "প্রমাণভিত্তিক চিন্তা ও সমস্যা সমাধানের দক্ষতা গড়ে তোলা।"
+        ],
+        "examples": [
+          {
+            "example": "টুথপেস্ট ও সাবান",
+            "explanation": "দৈনন্দিন পরিষ্কার-পরিচ্ছন্নতা ও ব্যক্তিগত পরিচর্যার পণ্যে ব্যবহৃত উপাদান এবং তাদের ধর্ম ব্যাখ্যা করতে রসায়ন সাহায্য করে।"
+          },
+          {
+            "example": "সার",
+            "explanation": "সার উদ্ভিদকে প্রয়োজনীয় পুষ্টি উপাদান সরবরাহ করে এবং যথাযথ ব্যবহারে কৃষি উৎপাদনে সহায়তা করতে পারে।"
+          },
+          {
+            "example": "ওষুধ",
+            "explanation": "রাসায়নিক পদার্থের ধর্ম নিয়ে গবেষণা, ওষুধ তৈরি এবং সেগুলোর বৈশিষ্ট্য পরীক্ষা করতে রসায়ন সাহায্য করে।"
+          },
+          {
+            "example": "পানিদূষণ",
+            "explanation": "রাসায়নিক বিশ্লেষণের মাধ্যমে পানিতে ভারী ধাতুসহ বিভিন্ন দূষক শনাক্ত করা এবং পানি পরিশোধনের বিষয়ে সিদ্ধান্ত নেওয়া যায়।"
+          },
+          {
+            "example": "খাদ্য সংরক্ষক",
+            "explanation": "কিছু খাদ্য সংরক্ষক খাদ্য নষ্ট হওয়ার জন্য দায়ী রাসায়নিক বা জৈবিক প্রক্রিয়াকে ধীর করে।"
+          }
+        ]
+      },
+      {
+        "id": "research-process-in-chemistry",
+        "title": "১.৫ রসায়নে অনুসন্ধান বা গবেষণা প্রক্রিয়া",
+        "paragraphs": [
+          "রাসায়নিক গবেষণা হলো পদার্থ ও পদার্থের পরিবর্তন সম্পর্কে প্রশ্ন অনুসন্ধানের একটি পদ্ধতিগত প্রক্রিয়া। এতে পর্যবেক্ষণ, প্রমাণ, পরিমাপ ও যুক্তির ব্যবহার করা হয়।",
+          "সাধারণত কোনো প্রশ্ন বা সমস্যা দিয়ে অনুসন্ধান শুরু হয়। গবেষক প্রাসঙ্গিক তথ্য সংগ্রহ ও পর্যবেক্ষণ করার পর সম্ভাব্য ব্যাখ্যা প্রস্তাব করেন। এই সম্ভাব্য ব্যাখ্যাকে অনুকল্প (Hypothesis) বলে।",
+          "অনুকল্প থেকে পরীক্ষাযোগ্য পূর্বানুমান করা যায়। এরপর উপযুক্ত ও নিরাপদভাবে পরিকল্পিত অনুসন্ধানের মাধ্যমে প্রমাণ সংগ্রহ করা হয়। ফলাফল লিখে বিশ্লেষণ করা হয়, যাতে পূর্বানুমানের সঙ্গে তার সামঞ্জস্য যাচাই করা যায়।",
+          "সিদ্ধান্ত অবশ্যই প্রমাণের ভিত্তিতে নিতে হয়। ফলাফল অনুকল্পকে সমর্থন না করলে ব্যাখ্যা সংশোধনের প্রয়োজন হতে পারে। গবেষণার ফলাফল অন্যদের কাছে উপস্থাপন করা হয়, যাতে তারাও প্রমাণ পর্যালোচনা করতে পারেন।",
+          "গবেষণার ধাপগুলো সব সময় একমুখী বা কঠোর ধারাবাহিকতায় চলে না। প্রয়োজনে গবেষক আবার পর্যবেক্ষণ করতে পারেন, অনুকল্প সংশোধন করতে পারেন অথবা নতুন প্রমাণ সংগ্রহ করতে পারেন।"
+        ],
+        "bullet_points": [
+          "গবেষণার বিষয় নির্বাচন।",
+          "বই ও পূর্ববর্তী গবেষণা থেকে তথ্য সংগ্রহ।",
+          "পরীক্ষার পরিকল্পনা তৈরি।",
+          "পরীক্ষা সম্পাদন।",
+          "উপাত্ত সংগ্রহ ও বিশ্লেষণ।",
+          "ফলাফল উপস্থাপন ও সিদ্ধান্ত গ্রহণ।"
+        ],
+        "examples": [
+          {
+            "example": "দ্রবণ ঠান্ডা হওয়ার অনুসন্ধান",
+            "explanation": "পাঠ্যবইয়ের একটি গবেষণা-উদাহরণে পানিতে অ্যামোনিয়াম ক্লোরাইড দ্রবীভূত হলে তাপমাত্রার পরিবর্তন বিবেচনা করা হয়েছে। প্রদত্ত পর্যবেক্ষণে অ্যামোনিয়াম ক্লোরাইডের পরিমাণ বাড়ার সঙ্গে তাপমাত্রা কমে। এটি নির্দেশ করে যে দ্রবীভবন প্রক্রিয়ায় পানি থেকে তাপ শোষিত হয় এবং প্রক্রিয়াটি তাপগ্রাহী। এটি প্রমাণ ও সিদ্ধান্ত বোঝার উদাহরণ; বাড়িতে করার পরীক্ষা নয়।"
+          }
+        ],
+        "visual_type": "research-process",
+        "tables": [
+          {
+            "id": "table-1-03-ammonium-chloride",
+            "title": "সারণি ১.০৩: পানিতে অ্যামোনিয়াম ক্লোরাইড দ্রবীভূত হলে তাপমাত্রার পরিবর্তন",
+            "columns": [
+              "যোগ করা অ্যামোনিয়াম ক্লোরাইডের পরিমাণ (g)",
+              "দ্রবণের তাপমাত্রা (°C)"
+            ],
+            "rows": [
+              [
+                "০",
+                "২৫"
+              ],
+              [
+                "৫",
+                "২০"
+              ],
+              [
+                "১০",
+                "১৫"
+              ],
+              [
+                "১৫",
+                "১০"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chemistry-laboratory-safety",
+        "title": "১.৬ রসায়ন পরীক্ষাগারে ও রাসায়নিক দ্রব্য ব্যবহারে সতর্কতা",
+        "paragraphs": [
+          "পরীক্ষাগারের নিরাপত্তা শিক্ষার্থী, শিক্ষক এবং পরিবেশকে সুরক্ষিত রাখে। রাসায়নিক দ্রব্য ও পরীক্ষাগারের যন্ত্রপাতি কেবল যথাযথ তত্ত্বাবধানে এবং শিক্ষকের নির্দেশনা অনুযায়ী ব্যবহার করতে হয়।",
+          "প্রয়োজন অনুযায়ী সুরক্ষামূলক পোশাক, উপযুক্ত চোখের সুরক্ষা এবং শিক্ষক নির্ধারিত গ্লাভস ব্যবহার করা হতে পারে। উপযুক্ত জুতা ও নিরাপদ পোশাকও ঝুঁকি কমাতে সাহায্য করে।",
+          "রাসায়নিক পাত্রে থাকা বিপদসংকেত ও লেবেল সম্ভাব্য ঝুঁকি সম্পর্কে সতর্ক করে। কোনো সংকেত কোনো পদার্থ নিজে থেকে ব্যবহার করার অনুমতি নয়। শিক্ষকের নির্দেশনা ও মূল পাত্রের লেবেল অনুসরণ করতে হয়।",
+          "পরীক্ষাগারের কোনো পদার্থ কখনো স্বাদ নিয়ে দেখা বা সরাসরি নাক দিয়ে গন্ধ নেওয়া যাবে না। অজানা রাসায়নিক স্পর্শ, মিশ্রণ বা ব্যবহার করা যাবে না। বিপজ্জনক বা অজানা পদার্থ দিয়ে বাড়িতে পরীক্ষা করা যাবে না।",
+          "কাজের স্থান গুছিয়ে রাখতে হয়। কোনো পদার্থ ছড়িয়ে পড়লে, কাচ ভাঙলে বা দুর্ঘটনা ঘটলে সঙ্গে সঙ্গে শিক্ষককে জানাতে হয়। বর্জ্য নিষ্পত্তি ও জরুরি পরিস্থিতিতে পরীক্ষাগারের নিয়ম অনুসরণ করতে হয়। অজানা ঝুঁকি নিজে সামলানোর চেষ্টা করা উচিত নয়।"
+        ],
+        "bullet_points": [
+          "শিক্ষকের নির্দেশনা ও পরীক্ষাগারের নিয়ম মেনে চলা।",
+          "নির্ধারিত সুরক্ষামূলক সরঞ্জাম ব্যবহার করা।",
+          "অনুমোদিত কাজের আগে লেবেল ও বিপদসংকেতের অর্থ জানা।",
+          "রাসায়নিক দ্রব্যের স্বাদ না নেওয়া এবং অজানা পদার্থের গন্ধ সরাসরি না শোঁকা।",
+          "অজানা পদার্থ মেশানো বা তত্ত্বাবধান ছাড়া পরীক্ষা না করা।",
+          "কোনো পদার্থ ছড়িয়ে পড়লে, কাচ ভাঙলে বা দুর্ঘটনা ঘটলে শিক্ষককে জানানো।",
+          "শিক্ষকের নির্দেশনা অনুযায়ী পরীক্ষাগারের বর্জ্য নিষ্পত্তি করা।"
+        ],
+        "hazard_categories": [
+          {
+            "id": "explosive",
+            "name": "বিস্ফোরক",
+            "meaning": "নির্দিষ্ট পরিস্থিতিতে বিস্ফোরণের ঝুঁকি নির্দেশ করে।"
+          },
+          {
+            "id": "flammable",
+            "name": "দাহ্য",
+            "meaning": "আগুন ধরার ঝুঁকি নির্দেশ করে।"
+          },
+          {
+            "id": "toxic",
+            "name": "তীব্র বিষাক্ততা",
+            "meaning": "সংস্পর্শে গুরুতর বিষক্রিয়ার ঝুঁকি সম্পর্কে সতর্ক করে।"
+          },
+          {
+            "id": "irritant",
+            "name": "উত্তেজক বা ক্ষতিকর",
+            "meaning": "জ্বালা বা ক্ষতিকর প্রভাবের সম্ভাবনা নির্দেশ করে।"
+          },
+          {
+            "id": "health-hazard",
+            "name": "স্বাস্থ্যঝুঁকি",
+            "meaning": "কিছু গুরুতর বা দীর্ঘমেয়াদি স্বাস্থ্যঝুঁকি নির্দেশ করে।"
+          },
+          {
+            "id": "radioactive",
+            "name": "তেজস্ক্রিয়",
+            "meaning": "আয়নায়নকারী বিকিরণজনিত ঝুঁকি নির্দেশ করে।"
+          },
+          {
+            "id": "environmental",
+            "name": "পরিবেশের জন্য ক্ষতিকর",
+            "meaning": "পরিবেশ, বিশেষ করে জলজ প্রাণীর ক্ষতির সম্ভাবনা নির্দেশ করে।"
+          },
+          {
+            "id": "corrosive",
+            "name": "ক্ষয়কারী",
+            "meaning": "ত্বক, চোখ বা পদার্থের গুরুতর ক্ষতির ঝুঁকি নির্দেশ করে।"
+          }
+        ],
+        "visual_type": "laboratory-safety",
+        "protective_equipment": [
+          {
+            "id": "lab-coat",
+            "name": "ল্যাব কোট বা অ্যাপ্রন",
+            "meaning": "দুর্ঘটনাবশত কোনো পদার্থ ছিটকে পড়লে পোশাক ও ত্বককে সুরক্ষায় সাহায্য করে।"
+          },
+          {
+            "id": "safety-goggles",
+            "name": "নিরাপত্তা চশমা",
+            "meaning": "পদার্থের ছিটা ও উড়ন্ত কণা থেকে চোখকে রক্ষা করে।"
+          },
+          {
+            "id": "protective-gloves",
+            "name": "সুরক্ষামূলক গ্লাভস",
+            "meaning": "কাজের ধরন ও শিক্ষকের নিরাপত্তা নির্দেশনা অনুযায়ী ব্যবহার করা হয়।"
+          },
+          {
+            "id": "face-mask",
+            "name": "মুখোশ বা মাস্ক",
+            "meaning": "পরীক্ষাগারের নিয়মে প্রয়োজন হলে ব্যবহার করা হয়; এটি উপযুক্ত বায়ু চলাচলের বিকল্প নয়।"
+          },
+          {
+            "id": "closed-shoes",
+            "name": "বন্ধ জুতা",
+            "meaning": "পদার্থ ছিটকে পড়া ও ভাঙা সামগ্রী থেকে পা রক্ষায় সাহায্য করে।"
+          },
+          {
+            "id": "secure-clothing",
+            "name": "নিরাপদ পোশাক ও বাঁধা চুল",
+            "meaning": "পোশাক বা চুলের কারণে পরীক্ষাগারের কাজে ঝুঁকি কমায়।"
+          }
+        ],
+        "symbol_note": "দেখানো সাতটি GHS বিপদচিত্র নমুনা হিসেবে ব্যবহৃত হয়েছে। তেজস্ক্রিয়তার চিহ্নটি পৃথক বিকিরণ সতর্কসংকেত; এটি GHS বিপদচিত্র নয়। কোনো রাসায়নিকের প্রকৃত লেবেল তার বিপদ শ্রেণিবিন্যাসের ওপর নির্ভর করে।"
+      }
+    ],
+    "learning_objectives": [
+      "রসায়নে কী অধ্যয়ন করা হয় তা ব্যাখ্যা করতে এবং বৈজ্ঞানিক অর্থে পদার্থের সংজ্ঞা দিতে পারা।",
+      "পদার্থের উপাদানগত গঠন, কাঠামো ও ধর্ম বর্ণনা করতে পারা।",
+      "উদাহরণের সাহায্যে ভৌত ও রাসায়নিক পরিবর্তনের পার্থক্য নির্ণয় করতে পারা।",
+      "রসায়নের প্রধান ক্ষেত্র ও প্রয়োগগুলো শনাক্ত করতে পারা।",
+      "পদার্থবিজ্ঞান, জীববিজ্ঞান, গণিত, ভূতত্ত্ব ও পরিবেশবিজ্ঞানের সঙ্গে রসায়নের সম্পর্ক ব্যাখ্যা করতে পারা।",
+      "দৈনন্দিন জীবন, স্বাস্থ্যসেবা, কৃষি, শিল্প ও পরিবেশ সংরক্ষণে রসায়নের গুরুত্ব ব্যাখ্যা করতে পারা।",
+      "রসায়নে বৈজ্ঞানিক গবেষণার প্রধান ধাপগুলো ক্রমানুসারে বর্ণনা করতে পারা।",
+      "পরীক্ষাগারের সাধারণ ঝুঁকি শনাক্ত করতে এবং মৌলিক নিরাপত্তাবিধি ও বিপদসংকেতের উদ্দেশ্য ব্যাখ্যা করতে পারা।"
+    ],
+    "summary": "রসায়নে পদার্থের উপাদানগত গঠন, কাঠামো, ধর্ম ও পরিবর্তন অধ্যয়ন করা হয়। এটি বিজ্ঞানের অন্যান্য শাখার সঙ্গে সম্পর্কিত, দৈনন্দিন জীবন ও প্রযুক্তিতে গুরুত্বপূর্ণ এবং প্রমাণভিত্তিক গবেষণা ও নিরাপদ বৈজ্ঞানিক চর্চার ওপর নির্ভরশীল।",
+    "key_terms": [
+      {
+        "term": "পদার্থ (Matter)",
+        "meaning": "যার ভর আছে এবং যা স্থান দখল করে।"
+      },
+      {
+        "term": "উপাদানগত গঠন (Composition)",
+        "meaning": "কোনো পদার্থে উপস্থিত উপাদান বা মৌলসমূহ।"
+      },
+      {
+        "term": "কাঠামো (Structure)",
+        "meaning": "পদার্থের কণাগুলোর বিন্যাস ও পারস্পরিক সংযোগ।"
+      },
+      {
+        "term": "ভৌত পরিবর্তন (Physical change)",
+        "meaning": "যে পরিবর্তনে নতুন রাসায়নিক পদার্থ তৈরি হয় না।"
+      },
+      {
+        "term": "রাসায়নিক পরিবর্তন (Chemical change)",
+        "meaning": "যে পরিবর্তনে এক বা একাধিক নতুন রাসায়নিক পদার্থ তৈরি হয়।"
+      },
+      {
+        "term": "অনুকল্প (Hypothesis)",
+        "meaning": "প্রমাণের সাহায্যে যাচাই করা যায় এমন প্রস্তাবিত ব্যাখ্যা।"
+      }
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 1, printed pages 1–16. Primary curriculum source; content independently paraphrased."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 1, printed pages 1–16. Primary curriculum source; content independently paraphrased."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

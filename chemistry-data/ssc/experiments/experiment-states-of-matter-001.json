@@ -1,0 +1,136 @@
+{
+  "experiment_id": "experiment-states-of-matter-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-002",
+  "sequence": 1,
+  "experiment_type": "diffusion",
+  "title_en": "Diffusion of Potassium Permanganate in Water",
+  "title_bn": "পানিতে পটাশিয়াম পারম্যাঙ্গানেটের ব্যাপন",
+  "textbook_pages": {
+    "start": 21,
+    "end": 21
+  },
+  "content_en": {
+    "purpose": "To observe diffusion from a solid into a liquid and compare how temperature affects the rate of diffusion.",
+    "scientific_principle": [
+      "Diffusion is the spontaneous net spreading of particles from a region of higher concentration to a region of lower concentration.",
+      "Potassium permanganate dissolves in water and produces a purple-coloured solution. Its particles spread through the water.",
+      "At a higher temperature, particles generally have greater average kinetic energy and move faster. Therefore, diffusion occurs more rapidly in warm water than in cooler water."
+    ],
+    "apparatus": [
+      {
+        "name": "Transparent containers",
+        "purpose": "Allow the spreading of the purple colour through water to be observed."
+      },
+      {
+        "name": "Water at different temperatures",
+        "purpose": "Provide a comparison between room-temperature water and warm water."
+      },
+      {
+        "name": "Potassium permanganate",
+        "purpose": "Provides the coloured solute whose spreading demonstrates diffusion."
+      }
+    ],
+    "method": [
+      "The textbook demonstration compares potassium permanganate spreading in water at different temperatures.",
+      "In the virtual model, the same starting condition is represented in two containers: one with room-temperature water and one with warm water.",
+      "The model shows the purple-coloured particles spreading through each container without stirring.",
+      "Compare the extent of spreading in the two containers."
+    ],
+    "observation": {
+      "description": "The purple colour spreads more rapidly through warm water than through room-temperature water.",
+      "comparison": [
+        {
+          "condition": "Room-temperature water",
+          "result": "The purple colour spreads relatively slowly."
+        },
+        {
+          "condition": "Warm water",
+          "result": "The purple colour spreads more rapidly."
+        }
+      ]
+    },
+    "scientific_explanation": [
+      "The purple colour becomes distributed because potassium permanganate particles move through the water.",
+      "Increasing temperature increases the average kinetic energy of particles. Their motion becomes faster, so the rate of diffusion increases.",
+      "The model illustrates a qualitative comparison. Its animation speed is not a measured experimental rate."
+    ],
+    "conclusion": "Diffusion occurs when potassium permanganate particles spread through water. The rate of diffusion is greater in warm water than in room-temperature water.",
+    "safety": [
+      "This is an educational virtual demonstration, not an instruction for a home experiment.",
+      "Potassium permanganate is a chemical reagent and must not be handled by students outside an appropriately supervised laboratory.",
+      "The simulation does not represent chemical quantities, measured diffusion rates or laboratory handling procedures."
+    ]
+  },
+  "content_bn": {
+    "purpose": "কঠিন পদার্থ থেকে তরলে ব্যাপন পর্যবেক্ষণ করা এবং তাপমাত্রা কীভাবে ব্যাপনের হারকে প্রভাবিত করে তা তুলনা করা।",
+    "scientific_principle": [
+      "কোনো পদার্থের কণা স্বতঃস্ফূর্তভাবে বেশি ঘনত্বের স্থান থেকে কম ঘনত্বের স্থানে ছড়িয়ে পড়ার প্রক্রিয়াকে ব্যাপন বলে।",
+      "পটাশিয়াম পারম্যাঙ্গানেট পানিতে দ্রবীভূত হয়ে বেগুনি রঙের দ্রবণ তৈরি করে। এর কণাগুলো পানির মধ্যে ছড়িয়ে পড়ে।",
+      "উচ্চ তাপমাত্রায় কণার গড় গতিশক্তি সাধারণত বেশি থাকে এবং কণাগুলো দ্রুত চলাচল করে। তাই অপেক্ষাকৃত ঠান্ডা পানির তুলনায় উষ্ণ পানিতে ব্যাপন দ্রুত ঘটে।"
+    ],
+    "apparatus": [
+      {
+        "name": "স্বচ্ছ পাত্র",
+        "purpose": "পানির মধ্যে বেগুনি রং ছড়িয়ে পড়া পর্যবেক্ষণ করা।"
+      },
+      {
+        "name": "বিভিন্ন তাপমাত্রার পানি",
+        "purpose": "কক্ষ তাপমাত্রার পানি ও উষ্ণ পানির মধ্যে তুলনা করা।"
+      },
+      {
+        "name": "পটাশিয়াম পারম্যাঙ্গানেট",
+        "purpose": "ব্যাপন পর্যবেক্ষণের জন্য রঙিন দ্রব পদার্থ হিসেবে কাজ করে।"
+      }
+    ],
+    "method": [
+      "পাঠ্যবইয়ের পরীক্ষণে বিভিন্ন তাপমাত্রার পানিতে পটাশিয়াম পারম্যাঙ্গানেটের ছড়িয়ে পড়ার তুলনা করা হয়।",
+      "ভার্চুয়াল মডেলে দুটি পাত্রে একই প্রাথমিক অবস্থা দেখানো হয়: একটিতে কক্ষ তাপমাত্রার পানি এবং অন্যটিতে উষ্ণ পানি।",
+      "কোনো নাড়া দেওয়া ছাড়াই প্রতিটি পাত্রে বেগুনি রঙের কণাগুলো ছড়িয়ে পড়তে দেখা যায়।",
+      "দুটি পাত্রে রং ছড়িয়ে পড়ার পার্থক্য তুলনা করো।"
+    ],
+    "observation": {
+      "description": "কক্ষ তাপমাত্রার পানির তুলনায় উষ্ণ পানিতে বেগুনি রং দ্রুত ছড়িয়ে পড়ে।",
+      "comparison": [
+        {
+          "condition": "কক্ষ তাপমাত্রার পানি",
+          "result": "বেগুনি রং তুলনামূলকভাবে ধীরে ছড়িয়ে পড়ে।"
+        },
+        {
+          "condition": "উষ্ণ পানি",
+          "result": "বেগুনি রং তুলনামূলকভাবে দ্রুত ছড়িয়ে পড়ে।"
+        }
+      ]
+    },
+    "scientific_explanation": [
+      "পটাশিয়াম পারম্যাঙ্গানেটের কণা পানির মধ্যে চলাচল করে বলে বেগুনি রং ছড়িয়ে পড়ে।",
+      "তাপমাত্রা বাড়লে কণার গড় গতিশক্তি বৃদ্ধি পায়। কণাগুলো দ্রুত চলাচল করে বলে ব্যাপনের হারও বৃদ্ধি পায়।",
+      "মডেলটি ব্যাপনের হারের গুণগত তুলনা দেখায়। অ্যানিমেশনের গতি বাস্তব পরীক্ষায় পরিমাপ করা ব্যাপনের হার নয়।"
+    ],
+    "conclusion": "পটাশিয়াম পারম্যাঙ্গানেটের কণা পানির মধ্যে ছড়িয়ে পড়ার মাধ্যমে ব্যাপন ঘটে। কক্ষ তাপমাত্রার পানির তুলনায় উষ্ণ পানিতে ব্যাপনের হার বেশি।",
+    "safety": [
+      "এটি শিক্ষামূলক ভার্চুয়াল প্রদর্শনী; বাড়িতে পরীক্ষা করার নির্দেশনা নয়।",
+      "পটাশিয়াম পারম্যাঙ্গানেট একটি রাসায়নিক বিকারক। উপযুক্ত তত্ত্বাবধানযুক্ত পরীক্ষাগারের বাইরে শিক্ষার্থীদের এটি ব্যবহার করা উচিত নয়।",
+      "সিমুলেশনে রাসায়নিকের পরিমাণ, পরিমাপ করা ব্যাপনের হার বা পরীক্ষাগারে রাসায়নিক ব্যবহারের পদ্ধতি দেখানো হয় না।"
+    ]
+  },
+  "simulation": {
+    "simulation_id": "diffusion-temperature-comparison",
+    "component": "DiffusionSimulation",
+    "mode": "qualitative",
+    "status": "existing"
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 2, printed page 21. Used for experiment coverage and fact verification."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 2, printed page 21. Used for experiment coverage and fact verification."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

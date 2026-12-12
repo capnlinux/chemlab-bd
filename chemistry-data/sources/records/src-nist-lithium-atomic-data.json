@@ -1,0 +1,9 @@
+{
+  "source_id": "src-nist-lithium-atomic-data",
+  "source_title": "Atomic Weights and Isotopic Compositions for Lithium",
+  "source_reference_type": "scientific_reference",
+  "publisher": "National Institute of Standards and Technology",
+  "url": "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ascii=ascii&ele=Li",
+  "access_date": "2026-11-18",
+  "notes": "Reference for lithium isotope masses, isotopic composition and the standard atomic-weight interval [6.938, 6.997]."
+}

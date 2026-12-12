@@ -1,0 +1,32 @@
+{
+  "topic_id": "topic-mole-stoichiometry-and-limiting-reactant-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-006",
+  "concept_id": "concept-mole-stoichiometry-and-limiting-reactant-001",
+  "title_en": "Stoichiometry and Limiting Reactant",
+  "title_bn": "স্টয়কিওমিতি ও লিমিটিং বিক্রিয়ক",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Stoichiometry calculates quantitative reactant-product relationships, while the limiting reactant is consumed first and limits product yield."
+  ],
+  "prerequisites": [],
+  "content_status": "complete",
+  "learning_content_ids": [
+    "content-mole-stoichiometry-and-limiting-reactant-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 109–141."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 109–141."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

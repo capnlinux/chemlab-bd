@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-chemical-bond-valence-electrons-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-005",
+  "concept_id": "concept-chemical-bond-valence-electrons-001",
+  "title_en": "Valence Electrons",
+  "title_bn": "যোজ্যতা ইলেকট্রন",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Define valence electrons.",
+    "Identify valence electrons from an element's shell distribution.",
+    "Determine the number of valence electrons in the textbook examples."
+  ],
+  "prerequisites": [],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-chemical-bond-valence-electrons-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, section 1 of 13."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

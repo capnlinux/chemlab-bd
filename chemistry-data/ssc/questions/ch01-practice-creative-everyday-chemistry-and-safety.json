@@ -1,0 +1,86 @@
+{
+  "question_id": "ch01-practice-creative-everyday-chemistry-and-safety",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-001",
+    "topic-chemistry-fundamentals-001-bengali"
+  ],
+  "question_type": "creative",
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 13
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 13
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "Read the stem and answer the four questions.",
+    "bn": "উদ্দীপকটি পড়ে চারটি প্রশ্নের উত্তর দাও।"
+  },
+  "explanation": {
+    "en": "Assesses scope of chemistry, respiration, fertilizers, and lab hazard symbols.",
+    "bn": "রসায়নের পরিধি, শ্বসন, সার ও ল্যাব সতর্কতা যাচাই করে।"
+  },
+  "scenario": {
+    "en": "Rafi noticed green plants making glucose in sunlight, farmers using urea fertilizer, and two lab bottles labeled with 'Skull and Crossbones' and 'Flame' symbols.",
+    "bn": "রাফি দেখল সবুজ উদ্ভিদ সূর্যালোকে গ্লুকোজ তৈরি করে, কৃষক ইউরিয়া সার ব্যবহার করেন এবং ল্যাবের দুটি বোতলে 'কঙ্কাল ও হাড়' ও 'আগুনের শিখা' চিহ্ন আছে।"
+  },
+  "subquestions": [
+    {
+      "label": "a",
+      "suggested_marks": 1,
+      "question_text": {
+        "en": "What is chemistry?",
+        "bn": "রসায়ন কী?"
+      },
+      "model_answer": {
+        "en": "Chemistry is the science of the composition, structure, properties, and changes of matter.",
+        "bn": "পদার্থের গঠন, ধর্ম ও পরিবর্তন নিয়ে আলোচনাকারী বিজ্ঞানকে রসায়ন বলে।"
+      }
+    },
+    {
+      "label": "b",
+      "suggested_marks": 2,
+      "question_text": {
+        "en": "Why is respiration a chemical process?",
+        "bn": "শ্বসন কেন একটি রাসায়নিক প্রক্রিয়া?"
+      },
+      "model_answer": {
+        "en": "In respiration, glucose reacts with O₂ to form new substances (CO₂, H₂O) and energy.",
+        "bn": "শ্বসনে গ্লুকোজ O₂-এর সাথে বিক্রিয়া করে নতুন পদার্থ CO₂, H₂O ও শক্তি উৎপন্ন করে।"
+      }
+    },
+    {
+      "label": "c",
+      "suggested_marks": 3,
+      "question_text": {
+        "en": "Explain the role of chemistry in the agricultural and plant processes in the stem.",
+        "bn": "উদ্দীপকের কৃষি ও উদ্ভিদ প্রক্রিয়ায় রসায়নের ভূমিকা ব্যাখ্যা করো।"
+      },
+      "model_answer": {
+        "en": "Plants convert CO₂ and H₂O into glucose via photosynthesis, while chemists synthesize urea, TSP, and MOP fertilizers to supply N, P, and K nutrients for higher crop yields.",
+        "bn": "উদ্ভিদ সালোকসংশ্লেষণে CO₂ ও H₂O থেকে গ্লুকোজ তৈরি করে; আর রসায়নবিদরা ইউরিয়া, টিএসপি ও এমওপি সার তৈরি করে ফসলে N, P, K পুষ্টি জোগান দেন।"
+      }
+    },
+    {
+      "label": "d",
+      "suggested_marks": 4,
+      "question_text": {
+        "en": "Analyze the safety precautions needed for the two labeled lab bottles.",
+        "bn": "চিহ্নযুক্ত বোতল দুটি ব্যবহারের সতর্কতামূলক ব্যবস্থা বিশ্লেষণ করো।"
+      },
+      "model_answer": {
+        "en": "'Skull and Crossbones' marks acutely toxic chemicals (use in fume hood with gloves/mask). 'Flame' marks flammable liquids (keep away from burners and sparks).",
+        "bn": "'কঙ্কাল ও হাড়' চিহ্ন তীব্র বিষাক্ত পদার্থ নির্দেশ করে (ফিউম হুডে গ্লাভস ও মাস্ক পরে ব্যবহার্য)। 'আগুনের শিখা' চিহ্ন দাহ্য পদার্থ নির্দেশ করে (আগুন ও বার্নার থেকে দূরে রাখতে হবে)।"
+      }
+    }
+  ]
+}

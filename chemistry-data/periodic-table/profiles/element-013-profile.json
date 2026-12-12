@@ -1,0 +1,412 @@
+{
+  "profile_id": "element-013-profile",
+  "element_id": "element-013",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "aluminium-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-aluminium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "At 20 °C."
+    },
+    {
+      "property_id": "aluminium-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Silvery-white, lightweight metal",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-aluminium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "Bulk metallic aluminium."
+    },
+    {
+      "property_id": "aluminium-density",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "2700",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-aluminium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "kg/m3",
+      "conditions": "RSC tabulates 2.70 g/cm³ and defines its density values at room temperature; pressure is not stated.",
+      "notes": "Converted from 2.70 g/cm³ to 2700 kg/m³."
+    },
+    {
+      "property_id": "aluminium-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "933.45",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-nist-aluminium-phase-data",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "K",
+      "conditions": "NIST compiled fusion temperature; pressure is not explicitly stated in the displayed entry.",
+      "notes": "TRC-assigned uncertainty ±0.2 K. RSC independently reports 933.473 K."
+    },
+    {
+      "property_id": "aluminium-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "2793",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-nist-aluminium-phase-data",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "K",
+      "conditions": "NIST compiled boiling temperature; pressure is not explicitly stated in the displayed entry.",
+      "notes": "TRC-assigned uncertainty ±4 K. RSC independently reports 2792 K. Do not label this as a confirmed normal boiling point."
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "aluminium-common-oxidation-state",
+      "title_en": "Common oxidation state",
+      "content_en": "Aluminium commonly exhibits the +3 oxidation state in its compounds.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-aluminium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সাধারণ জারণ অবস্থা",
+      "content_bn": "অ্যালুমিনিয়াম তার যৌগে সাধারণত +৩ জারণ অবস্থা প্রদর্শন করে।"
+    },
+    {
+      "claim_id": "aluminium-protective-oxide-layer",
+      "title_en": "Protective oxide layer",
+      "content_en": "Aluminium exposed to air forms a very thin oxide layer on its surface. This layer helps protect the underlying metal from further corrosion under many ordinary conditions.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-aluminium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সুরক্ষামূলক অক্সাইড স্তর",
+      "content_bn": "বাতাসের সংস্পর্শে এলে অ্যালুমিনিয়ামের পৃষ্ঠে অতি পাতলা অক্সাইড স্তর তৈরি হয়। সাধারণ পরিবেশে এই স্তর ভেতরের ধাতুকে আরও ক্ষয় থেকে রক্ষা করতে সাহায্য করে।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "aluminium-application-transport-alloys",
+      "application_category": "technological",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "aluminium-use-transport-alloys",
+        "title_en": "Lightweight transport alloys",
+        "content_en": "Aluminium is combined with elements such as copper, manganese, magnesium and silicon to produce lightweight alloys with improved strength. These alloys are important in aircraft and other forms of transport.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-aluminium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "পরিবহনে ব্যবহৃত হালকা সংকর ধাতু",
+        "content_bn": "অ্যালুমিনিয়ামের সঙ্গে তামা, ম্যাঙ্গানিজ, ম্যাগনেসিয়াম ও সিলিকনের মতো মৌল মিশিয়ে উন্নত শক্তিসম্পন্ন হালকা সংকর ধাতু তৈরি করা হয়। এসব সংকর ধাতু উড়োজাহাজ ও অন্যান্য পরিবহনযান নির্মাণে গুরুত্বপূর্ণ।"
+      }
+    },
+    {
+      "application_id": "aluminium-application-packaging",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "aluminium-use-packaging",
+        "title_en": "Packaging and household products",
+        "content_en": "Aluminium metal is used in cans, foil, kitchen utensils and other products because it has low density, resists corrosion and can be readily formed.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-aluminium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "প্যাকেজিং ও গৃহস্থালি পণ্য",
+        "content_bn": "কম ঘনত্ব, ক্ষয় প্রতিরোধক্ষমতা এবং সহজে বিভিন্ন আকার দেওয়ার সুবিধার কারণে অ্যালুমিনিয়াম ধাতু ক্যান, ফয়েল, রান্নার পাত্র ও অন্যান্য পণ্য তৈরিতে ব্যবহৃত হয়।"
+      }
+    },
+    {
+      "application_id": "aluminium-application-electrical-lines",
+      "application_category": "technological",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "aluminium-use-electrical-transmission",
+        "title_en": "Electrical transmission lines",
+        "content_en": "Aluminium is used in electrical transmission lines because it conducts electricity and has relatively low density and cost compared with copper.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-aluminium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "বিদ্যুৎ সঞ্চালন লাইন",
+        "content_bn": "বিদ্যুৎ পরিবহন করতে পারে এবং তামার তুলনায় এর ঘনত্ব ও দাম কম হওয়ায় বিদ্যুৎ সঞ্চালন লাইনে অ্যালুমিনিয়াম ব্যবহৃত হয়।"
+      }
+    },
+    {
+      "application_id": "aluminium-application-reflective-coatings",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "aluminium-use-reflective-coatings",
+        "title_en": "Reflective coatings",
+        "content_en": "Aluminium deposited as a thin coating can reflect light and heat. Such coatings are used in applications including telescope mirrors and decorative packaging.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-aluminium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "আলো ও তাপ প্রতিফলক আবরণ",
+        "content_bn": "অ্যালুমিনিয়ামের পাতলা আবরণ আলো ও তাপ প্রতিফলিত করতে পারে। টেলিস্কোপের আয়না এবং সাজসজ্জার প্যাকেজিংসহ বিভিন্ন কাজে এ ধরনের আবরণ ব্যবহৃত হয়।"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "aluminium-history-oersted-1825",
+      "title_en": "Ørsted's impure aluminium sample",
+      "content_en": "In 1825, Danish scientist Hans Christian Ørsted produced an impure sample of metallic aluminium by reacting aluminium chloride with potassium. This is an early documented isolation of the metal, not the production of pure aluminium.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-aluminium-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-ciaaw-aluminium-element-history",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "ওয়েরস্টেডের অপবিত্র অ্যালুমিনিয়াম নমুনা",
+      "content_bn": "১৮২৫ সালে ডেনিশ বিজ্ঞানী হ্যান্স ক্রিশ্চিয়ান ওয়েরস্টেড অ্যালুমিনিয়াম ক্লোরাইডের সঙ্গে পটাশিয়ামের বিক্রিয়া ঘটিয়ে অপবিত্র ধাতব অ্যালুমিনিয়ামের একটি নমুনা প্রস্তুত করেন। এটি ধাতুটির প্রাথমিক নথিভুক্ত পৃথকীকরণের ঘটনা, বিশুদ্ধ অ্যালুমিনিয়াম উৎপাদন নয়।"
+    },
+    {
+      "claim_id": "aluminium-history-wohler-1827",
+      "title_en": "Wöhler's production of pure aluminium",
+      "content_en": "In 1827, German chemist Friedrich Wöhler improved the preparation method and obtained pure metallic aluminium. This distinguished the production of pure metal from Ørsted's earlier impure sample.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-aluminium-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-ciaaw-aluminium-element-history",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "ভোলারের বিশুদ্ধ অ্যালুমিনিয়াম উৎপাদন",
+      "content_bn": "১৮২৭ সালে জার্মান রসায়নবিদ ফ্রিডরিখ ভোলার প্রস্তুতপ্রণালি উন্নত করেন এবং বিশুদ্ধ ধাতব অ্যালুমিনিয়াম পান। এর মাধ্যমে ওয়েরস্টেডের আগের অপবিত্র নমুনা ও বিশুদ্ধ ধাতু উৎপাদনের মধ্যে পার্থক্য স্পষ্ট হয়।"
+    },
+    {
+      "claim_id": "aluminium-history-hall-heroult-1886",
+      "title_en": "Development of the Hall–Héroult process",
+      "content_en": "In 1886, Charles Martin Hall and Paul Héroult independently developed electrolytic methods that made aluminium extraction more practical. The Hall–Héroult process became the principal industrial method for producing primary aluminium.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-aluminium-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "হল-হেরুল্ট পদ্ধতির বিকাশ",
+      "content_bn": "১৮৮৬ সালে চার্লস মার্টিন হল ও পল হেরুল্ট স্বাধীনভাবে তড়িৎ বিশ্লেষণভিত্তিক পদ্ধতি উদ্ভাবন করেন, যার মাধ্যমে অ্যালুমিনিয়াম নিষ্কাশন আরও ব্যবহারিক হয়ে ওঠে। প্রাথমিক অ্যালুমিনিয়াম উৎপাদনের প্রধান শিল্পপদ্ধতি হয়ে ওঠে হল-হেরুল্ট প্রক্রিয়া।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "aluminium-name-origin",
+      "title_en": "Latin origin of the name",
+      "content_en": "The name aluminium derives from the Latin words alum and alumen, associated with alum. CIAAW explains that the ancient Roman term referred to a substance with an astringent taste.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-aluminium-element-history",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "অ্যালুমিনিয়াম নামের লাতিন উৎস",
+      "content_bn": "অ্যালুমিনিয়াম নামটি লাতিন alum ও alumen শব্দ থেকে এসেছে, যেগুলো অ্যালাম বা ফিটকিরির সঙ্গে সম্পর্কিত। CIAAW-এর ব্যাখ্যা অনুযায়ী, প্রাচীন রোমে এই শব্দটি কষা স্বাদযুক্ত একটি পদার্থকে বোঝাত।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "aluminium-no-known-biological-role",
+      "title_en": "Biological role",
+      "content_en": "Aluminium has no known essential biological function. Soluble aluminium species can be harmful to plants, particularly in acidic soils where more aluminium can become available.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-aluminium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "জীবদেহে জৈবিক ভূমিকা",
+      "content_bn": "অ্যালুমিনিয়ামের কোনো অপরিহার্য জৈবিক কাজ এখন পর্যন্ত জানা যায়নি। দ্রবণীয় অ্যালুমিনিয়াম প্রজাতি উদ্ভিদের জন্য ক্ষতিকর হতে পারে, বিশেষত অম্লীয় মাটিতে যেখানে বেশি পরিমাণ অ্যালুমিনিয়াম উদ্ভিদের জন্য সহজলভ্য হয়।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "aluminium-natural-occurrence",
+      "title_en": "Natural occurrence",
+      "content_en": "Aluminium is the most abundant metal in Earth's crust, accounting for approximately 8.1% of its mass. It is commonly found in minerals such as bauxite and cryolite and rarely occurs as uncombined metal in nature.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-aluminium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রাকৃতিক উপস্থিতি",
+      "content_bn": "অ্যালুমিনিয়াম পৃথিবীর ভূত্বকের সবচেয়ে প্রাচুর্যপূর্ণ ধাতু; ভূত্বকের ভরের প্রায় ৮.১ শতাংশ এটি গঠন করে। এটি সাধারণত বক্সাইট ও ক্রায়োলাইটের মতো খনিজে পাওয়া যায় এবং প্রকৃতিতে মুক্ত ধাতু হিসেবে খুব কমই থাকে।"
+    },
+    {
+      "claim_id": "aluminium-production-and-recycling",
+      "title_en": "Production and recycling",
+      "content_en": "Primary aluminium production uses the energy-intensive Hall–Héroult electrolytic process. Aluminium's resistance to corrosion and ability to be recycled make recycling an important part of its material life cycle.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-aluminium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "উৎপাদন ও পুনর্ব্যবহার",
+      "content_bn": "প্রাথমিক অ্যালুমিনিয়াম উৎপাদনে শক্তি-নিবিড় হল-হেরুল্ট তড়িৎ বিশ্লেষণ পদ্ধতি ব্যবহৃত হয়। অ্যালুমিনিয়ামের ক্ষয় প্রতিরোধক্ষমতা ও পুনর্ব্যবহারের উপযোগিতার কারণে এর উপাদান-জীবনচক্রে পুনর্ব্যবহার গুরুত্বপূর্ণ।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "aluminium-most-abundant-metal-crust",
+      "title_en": "Abundance in Earth's crust",
+      "content_en": "Aluminium is the most abundant metal in Earth's crust, but it is rarely found as free metallic aluminium in nature.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-aluminium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পৃথিবীর ভূত্বকে প্রাচুর্য",
+      "content_bn": "অ্যালুমিনিয়াম পৃথিবীর ভূত্বকের সবচেয়ে প্রাচুর্যপূর্ণ ধাতু। তবে প্রকৃতিতে এটি সাধারণত মুক্ত ধাতব অবস্থায় পাওয়া যায় না।"
+    },
+    {
+      "claim_id": "aluminium-oxide-surface",
+      "title_en": "A naturally protective surface",
+      "content_en": "The thin oxide layer that forms on aluminium helps protect the metal from further corrosion under many ordinary conditions.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-aluminium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রাকৃতিক সুরক্ষামূলক পৃষ্ঠ",
+      "content_bn": "অ্যালুমিনিয়ামের পৃষ্ঠে স্বাভাবিকভাবে তৈরি হওয়া পাতলা অক্সাইড স্তর সাধারণ পরিবেশে ধাতুটিকে আরও ক্ষয় থেকে রক্ষা করতে সাহায্য করে।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "aluminium-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "অ্যালুমিনিয়ামের ইলেকট্রন বিন্যাস ও ধর্ম",
+      "content_bn": "অ্যালুমিনিয়ামের পারমাণবিক সংখ্যা ১৩। তাই একটি নিরপেক্ষ অ্যালুমিনিয়াম পরমাণুতে ১৩টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস ১s² ২s² ২p⁶ ৩s² ৩p¹ এবং শক্তিস্তর বিন্যাস ২, ৮, ৩। বহিঃস্থ শক্তিস্তরে তিনটি ইলেকট্রন থাকায় অ্যালুমিনিয়াম সাধারণত +৩ জারণ অবস্থা প্রদর্শন করে। এটি পর্যায় সারণির ১৩তম গ্রুপের একটি ধাতু। বাতাসের সংস্পর্শে এর পৃষ্ঠে অ্যালুমিনিয়াম অক্সাইডের পাতলা স্তর তৈরি হয়, যা ক্ষয় প্রতিরোধে সাহায্য করে।",
+      "content_en": "Aluminium has atomic number 13 and 13 electrons in a neutral atom. Its electron configuration is 1s² 2s² 2p⁶ 3s² 3p¹, with shell distribution 2,8,3. It has three valence electrons and commonly exhibits the +3 oxidation state. Aluminium belongs to Group 13. A thin aluminium oxide layer forms on its surface in air and helps protect the metal from corrosion.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "electron_shell",
+        "valence_electron",
+        "oxidation_state"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-aluminium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "notes": [
+    "All newly created content remains draft and requires scientific review.",
+    "NIST reports fusion and boiling values with TRC-assigned uncertainties; pressure is not stated alongside the displayed entries.",
+    "RSC reports slightly different melting and boiling values; these differences are retained in the property notes.",
+    "RSC's density value is tabulated at room temperature, but the displayed fact box does not state pressure.",
+    "Bengali terminology and curriculum alignment require review against the relevant NCTB textbook."
+  ]
+}

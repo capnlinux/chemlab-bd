@@ -1,0 +1,50 @@
+{
+  "element_id": "element-011",
+  "atomic_number": 11,
+  "symbol": "Na",
+  "name_en": "Sodium",
+  "name_bn": "সোডিয়াম",
+  "group": 1,
+  "period": 3,
+  "block": "s",
+  "element_category": "alkali_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "22.98976928"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ne] 3s1"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    1
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-sodium-element",
+      "reference_role": "supporting_source",
+      "notes": "Documents sodium in seawater, evaporite deposits and minerals including cryolite, zeolite and sodalite."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 22.98976928(2), with parenthetical uncertainty ±0.00000002.",
+    "Scientific record requires review before publication."
+  ],
+  "natural_occurrence_status": "established"
+}

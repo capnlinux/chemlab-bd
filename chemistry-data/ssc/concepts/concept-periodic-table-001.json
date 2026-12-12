@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-periodic-table-001",
+  "title_en": "Periodic Table",
+  "title_bn": "পর্যায় সারণি",
+  "description_en": "The systematic arrangement of chemical elements by increasing atomic number, showing recurring patterns in their properties and relationships to electronic configuration.",
+  "description_bn": "পারমাণবিক সংখ্যা বৃদ্ধির ক্রমানুসারে রাসায়নিক মৌলগুলোর সুশৃঙ্খল বিন্যাস, যেখানে তাদের ধর্মের পুনরাবৃত্ত প্রবণতা এবং ইলেকট্রন বিন্যাসের সঙ্গে সম্পর্ক প্রকাশ পায়।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 4."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 4."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-chemical-bond-ionic-bond-001-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-005",
+  "concept_id": "concept-chemical-bond-ionic-bond-001",
+  "title_en": "Ionic Bond or Electrovalent Bond",
+  "title_bn": "আয়নিক বন্ধন বা তড়িৎযোজী বন্ধন",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "আয়নিক বা তড়িৎযোজী বন্ধনের সংজ্ঞা দিতে পারা।",
+    "ইলেকট্রন স্থানান্তর ও তড়িৎস্থির আকর্ষণের মাধ্যমে আয়নিক বন্ধন গঠন ব্যাখ্যা করতে পারা।",
+    "সোডিয়াম ক্লোরাইড ও ম্যাগনেসিয়াম অক্সাইডের পাঠ্যবইয়ের উদাহরণ ব্যাখ্যা করতে পারা।"
+  ],
+  "prerequisites": [],
+  "content_status": "indexed",
+  "learning_content_ids": [
+    "content-chemical-bond-ionic-bond-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, section 10 of 13."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

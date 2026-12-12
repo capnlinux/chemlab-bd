@@ -1,0 +1,37 @@
+{
+  "question_id": "ch06-practice-short-answer-decimolar-h2so4-prep",
+  "topic_ids": [
+    "topic-mole-molar-solution-and-molarity-001",
+    "topic-mole-molar-solution-and-molarity-001-bengali"
+  ],
+  "question_type": "short_answer",
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 141
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 141
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "How can 100 mL of a decimolar (0.1 M) H₂SO₄ solution be prepared?",
+    "bn": "H₂SO₄-এর 100 মিলিলিটার ডেসিমোলার (0.1 M) দ্রবণ কীভাবে তৈরি করা যায়? বর্ণনা করো।"
+  },
+  "explanation": {
+    "en": "Use w = SVM / 1000 with S = 0.1 M, V = 100 mL, M = 98 → w = 0.98 g H₂SO₄.",
+    "bn": "w = SVM / 1000 সূত্রে S = 0.1 M, V = 100 mL, M = 98 বসালে w = 0.98 g H₂SO₄ পাওয়া যায়।"
+  },
+  "model_answer": {
+    "en": "Using w = SVM / 1000 = (0.1 × 100 × 98) / 1000 = 0.98 g. Carefully add 0.98 g pure H₂SO₄ to distilled water in a 100 mL volumetric flask, swirl, and dilute up to the 100 mL mark.",
+    "bn": "w = SVM / 1000 = (0.1 × 100 × 98) / 1000 = 0.98 g। 100 mL আয়তনিক ফ্লাস্কে কিছু পাতিত পানি নিয়ে তাতে 0.98 g H₂SO₄ যোগ করে ঝাঁকিয়ে 100 mL দাগ পর্যন্ত পানি পূর্ণ করলে ডেসিমোলার দ্রবণ তৈরি হবে।"
+  },
+  "suggested_marks": 2
+}

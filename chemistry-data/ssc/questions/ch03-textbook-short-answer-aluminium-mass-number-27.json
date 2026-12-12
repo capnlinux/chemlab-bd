@@ -1,0 +1,37 @@
+{
+  "question_id": "ch03-textbook-short-answer-aluminium-mass-number-27",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-005",
+    "topic-chemistry-fundamentals-005-bengali"
+  ],
+  "question_type": "short_answer",
+  "question_text": {
+    "en": "Explain the statement: 'The mass number of Al is 27.'",
+    "bn": "‘Al-এর ভরসংখ্যা ২৭’—ব্যাখ্যা করো।"
+  },
+  "explanation": {
+    "en": "Aluminium has atomic number 13, so its nucleus contains 13 protons. For the isotope with mass number 27, neutron number = 27 − 13 = 14. Thus the mass number is the total number of protons and neutrons: 13 + 14 = 27.",
+    "bn": "অ্যালুমিনিয়ামের পারমাণবিক সংখ্যা ১৩, তাই এর নিউক্লিয়াসে ১৩টি প্রোটন থাকে। ভরসংখ্যা ২৭ হলে নিউট্রন সংখ্যা = ২৭ − ১৩ = ১৪। সুতরাং ভরসংখ্যা = প্রোটন ও নিউট্রনের মোট সংখ্যা = ১৩ + ১৪ = ২৭।"
+  },
+  "difficulty": "easy",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 57
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 57
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "model_answer": {
+    "en": "Al has 13 protons and 14 neutrons; A = Z + N = 13 + 14 = 27.",
+    "bn": "Al-এ ১৩টি প্রোটন ও ১৪টি নিউট্রন থাকে; A = Z + N = ১৩ + ১৪ = ২৭।"
+  },
+  "suggested_marks": 2
+}

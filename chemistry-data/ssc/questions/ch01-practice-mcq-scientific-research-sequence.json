@@ -1,0 +1,79 @@
+{
+  "question_id": "ch01-practice-mcq-scientific-research-sequence",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-001",
+    "topic-chemistry-fundamentals-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "difficulty": "easy",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 8
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 8
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "In chemistry research, which step immediately follows formulating a hypothesis?",
+    "bn": "রসায়ন গবেষণায় অনুমিত সিদ্ধান্ত গঠনের ঠিক পরের ধাপ কোনটি?"
+  },
+  "explanation": {
+    "en": "Controlled experiments are planned and conducted to test the hypothesis.",
+    "bn": "অনুমিত সিদ্ধান্ত যাচাইয়ের জন্য পরীক্ষণ পরিচালনা করা হয়।"
+  },
+  "options": [
+    {
+      "option_id": "ch01-practice-mcq-scientific-research-sequence-a",
+      "text": {
+        "en": "Selecting the topic",
+        "bn": "বিষয়বস্তু নির্ধারণ"
+      },
+      "explanation": {
+        "en": "First step.",
+        "bn": "প্রথম ধাপ।"
+      }
+    },
+    {
+      "option_id": "ch01-practice-mcq-scientific-research-sequence-b",
+      "text": {
+        "en": "Planning and conducting experiments",
+        "bn": "পরীক্ষণ পরিকল্পনা ও পরিচালনা"
+      },
+      "explanation": {
+        "en": "Correct.",
+        "bn": "সঠিক।"
+      }
+    },
+    {
+      "option_id": "ch01-practice-mcq-scientific-research-sequence-c",
+      "text": {
+        "en": "Writing the final report",
+        "bn": "চূড়ান্ত প্রতিবেদন লেখা"
+      },
+      "explanation": {
+        "en": "Final step.",
+        "bn": "শেষ ধাপ।"
+      }
+    },
+    {
+      "option_id": "ch01-practice-mcq-scientific-research-sequence-d",
+      "text": {
+        "en": "Literature review only",
+        "bn": "শুধু বই পড়া"
+      },
+      "explanation": {
+        "en": "Done before hypothesis.",
+        "bn": "আগে করা হয়।"
+      }
+    }
+  ],
+  "correct_answer": "ch01-practice-mcq-scientific-research-sequence-b"
+}

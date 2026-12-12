@@ -1,0 +1,79 @@
+{
+  "question_id": "ch04-textbook-mcq-modern-periodic-table-basis",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "What is the main basis of the modern periodic table?",
+    "bn": "আধুনিক পর্যায় সারণির মূল ভিত্তি কী?"
+  },
+  "explanation": {
+    "en": "The modern periodic table arranges elements in order of increasing atomic number.",
+    "bn": "আধুনিক পর্যায় সারণিতে মৌলগুলোকে ক্রমবর্ধমান পারমাণবিক সংখ্যা অনুসারে সাজানো হয়।"
+  },
+  "difficulty": "easy",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 80
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 80
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "options": [
+    {
+      "option_id": "ch04-mcq1-a",
+      "text": {
+        "en": "Atomic number",
+        "bn": "পারমাণবিক সংখ্যা"
+      },
+      "explanation": {
+        "en": "Correct: atomic number determines the modern arrangement.",
+        "bn": "সঠিক: পারমাণবিক সংখ্যা আধুনিক বিন্যাসের ভিত্তি।"
+      }
+    },
+    {
+      "option_id": "ch04-mcq1-b",
+      "text": {
+        "en": "Atomic mass",
+        "bn": "পারমাণবিক ভর"
+      },
+      "explanation": {
+        "en": "Atomic mass was central to earlier arrangements, not the modern periodic law.",
+        "bn": "আগের কিছু বিন্যাসে পারমাণবিক ভর ব্যবহৃত হলেও আধুনিক পর্যায় সূত্রের ভিত্তি এটি নয়।"
+      }
+    },
+    {
+      "option_id": "ch04-mcq1-c",
+      "text": {
+        "en": "Relative atomic mass",
+        "bn": "আপেক্ষিক পারমাণবিক ভর"
+      },
+      "explanation": {
+        "en": "Relative atomic mass is not the ordering basis of the modern table.",
+        "bn": "আপেক্ষিক পারমাণবিক ভর আধুনিক পর্যায় সারণির বিন্যাসের ভিত্তি নয়।"
+      }
+    },
+    {
+      "option_id": "ch04-mcq1-d",
+      "text": {
+        "en": "Electronic configuration",
+        "bn": "ইলেকট্রন বিন্যাস"
+      },
+      "explanation": {
+        "en": "Electronic configuration explains periodic properties and position, but atomic number is the ordering basis.",
+        "bn": "ইলেকট্রন বিন্যাস পর্যায়বৃত্ত ধর্ম ও অবস্থান ব্যাখ্যা করে, তবে সাজানোর মূল ভিত্তি পারমাণবিক সংখ্যা।"
+      }
+    }
+  ],
+  "correct_answer": "ch04-mcq1-a"
+}

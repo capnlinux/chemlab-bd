@@ -1,0 +1,79 @@
+{
+  "question_id": "ch06-practice-mcq-calcium-phosphate-formula",
+  "topic_ids": [
+    "topic-mole-percentage-composition-empirical-molecular-001",
+    "topic-mole-percentage-composition-empirical-molecular-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "difficulty": "easy",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 140
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 140
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "Which of the following is the chemical formula of calcium phosphate?",
+    "bn": "নিচের কোনটি ক্যালসিয়াম ফসফেটের সংকেত?"
+  },
+  "explanation": {
+    "en": "Ca²⁺ has valency 2 and PO₄³⁻ has valency 3, giving Ca₃(PO₄)₂.",
+    "bn": "Ca²⁺-এর যোজনী 2 এবং PO₄³⁻-এর যোজনী 3 হওয়ায় সংকেত Ca₃(PO₄)₂।"
+  },
+  "options": [
+    {
+      "option_id": "ch06-practice-mcq-calcium-phosphate-formula-a",
+      "text": {
+        "en": "CaPO₄",
+        "bn": "CaPO₄"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-calcium-phosphate-formula-b",
+      "text": {
+        "en": "Ca(PO₄)₂",
+        "bn": "Ca(PO₄)₂"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-calcium-phosphate-formula-c",
+      "text": {
+        "en": "Ca₂(PO₄)₃",
+        "bn": "Ca₂(PO₄)₃"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-calcium-phosphate-formula-d",
+      "text": {
+        "en": "Ca₃(PO₄)₂",
+        "bn": "Ca₃(PO₄)₂"
+      },
+      "explanation": {
+        "en": "Ca²⁺ has valency 2 and PO₄³⁻ has valency 3, giving Ca₃(PO₄)₂.",
+        "bn": "Ca²⁺-এর যোজনী 2 এবং PO₄³⁻-এর যোজনী 3 হওয়ায় সংকেত Ca₃(PO₄)₂।"
+      }
+    }
+  ],
+  "correct_answer": "ch06-practice-mcq-calcium-phosphate-formula-d"
+}

@@ -1,0 +1,79 @@
+{
+  "question_id": "ch04-practice-mcq-group-two-family",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "What is the common family name for Group 2 elements?",
+    "bn": "২ নম্বর গ্রুপের মৌলগুলোর প্রচলিত গোষ্ঠীনাম কী?"
+  },
+  "explanation": {
+    "en": "Group 2 elements are known as the alkaline earth metals.",
+    "bn": "২ নম্বর গ্রুপের মৌলগুলো ক্ষারীয় মৃত্তিকা ধাতু নামে পরিচিত।"
+  },
+  "difficulty": "easy",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 74
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 74
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "options": [
+    {
+      "option_id": "ch04-practice-mcq-group-two-family-option-a",
+      "text": {
+        "en": "Alkali metals",
+        "bn": "ক্ষার ধাতু"
+      },
+      "explanation": {
+        "en": "This is the common name for Group 1 elements, excluding hydrogen.",
+        "bn": "হাইড্রোজেন বাদে ১ নম্বর গ্রুপের মৌলগুলো ক্ষার ধাতু।"
+      }
+    },
+    {
+      "option_id": "ch04-practice-mcq-group-two-family-option-b",
+      "text": {
+        "en": "Halogens",
+        "bn": "হ্যালোজেন"
+      },
+      "explanation": {
+        "en": "Halogens belong to Group 17.",
+        "bn": "হ্যালোজেন ১৭ নম্বর গ্রুপের মৌল।"
+      }
+    },
+    {
+      "option_id": "ch04-practice-mcq-group-two-family-option-c",
+      "text": {
+        "en": "Alkaline earth metals",
+        "bn": "ক্ষারীয় মৃত্তিকা ধাতু"
+      },
+      "explanation": {
+        "en": "Correct. This is the family name for Group 2.",
+        "bn": "সঠিক। এটি ২ নম্বর গ্রুপের গোষ্ঠীনাম।"
+      }
+    },
+    {
+      "option_id": "ch04-practice-mcq-group-two-family-option-d",
+      "text": {
+        "en": "Noble gases",
+        "bn": "নিষ্ক্রিয় গ্যাস"
+      },
+      "explanation": {
+        "en": "Noble gases belong to Group 18.",
+        "bn": "নিষ্ক্রিয় গ্যাস ১৮ নম্বর গ্রুপের মৌল।"
+      }
+    }
+  ],
+  "correct_answer": "ch04-practice-mcq-group-two-family-option-c"
+}

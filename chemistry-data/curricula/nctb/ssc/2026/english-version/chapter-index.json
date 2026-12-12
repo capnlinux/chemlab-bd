@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "chapter_index_id": "chapter-index-nctb-ssc-chemistry-2026-english",
+  "curriculum_id": "nctb-ssc-chemistry-2026-english",
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title_en": "Concepts of Chemistry",
+      "title_bn": "রসায়নের ধারণা",
+      "textbook_page_start": 1,
+      "textbook_page_end": 16,
+      "chapter_id": "chapter-nctb-ssc-chemistry-2026-001"
+    },
+    {
+      "chapter_number": 2,
+      "title_en": "States of Matter",
+      "title_bn": "পদার্থের অবস্থা",
+      "textbook_page_start": 17,
+      "textbook_page_end": 34,
+      "chapter_id": "chapter-nctb-ssc-chemistry-2026-002"
+    },
+    {
+      "chapter_number": 3,
+      "title_en": "Structure of Matter",
+      "title_bn": "পদার্থের গঠন",
+      "textbook_page_start": 35,
+      "textbook_page_end": 58,
+      "chapter_id": "chapter-nctb-ssc-chemistry-2026-003"
+    },
+    {
+      "chapter_number": 4,
+      "title_en": "Periodic Table",
+      "title_bn": "পর্যায় সারণি",
+      "textbook_page_start": 59,
+      "textbook_page_end": 81,
+      "chapter_id": "chapter-nctb-ssc-chemistry-2026-004"
+    },
+    {
+      "chapter_number": 5,
+      "title_en": "Chemical Bond",
+      "title_bn": "রাসায়নিক বন্ধন",
+      "textbook_page_start": 82,
+      "textbook_page_end": 108,
+      "chapter_id": "chapter-nctb-ssc-chemistry-2026-005"
+    },
+    {
+      "chapter_number": 6,
+      "title_en": "Concept of Mole and Chemical Counting",
+      "title_bn": "মোলের ধারণা ও রাসায়নিক গণনা",
+      "textbook_page_start": 109,
+      "textbook_page_end": 141,
+      "chapter_id": "chapter-nctb-ssc-chemistry-2026-006"
+    },
+    {
+      "chapter_number": 7,
+      "title_en": "Chemical Reactions",
+      "title_bn": "রাসায়নিক বিক্রিয়া",
+      "textbook_page_start": 142,
+      "textbook_page_end": 167,
+      "chapter_id": "chapter-nctb-ssc-chemistry-2026-007"
+    },
+    {
+      "chapter_number": 8,
+      "title_en": "Chemistry and Energy",
+      "title_bn": "রসায়ন ও শক্তি",
+      "textbook_page_start": 168,
+      "textbook_page_end": 205,
+      "chapter_id": "chapter-nctb-ssc-chemistry-2026-008"
+    },
+    {
+      "chapter_number": 9,
+      "title_en": "Acid-Base Balance",
+      "title_bn": "এসিড-ক্ষারক সাম্যতা",
+      "textbook_page_start": 206,
+      "textbook_page_end": 232,
+      "chapter_id": "chapter-nctb-ssc-chemistry-2026-009"
+    },
+    {
+      "chapter_number": 10,
+      "title_en": "Mineral Resources: Metal-Nonmetal",
+      "title_bn": "খনিজ সম্পদ: ধাতু-অধাতু",
+      "textbook_page_start": 233,
+      "textbook_page_end": 260,
+      "chapter_id": "chapter-nctb-ssc-chemistry-2026-010"
+    },
+    {
+      "chapter_number": 11,
+      "title_en": "Mineral Resources: Fossils",
+      "title_bn": "খনিজ সম্পদ: জীবাশ্ম",
+      "textbook_page_start": 261,
+      "textbook_page_end": 286,
+      "chapter_id": "chapter-nctb-ssc-chemistry-2026-011"
+    },
+    {
+      "chapter_number": 12,
+      "title_en": "Chemistry in Our Lives",
+      "title_bn": "আমাদের জীবনে রসায়ন",
+      "textbook_page_start": 287,
+      "textbook_page_end": 304,
+      "chapter_id": "chapter-nctb-ssc-chemistry-2026-012"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-chemical-bond-molecular-structural-formulae-001",
+  "title_en": "Molecular Formula and Structural Formula",
+  "title_bn": "আণবিক সংকেত ও গাঠনিক সংকেত",
+  "description_en": "A molecular formula gives the number of each type of atom in a molecule, while a structural formula represents how atoms are arranged and connected.",
+  "description_bn": "আণবিক সংকেত একটি অণুতে প্রতিটি ধরনের পরমাণুর সংখ্যা প্রকাশ করে, আর গাঠনিক সংকেত পরমাণুগুলোর বিন্যাস ও সংযোগ দেখায়।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, printed pages 82–108."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, corresponding chapter section."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

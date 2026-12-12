@@ -1,0 +1,18 @@
+{
+  "curriculum_id": "nctb-ssc-chemistry-2026-bengali",
+  "authority": "National Curriculum and Textbook Board",
+  "country": "Bangladesh",
+  "education_level": "SSC",
+  "class_range": "9-10",
+  "subject": "Chemistry",
+  "language": "Bengali",
+  "edition": "Bengali Version",
+  "edition_year": "2026",
+  "record_status": "active",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source"
+    }
+  ]
+}

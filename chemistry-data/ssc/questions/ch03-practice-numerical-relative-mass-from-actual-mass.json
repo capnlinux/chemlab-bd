@@ -1,0 +1,37 @@
+{
+  "question_id": "ch03-practice-numerical-relative-mass-from-actual-mass",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-006",
+    "topic-chemistry-fundamentals-006-bengali"
+  ],
+  "question_type": "numerical",
+  "question_text": {
+    "en": "The mass of an atom is 6.64 × 10⁻²³ g. Using 1.66 × 10⁻²⁴ g as the reference mass unit, calculate its relative atomic mass.",
+    "bn": "একটি পরমাণুর ভর ৬.৬৪ × ১০⁻²³ g। রেফারেন্স ভর একক ১.৬৬ × ১০⁻²⁴ g ব্যবহার করে এর আপেক্ষিক পারমাণবিক ভর নির্ণয় করো।"
+  },
+  "explanation": {
+    "en": "Relative atomic mass is the ratio of the atom's mass to the specified reference mass unit; it has no unit.",
+    "bn": "আপেক্ষিক পারমাণবিক ভর হলো পরমাণুর ভর ও নির্ধারিত রেফারেন্স ভর এককের অনুপাত; এর কোনো একক নেই।"
+  },
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 52
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 52
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "model_answer": {
+    "en": "(6.64 × 10⁻²³) ÷ (1.66 × 10⁻²⁴) = (6.64 ÷ 1.66) × 10 = 4 × 10 = 40.",
+    "bn": "(৬.৬৪ × ১০⁻²³) ÷ (১.৬৬ × ১০⁻²⁴) = (৬.৬৪ ÷ ১.৬৬) × ১০ = ৪ × ১০ = ৪০।"
+  },
+  "suggested_marks": 3
+}

@@ -1,0 +1,184 @@
+{
+  "profile_id": "element-002-profile",
+  "element_id": "element-002",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "helium-state-20c",
+      "property_name": "Physical state",
+      "value": "Gas",
+      "value_type": "qualitative",
+      "conditions": "At 20 °C and 1 atm.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-helium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "catalogue_property_id": "physical-state"
+    },
+    {
+      "property_id": "helium-appearance",
+      "property_name": "Appearance",
+      "value": "Colourless gas",
+      "value_type": "qualitative",
+      "conditions": "At ordinary room conditions.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-helium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "catalogue_property_id": "appearance"
+    },
+    {
+      "property_id": "helium-density-20c",
+      "property_name": "Density",
+      "value": "0.1663",
+      "value_type": "quantitative",
+      "unit": "kg/m3",
+      "conditions": "Helium gas at 20 °C and 1 atm (101.325 kPa).",
+      "source_references": [
+        {
+          "source_id": "src-pdg-helium-gas-properties",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "notes": "Converted from 1.663 × 10^-4 g/cm3.",
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "catalogue_property_id": "density"
+    },
+    {
+      "property_id": "helium-boiling-point-1atm",
+      "property_name": "Boiling point",
+      "value": "4.220",
+      "value_type": "quantitative",
+      "unit": "K",
+      "conditions": "Normal boiling point at 1 atm (101.325 kPa).",
+      "source_references": [
+        {
+          "source_id": "src-pdg-helium-gas-properties",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "catalogue_property_id": "boiling-point"
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "helium-chemical-low-reactivity",
+      "title_en": "Very low chemical reactivity",
+      "content_en": "Helium has a filled first electron shell (1s²) and is extremely unreactive under ordinary conditions. It does not normally form chemical compounds under these conditions.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-helium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "অত্যন্ত কম রাসায়নিক সক্রিয়তা",
+      "content_bn": "হিলিয়ামের প্রথম ইলেকট্রন স্তর পূর্ণ থাকে (1s²)। তাই সাধারণ অবস্থায় এটি অত্যন্ত কম রাসায়নিক সক্রিয়তা প্রদর্শন করে। এসব অবস্থায় হিলিয়াম সাধারণত কোনো রাসায়নিক যৌগ গঠন করে না।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "helium-application-mri-cooling",
+      "application_category": "medical",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "helium-use-mri-cooling",
+        "title_en": "Cooling MRI scanner magnets",
+        "content_en": "Liquid helium is used as a cooling medium for the superconducting magnets in MRI scanners.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-helium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "এমআরআই যন্ত্রের চুম্বক ঠান্ডা রাখা",
+        "content_bn": "এমআরআই (MRI) স্ক্যানারের অতিপরিবাহী চুম্বক ঠান্ডা রাখার জন্য তরল হিলিয়াম শীতলকারী মাধ্যম হিসেবে ব্যবহৃত হয়।"
+      },
+      "notes": "The application depends on helium's extremely low boiling point."
+    },
+    {
+      "application_id": "helium-application-balloons",
+      "application_category": "everyday",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "helium-use-balloons",
+        "title_en": "Filling balloons",
+        "content_en": "Helium is used to fill decorative balloons, weather balloons and airships because its density is lower than that of air.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-helium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "বেলুন পূর্ণ করতে হিলিয়ামের ব্যবহার",
+        "content_bn": "বায়ুর তুলনায় হিলিয়ামের ঘনত্ব কম হওয়ায় এটি সাজসজ্জার বেলুন, আবহাওয়া পর্যবেক্ষণকারী বেলুন এবং আকাশযানে ব্যবহার করা হয়।"
+      }
+    },
+    {
+      "application_id": "helium-application-protective-atmosphere",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "helium-use-protective-atmosphere",
+        "title_en": "Providing an inert protective atmosphere",
+        "content_en": "Helium is used as an inert protective gas in processes such as fibre-optic and semiconductor manufacture and arc welding.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-helium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "নিষ্ক্রিয় সুরক্ষামূলক গ্যাসীয় পরিবেশ তৈরি",
+        "content_bn": "ফাইবার অপটিক ও অর্ধপরিবাহী (সেমিকন্ডাক্টর) উৎপাদন এবং আর্ক ওয়েল্ডিংয়ের মতো প্রক্রিয়ায় নিষ্ক্রিয় সুরক্ষামূলক গ্যাস হিসেবে হিলিয়াম ব্যবহৃত হয়।"
+      }
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "helium-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "হিলিয়ামের ইলেকট্রন বিন্যাস ও রাসায়নিক নিষ্ক্রিয়তা",
+      "content_bn": "হিলিয়ামের পারমাণবিক সংখ্যা ২। তাই একটি নিরপেক্ষ হিলিয়াম পরমাণুতে দুটি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস ১s²। প্রথম শক্তিস্তরে সর্বোচ্চ দুটি ইলেকট্রন থাকতে পারে। ফলে হিলিয়ামের প্রথম শক্তিস্তর পূর্ণ থাকে। এই পূর্ণ ইলেকট্রন বিন্যাসের কারণে হিলিয়াম সাধারণ অবস্থায় অত্যন্ত কম রাসায়নিক সক্রিয়তা প্রদর্শন করে। এটি পর্যায় সারণির ১৮তম গ্রুপের একটি নিষ্ক্রিয় গ্যাস।",
+      "content_en": "Helium has atomic number 2 and the electron configuration 1s². Its first electron shell is full, which helps explain its extremely low chemical reactivity under ordinary conditions.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic number",
+        "electron configuration",
+        "electron shell",
+        "noble gas",
+        "chemical reactivity"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-helium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ]
+}

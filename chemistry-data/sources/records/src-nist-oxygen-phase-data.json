@@ -1,0 +1,9 @@
+{
+  "source_id": "src-nist-oxygen-phase-data",
+  "source_title": "Oxygen: Phase Change Data",
+  "source_reference_type": "scientific_reference",
+  "publisher": "National Institute of Standards and Technology",
+  "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782447&Mask=44",
+  "access_date": "2026-11-25",
+  "notes": "NIST Chemistry WebBook phase-change data for molecular oxygen. Reports fusion temperature 54.8 K and boiling temperature 90.2 K, each with an uncertainty of 0.2 K assigned by the Thermodynamics Research Center."
+}

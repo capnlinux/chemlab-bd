@@ -1,0 +1,9 @@
+{
+  "source_id": "src-nist-periodic-table",
+  "source_title": "Periodic Table of the Elements",
+  "source_reference_type": "scientific_reference",
+  "publisher": "National Institute of Standards and Technology",
+  "url": "https://www.nist.gov/pml/periodic-table-elements",
+  "access_date": "2026-11-17",
+  "notes": "Reference for critically evaluated atomic properties, including electron configurations. The webpage identifies its periodic table as version 2024."
+}

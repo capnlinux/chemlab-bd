@@ -1,0 +1,9 @@
+{
+  "source_id": "src-nist-chlorine-phase-data",
+  "source_title": "Chlorine: Phase Change Data",
+  "source_reference_type": "scientific_reference",
+  "publisher": "National Institute of Standards and Technology",
+  "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782505&Mask=D",
+  "access_date": "2026-11-27",
+  "notes": "Reports a boiling temperature of 239.5 K with a TRC-assigned uncertainty of 0.6 K, and a triple-point temperature of 172.17 ± 0.05 K. The triple point is not the melting point."
+}

@@ -1,0 +1,37 @@
+{
+  "question_id": "ch04-textbook-short-answer-helium-group-position",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "question_type": "short_answer",
+  "question_text": {
+    "en": "Why is helium not placed in Group 2 of the periodic table?",
+    "bn": "হিলিয়ামকে পর্যায় সারণির গ্রুপ-২ তে স্থান দেওয়া হয়নি কেন? ব্যাখ্যা করো।"
+  },
+  "explanation": {
+    "en": "Helium has the configuration 1s², so its first shell is full. It is chemically very unreactive and has properties like the noble gases. Therefore, it is placed in Group 18, not Group 2.",
+    "bn": "হিলিয়ামের ইলেকট্রন বিন্যাস 1s²; অর্থাৎ এর প্রথম শক্তিস্তর পূর্ণ। এটি রাসায়নিকভাবে অত্যন্ত কম সক্রিয় এবং নিষ্ক্রিয় গ্যাসগুলোর মতো ধর্ম প্রদর্শন করে। তাই একে গ্রুপ ২-এর পরিবর্তে গ্রুপ ১৮-তে রাখা হয়েছে।"
+  },
+  "difficulty": "medium",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 81
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 81
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "model_answer": {
+    "en": "Helium has the configuration 1s², so its first shell is full. It is chemically very unreactive and has properties like the noble gases. Therefore, it is placed in Group 18, not Group 2.",
+    "bn": "হিলিয়ামের ইলেকট্রন বিন্যাস 1s²; অর্থাৎ এর প্রথম শক্তিস্তর পূর্ণ। এটি রাসায়নিকভাবে অত্যন্ত কম সক্রিয় এবং নিষ্ক্রিয় গ্যাসগুলোর মতো ধর্ম প্রদর্শন করে। তাই একে গ্রুপ ২-এর পরিবর্তে গ্রুপ ১৮-তে রাখা হয়েছে।"
+  },
+  "suggested_marks": 2
+}

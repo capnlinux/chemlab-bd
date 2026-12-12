@@ -1,0 +1,237 @@
+{
+  "content_id": "content-chemical-bond-ionic-covalent-properties-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Characteristics of Ionic and Covalent Compounds",
+  "title_bn": "আয়নিক ও সমযোজী যৌগের বৈশিষ্ট্য",
+  "content_en": {
+    "definition": "Ionic and covalent compounds have characteristic physical properties that arise from the types of particles present and the forces holding them together.",
+    "explanation": [
+      "Ionic compounds commonly consist of a three-dimensional lattice of positive and negative ions held together by electrostatic attraction.",
+      "Many ionic compounds have relatively high melting and boiling points because substantial energy is needed to separate the ions in the lattice.",
+      "Solid ionic compounds do not normally conduct electricity because their ions cannot move freely. When molten or dissolved in water, mobile ions can carry electric current.",
+      "Many simple molecular covalent substances have comparatively low melting and boiling points because the forces between their molecules are often weaker than ionic lattice attractions.",
+      "Simple molecular covalent substances generally do not conduct electricity because they do not contain freely moving ions or electrons.",
+      "Solubility varies with the substance and solvent. Many ionic compounds dissolve in water, while many non-polar molecular substances dissolve better in non-polar solvents; these are trends, not universal rules.",
+      "Giant covalent structures, such as diamond and silicon dioxide, are important exceptions to the low-melting-point trend for simple molecular substances.",
+      "Ionic compounds commonly form crystals when their ions arrange in a repeating three-dimensional lattice in the solid state.",
+      "Simple molecular covalent substances can also form molecular crystals when solid. Their crystal particles are molecules, not an ionic lattice of positive and negative ions."
+    ],
+    "examples": [
+      {
+        "example": "Solid sodium chloride does not conduct electricity, but molten sodium chloride conducts electricity.",
+        "explanation": "In the solid lattice, ions are fixed in position. In the molten state, ions can move and carry charge."
+      },
+      {
+        "example": "Many simple molecular substances, such as carbon dioxide, do not conduct electricity.",
+        "explanation": "They do not have mobile charged particles that can carry an electric current."
+      },
+      {
+        "example": "Diamond has a very high melting point.",
+        "explanation": "Diamond is a giant covalent network, not a simple molecular covalent substance."
+      }
+    ],
+    "summary": "Ionic compounds often have high melting points and conduct electricity when molten or dissolved because their ions are mobile. Simple molecular covalent compounds generally have lower melting points and do not conduct electricity, but giant covalent structures are important exceptions.",
+    "sections": [
+      {
+        "id": "melting-and-boiling-points",
+        "title": "5.12 (a) Melting Point and Boiling Point",
+        "paragraphs": [
+          "Ionic compounds (such as NaCl, CuSO₄, NaNO₃, KCl, and CaCl₂) have high melting and boiling points because numerous positively and negatively charged ions are arranged tightly in a 3D crystal lattice held by strong electrostatic attraction.",
+          "Covalent compounds (such as glucose, sugar, and water) have low melting and boiling points because their discrete molecules are held together only by weak Van der Waals attraction forces."
+        ],
+        "tables": [
+          {
+            "title": "Common comparison of ionic and simple molecular covalent compounds",
+            "columns": [
+              "Property",
+              "Ionic compounds",
+              "Simple molecular covalent compounds"
+            ],
+            "rows": [
+              [
+                "Structure",
+                "Lattice of positive and negative ions",
+                "Separate molecules"
+              ],
+              [
+                "Melting point",
+                "Often high",
+                "Often low"
+              ],
+              [
+                "Electrical conductivity",
+                "Conduct when molten or dissolved if ions are mobile; normally do not conduct as solids",
+                "Generally do not conduct"
+              ],
+              [
+                "Solubility",
+                "Many dissolve in water; exceptions occur",
+                "Depends on molecular polarity and solvent"
+              ],
+              [
+                "Boiling point",
+                "Often high",
+                "Often low"
+              ],
+              [
+                "Crystal structure",
+                "Commonly forms a regular ionic crystal lattice",
+                "Molecular crystals may form; particles are molecules, not ions"
+              ]
+            ]
+          }
+        ],
+        "examples": []
+      },
+      {
+        "id": "solubility-and-polarity",
+        "title": "5.12 (b) Solubility and Polarity of Water (Figure 5.11)",
+        "paragraphs": [
+          "Most ionic compounds (NaCl, washing soda Na₂CO₃·10H₂O, blue vitriol CuSO₄·5H₂O) dissolve in water, with exceptions such as silver chloride (AgCl). Most covalent compounds (naphthalene, mustard oil, kerosene, CH₄) do not dissolve in water, except polar covalent compounds like sugar, glucose, methanol (CH₃OH), and ethanol (C₂H₅OH).",
+          "In water (H₂O, Figure 5.11), oxygen is more electronegative than hydrogen and pulls the shared bonding electrons closer, creating partial negative charge (δ⁻) on oxygen and partial positive charge (δ⁺) on hydrogen. Water is therefore a polar covalent solvent that attracts and separates cations and anions."
+        ],
+        "tables": [],
+        "examples": []
+      },
+      {
+        "id": "electrical-conductivity-and-crystals",
+        "title": "5.12 (c) Electrical Conductivity (Figure 5.12) & Crystal Formation (Figure 5.13)",
+        "paragraphs": [
+          "In a circuit with graphite or metal electrodes, a battery, and a bulb (Figure 5.12), aqueous solutions of ionic compounds (NaCl, CaCl₂) and ionizable acids (HCl) conduct electricity because mobile cations and anions carry charge. Aqueous sugar or glucose (C₆H₁₂O₆) solutions do not form ions and do not conduct electricity.",
+          "Group Activity — Formation of Crystals (Figure 5.13): Dissolve maximum salt (NaCl) and sugar (C₁₂H₂₂O₁₁) in separate heated beakers of water and suspend a thread in each for several days. All ionic compounds generally form crystals, whereas most covalent compounds do not (sugar is a notable exception)."
+        ],
+        "tables": [],
+        "examples": []
+      }
+    ],
+    "learning_objectives": [
+      "Compare the common physical properties of ionic and simple molecular covalent compounds.",
+      "Explain why ionic compounds conduct electricity when molten or dissolved but not normally when solid.",
+      "Recognise that solubility and melting-point trends have exceptions, including giant covalent structures."
+    ]
+  },
+  "content_bn": {
+    "definition": "আয়নিক ও সমযোজী যৌগে উপস্থিত কণার ধরন এবং তাদের মধ্যকার আকর্ষণ বলের কারণে এদের বিভিন্ন বৈশিষ্ট্য দেখা যায়।",
+    "explanation": [
+      "আয়নিক যৌগ সাধারণত ধনাত্মক ও ঋণাত্মক আয়নের ত্রিমাত্রিক স্ফটিক জালক দিয়ে গঠিত। আয়নগুলোর মধ্যে স্থির বৈদ্যুতিক আকর্ষণ থাকে।",
+      "অনেক আয়নিক যৌগের গলনাঙ্ক ও স্ফুটনাঙ্ক তুলনামূলক বেশি। কারণ জালকের আয়নগুলোকে পৃথক করতে যথেষ্ট শক্তির প্রয়োজন হয়।",
+      "কঠিন আয়নিক যৌগ সাধারণত বিদ্যুৎ পরিবহন করে না, কারণ আয়নগুলো স্বাধীনভাবে চলাচল করতে পারে না। গলিত বা পানিতে দ্রবীভূত অবস্থায় চলনশীল আয়ন বিদ্যুৎ পরিবহন করতে পারে।",
+      "অনেক সরল আণবিক সমযোজী পদার্থের গলনাঙ্ক ও স্ফুটনাঙ্ক তুলনামূলক কম। কারণ অণুগুলোর মধ্যকার আকর্ষণ বল অনেক ক্ষেত্রে আয়নিক জালকের আকর্ষণের তুলনায় দুর্বল।",
+      "সরল আণবিক সমযোজী পদার্থ সাধারণত বিদ্যুৎ পরিবহন করে না, কারণ এতে স্বাধীনভাবে চলাচলকারী আয়ন বা ইলেকট্রন থাকে না।",
+      "দ্রাব্যতা পদার্থ ও দ্রাবকের প্রকৃতির ওপর নির্ভর করে। অনেক আয়নিক যৌগ পানিতে দ্রবীভূত হয়; অনেক অপোলার আণবিক পদার্থ অপোলার দ্রাবকে ভালো দ্রবীভূত হয়। এগুলো সাধারণ প্রবণতা, সর্বজনীন নিয়ম নয়।",
+      "হীরা ও সিলিকন ডাই-অক্সাইডের মতো বৃহৎ সমযোজী কাঠামোর গলনাঙ্ক বেশি। এগুলো সরল আণবিক পদার্থ থেকে আলাদা।",
+      "আয়নিক যৌগ কঠিন হলে এর বিপরীত আধানযুক্ত আয়নগুলো সাধারণত পুনরাবৃত্ত ত্রিমাত্রিক জালকে সজ্জিত হয়ে আয়নিক স্ফটিক গঠন করে।",
+      "কিছু সরল আণবিক সমযোজী পদার্থও কঠিন অবস্থায় আণবিক স্ফটিক গঠন করতে পারে। এসব স্ফটিকের কণা অণু; এগুলো ধনাত্মক ও ঋণাত্মক আয়নের আয়নিক জালক নয়।"
+    ],
+    "examples": [
+      {
+        "example": "কঠিন সোডিয়াম ক্লোরাইড বিদ্যুৎ পরিবহন করে না, কিন্তু গলিত সোডিয়াম ক্লোরাইড বিদ্যুৎ পরিবহন করে।",
+        "explanation": "কঠিন অবস্থায় আয়নগুলো নির্দিষ্ট স্থানে আবদ্ধ থাকে। গলিত অবস্থায় আয়নগুলো চলাচল করতে পারে এবং আধান বহন করে।"
+      },
+      {
+        "example": "কার্বন ডাই-অক্সাইডের মতো অনেক সরল আণবিক পদার্থ বিদ্যুৎ পরিবহন করে না।",
+        "explanation": "এতে বিদ্যুৎ পরিবহনের জন্য স্বাধীনভাবে চলাচলকারী আধানযুক্ত কণা থাকে না।"
+      },
+      {
+        "example": "হীরার গলনাঙ্ক অনেক বেশি।",
+        "explanation": "হীরা সরল আণবিক পদার্থ নয়; এটি বৃহৎ সমযোজী জালক কাঠামো।"
+      }
+    ],
+    "summary": "আয়নিক যৌগের গলনাঙ্ক সাধারণত বেশি এবং গলিত বা দ্রবীভূত অবস্থায় চলনশীল আয়নের কারণে বিদ্যুৎ পরিবহন করতে পারে। সরল আণবিক সমযোজী যৌগের গলনাঙ্ক সাধারণত কম এবং এগুলো সাধারণত বিদ্যুৎ পরিবহন করে না। তবে বৃহৎ সমযোজী কাঠামো গুরুত্বপূর্ণ ব্যতিক্রম।",
+    "sections": [
+      {
+        "id": "melting-and-boiling-points",
+        "title": "৫.১২ (a) গলনাঙ্ক ও স্ফুটনাঙ্ক",
+        "paragraphs": [
+          "আয়নিক যৌগে (যেমন— NaCl, CuSO₄, NaNO₃, KCl, CaCl₂) অসংখ্য ধনাত্মক ও ঋণাত্মক আধান ত্রিমাত্রিকভাবে সুবিন্যস্ত হয়ে স্ফটিক গঠন করে এবং শক্তিশালী স্থির বৈদ্যুতিক আকর্ষণে আবদ্ধ থাকে বলে এদের গলনাঙ্ক ও স্ফুটনাঙ্ক অনেক বেশি হয়।",
+          "সমযোজী অণুসমূহের (যেমন— গ্লুকোজ, চিনি, পানি) মধ্যে দুর্বল ভ্যান্ডারওয়ালস আকর্ষণ বল বিদ্যমান থাকায় সামান্য তাপেই অণুগুলো বিচ্ছিন্ন হয়ে যায়; তাই এদের গলনাঙ্ক ও স্ফুটনাঙ্ক কম হয়।"
+        ],
+        "tables": [
+          {
+            "title": "আয়নিক ও সরল আণবিক সমযোজী যৌগের সাধারণ তুলনা",
+            "columns": [
+              "বৈশিষ্ট্য",
+              "আয়নিক যৌগ",
+              "সরল আণবিক সমযোজী যৌগ"
+            ],
+            "rows": [
+              [
+                "গঠন",
+                "ধনাত্মক ও ঋণাত্মক আয়নের জালক",
+                "পৃথক অণু"
+              ],
+              [
+                "গলনাঙ্ক",
+                "সাধারণত বেশি",
+                "সাধারণত কম"
+              ],
+              [
+                "বিদ্যুৎ পরিবাহিতা",
+                "গলিত বা দ্রবীভূত অবস্থায় আয়ন চলাচল করতে পারলে পরিবহন করে; কঠিন অবস্থায় সাধারণত করে না",
+                "সাধারণত বিদ্যুৎ পরিবহন করে না"
+              ],
+              [
+                "দ্রাব্যতা",
+                "অনেক যৌগ পানিতে দ্রবীভূত হয়; ব্যতিক্রম আছে",
+                "অণুর পোলারিটি ও দ্রাবকের প্রকৃতির ওপর নির্ভর করে"
+              ],
+              [
+                "স্ফুটনাঙ্ক",
+                "সাধারণত বেশি",
+                "সাধারণত কম"
+              ],
+              [
+                "স্ফটিক গঠন",
+                "সাধারণত নিয়মিত আয়নিক স্ফটিক জালক গঠন করে",
+                "আণবিক স্ফটিক গঠিত হতে পারে; কণা হলো অণু, আয়ন নয়"
+              ]
+            ]
+          }
+        ],
+        "examples": []
+      },
+      {
+        "id": "solubility-and-polarity",
+        "title": "৫.১২ (b) দ্রাব্যতা ও পানির পোলারিটি (চিত্র ৫.১১)",
+        "paragraphs": [
+          "সিলভার ক্লোরাইড (AgCl)-এর মতো কিছু ব্যতিক্রম ছাড়া প্রায় সব আয়নিক যৌগ (NaCl, কাপড় কাচা সোডা Na₂CO₃·10H₂O, তুঁতে CuSO₄·5H₂O) পানিতে দ্রবীভূত হয়। অপরদিকে ন্যাপথালিন, সরিষার তেল, কেরোসিন ও মিথেন (CH₄) পানিতে অদ্রবণীয় হলেও পোলার সমযোজী যৌগ চিনি, গ্লুকোজ, মিথানল (CH₃OH) ও ইথানল (C₂H₅OH) পানিতে দ্রবীভূত হয়।",
+          "পানির অণুতে (চিত্র ৫.১১) অক্সিজেনের তড়িৎ ঋণাত্মকতা হাইড্রোজেনের চেয়ে বেশি হওয়ায় বন্ধন ইলেকট্রন অক্সিজেনের দিকে সরে যায়; ফলে অক্সিজেন আংশিক ঋণাত্মক (δ⁻) এবং হাইড্রোজেন আংশিক ধনাত্মক (δ⁺) আধানপ্রাপ্ত হয়। তাই পানি একটি পোলার দ্রাবক।"
+        ],
+        "tables": [],
+        "examples": []
+      },
+      {
+        "id": "electrical-conductivity-and-crystals",
+        "title": "৫.১২ (c) বিদ্যুৎ পরিবাহিতা (চিত্র ৫.১২) ও কেলাস গঠন (চিত্র ৫.১৩)",
+        "paragraphs": [
+          "গ্রাফাইট বা ধাতব ইলেকট্রোড, ব্যাটারি ও বাল্বযুক্ত বর্তনীতে (চিত্র ৫.১২) NaCl, CaCl₂ বা HCl-এর জলীয় দ্রবণে বিচ্ছিন্ন আয়ন (Na⁺, Cl⁻, Ca²⁺, H⁺) থাকায় বাল্ব জ্বলে অর্থাৎ বিদ্যুৎ পরিবহন করে। কিন্তু চিনি বা গ্লুকোজ (C₆H₁₂O₆) দ্রবণে আয়ন তৈরি না হওয়ায় বিদ্যুৎ পরিবহন করে না।",
+          "দলীয় কাজ — কেলাস গঠন (চিত্র ৫.১৩): দুটি বিকারে তাপ দিয়ে সম্পৃক্ত লবণ (NaCl) ও চিনির (C₁₂H₂₂O₁₁) দ্রবণ তৈরি করে সুতা ঝুলিয়ে রাখলে কয়েক দিন পর সুতার ওপর কেলাস বা ক্রিস্টাল জমা হয়। সাধারণত সব আয়নিক যৌগ কেলাস গঠন করে; সমযোজী যৌগের মধ্যে চিনি ব্যতিক্রমভাবে কেলাস তৈরি করে।"
+        ],
+        "tables": [],
+        "examples": []
+      }
+    ],
+    "learning_objectives": [
+      "আয়নিক ও সরল আণবিক সমযোজী যৌগের সাধারণ ভৌত বৈশিষ্ট্যের তুলনা করতে পারা।",
+      "কেন আয়নিক যৌগ গলিত বা দ্রবীভূত অবস্থায় বিদ্যুৎ পরিবহন করে, কিন্তু কঠিন অবস্থায় সাধারণত করে না, তা ব্যাখ্যা করতে পারা।",
+      "দ্রাব্যতা ও গলনাঙ্কের প্রবণতার ব্যতিক্রম এবং বৃহৎ সমযোজী কাঠামো শনাক্ত করতে পারা।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": "100-103",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 5, Section ionic-covalent-properties. Original supplementary explanation; textbook used for coverage and verification."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": "100-103",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, অধ্যায় ৫, Section ionic-covalent-properties. Original supplementary explanation; textbook used for coverage and verification."
+    }
+  ],
+  "verification_status": "image_verification_pending",
+  "publication_status": "draft"
+}

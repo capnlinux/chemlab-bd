@@ -1,0 +1,81 @@
+{
+  "content_id": "content-mole-percentage-composition-empirical-molecular-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Percentage Composition, Empirical and Molecular Formulae",
+  "title_bn": "শতকরা সংযুতি, স্থূল সংকেত ও আণবিক সংকেত",
+  "content_en": {
+    "definition": "Percentage composition is the mass in grams of an element in 100 g of a compound; empirical formula gives the simplest ratio of atoms, and molecular formula gives actual atom counts.",
+    "explanation": [
+      "Percentage composition = (Atomic mass × Number of atoms × 100) / Molecular mass.",
+      "Empirical formula steps: (1) Divide each % by atomic mass; (2) Divide all quotients by the smallest quotient to get whole numbers; (3) Write whole numbers as subscripts.",
+      "Molecular formula = (Empirical formula)ₙ, where n = Molecular mass / Empirical formula mass (e.g., C₆H₁₂O₆ has empirical formula CH₂O; C₆H₆ has CH)."
+    ],
+    "examples": [
+      {
+        "example": "H₂SO₄ (M = 98) composition",
+        "explanation": "H = 2.04%, S = 32.65%, O = 65.30%."
+      },
+      {
+        "example": "C = 92.31%, H = 7.69%, M = 78",
+        "explanation": "Empirical formula = CH (mass 13); n = 78 / 13 = 6 → Molecular formula = C₆H₆."
+      }
+    ],
+    "summary": "Percentage composition determines the empirical formula, and multiplying by n yields the molecular formula.",
+    "sections": [
+      {
+        "id": "percentage-composition-empirical-molecular",
+        "title": "Percentage Composition, Empirical and Molecular Formulae",
+        "paragraphs": [
+          "Percentage composition = (Atomic mass × Number of atoms × 100) / Molecular mass.",
+          "Empirical formula steps: (1) Divide each % by atomic mass; (2) Divide all quotients by the smallest quotient to get whole numbers; (3) Write whole numbers as subscripts.",
+          "Molecular formula = (Empirical formula)ₙ, where n = Molecular mass / Empirical formula mass (e.g., C₆H₁₂O₆ has empirical formula CH₂O; C₆H₆ has CH)."
+        ]
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "কোনো যৌগের ১০০ গ্রামের মধ্যে কোনো মৌল যত গ্রাম থাকে তাকে শতকরা সংযুতি বলে; পরমাণুর সরল অনুপাতকে স্থূল সংকেত এবং প্রকৃত সংখ্যাকে আণবিক সংকেত বলে।",
+    "explanation": [
+      "শতকরা সংযুতি = (পারমাণবিক ভর × পরমাণুর সংখ্যা × 100) / যৌগের আণবিক ভর।",
+      "স্থূল সংকেত: শতকরা সংযুতিকে পারমাণবিক ভর দিয়ে ভাগ করে প্রাপ্ত ভাগফলগুলোকে ক্ষুদ্রতম সংখ্যা দিয়ে ভাগ করে পূর্ণসংখ্যায় নিতে হয়।",
+      "আণবিক সংকেত = (স্থূল সংকেত)ₙ; যেখানে n = আণবিক ভর / স্থূল সংকেতের ভর (গ্লুকোজ C₆H₁₂O₆ → CH₂O; বেনজিন C₆H₆ → CH)।"
+    ],
+    "examples": [
+      {
+        "example": "H₂SO₄-এর শতকরা সংযুতি",
+        "explanation": "H = 2.04%, S = 32.65%, O = 65.30%।"
+      },
+      {
+        "example": "C = 92.31%, H = 7.69%, M = 78",
+        "explanation": "স্থূল সংকেত CH; n = 78 / 13 = 6 → আণবিক সংকেত C₆H₆।"
+      }
+    ],
+    "summary": "শতকরা সংযুতি থেকে স্থূল সংকেত এবং n গুণ করে আণবিক সংকেত নির্ণয় করা হয়।",
+    "sections": [
+      {
+        "id": "percentage-composition-empirical-molecular",
+        "title": "শতকরা সংযুতি, স্থূল সংকেত ও আণবিক সংকেত",
+        "paragraphs": [
+          "শতকরা সংযুতি = (পারমাণবিক ভর × পরমাণুর সংখ্যা × 100) / যৌগের আণবিক ভর।",
+          "স্থূল সংকেত: শতকরা সংযুতিকে পারমাণবিক ভর দিয়ে ভাগ করে প্রাপ্ত ভাগফলগুলোকে ক্ষুদ্রতম সংখ্যা দিয়ে ভাগ করে পূর্ণসংখ্যায় নিতে হয়।",
+          "আণবিক সংকেত = (স্থূল সংকেত)ₙ; যেখানে n = আণবিক ভর / স্থূল সংকেতের ভর (গ্লুকোজ C₆H₁₂O₆ → CH₂O; বেনজিন C₆H₆ → CH)।"
+        ]
+      }
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 115–125."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 115–125."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

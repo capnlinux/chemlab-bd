@@ -1,0 +1,91 @@
+{
+  "question_id": "ch04-textbook-creative-periodic-law-and-trends",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "question_type": "creative",
+  "question_text": {
+    "en": "Answer the four questions based on the periodic-table fragment.",
+    "bn": "পর্যায় সারণির খণ্ডাংশের আলোকে চারটি প্রশ্নের উত্তর দাও।"
+  },
+  "explanation": {
+    "en": "The stem assesses the modern periodic law, metalloid properties, electron affinity and the general ionization-energy trend across a period.",
+    "bn": "উদ্দীপকটি আধুনিক পর্যায় সূত্র, উপধাতুর ধর্ম, ইলেকট্রন আসক্তি এবং পর্যায়ে আয়নন শক্তির সাধারণ প্রবণতা যাচাই করে।"
+  },
+  "difficulty": "challenging",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 81
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 81
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "scenario": {
+    "en": "A periodic-table fragment has columns Group 1, Group 2 and Group 17, and rows Period 2, Period 3 and Period 4. X is in Period 2, Group 17; Y is in Period 3, Group 17; A is in Period 4, Group 1; D is in Period 4, Group 2; E is in Period 4, Group 17.",
+    "bn": "একটি পর্যায় সারণির খণ্ডাংশে Group 1, Group 2 ও Group 17 এবং Period 2, Period 3 ও Period 4 দেখানো হয়েছে। X হলো ২য় পর্যায়ের ১৭ নম্বর গ্রুপের, Y হলো ৩য় পর্যায়ের ১৭ নম্বর গ্রুপের, A হলো ৪র্থ পর্যায়ের ১ নম্বর গ্রুপের, D হলো ৪র্থ পর্যায়ের ২ নম্বর গ্রুপের এবং E হলো ৪র্থ পর্যায়ের ১৭ নম্বর গ্রুপের মৌল।"
+  },
+  "subquestions": [
+    {
+      "label": "a",
+      "question_text": {
+        "en": "Write the modern periodic law.",
+        "bn": "আধুনিক পর্যায় সূত্রটি লেখো।"
+      },
+      "model_answer": {
+        "en": "The physical and chemical properties of elements are periodic functions of their atomic numbers.",
+        "bn": "মৌলগুলোর ভৌত ও রাসায়নিক ধর্ম তাদের পারমাণবিক সংখ্যার পর্যায়বৃত্ত অপেক্ষক।"
+      },
+      "suggested_marks": 1
+    },
+    {
+      "label": "b",
+      "question_text": {
+        "en": "Why is silicon called a metalloid? Explain.",
+        "bn": "সিলিকনকে উপধাতু বলা হয় কেন? ব্যাখ্যা করো।"
+      },
+      "model_answer": {
+        "en": "Silicon has properties intermediate between those of metals and nonmetals. It is brittle like many nonmetals but can conduct electricity under suitable conditions as a semiconductor.",
+        "bn": "সিলিকনের ধর্ম ধাতু ও অধাতুর মধ্যবর্তী। এটি অনেক অধাতুর মতো ভঙ্গুর, তবে উপযুক্ত অবস্থায় অর্ধপরিবাহী হিসেবে বিদ্যুৎ পরিবহন করতে পারে।"
+      },
+      "suggested_marks": 2
+    },
+    {
+      "label": "c",
+      "question_text": {
+        "en": "Which element in the stem has the highest electron affinity? Explain.",
+        "bn": "উদ্দীপকের কোন মৌলটির ইলেকট্রন আসক্তি বেশি? ব্যাখ্যা করো।"
+      },
+      "model_answer": {
+        "en": "Y represents chlorine, which has the highest electron affinity among the listed elements. Chlorine's electron affinity is more favourable than fluorine's because the very small 2p orbital in fluorine creates greater electron–electron repulsion when an electron is added.",
+        "bn": "Y দ্বারা ক্লোরিনকে বোঝানো হয়েছে; প্রদত্ত মৌলগুলোর মধ্যে এর ইলেকট্রন আসক্তি সর্বাধিক। ফ্লোরিনের 2p অরবিটাল খুব ছোট হওয়ায় নতুন ইলেকট্রন যুক্ত হলে ইলেকট্রন-ইলেকট্রন বিকর্ষণ বেশি হয়; তাই ক্লোরিনের ইলেকট্রন আসক্তি ফ্লোরিনের চেয়ে বেশি অনুকূল।"
+      },
+      "suggested_marks": 3
+    },
+    {
+      "label": "d",
+      "question_text": {
+        "en": "Analyse the trend of ionization energy from A to E.",
+        "bn": "A থেকে E-এর দিকে আয়নন শক্তির পরিবর্তন বিশ্লেষণ করো।"
+      },
+      "model_answer": {
+        "en": "A, D and E represent potassium, calcium and bromine in Period 4. First ionization energy generally increases from left to right across a period because effective nuclear charge increases and atomic radius generally decreases. Thus the expected order is K < Ca < Br.",
+        "bn": "A, D ও E যথাক্রমে ৪র্থ পর্যায়ের পটাশিয়াম, ক্যালসিয়াম ও ব্রোমিনকে নির্দেশ করে। একটি পর্যায়ে বাম থেকে ডানে কার্যকর নিউক্লীয় আধান বাড়ে এবং পারমাণবিক ব্যাসার্ধ সাধারণত কমে; ফলে প্রথম আয়নন শক্তি সাধারণত বাড়ে। তাই ক্রম K < Ca < Br।"
+      },
+      "suggested_marks": 4
+    }
+  ],
+  "model_answer": {
+    "en": "Use the four subquestion model answers as the marking guide.",
+    "bn": "চারটি উপপ্রশ্নের আদর্শ উত্তরকে মূল্যায়নের নির্দেশিকা হিসেবে ব্যবহার করো।"
+  },
+  "suggested_marks": 10
+}

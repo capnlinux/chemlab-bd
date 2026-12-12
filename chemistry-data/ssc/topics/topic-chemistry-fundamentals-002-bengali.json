@@ -1,0 +1,30 @@
+{
+  "topic_id": "topic-chemistry-fundamentals-002-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-003",
+  "title_en": "Classification of Matter",
+  "title_bn": "পদার্থের শ্রেণিবিভাগ",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Define matter in terms of mass and occupied space.",
+    "Distinguish pure substances from mixtures.",
+    "Classify pure substances as elements or compounds.",
+    "Distinguish homogeneous mixtures from heterogeneous mixtures."
+  ],
+  "prerequisites": [
+    "topic-chemistry-fundamentals-001-bengali"
+  ],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-matter-classification-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-openstax-chemistry-2e-2019",
+      "reference_role": "supporting_source",
+      "notes": "Supplementary classification topic aligned broadly with introductory chemistry."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "concept_id": "concept-matter-classification-001"
+}

@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-chemical-bond-valence-electrons-001",
+  "title_en": "Valence Electrons",
+  "title_bn": "যোজ্যতা ইলেকট্রন",
+  "description_en": "Valence electrons are the electrons in the outermost occupied shell of an atom.",
+  "description_bn": "যোজ্যতা ইলেকট্রন হলো কোনো পরমাণুর সর্ববহিঃস্থ অধিকৃত শক্তিস্তরের ইলেকট্রন।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, printed pages 82–108."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, corresponding chapter section."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

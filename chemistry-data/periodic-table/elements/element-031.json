@@ -1,0 +1,50 @@
+{
+  "element_id": "element-031",
+  "atomic_number": 31,
+  "symbol": "Ga",
+  "name_en": "Gallium",
+  "name_bn": "গ্যালিয়াম",
+  "group": 13,
+  "period": 4,
+  "block": "p",
+  "element_category": "post_transition_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "69.723"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ar] 3d10 4s2 4p1"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    3
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-gallium-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 69.723(1), with parenthetical uncertainty ±0.001.",
+    "Scientific record requires review before publication."
+  ]
+}

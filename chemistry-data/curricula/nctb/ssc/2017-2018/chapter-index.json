@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "chapter_index_id": "chapter-index-nctb-ssc-chemistry-2017-2018",
+  "curriculum_id": "nctb-ssc-chemistry-2017-2018",
+  "chapters": [
+    {
+      "chapter_number": 2,
+      "title_en": "States of Matter",
+      "textbook_page_start": 17
+    },
+    {
+      "chapter_number": 3,
+      "title_en": "Structure of Matter",
+      "textbook_page_start": 35
+    },
+    {
+      "chapter_number": 4,
+      "title_en": "Periodic Table",
+      "textbook_page_start": 59
+    },
+    {
+      "chapter_number": 5,
+      "title_en": "Chemical Bonding",
+      "textbook_page_start": 82
+    },
+    {
+      "chapter_number": 6,
+      "title_en": "Concept of Mole and Chemical Calculations",
+      "textbook_page_start": 109
+    },
+    {
+      "chapter_number": 7,
+      "title_en": "Chemical Reactions",
+      "textbook_page_start": 142
+    },
+    {
+      "chapter_number": 8,
+      "title_en": "Chemistry and Energy",
+      "textbook_page_start": 168
+    },
+    {
+      "chapter_number": 9,
+      "title_en": "Acid-Base Equilibrium",
+      "textbook_page_start": 206
+    },
+    {
+      "chapter_number": 10,
+      "title_en": "Mineral Resources: Metals and Non-metals",
+      "textbook_page_start": 233
+    },
+    {
+      "chapter_number": 11,
+      "title_en": "Mineral Resources: Fossils",
+      "textbook_page_start": 262
+    },
+    {
+      "chapter_number": 12,
+      "title_en": "Chemistry in Our Lives",
+      "textbook_page_start": 288
+    }
+  ]
+}

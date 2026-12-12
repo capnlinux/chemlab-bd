@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-chemical-bond-metallic-bond-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-005",
+  "concept_id": "concept-chemical-bond-metallic-bond-001",
+  "title_en": "Metallic Bond",
+  "title_bn": "ধাতব বন্ধন",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Describe the basic model of metallic bonding.",
+    "Explain the role of delocalised electrons.",
+    "Relate metallic bonding to the electrical and thermal conductivity of metals."
+  ],
+  "prerequisites": [],
+  "content_status": "indexed",
+  "learning_content_ids": [
+    "content-chemical-bond-metallic-bond-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, section 13 of 13."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

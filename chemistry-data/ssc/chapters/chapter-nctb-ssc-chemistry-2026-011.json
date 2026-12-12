@@ -1,0 +1,18 @@
+{
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-011",
+  "curriculum_id": "nctb-ssc-chemistry-2026-english",
+  "chapter_number": 11,
+  "title_en": "Mineral Resources: Fossils",
+  "title_bn": "খনিজ সম্পদ: জীবাশ্ম",
+  "textbook_page_start": 261,
+  "textbook_page_end": 286,
+  "content_status": "indexed",
+  "topic_ids": [],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "Chapter title and printed page range."
+    }
+  ]
+}

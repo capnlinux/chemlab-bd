@@ -1,0 +1,79 @@
+{
+  "question_id": "ch03-textbook-mcq-relative-atomic-mass-isotope-x",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-006",
+    "topic-chemistry-fundamentals-006-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "What is the relative atomic mass of element X if ¹⁴⁶X has 25% abundance and ¹⁵⁴X has 75% abundance?",
+    "bn": "¹⁴⁶X-এর প্রাচুর্য ২৫% এবং ¹⁵⁴X-এর প্রাচুর্য ৭৫% হলে X মৌলের আপেক্ষিক পারমাণবিক ভর কত?"
+  },
+  "explanation": {
+    "en": "Relative atomic mass = [(146 × 25) + (154 × 75)] ÷ 100 = 152.",
+    "bn": "আপেক্ষিক পারমাণবিক ভর = [(১৪৬ × ২৫) + (১৫৪ × ৭৫)] ÷ ১০০ = ১৫২।"
+  },
+  "difficulty": "medium",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 57
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 57
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "options": [
+    {
+      "option_id": "ch03-textbook-mcq-relative-atomic-mass-isotope-x-option-a",
+      "text": {
+        "en": "148",
+        "bn": "১৪৮"
+      },
+      "explanation": {
+        "en": "Incorrect. Calculate the abundance-weighted mean.",
+        "bn": "ভুল। প্রাচুর্য অনুযায়ী ওজনযুক্ত গড় নির্ণয় করতে হবে।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-relative-atomic-mass-isotope-x-option-b",
+      "text": {
+        "en": "150",
+        "bn": "১৫০"
+      },
+      "explanation": {
+        "en": "Incorrect. Calculate (146 × 25 + 154 × 75) ÷ 100.",
+        "bn": "ভুল। (১৪৬ × ২৫ + ১৫৪ × ৭৫) ÷ ১০০ হিসাব করতে হবে।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-relative-atomic-mass-isotope-x-option-c",
+      "text": {
+        "en": "152",
+        "bn": "১৫২"
+      },
+      "explanation": {
+        "en": "Correct. (146 × 25 + 154 × 75) ÷ 100 = 152.",
+        "bn": "সঠিক। (১৪৬ × ২৫ + ১৫৪ × ৭৫) ÷ ১০০ = ১৫২।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-relative-atomic-mass-isotope-x-option-d",
+      "text": {
+        "en": "153",
+        "bn": "১৫৩"
+      },
+      "explanation": {
+        "en": "Incorrect. The weighted mean is 152.",
+        "bn": "ভুল। ওজনযুক্ত গড় ১৫২।"
+      }
+    }
+  ],
+  "correct_answer": "ch03-textbook-mcq-relative-atomic-mass-isotope-x-option-c"
+}

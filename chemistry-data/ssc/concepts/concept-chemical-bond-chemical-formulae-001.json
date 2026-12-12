@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-chemical-bond-chemical-formulae-001",
+  "title_en": "Chemical Formula of Compounds",
+  "title_bn": "যৌগের রাসায়নিক সংকেত",
+  "description_en": "A chemical formula represents the elements and relative numbers of atoms or groups present in a substance.",
+  "description_bn": "রাসায়নিক সংকেত কোনো পদার্থে উপস্থিত মৌল এবং পরমাণু বা যৌগমূলকের আপেক্ষিক সংখ্যা প্রকাশ করে।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, printed pages 82–108."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, corresponding chapter section."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

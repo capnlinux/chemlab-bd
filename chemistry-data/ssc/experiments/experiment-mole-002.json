@@ -1,0 +1,80 @@
+{
+  "experiment_id": "experiment-mole-002",
+  "title_en": "Determination of Percentage of Water of Crystallization in Blue Vitriol",
+  "title_bn": "তুঁতের কেলাস পানির শতকরা পরিমাণ নির্ণয়",
+  "topic_ids": [
+    "topic-mole-percentage-yield-and-practicals-001",
+    "topic-mole-percentage-yield-and-practicals-001-bengali"
+  ],
+  "simulation_type": "qualitative_virtual_lab",
+  "objective": {
+    "en": "Determine the percentage of water of crystallization in blue vitriol (CuSO₄·5H₂O) by heating to anhydrous white CuSO₄.",
+    "bn": "নীল তুঁতেকে (CuSO₄·5H₂O) তাপ দিয়ে সাদা অনার্দ্র CuSO₄-এ পরিণত করে কেলাস পানির শতকরা পরিমাণ নির্ণয় করা।"
+  },
+  "textbook_observations": {
+    "en": [
+      "Blue crystalline CuSO₄·5H₂O turns white upon gentle heating as 5 molecules of water of crystallization evaporate: CuSO₄·5H₂O → CuSO₄ + 5H₂O.",
+      "Cooling inside a desiccator prevents moisture reabsorption; % water = [(b − c) / (b − a)] × 100% (theoretical = 36.07%)."
+    ],
+    "bn": [
+      "নীল দানাদার তুঁতেকে (CuSO₄·5H₂O) ধীরে ধীরে তাপ দিলে ৫ অণু কেলাস পানি বাষ্পীভূত হয়ে সাদা অনার্দ্র CuSO₄ উৎপন্ন হয়।",
+      "ডেসিকেটরে দ্রুত শীতল করলে পুনরায় জলীয় বাষ্প শোষণ রোধ হয়; কেলাস পানির শতকরা হার = [(b − c) / (b − a)] × 100% (তাত্ত্বিক মান 36.07%)।"
+    ]
+  },
+  "simulated_observations": {
+    "en": [
+      "Crucible mass = a g, crucible + blue vitriol = b g, after heating & cooling = c g.",
+      "Color transitions from bright blue to white powder."
+    ],
+    "bn": [
+      "খালি ক্রুসিবলের ভর a g, তুঁতেসহ ভর b g এবং তাপ দেওয়ার পর শীতল অবস্থায় ভর c g।",
+      "বর্ণ উজ্জ্বল নীল থেকে সাদা গুঁড়ায় পরিবর্তিত হয়।"
+    ]
+  },
+  "simulation_assumptions": {
+    "en": [
+      "All 5 water molecules evaporate without decomposing anhydrous CuSO₄."
+    ],
+    "bn": [
+      "অনার্দ্র CuSO₄ বিয়োজিত না হয়ে সম্পূর্ণ ৫ অণু পানি বাষ্পীভূত হয় বলে ধরা হয়েছে।"
+    ]
+  },
+  "explanation": {
+    "en": [
+      "Mass of blue vitriol = (b − a) g and mass of evaporated water = (b − c) g, giving % water = [(b − c) / (b − a)] × 100%."
+    ],
+    "bn": [
+      "তুঁতের ভর (b − a) g এবং অপসারিত পানির ভর (b − c) g হওয়ায় কেলাস পানির শতকরা পরিমাণ = [(b − c) / (b − a)] × 100%।"
+    ]
+  },
+  "scientific_notes": {
+    "en": [
+      "Molar mass of CuSO₄·5H₂O = 249.5 g/mol, of which 5 × 18 = 90 g is water (90 / 249.5 × 100 = 36.07%)."
+    ],
+    "bn": [
+      "CuSO₄·5H₂O-এর আণবিক ভর 249.5, যার মধ্যে ৫ অণু পানির ভর 90 g (শতকরা হার 36.07%)।"
+    ]
+  },
+  "safety_notes": {
+    "en": [
+      "Educational virtual model; handle hot porcelain crucibles with tongs and cool in a desiccator."
+    ],
+    "bn": [
+      "শিক্ষামূলক ভার্চুয়াল মডেল; উত্তপ্ত পোর্সেলিন ক্রুসিবল চিমটা দিয়ে ধরতে হবে এবং ডেসিকেটরে ঠান্ডা করতে হবে।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 136–139."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 136–139."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

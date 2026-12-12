@@ -1,0 +1,54 @@
+{
+  "element_id": "element-106",
+  "atomic_number": 106,
+  "symbol": "Sg",
+  "name_en": "Seaborgium",
+  "name_bn": "সিবর্গিয়াম",
+  "group": 6,
+  "period": 7,
+  "block": "d",
+  "element_category": "transition_metal",
+  "standard_atomic_weight": {
+    "status": "not_assigned"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Rn] 5f14 6d4 7s2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    12,
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "CIAAW assigns no standard atomic weight to this element."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Reference for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-seaborgium-element",
+      "reference_role": "supporting_source",
+      "notes": "Reference for element identity, periodic position and representative mass number."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "RSC lists bracketed relative atomic mass [269], stored separately as representative mass number.",
+    "CIAAW assigns no standard atomic weight.",
+    "Scientific record requires review before publication."
+  ],
+  "representative_mass_number": 269
+}

@@ -1,0 +1,287 @@
+{
+  "content_id": "content-chemical-bond-chemical-formulae-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Chemical Formula of Compounds",
+  "title_bn": "যৌগের রাসায়নিক সংকেত",
+  "content_en": {
+    "definition": "A chemical formula represents the elements present in a substance and, where applicable, the relative number of atoms or ions represented by the formula.",
+    "explanation": [
+      "A chemical formula expresses a molecule of an element or compound using element symbols, radical formulas, and subscript numbers written in English numerals at the lower right.",
+      "Rule (a) — Elements: Write the number of atoms in an elemental molecule as a subscript (e.g., N₂ for nitrogen, O₃ for ozone). Metals and inert gases do not form multi-atom molecules and are written by symbol alone (e.g., Fe, He).",
+      "Rule (b) — Criss-Cross Rule: When two elements or radicals have valencies not divisible by a common factor, write their symbols side by side and place each one's valency as a subscript on the other (omitting 1). Enclose repeated polyatomic radicals in parentheses (e.g., Al₂O₃, CaCl₂, Mg₃(PO₄)₂, (NH₄)₃PO₄, Al₂(SO₄)₃).",
+      "Rule (c) — Common Divisor Simplification: When both valencies share a common divisor, divide both by that greatest common factor before writing subscripts (e.g., CO₂ from C=4, O=2; FeSO₄ from Fe=2, SO₄²⁻=2; BN from B=3, N=3)."
+    ],
+    "examples": [
+      {
+        "example": "Aluminium oxide, Al₂O₃",
+        "explanation": "Aluminium has valency 3 and oxygen has valency 2. Crossing the valencies gives Al₂O₃."
+      },
+      {
+        "example": "Calcium chloride, CaCl₂",
+        "explanation": "Calcium has valency 2 and chlorine has valency 1. The simplest ratio is one calcium to two chlorine atoms."
+      },
+      {
+        "example": "Magnesium phosphate, Mg₃(PO₄)₂",
+        "explanation": "Magnesium has valency 2 and phosphate has valency 3. Two phosphate groups require three magnesium ions for charge balance."
+      },
+      {
+        "example": "Aluminium sulfate, Al₂(SO₄)₃",
+        "explanation": "Aluminium has valency 3 and sulfate has valency 2. Brackets show that three complete sulfate groups are present in the formula unit."
+      }
+    ],
+    "summary": "Chemical formulae use element symbols and subscripts. Valencies can help determine the simplest ratio; brackets group repeated polyatomic radicals.",
+    "sections": [
+      {
+        "id": "chemical-formulae",
+        "title": "Chemical Formula of Compounds",
+        "paragraphs": [
+          "A chemical formula expresses a molecule of an element or compound using element symbols, radical formulas, and subscript numbers written in English numerals at the lower right.",
+          "Rule (a) — Elements: Write the number of atoms in an elemental molecule as a subscript (e.g., N₂ for nitrogen, O₃ for ozone). Metals and inert gases do not form multi-atom molecules and are written by symbol alone (e.g., Fe, He).",
+          "Rule (b) — Criss-Cross Rule: When two elements or radicals have valencies not divisible by a common factor, write their symbols side by side and place each one's valency as a subscript on the other (omitting 1). Enclose repeated polyatomic radicals in parentheses (e.g., Al₂O₃, CaCl₂, Mg₃(PO₄)₂, (NH₄)₃PO₄, Al₂(SO₄)₃).",
+          "Rule (c) — Common Divisor Simplification: When both valencies share a common divisor, divide both by that greatest common factor before writing subscripts (e.g., CO₂ from C=4, O=2; FeSO₄ from Fe=2, SO₄²⁻=2; BN from B=3, N=3)."
+        ],
+        "tables": [
+          {
+            "id": "table-5-04a-chemical-formula-rules",
+            "title": "Rules and Textbook Examples for Writing Chemical Formulae",
+            "columns": [
+              "Rule",
+              "Components & Valencies",
+              "Derivation",
+              "Final Formula"
+            ],
+            "rows": [
+              [
+                "Rule (a): Elemental molecule",
+                "Nitrogen (2 atoms), Ozone (3 atoms)",
+                "Subscript at lower right",
+                "N₂, O₃"
+              ],
+              [
+                "Rule (a): Monatomic element",
+                "Iron (metal), Helium (inert gas)",
+                "Symbol only",
+                "Fe, He"
+              ],
+              [
+                "Rule (b): Criss-cross",
+                "Al (3) + O (2)",
+                "No common divisor → Al₂O₃",
+                "Al₂O₃"
+              ],
+              [
+                "Rule (b): Omit subscript 1",
+                "Ca (2) + Cl (1)",
+                "Ca₁Cl₂ → omit 1",
+                "CaCl₂"
+              ],
+              [
+                "Rule (b): Radical in brackets",
+                "Mg (2) + PO₄³⁻ (3)",
+                "Enclose PO₄ in parentheses",
+                "Mg₃(PO₄)₂"
+              ],
+              [
+                "Rule (b): Repeated radicals",
+                "NH₄⁺ (1) + PO₄³⁻ (3); Al (3) + SO₄²⁻ (2)",
+                "Enclose repeated radicals in ( )",
+                "(NH₄)₃PO₄, Al₂(SO₄)₃"
+              ],
+              [
+                "Rule (c): Divide by 2",
+                "C (4) + O (2)",
+                "Divide by 2 → C₁O₂",
+                "CO₂"
+              ],
+              [
+                "Rule (c): Divide by 2",
+                "Fe²⁺ (2) + SO₄²⁻ (2)",
+                "Divide by 2 → Fe₁(SO₄)₁",
+                "FeSO₄"
+              ],
+              [
+                "Rule (c): Divide by 3",
+                "B (3) + N (3)",
+                "Divide by 3 → B₁N₁",
+                "BN"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "Aluminium oxide, Al₂O₃",
+            "explanation": "Aluminium has valency 3 and oxygen has valency 2. Crossing the valencies gives Al₂O₃."
+          },
+          {
+            "example": "Calcium chloride, CaCl₂",
+            "explanation": "Calcium has valency 2 and chlorine has valency 1. The simplest ratio is one calcium to two chlorine atoms."
+          },
+          {
+            "example": "Magnesium phosphate, Mg₃(PO₄)₂",
+            "explanation": "Magnesium has valency 2 and phosphate has valency 3. Two phosphate groups require three magnesium ions for charge balance."
+          },
+          {
+            "example": "Aluminium sulfate, Al₂(SO₄)₃",
+            "explanation": "Aluminium has valency 3 and sulfate has valency 2. Brackets show that three complete sulfate groups are present in the formula unit."
+          }
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "Explain what a chemical formula represents.",
+      "Interpret element symbols and subscripts.",
+      "Use valencies to write simple compound formulae.",
+      "Use brackets correctly for repeated polyatomic radicals."
+    ]
+  },
+  "content_bn": {
+    "definition": "কোনো পদার্থে কোন কোন মৌল রয়েছে এবং সংকেত অনুযায়ী তাদের পরমাণু বা আয়নের অনুপাত কী, তা রাসায়নিক সংকেত প্রকাশ করে।",
+    "explanation": [
+      "মৌল বা যৌগমূলকের প্রতীক বা সংকেত এবং অণুতে তাদের সংখ্যার মাধ্যমে কোনো যৌগের অণুকে প্রকাশ করাই হলো রাসায়নিক সংকেত। পরমাণু বা যৌগমূলকের সংখ্যা ইংরেজি হরফে সংকেতের নিচে ডান পাশে ছোট করে (Subscript) লেখা হয়।",
+      "নিয়ম (a) — মৌলের অণু: কোনো মৌলের একটি অণুতে যতগুলো পরমাণু থাকে তা প্রতীকের নিচে ডান পাশে লিখতে হয় (যেমন— N₂, O₃)। ধাতু ও নিষ্ক্রিয় গ্যাস অণু গঠন করে না বলে শুধু প্রতীক লেখা হয় (যেমন— Fe, He)।",
+      "নিয়ম (b) — আড়াআড়ি যোজনী: দুটি মৌল বা যৌগমূলকের যোজনী কোনো সাধারণ সংখ্যা দ্বারা বিভাজ্য না হলে একটির পাশে অপরটির যোজনী নিচে ডান পাশে লিখতে হয় (1 লিখতে হয় না)। কোনো যৌগমূলক একাধিকবার থাকলে সেটিকে প্রথম বন্ধনীর ভেতরে রেখে বাইরে সংখ্যা লিখতে হয় (যেমন— Al₂O₃, CaCl₂, Mg₃(PO₄)₂, (NH₄)₃PO₄, Al₂(SO₄)₃)।",
+      "নিয়ম (c) — সাধারণ সংখ্যা দিয়ে ভাগ: দুটি মৌল বা মূলকের যোজনী কোনো সাধারণ সংখ্যা দিয়ে বিভাজ্য হলে যোজনীগুলোকে সেই সাধারণ সংখ্যা দিয়ে ভাগ করে ভাগফল লিখতে হয় (যেমন— CO₂, FeSO₄, BN)।"
+    ],
+    "examples": [
+      {
+        "example": "অ্যালুমিনিয়াম অক্সাইড, Al₂O₃",
+        "explanation": "অ্যালুমিনিয়ামের যোজনী ৩ এবং অক্সিজেনের যোজনী ২। ক্রস-ওভার করলে Al₂O₃ পাওয়া যায়।"
+      },
+      {
+        "example": "ক্যালসিয়াম ক্লোরাইড, CaCl₂",
+        "explanation": "ক্যালসিয়ামের যোজনী ২ এবং ক্লোরিনের যোজনী ১। সরলতম অনুপাত হলো একটি ক্যালসিয়াম ও দুটি ক্লোরিন।"
+      },
+      {
+        "example": "ম্যাগনেসিয়াম ফসফেট, Mg₃(PO₄)₂",
+        "explanation": "ম্যাগনেসিয়ামের যোজনী ২ এবং ফসফেটের যোজনী ৩। আধানের ভারসাম্যের জন্য দুটি ফসফেট যৌগমূলকের সঙ্গে তিনটি ম্যাগনেসিয়াম আয়ন থাকে।"
+      },
+      {
+        "example": "অ্যালুমিনিয়াম সালফেট, Al₂(SO₄)₃",
+        "explanation": "অ্যালুমিনিয়ামের যোজনী ৩ এবং সালফেটের যোজনী ২। বন্ধনী দ্বারা তিনটি সম্পূর্ণ সালফেট যৌগমূলক বোঝানো হয়েছে।"
+      }
+    ],
+    "summary": "রাসায়নিক সংকেতে মৌলের প্রতীক ও সাবস্ক্রিপ্ট ব্যবহৃত হয়। যোজনী থেকে সরলতম অনুপাত নির্ণয় করা যায়; একাধিক বহুপরমাণুক যৌগমূলক বোঝাতে বন্ধনী ব্যবহার করা হয়।",
+    "sections": [
+      {
+        "id": "chemical-formulae",
+        "title": "যৌগের রাসায়নিক সংকেত",
+        "paragraphs": [
+          "মৌল বা যৌগমূলকের প্রতীক বা সংকেত এবং অণুতে তাদের সংখ্যার মাধ্যমে কোনো যৌগের অণুকে প্রকাশ করাই হলো রাসায়নিক সংকেত। পরমাণু বা যৌগমূলকের সংখ্যা ইংরেজি হরফে সংকেতের নিচে ডান পাশে ছোট করে (Subscript) লেখা হয়।",
+          "নিয়ম (a) — মৌলের অণু: কোনো মৌলের একটি অণুতে যতগুলো পরমাণু থাকে তা প্রতীকের নিচে ডান পাশে লিখতে হয় (যেমন— N₂, O₃)। ধাতু ও নিষ্ক্রিয় গ্যাস অণু গঠন করে না বলে শুধু প্রতীক লেখা হয় (যেমন— Fe, He)।",
+          "নিয়ম (b) — আড়াআড়ি যোজনী: দুটি মৌল বা যৌগমূলকের যোজনী কোনো সাধারণ সংখ্যা দ্বারা বিভাজ্য না হলে একটির পাশে অপরটির যোজনী নিচে ডান পাশে লিখতে হয় (1 লিখতে হয় না)। কোনো যৌগমূলক একাধিকবার থাকলে সেটিকে প্রথম বন্ধনীর ভেতরে রেখে বাইরে সংখ্যা লিখতে হয় (যেমন— Al₂O₃, CaCl₂, Mg₃(PO₄)₂, (NH₄)₃PO₄, Al₂(SO₄)₃)।",
+          "নিয়ম (c) — সাধারণ সংখ্যা দিয়ে ভাগ: দুটি মৌল বা মূলকের যোজনী কোনো সাধারণ সংখ্যা দিয়ে বিভাজ্য হলে যোজনীগুলোকে সেই সাধারণ সংখ্যা দিয়ে ভাগ করে ভাগফল লিখতে হয় (যেমন— CO₂, FeSO₄, BN)।"
+        ],
+        "tables": [
+          {
+            "id": "table-5-04a-chemical-formula-rules",
+            "title": "রাসায়নিক সংকেত লেখার নিয়ম ও পাঠ্যবইয়ের উদাহরণ",
+            "columns": [
+              "নিয়ম",
+              "উপাদান ও যোজনী",
+              "গঠন প্রক্রিয়া",
+              "চূড়ান্ত সংকেত"
+            ],
+            "rows": [
+              [
+                "নিয়ম (a): মৌলিক অণু",
+                "নাইট্রোজেন (২টি), ওজোন (৩টি পরমাণু)",
+                "ডান পাশে নিচে সাবস্ক্রিপ্ট",
+                "N₂, O₃"
+              ],
+              [
+                "নিয়ম (a): একপরমাণুক মৌল",
+                "আয়রন (ধাতু), হিলিয়াম (নিষ্ক্রিয় গ্যাস)",
+                "শুধু প্রতীক",
+                "Fe, He"
+              ],
+              [
+                "নিয়ম (b): যোজনী বিনিময়",
+                "Al (3) + O (2)",
+                "সাধারণ উৎপাদক নেই → Al₂O₃",
+                "Al₂O₃"
+              ],
+              [
+                "নিয়ম (b): 1 বর্জন",
+                "Ca (2) + Cl (1)",
+                "Ca₁Cl₂ → 1 লেখা হয় না",
+                "CaCl₂"
+              ],
+              [
+                "নিয়ম (b): যৌগমূলকে বন্ধনী",
+                "Mg (2) + PO₄³⁻ (3)",
+                "PO₄ কে প্রথম বন্ধনীতে রাখা",
+                "Mg₃(PO₄)₂"
+              ],
+              [
+                "নিয়ম (b): একাধিক যৌগমূলক",
+                "NH₄⁺ (1) + PO₄³⁻ (3); Al (3) + SO₄²⁻ (2)",
+                "একাধিক মূলক ( )-এর ভেতরে",
+                "(NH₄)₃PO₄, Al₂(SO₄)₃"
+              ],
+              [
+                "নিয়ম (c): 2 দিয়ে ভাগ",
+                "C (4) + O (2)",
+                "2 দিয়ে ভাগ → C₁O₂",
+                "CO₂"
+              ],
+              [
+                "নিয়ম (c): 2 দিয়ে ভাগ",
+                "Fe²⁺ (2) + SO₄²⁻ (2)",
+                "2 দিয়ে ভাগ → Fe₁(SO₄)₁",
+                "FeSO₄"
+              ],
+              [
+                "নিয়ম (c): 3 দিয়ে ভাগ",
+                "B (3) + N (3)",
+                "3 দিয়ে ভাগ → B₁N₁",
+                "BN"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "অ্যালুমিনিয়াম অক্সাইড, Al₂O₃",
+            "explanation": "অ্যালুমিনিয়ামের যোজনী ৩ এবং অক্সিজেনের যোজনী ২। ক্রস-ওভার করলে Al₂O₃ পাওয়া যায়।"
+          },
+          {
+            "example": "ক্যালসিয়াম ক্লোরাইড, CaCl₂",
+            "explanation": "ক্যালসিয়ামের যোজনী ২ এবং ক্লোরিনের যোজনী ১। সরলতম অনুপাত হলো একটি ক্যালসিয়াম ও দুটি ক্লোরিন।"
+          },
+          {
+            "example": "ম্যাগনেসিয়াম ফসফেট, Mg₃(PO₄)₂",
+            "explanation": "ম্যাগনেসিয়ামের যোজনী ২ এবং ফসফেটের যোজনী ৩। আধানের ভারসাম্যের জন্য দুটি ফসফেট যৌগমূলকের সঙ্গে তিনটি ম্যাগনেসিয়াম আয়ন থাকে।"
+          },
+          {
+            "example": "অ্যালুমিনিয়াম সালফেট, Al₂(SO₄)₃",
+            "explanation": "অ্যালুমিনিয়ামের যোজনী ৩ এবং সালফেটের যোজনী ২। বন্ধনী দ্বারা তিনটি সম্পূর্ণ সালফেট যৌগমূলক বোঝানো হয়েছে।"
+          }
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "রাসায়নিক সংকেত কী প্রকাশ করে তা ব্যাখ্যা করতে পারা।",
+      "মৌলের প্রতীক ও সাবস্ক্রিপ্টের অর্থ বুঝতে পারা।",
+      "যোজনী ব্যবহার করে সরল যৌগের সংকেত লিখতে পারা।",
+      "একাধিক বহুপরমাণুক যৌগমূলকের ক্ষেত্রে সঠিকভাবে বন্ধনী ব্যবহার করতে পারা।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 5, Section 5.4. Original bilingual explanation; textbook used for curriculum coverage and verification.",
+      "printed_page": "87-89"
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, অধ্যায় ৫, ৫.৪. Original bilingual explanation; textbook used for curriculum coverage and verification.",
+      "printed_page": "87-89"
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

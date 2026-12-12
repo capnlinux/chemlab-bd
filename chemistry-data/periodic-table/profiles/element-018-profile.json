@@ -1,0 +1,374 @@
+{
+  "profile_id": "element-018-profile",
+  "element_id": "element-018",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "argon-physical-state",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Gas at 20 °C",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-argon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "State reported by the Royal Society of Chemistry at 20 °C."
+    },
+    {
+      "property_id": "argon-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Colourless and odourless gas",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-argon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "Description of argon in its gaseous state, as reported by the Royal Society of Chemistry."
+    },
+    {
+      "property_id": "argon-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "83.8",
+      "value_type": "quantitative",
+      "unit": "K",
+      "source_references": [
+        {
+          "source_id": "src-nist-argon-phase-data",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-rsc-argon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "NIST phase-change record; TRC-assigned uncertainty is 0.3 K. Pressure conditions should be checked during scientific review."
+    },
+    {
+      "property_id": "argon-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "87.28",
+      "value_type": "quantitative",
+      "unit": "K",
+      "source_references": [
+        {
+          "source_id": "src-nist-argon-phase-data",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-rsc-argon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "NIST reports this measurement with TRC-assigned uncertainty of 0.02 K. Pressure conditions should be checked during scientific review.",
+      "notes": "NIST also reports 87.5 K with uncertainty 0.3 K; RSC reports 87.302 K. These source-specific values are retained for review."
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "argon-chemical-monatomic",
+      "title_en": "Monatomic noble gas",
+      "content_en": "Argon is a noble gas whose gaseous form consists of individual Ar atoms rather than molecules such as O2 or N2. Its neutral atom has a complete outer electron shell.",
+      "curriculum_alignment": "both",
+      "source_references": [
+        {
+          "source_id": "src-rsc-argon-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "একপরমাণুক নিষ্ক্রিয় গ্যাস",
+      "content_bn": "আর্গন একটি নিষ্ক্রিয় গ্যাস। গ্যাসীয় অবস্থায় এটি O₂ বা N₂-এর মতো অণু হিসেবে নয়, বরং পৃথক Ar পরমাণু হিসেবে থাকে। এর নিরপেক্ষ পরমাণুর বহিঃস্থ ইলেকট্রন খোলক পূর্ণ।"
+    },
+    {
+      "claim_id": "argon-chemical-reactivity",
+      "title_en": "Very low chemical reactivity",
+      "content_en": "Argon is extremely unreactive under ordinary conditions because its outer electron shell is complete. However, it should not be described as absolutely incapable of forming compounds: rare argon-containing compounds have been reported under specialised conditions.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-argon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "notes": "The Royal Society of Chemistry discusses argon fluorohydride as an exceptional example.",
+      "title_bn": "অত্যন্ত কম রাসায়নিক সক্রিয়তা",
+      "content_bn": "বহিঃস্থ ইলেকট্রন খোলক পূর্ণ থাকায় সাধারণ অবস্থায় আর্গন অত্যন্ত কম রাসায়নিক সক্রিয়তা প্রদর্শন করে। তবে একে সম্পূর্ণভাবে যৌগ গঠনে অক্ষম বলা ঠিক নয়; বিশেষায়িত অবস্থায় আর্গনযুক্ত বিরল যৌগের অস্তিত্বের প্রতিবেদন রয়েছে।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "argon-welding",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "argon-application-welding",
+        "title_en": "Protective atmosphere in welding",
+        "content_en": "Argon is used to provide an atmosphere that limits unwanted reactions between hot metal and components of air during certain welding processes.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-argon-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "ওয়েল্ডিংয়ে সুরক্ষামূলক পরিবেশ",
+        "content_bn": "কিছু ওয়েল্ডিং প্রক্রিয়ায় উত্তপ্ত ধাতুর সঙ্গে বায়ুর উপাদানগুলোর অনাকাঙ্ক্ষিত বিক্রিয়া সীমিত করতে আর্গন গ্যাসের সুরক্ষামূলক পরিবেশ ব্যবহার করা হয়।"
+      },
+      "limitations": [
+        "This describes an industrial application, not instructions for operating welding equipment."
+      ]
+    },
+    {
+      "application_id": "argon-reactive-metal-production",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "argon-application-metal-production",
+        "title_en": "Production of reactive metals",
+        "content_en": "Argon can provide a low-reactivity atmosphere during the production or processing of reactive metals, including titanium.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-argon-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "সক্রিয় ধাতু উৎপাদন",
+        "content_bn": "টাইটানিয়ামসহ সক্রিয় ধাতুর উৎপাদন বা প্রক্রিয়াকরণের সময় কম রাসায়নিক সক্রিয়তাযুক্ত পরিবেশ তৈরি করতে আর্গন ব্যবহার করা যায়।"
+      }
+    },
+    {
+      "application_id": "argon-lighting",
+      "application_category": "technological",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "argon-application-lighting",
+        "title_en": "Lighting",
+        "content_en": "Argon is used in certain incandescent and gas-discharge lighting systems. In incandescent bulbs, it helps protect the filament from oxidation.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-argon-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "আলোকসজ্জায় ব্যবহার",
+        "content_bn": "কিছু ভাস্বর বাতি ও গ্যাস-নিঃসরণ বাতিতে আর্গন ব্যবহৃত হয়। ভাস্বর বাতিতে এটি ফিলামেন্টকে জারণ থেকে রক্ষা করতে সাহায্য করে।"
+      },
+      "limitations": [
+        "Different lamp designs use different gas mixtures and operating principles."
+      ]
+    },
+    {
+      "application_id": "argon-insulating-windows",
+      "application_category": "technological",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "argon-application-windows",
+        "title_en": "Insulating window units",
+        "content_en": "Argon gas is used in the space between panes of some double-glazed windows to improve their insulating performance.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-argon-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "তাপ নিরোধক জানালায় ব্যবহার",
+        "content_bn": "কিছু দ্বিস্তর কাচের জানালায় দুটি কাচের মাঝের ফাঁকা স্থানে আর্গন গ্যাস ব্যবহার করা হয়, যা তাপ নিরোধক কার্যক্ষমতা বাড়াতে সাহায্য করে।"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "argon-discovery-history",
+      "title_en": "Observation and discovery of argon",
+      "content_en": "In 1785, Henry Cavendish observed that a small portion of air remained unreactive during his investigations. The gas was not identified as a new element at that time. In 1894, Lord Rayleigh and William Ramsay identified argon as a new element. These events represent an earlier observation and the later scientific discovery.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-argon-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-ciaaw-argon-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "আর্গনের পর্যবেক্ষণ ও আবিষ্কার",
+      "content_bn": "১৭৮৫ সালে হেনরি ক্যাভেন্ডিশ তাঁর গবেষণায় লক্ষ্য করেন যে বায়ুর একটি ক্ষুদ্র অংশ বিক্রিয়াহীন থেকে যায়। তখন গ্যাসটিকে নতুন মৌল হিসেবে শনাক্ত করা হয়নি। ১৮৯৪ সালে লর্ড র‍্যালে ও উইলিয়াম র‍্যামজি আর্গনকে নতুন মৌল হিসেবে শনাক্ত করেন। প্রথম ঘটনাটি ছিল আগের পর্যবেক্ষণ, আর দ্বিতীয়টি ছিল পরবর্তী বৈজ্ঞানিক আবিষ্কার।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "argon-name-origin",
+      "title_en": "Origin of the name argon",
+      "content_en": "The name argon comes from the Greek word argos, meaning lazy or inactive. The name refers to the element's very low chemical reactivity under ordinary conditions.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-argon-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-rsc-argon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "আর্গন নামের উৎপত্তি",
+      "content_bn": "Argon নামটি গ্রিক শব্দ argos থেকে এসেছে, যার অর্থ অলস বা নিষ্ক্রিয়। সাধারণ অবস্থায় মৌলটির অত্যন্ত কম রাসায়নিক সক্রিয়তার কারণে এই নাম দেওয়া হয়েছে।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "argon-biological-role",
+      "title_en": "Biological role",
+      "content_en": "Argon has no known biological role in living organisms.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-argon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "জৈবিক ভূমিকা",
+      "content_bn": "জীবদেহে আর্গনের কোনো জৈবিক ভূমিকা এখনো জানা যায়নি।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "argon-atmospheric-abundance",
+      "title_en": "Argon in Earth's atmosphere",
+      "content_en": "Argon makes up approximately 0.94% of Earth's atmosphere and is the third most abundant gas in dry air. Much of atmospheric argon-40 has accumulated through the radioactive decay of potassium-40 in geological materials.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-argon-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-ciaaw-argon-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পৃথিবীর বায়ুমণ্ডলে আর্গন",
+      "content_bn": "পৃথিবীর বায়ুমণ্ডলের প্রায় ০.৯৪% আর্গন এবং শুষ্ক বায়ুতে এটি তৃতীয় সর্বাধিক পরিমাণে থাকা গ্যাস। ভূতাত্ত্বিক পদার্থে পটাশিয়াম-৪০-এর তেজস্ক্রিয় ক্ষয়ের ফলে বায়ুমণ্ডলের আর্গন-৪০-এর একটি বড় অংশ জমা হয়েছে।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "argon-isotopes",
+      "title_en": "Natural isotopes",
+      "content_en": "Naturally occurring argon includes the isotopes argon-36, argon-38 and argon-40. Their relative abundances vary among terrestrial materials, which contributes to the interval standard atomic weight of argon.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-argon-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রাকৃতিক আইসোটোপ",
+      "content_bn": "প্রাকৃতিক আর্গনে আর্গন-৩৬, আর্গন-৩৮ ও আর্গন-৪০ আইসোটোপ থাকে। পৃথিবীর বিভিন্ন পদার্থে এদের আপেক্ষিক প্রাচুর্য ভিন্ন হয়, যা আর্গনের প্রমিত পারমাণবিক ভরের একটি পরিসর থাকার কারণ।"
+    },
+    {
+      "claim_id": "argon-noble-gas-position",
+      "title_en": "A complete outer shell",
+      "content_en": "A neutral argon atom has 18 electrons, with shell distribution 2, 8, 8. Its outer shell is complete, helping explain its low chemical reactivity and its position in Group 18.",
+      "curriculum_alignment": "both",
+      "source_references": [
+        {
+          "source_id": "src-rsc-argon-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পূর্ণ বহিঃস্থ ইলেকট্রন খোলক",
+      "content_bn": "একটি নিরপেক্ষ আর্গন পরমাণুতে ১৮টি ইলেকট্রন থাকে এবং খোলক বিন্যাস ২, ৮, ৮। এর বহিঃস্থ খোলক পূর্ণ, যা এর কম রাসায়নিক সক্রিয়তা এবং ১৮তম গ্রুপে অবস্থান ব্যাখ্যা করতে সাহায্য করে।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "argon-ssc-introduction",
+      "learning_level": "ssc",
+      "title_bn": "আর্গন: পরিচিতি ও ইলেকট্রন বিন্যাস",
+      "content_bn": "আর্গনের পারমাণবিক সংখ্যা ১৮। একটি নিরপেক্ষ আর্গন পরমাণুতে ১৮টি প্রোটন ও ১৮টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস 1s² 2s² 2p⁶ 3s² 3p⁶ এবং খোলকভিত্তিক বিন্যাস ২, ৮, ৮। বাইরের খোলক পূর্ণ থাকায় আর্গন সাধারণ অবস্থায় খুব কম রাসায়নিক বিক্রিয়া করে। তাই এটি পর্যায় সারণির ১৮তম গ্রুপ বা নিষ্ক্রিয় গ্যাস পরিবারের সদস্য। সাধারণ তাপমাত্রায় আর্গন বর্ণহীন ও গন্ধহীন গ্যাস হিসেবে থাকে। পৃথিবীর বায়ুমণ্ডলে এর পরিমাণ প্রায় ০.৯৪ শতাংশ।",
+      "content_en": "Argon has atomic number 18. A neutral argon atom contains 18 protons and 18 electrons. Its electron configuration is 1s² 2s² 2p⁶ 3s² 3p⁶, and its shell distribution is 2, 8, 8. Because its outer shell is complete, argon has very low chemical reactivity under ordinary conditions. It belongs to Group 18, the noble gases. At ordinary temperatures, argon is a colourless and odourless gas. It makes up approximately 0.94% of Earth's atmosphere.",
+      "curriculum_alignment": "both",
+      "source_references": [
+        {
+          "source_id": "src-rsc-argon-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "key_concepts": [
+        "atomic number",
+        "electron configuration",
+        "shell distribution",
+        "complete outer shell",
+        "Group 18",
+        "noble gases",
+        "atmospheric abundance"
+      ]
+    }
+  ],
+  "notes": [
+    "This profile is an educational draft and has not been scientifically reviewed or published.",
+    "The NIST and RSC phase-change values are retained with their source-specific precision and require review.",
+    "Argon is extremely unreactive under ordinary conditions, but it is not absolutely incapable of forming compounds.",
+    "The CIAAW atomic-weight interval is [39.792, 39.963]; do not replace it with a single rounded value.",
+    "The Bengali element name should be checked against the relevant NCTB textbook before publication."
+  ]
+}

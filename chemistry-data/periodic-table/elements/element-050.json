@@ -1,0 +1,52 @@
+{
+  "element_id": "element-050",
+  "atomic_number": 50,
+  "symbol": "Sn",
+  "name_en": "Tin",
+  "name_bn": "টিন",
+  "group": 14,
+  "period": 5,
+  "block": "p",
+  "element_category": "post_transition_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "118.710"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Kr] 4d10 5s2 5p2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    18,
+    4
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for standard atomic weight and its uncertainty or assignment status."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-tin-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 118.710(7), uncertainty ±0.007.",
+    "CIAAW footnote g: geological and biological materials may have isotope compositions outside the normal range, with deviations that can exceed the stated uncertainty.",
+    "Scientific record requires review before publication."
+  ]
+}

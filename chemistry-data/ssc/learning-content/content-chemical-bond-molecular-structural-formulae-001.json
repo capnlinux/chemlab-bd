@@ -1,0 +1,205 @@
+{
+  "content_id": "content-chemical-bond-molecular-structural-formulae-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Molecular Formula and Structural Formula",
+  "title_bn": "আণবিক সংকেত ও গাঠনিক সংকেত",
+  "content_en": {
+    "definition": "A molecular formula shows the kinds and numbers of atoms in a molecule, while a structural formula represents how the atoms are connected.",
+    "explanation": [
+      "A molecular formula gives the element symbols and the number of atoms of each element in one molecule. It does not, by itself, show the arrangement of the atoms or the bonds between them.",
+      "A structural formula represents how atoms are connected. Lines are commonly used to represent covalent bonds between atoms.",
+      "Propane has molecular formula C₃H₈. Its structural formula shows three carbon atoms connected in a chain, with hydrogen atoms bonded to the carbon atoms.",
+      "Water has molecular formula H₂O. Its structural representation shows one oxygen atom connected to two hydrogen atoms.",
+      "Methane has molecular formula CH₄. Its structural representation shows one carbon atom connected to four hydrogen atoms.",
+      "A molecular formula and a structural formula provide different information: the first gives composition, while the second gives connectivity."
+    ],
+    "examples": [
+      {
+        "example": "Propane, C₃H₈",
+        "explanation": "The molecular formula gives three carbon atoms and eight hydrogen atoms. The structural formula shows the three-carbon chain and its C–H bonds."
+      },
+      {
+        "example": "Water, H₂O",
+        "explanation": "The molecular formula gives two hydrogen atoms and one oxygen atom. The structural formula shows the two O–H connections."
+      },
+      {
+        "example": "Methane, CH₄",
+        "explanation": "The molecular formula gives one carbon atom and four hydrogen atoms. The structural formula shows four C–H connections."
+      }
+    ],
+    "summary": "A molecular formula describes molecular composition. A structural formula shows how the atoms are connected.",
+    "sections": [
+      {
+        "id": "molecular-structural-formulae",
+        "title": "Molecular Formula and Structural Formula",
+        "paragraphs": [
+          "A molecular formula gives the element symbols and the number of atoms of each element in one molecule. It does not, by itself, show the arrangement of the atoms or the bonds between them.",
+          "A structural formula represents how atoms are connected. Lines are commonly used to represent covalent bonds between atoms.",
+          "Propane has molecular formula C₃H₈. Its structural formula shows three carbon atoms connected in a chain, with hydrogen atoms bonded to the carbon atoms.",
+          "Water has molecular formula H₂O. Its structural representation shows one oxygen atom connected to two hydrogen atoms.",
+          "Methane has molecular formula CH₄. Its structural representation shows one carbon atom connected to four hydrogen atoms.",
+          "A molecular formula and a structural formula provide different information: the first gives composition, while the second gives connectivity."
+        ],
+        "tables": [
+          {
+            "id": "table-5-05-molecular-vs-structural",
+            "title": "Textbook Examples: Molecular Formula vs. Structural Formula",
+            "columns": [
+              "Compound",
+              "Molecular Formula",
+              "Bond-Line Structural Formula",
+              "Bonding Organization"
+            ],
+            "rows": [
+              [
+                "Propane",
+                "C₃H₈",
+                "H₃C–CH₂–CH₃ (3 carbons in a chain, each with 4 single covalent bonds)",
+                "2 C–C single bonds + 8 C–H single bonds (valency of each C = 4)"
+              ],
+              [
+                "Water",
+                "H₂O",
+                "H–O–H (bent structure)",
+                "2 O–H single covalent bonds (valency of O = 2, H = 1)"
+              ],
+              [
+                "Methane",
+                "CH₄",
+                "H–C(H)(H)–H (central C bonded to 4 H atoms)",
+                "4 C–H single covalent bonds (valency of C = 4, H = 1)"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "Propane, C₃H₈",
+            "explanation": "The molecular formula gives three carbon atoms and eight hydrogen atoms. The structural formula shows the three-carbon chain and its C–H bonds."
+          },
+          {
+            "example": "Water, H₂O",
+            "explanation": "The molecular formula gives two hydrogen atoms and one oxygen atom. The structural formula shows the two O–H connections."
+          },
+          {
+            "example": "Methane, CH₄",
+            "explanation": "The molecular formula gives one carbon atom and four hydrogen atoms. The structural formula shows four C–H connections."
+          }
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "Define molecular formula and structural formula.",
+      "Distinguish composition from atom connectivity.",
+      "Interpret the molecular and structural representations of propane, water and methane."
+    ]
+  },
+  "content_bn": {
+    "definition": "আণবিক সংকেত একটি অণুতে কোন কোন মৌলের কতটি পরমাণু আছে তা প্রকাশ করে; গাঠনিক সংকেত পরমাণুগুলো কীভাবে পরস্পরের সঙ্গে যুক্ত তা দেখায়।",
+    "explanation": [
+      "আণবিক সংকেতে একটি অণুতে প্রতিটি মৌলের প্রতীক এবং সেই মৌলের পরমাণুর সংখ্যা লেখা হয়। তবে শুধু আণবিক সংকেত থেকে পরমাণুগুলোর বিন্যাস বা তাদের মধ্যকার বন্ধন বোঝা যায় না।",
+      "গাঠনিক সংকেত পরমাণুগুলো কীভাবে পরস্পরের সঙ্গে যুক্ত তা প্রকাশ করে। সাধারণত রেখা দিয়ে পরমাণুর মধ্যকার সমযোজী বন্ধন দেখানো হয়।",
+      "প্রোপেনের আণবিক সংকেত C₃H₈। এর গাঠনিক সংকেতে তিনটি কার্বন পরমাণু শৃঙ্খলাকারে যুক্ত থাকে এবং কার্বনগুলোর সঙ্গে হাইড্রোজেন পরমাণু যুক্ত থাকে।",
+      "পানির আণবিক সংকেত H₂O। এর গাঠনিক রূপে একটি অক্সিজেন পরমাণুর সঙ্গে দুটি হাইড্রোজেন পরমাণু যুক্ত থাকে।",
+      "মিথেনের আণবিক সংকেত CH₄। এর গাঠনিক রূপে একটি কার্বন পরমাণুর সঙ্গে চারটি হাইড্রোজেন পরমাণু যুক্ত থাকে।",
+      "আণবিক সংকেত ও গাঠনিক সংকেত ভিন্ন তথ্য দেয়: প্রথমটি গঠনকারী পরমাণুর সংখ্যা জানায়, দ্বিতীয়টি পরমাণুগুলোর সংযোগ দেখায়।"
+    ],
+    "examples": [
+      {
+        "example": "প্রোপেন, C₃H₈",
+        "explanation": "আণবিক সংকেত থেকে তিনটি কার্বন ও আটটি হাইড্রোজেন পরমাণু বোঝা যায়। গাঠনিক সংকেতে তিন কার্বনের শৃঙ্খল ও C–H বন্ধন দেখানো হয়।"
+      },
+      {
+        "example": "পানি, H₂O",
+        "explanation": "আণবিক সংকেত থেকে দুটি হাইড্রোজেন ও একটি অক্সিজেন পরমাণু বোঝা যায়। গাঠনিক সংকেতে দুটি O–H সংযোগ দেখানো হয়।"
+      },
+      {
+        "example": "মিথেন, CH₄",
+        "explanation": "আণবিক সংকেত থেকে একটি কার্বন ও চারটি হাইড্রোজেন পরমাণু বোঝা যায়। গাঠনিক সংকেতে চারটি C–H সংযোগ দেখানো হয়।"
+      }
+    ],
+    "summary": "আণবিক সংকেত অণুর গঠনকারী পরমাণুর সংখ্যা প্রকাশ করে। গাঠনিক সংকেত পরমাণুগুলোর পারস্পরিক সংযোগ দেখায়।",
+    "sections": [
+      {
+        "id": "molecular-structural-formulae",
+        "title": "আণবিক সংকেত ও গাঠনিক সংকেত",
+        "paragraphs": [
+          "আণবিক সংকেতে একটি অণুতে প্রতিটি মৌলের প্রতীক এবং সেই মৌলের পরমাণুর সংখ্যা লেখা হয়। তবে শুধু আণবিক সংকেত থেকে পরমাণুগুলোর বিন্যাস বা তাদের মধ্যকার বন্ধন বোঝা যায় না।",
+          "গাঠনিক সংকেত পরমাণুগুলো কীভাবে পরস্পরের সঙ্গে যুক্ত তা প্রকাশ করে। সাধারণত রেখা দিয়ে পরমাণুর মধ্যকার সমযোজী বন্ধন দেখানো হয়।",
+          "প্রোপেনের আণবিক সংকেত C₃H₈। এর গাঠনিক সংকেতে তিনটি কার্বন পরমাণু শৃঙ্খলাকারে যুক্ত থাকে এবং কার্বনগুলোর সঙ্গে হাইড্রোজেন পরমাণু যুক্ত থাকে।",
+          "পানির আণবিক সংকেত H₂O। এর গাঠনিক রূপে একটি অক্সিজেন পরমাণুর সঙ্গে দুটি হাইড্রোজেন পরমাণু যুক্ত থাকে।",
+          "মিথেনের আণবিক সংকেত CH₄। এর গাঠনিক রূপে একটি কার্বন পরমাণুর সঙ্গে চারটি হাইড্রোজেন পরমাণু যুক্ত থাকে।",
+          "আণবিক সংকেত ও গাঠনিক সংকেত ভিন্ন তথ্য দেয়: প্রথমটি গঠনকারী পরমাণুর সংখ্যা জানায়, দ্বিতীয়টি পরমাণুগুলোর সংযোগ দেখায়।"
+        ],
+        "tables": [
+          {
+            "id": "table-5-05-molecular-vs-structural",
+            "title": "পাঠ্যবইয়ের উদাহরণ: আণবিক সংকেত ও গাঠনিক সংকেত",
+            "columns": [
+              "যৌগ",
+              "আণবিক সংকেত",
+              "গাঠনিক সংকেত",
+              "বন্ধন বিন্যাস"
+            ],
+            "rows": [
+              [
+                "প্রোপেন",
+                "C₃H₈",
+                "H₃C–CH₂–CH₃ (৩টি কার্বন শিকল আকারে যুক্ত, প্রতিটির যোজনী ৪)",
+                "২টি C–C একক বন্ধন + ৮টি C–H একক বন্ধন"
+              ],
+              [
+                "পানি",
+                "H₂O",
+                "H–O–H (কৌণিক গঠন)",
+                "২টি O–H একক সমযোজী বন্ধন (O-এর যোজনী ২, H-এর ১)"
+              ],
+              [
+                "মিথেন",
+                "CH₄",
+                "H–C(H)(H)–H (কেন্দ্রীয় C-এর সাথে ৪টি H যুক্ত)",
+                "৪টি C–H একক সমযোজী বন্ধন (C-এর যোজনী ৪, H-এর ১)"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "প্রোপেন, C₃H₈",
+            "explanation": "আণবিক সংকেত থেকে তিনটি কার্বন ও আটটি হাইড্রোজেন পরমাণু বোঝা যায়। গাঠনিক সংকেতে তিন কার্বনের শৃঙ্খল ও C–H বন্ধন দেখানো হয়।"
+          },
+          {
+            "example": "পানি, H₂O",
+            "explanation": "আণবিক সংকেত থেকে দুটি হাইড্রোজেন ও একটি অক্সিজেন পরমাণু বোঝা যায়। গাঠনিক সংকেতে দুটি O–H সংযোগ দেখানো হয়।"
+          },
+          {
+            "example": "মিথেন, CH₄",
+            "explanation": "আণবিক সংকেত থেকে একটি কার্বন ও চারটি হাইড্রোজেন পরমাণু বোঝা যায়। গাঠনিক সংকেতে চারটি C–H সংযোগ দেখানো হয়।"
+          }
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "আণবিক সংকেত ও গাঠনিক সংকেতের সংজ্ঞা দিতে পারা।",
+      "পরমাণুর গঠনগত সংখ্যা ও পারস্পরিক সংযোগের পার্থক্য বুঝতে পারা।",
+      "প্রোপেন, পানি ও মিথেনের আণবিক ও গাঠনিক সংকেত ব্যাখ্যা করতে পারা।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 5, Section 5.5. Original bilingual explanation; textbook used for curriculum coverage and verification.",
+      "printed_page": "89-90"
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, অধ্যায় ৫, ৫.৫. Original bilingual explanation; textbook used for curriculum coverage and verification.",
+      "printed_page": "89-90"
+    }
+  ],
+  "verification_status": "image_verification_pending",
+  "publication_status": "draft"
+}

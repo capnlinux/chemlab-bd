@@ -1,0 +1,87 @@
+{
+  "catalogue_id": "element-property-catalogue",
+  "version": "1.0.0",
+  "status": "draft",
+  "purpose": "Reusable definitions for physical properties in element educational profiles.",
+  "principles": [
+    "A catalogue entry does not assert that a property is known or applicable to every element.",
+    "Missing measurements must remain absent rather than being invented.",
+    "Every populated property requires sources supporting its specific value.",
+    "Measurement conditions must be recorded whenever scientifically relevant.",
+    "Generated property records must remain unverified until reviewed."
+  ],
+  "properties": [
+    {
+      "property_id": "physical-state",
+      "property_name": "Physical state",
+      "value_type": "qualitative",
+      "canonical_unit": null,
+      "conditions_required": true,
+      "condition_guidance": "Specify temperature and pressure."
+    },
+    {
+      "property_id": "appearance",
+      "property_name": "Appearance",
+      "value_type": "qualitative",
+      "canonical_unit": null,
+      "conditions_required": true,
+      "condition_guidance": "Specify relevant temperature, pressure and physical form."
+    },
+    {
+      "property_id": "density",
+      "property_name": "Density",
+      "value_type": "quantitative",
+      "canonical_unit": "kg/m3",
+      "conditions_required": true,
+      "condition_guidance": "Specify temperature, pressure and physical form or allotrope where relevant."
+    },
+    {
+      "property_id": "melting-point",
+      "property_name": "Melting point",
+      "value_type": "quantitative",
+      "canonical_unit": "K",
+      "conditions_required": true,
+      "condition_guidance": "Specify pressure and relevant allotrope or material form."
+    },
+    {
+      "property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value_type": "quantitative",
+      "canonical_unit": "K",
+      "conditions_required": true,
+      "condition_guidance": "Specify pressure and relevant molecular or material form."
+    },
+    {
+      "property_id": "electrical-conductivity",
+      "property_name": "Electrical conductivity",
+      "value_type": "quantitative",
+      "canonical_unit": "S/m",
+      "conditions_required": true,
+      "condition_guidance": "Specify temperature, material form and measurement direction where relevant."
+    },
+    {
+      "property_id": "thermal-conductivity",
+      "property_name": "Thermal conductivity",
+      "value_type": "quantitative",
+      "canonical_unit": "W/(m·K)",
+      "conditions_required": true,
+      "condition_guidance": "Specify temperature, material form and measurement direction where relevant."
+    },
+    {
+      "property_id": "hardness",
+      "property_name": "Hardness",
+      "value_type": "quantitative",
+      "canonical_unit": null,
+      "conditions_required": true,
+      "condition_guidance": "Specify the hardness scale, test method and material form. Do not assume a universal unit."
+    },
+    {
+      "property_id": "magnetic-properties",
+      "property_name": "Magnetic properties",
+      "value_type": "qualitative",
+      "canonical_unit": null,
+      "conditions_required": true,
+      "condition_guidance": "Describe the magnetic behaviour and relevant temperature or material conditions."
+    }
+  ]
+}

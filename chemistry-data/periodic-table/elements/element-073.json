@@ -1,0 +1,52 @@
+{
+  "element_id": "element-073",
+  "atomic_number": 73,
+  "symbol": "Ta",
+  "name_en": "Tantalum",
+  "name_bn": "ট্যান্টালাম",
+  "group": 5,
+  "period": 6,
+  "block": "d",
+  "element_category": "transition_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "180.94788"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Xe] 4f14 5d3 6s2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    32,
+    11,
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for standard atomic weight and its uncertainty."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-tantalum-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 180.94788(2); uncertainty ±0.00002.",
+    "Scientific record requires review before publication."
+  ]
+}

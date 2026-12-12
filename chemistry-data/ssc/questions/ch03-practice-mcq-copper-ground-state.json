@@ -1,0 +1,79 @@
+{
+  "question_id": "ch03-practice-mcq-copper-ground-state",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-005",
+    "topic-chemistry-fundamentals-005-bengali"
+  ],
+  "question_type": "MCQ",
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 50
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 50
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "What is the correct ground-state electron configuration of Copper (₂₉Cu)?",
+    "bn": "ভূমিস্তরে কপারের (₂₉Cu) সঠিক ইলেকট্রন বিন্যাস কোনটি?"
+  },
+  "explanation": {
+    "en": "A completely filled 3d¹⁰ subshell gives extra stability, so ₂₉Cu has [Ar] 3d¹⁰ 4s¹.",
+    "bn": "পূর্ণ 3d¹⁰ উপশক্তিস্তর অধিক স্থিতিশীল হওয়ায় ₂₉Cu-এর বিন্যাস [Ar] 3d¹⁰ 4s¹।"
+  },
+  "options": [
+    {
+      "option_id": "ch03-practice-mcq-copper-ground-state-a",
+      "text": {
+        "en": "[Ar] 3d⁹ 4s²",
+        "bn": "[Ar] 3d⁹ 4s²"
+      },
+      "explanation": {
+        "en": "Less stable than 3d¹⁰ 4s¹.",
+        "bn": "3d¹⁰ 4s¹ অপেক্ষা কম স্থিতিশীল।"
+      }
+    },
+    {
+      "option_id": "ch03-practice-mcq-copper-ground-state-b",
+      "text": {
+        "en": "[Ar] 3d¹⁰ 4s¹",
+        "bn": "[Ar] 3d¹⁰ 4s¹"
+      },
+      "explanation": {
+        "en": "Correct.",
+        "bn": "সঠিক।"
+      }
+    },
+    {
+      "option_id": "ch03-practice-mcq-copper-ground-state-c",
+      "text": {
+        "en": "[Ar] 3d⁸ 4s² 4p¹",
+        "bn": "[Ar] 3d⁸ 4s² 4p¹"
+      },
+      "explanation": {
+        "en": "4p is higher in energy than 3d.",
+        "bn": "4p-এর শক্তি 3d অপেক্ষা বেশি।"
+      }
+    },
+    {
+      "option_id": "ch03-practice-mcq-copper-ground-state-d",
+      "text": {
+        "en": "[Ar] 3d¹¹",
+        "bn": "[Ar] 3d¹¹"
+      },
+      "explanation": {
+        "en": "A d subshell holds at most 10 electrons.",
+        "bn": "d উপশক্তিস্তরে সর্বোচ্চ ১০টি ইলেকট্রন থাকে।"
+      }
+    }
+  ],
+  "correct_answer": "ch03-practice-mcq-copper-ground-state-b"
+}

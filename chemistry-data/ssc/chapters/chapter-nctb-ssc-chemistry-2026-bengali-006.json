@@ -1,0 +1,26 @@
+{
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-006",
+  "curriculum_id": "nctb-ssc-chemistry-2026-bengali",
+  "chapter_number": 6,
+  "title_en": "Concept of Mole and Chemical Counting",
+  "title_bn": "মোলের ধারণা ও রাসায়নিক গণনা",
+  "textbook_page_start": 109,
+  "textbook_page_end": 141,
+  "content_status": "complete",
+  "topic_ids": [
+    "topic-mole-mole-and-molar-volume-001-bengali",
+    "topic-mole-mole-and-molecular-formula-001-bengali",
+    "topic-mole-molar-solution-and-molarity-001-bengali",
+    "topic-mole-percentage-composition-empirical-molecular-001-bengali",
+    "topic-mole-chemical-equations-and-balancing-001-bengali",
+    "topic-mole-stoichiometry-and-limiting-reactant-001-bengali",
+    "topic-mole-percentage-yield-and-practicals-001-bengali"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "Chapter title and printed page range."
+    }
+  ]
+}

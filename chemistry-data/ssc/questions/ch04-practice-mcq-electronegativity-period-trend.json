@@ -1,0 +1,79 @@
+{
+  "question_id": "ch04-practice-mcq-electronegativity-period-trend",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 73
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 73
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "Among the Period 3 elements Na, Mg, Al, and Cl, which has the highest electronegativity?",
+    "bn": "৩য় পর্যায়ের Na, Mg, Al এবং Cl মৌলগুলোর মধ্যে কোনটির তড়িৎ ঋণাত্মকতা সবচেয়ে বেশি?"
+  },
+  "explanation": {
+    "en": "Across a period from left to right, atomic radius decreases and nuclear attraction increases, so Cl has the highest electronegativity.",
+    "bn": "একই পর্যায়ে বাম থেকে ডানে পারমাণবিক ব্যাসার্ধ কমে এবং নিউক্লিয়াসের আকর্ষণ বাড়ে; তাই Cl-এর তড়িৎ ঋণাত্মকতা সর্বাধিক।"
+  },
+  "options": [
+    {
+      "option_id": "ch04-practice-mcq-electronegativity-period-trend-a",
+      "text": {
+        "en": "Na",
+        "bn": "Na"
+      },
+      "explanation": {
+        "en": "Lowest electronegativity in Period 3.",
+        "bn": "৩য় পর্যায়ে সর্বনিম্ন।"
+      }
+    },
+    {
+      "option_id": "ch04-practice-mcq-electronegativity-period-trend-b",
+      "text": {
+        "en": "Mg",
+        "bn": "Mg"
+      },
+      "explanation": {
+        "en": "Alkaline earth metal.",
+        "bn": "মৃৎক্ষার ধাতু।"
+      }
+    },
+    {
+      "option_id": "ch04-practice-mcq-electronegativity-period-trend-c",
+      "text": {
+        "en": "Al",
+        "bn": "Al"
+      },
+      "explanation": {
+        "en": "Lower than Cl.",
+        "bn": "Cl অপেক্ষা কম।"
+      }
+    },
+    {
+      "option_id": "ch04-practice-mcq-electronegativity-period-trend-d",
+      "text": {
+        "en": "Cl",
+        "bn": "Cl"
+      },
+      "explanation": {
+        "en": "Correct. Group 17 halogen.",
+        "bn": "সঠিক। ১৭ নম্বর গ্রুপের হ্যালোজেন।"
+      }
+    }
+  ],
+  "correct_answer": "ch04-practice-mcq-electronegativity-period-trend-d"
+}

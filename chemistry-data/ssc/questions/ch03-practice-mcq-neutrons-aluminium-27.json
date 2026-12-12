@@ -1,0 +1,79 @@
+{
+  "question_id": "ch03-practice-mcq-neutrons-aluminium-27",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-005",
+    "topic-chemistry-fundamentals-005-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "An aluminium atom has atomic number 13 and mass number 27. How many neutrons does it contain?",
+    "bn": "অ্যালুমিনিয়াম পরমাণুর পারমাণবিক সংখ্যা ১৩ এবং ভরসংখ্যা ২৭। এতে কয়টি নিউট্রন রয়েছে?"
+  },
+  "explanation": {
+    "en": "Neutron number = mass number − atomic number = 27 − 13 = 14.",
+    "bn": "নিউট্রন সংখ্যা = ভরসংখ্যা − পারমাণবিক সংখ্যা = ২৭ − ১৩ = ১৪।"
+  },
+  "difficulty": "easy",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 41
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 41
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "options": [
+    {
+      "option_id": "ch03-practice-mcq-neutrons-aluminium-27-option-a",
+      "text": {
+        "en": "13",
+        "bn": "১৩"
+      },
+      "explanation": {
+        "en": "This is the atomic number and proton count.",
+        "bn": "এটি পারমাণবিক সংখ্যা ও প্রোটন সংখ্যা।"
+      }
+    },
+    {
+      "option_id": "ch03-practice-mcq-neutrons-aluminium-27-option-b",
+      "text": {
+        "en": "14",
+        "bn": "১৪"
+      },
+      "explanation": {
+        "en": "Correct: 27 − 13 = 14.",
+        "bn": "সঠিক: ২৭ − ১৩ = ১৪।"
+      }
+    },
+    {
+      "option_id": "ch03-practice-mcq-neutrons-aluminium-27-option-c",
+      "text": {
+        "en": "27",
+        "bn": "২৭"
+      },
+      "explanation": {
+        "en": "This is the mass number.",
+        "bn": "এটি ভরসংখ্যা।"
+      }
+    },
+    {
+      "option_id": "ch03-practice-mcq-neutrons-aluminium-27-option-d",
+      "text": {
+        "en": "40",
+        "bn": "৪০"
+      },
+      "explanation": {
+        "en": "This incorrectly adds the two numbers.",
+        "bn": "এটি ভুলভাবে দুটি সংখ্যা যোগ করেছে।"
+      }
+    }
+  ],
+  "correct_answer": "ch03-practice-mcq-neutrons-aluminium-27-option-b"
+}

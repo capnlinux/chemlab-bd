@@ -1,0 +1,18 @@
+{
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-010",
+  "curriculum_id": "nctb-ssc-chemistry-2026-english",
+  "chapter_number": 10,
+  "title_en": "Mineral Resources: Metal-Nonmetal",
+  "title_bn": "খনিজ সম্পদ: ধাতু-অধাতু",
+  "textbook_page_start": 233,
+  "textbook_page_end": 260,
+  "content_status": "indexed",
+  "topic_ids": [],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "Chapter title and printed page range."
+    }
+  ]
+}

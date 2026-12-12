@@ -1,0 +1,9 @@
+{
+  "source_id": "src-pdg-helium-gas-properties",
+  "source_title": "Atomic and Nuclear Properties of Helium Gas",
+  "source_reference_type": "scientific_reference",
+  "publisher": "Particle Data Group",
+  "url": "https://pdg.lbl.gov/2026/AtomicNuclearProperties/HTML/helium_gas_He.html",
+  "access_date": "2026-11-19",
+  "notes": "Reports helium gas density at 20 degrees Celsius and 1 atm, and boiling point at 1 atm."
+}

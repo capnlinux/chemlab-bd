@@ -1,0 +1,349 @@
+{
+  "profile_id": "element-011-profile",
+  "element_id": "element-011",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "sodium-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "conditions": "At 20 °C and approximately 1 atm.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sodium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "sodium-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Soft, silvery-white metal",
+      "value_type": "qualitative",
+      "conditions": "Freshly exposed metallic surface; sodium tarnishes rapidly when exposed to air.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sodium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "sodium-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "370.93",
+      "value_type": "quantitative",
+      "unit": "K",
+      "conditions": "Recommended melting-point value for sodium.",
+      "source_references": [
+        {
+          "source_id": "src-nist-sodium-phase-data",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "notes": "NIST recommended value; assigned uncertainty ±0.06 K.",
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "sodium-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "1156.09",
+      "value_type": "quantitative",
+      "unit": "K",
+      "conditions": "Recommended normal boiling-point value at 1 atm.",
+      "source_references": [
+        {
+          "source_id": "src-nist-sodium-phase-data",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "notes": "NIST recommended value; assigned uncertainty ±0.19 K.",
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "sodium-chemical-oxidation-state",
+      "title_en": "Common oxidation state",
+      "content_en": "Sodium commonly has an oxidation state of +1. Its single outer-shell electron explains why it commonly forms Na⁺ ions.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sodium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সাধারণ জারণ অবস্থা",
+      "content_bn": "সোডিয়ামের সাধারণ জারণ অবস্থা +১। এর বাইরের স্তরে একটি ইলেকট্রন থাকায় এটি সহজে Na⁺ আয়ন গঠন করে।"
+    },
+    {
+      "claim_id": "sodium-chemical-water-reactivity",
+      "title_en": "High chemical reactivity",
+      "content_en": "Sodium is a highly reactive alkali metal. It reacts vigorously with water, producing sodium hydroxide and hydrogen. This property is characteristic of its high chemical reactivity.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sodium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "উচ্চ রাসায়নিক সক্রিয়তা",
+      "content_bn": "সোডিয়াম একটি অত্যন্ত সক্রিয় ক্ষার ধাতু। এটি পানির সঙ্গে তীব্রভাবে বিক্রিয়া করে সোডিয়াম হাইড্রোক্সাইড ও হাইড্রোজেন উৎপন্ন করে। এই বৈশিষ্ট্য এর উচ্চ রাসায়নিক সক্রিয়তার পরিচায়ক।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "sodium-application-heat-transfer",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "sodium-use-heat-transfer",
+        "title_en": "Heat transfer",
+        "content_en": "Metallic sodium is used as a heat-transfer medium in some specialised nuclear reactor designs because of its thermal properties. This is an industrial application of the element itself.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-sodium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "তাপ স্থানান্তর",
+        "content_bn": "তাপীয় বৈশিষ্ট্যের কারণে বিশেষায়িত কিছু পারমাণবিক চুল্লির নকশায় ধাতব সোডিয়াম তাপ স্থানান্তরের মাধ্যম হিসেবে ব্যবহৃত হয়। এটি মৌলিক সোডিয়ামের একটি শিল্পক্ষেত্রের ব্যবহার।"
+      }
+    },
+    {
+      "application_id": "sodium-application-chemical-industry",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "sodium-use-chemical-reagent",
+        "title_en": "Chemical manufacturing",
+        "content_en": "Metallic sodium is used as a chemical reagent in some industrial manufacturing processes.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-sodium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "রাসায়নিক উৎপাদনে ব্যবহার",
+        "content_bn": "কিছু শিল্প উৎপাদন প্রক্রিয়ায় ধাতব সোডিয়াম রাসায়নিক বিকারক হিসেবে ব্যবহৃত হয়।"
+      }
+    },
+    {
+      "application_id": "sodium-application-sodium-chloride",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "sodium-use-sodium-chloride",
+        "title_en": "Uses of sodium chloride",
+        "content_en": "Sodium chloride (NaCl), a compound of sodium, is used as food salt, for road de-icing in cold regions, and as a chemical-industry feedstock. These are uses of the compound, not metallic sodium.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-sodium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "সোডিয়াম ক্লোরাইডের ব্যবহার",
+        "content_bn": "সোডিয়ামের একটি যৌগ সোডিয়াম ক্লোরাইড (NaCl) খাবার লবণ, শীতপ্রধান অঞ্চলে রাস্তার বরফ গলানো এবং রাসায়নিক শিল্পের কাঁচামাল হিসেবে ব্যবহৃত হয়। এগুলো যৌগটির ব্যবহার, ধাতব সোডিয়ামের নয়।"
+      }
+    },
+    {
+      "application_id": "sodium-application-sodium-carbonate",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "sodium-use-sodium-carbonate",
+        "title_en": "Water softening",
+        "content_en": "Sodium carbonate is used in water-softening applications. This use involves a sodium compound rather than the elemental metal.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-sodium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "পানি কোমলীকরণ",
+        "content_bn": "পানির কঠোরতা কমানোর কাজে সোডিয়াম কার্বনেট ব্যবহৃত হয়। এই ব্যবহারটি ধাতব সোডিয়ামের নয়, বরং সোডিয়ামের একটি যৌগের।"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "sodium-discovery-1807",
+      "title_en": "Isolation by Humphry Davy",
+      "content_en": "In October 1807, Humphry Davy isolated metallic sodium at the Royal Institution in London by using an electric current on caustic soda (sodium hydroxide). In 1808, Gay-Lussac and Thénard also obtained sodium using a different chemical method.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sodium-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "হামফ্রি ডেভির সোডিয়াম পৃথকীকরণ",
+      "content_bn": "১৮০৭ সালের অক্টোবরে হামফ্রি ডেভি লন্ডনের রয়্যাল ইনস্টিটিউশনে কস্টিক সোডা (সোডিয়াম হাইড্রোক্সাইড)-এর ওপর বৈদ্যুতিক প্রবাহ প্রয়োগ করে ধাতব সোডিয়াম পৃথক করেন। ১৮০৮ সালে গে-লুসাক ও থেনার্ড ভিন্ন রাসায়নিক পদ্ধতিতেও সোডিয়াম প্রস্তুত করেন।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "sodium-name-origin",
+      "title_en": "Origin of the name sodium",
+      "content_en": "The name sodium is associated with the medieval term 'sodanum', which was derived from the Arabic word 'suda', meaning headache. The chemical symbol Na comes from the Latin name natrium.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sodium-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সোডিয়াম নামের উৎপত্তি",
+      "content_bn": "সোডিয়াম নামটি মধ্যযুগীয় 'sodanum' শব্দের সঙ্গে সম্পর্কিত, যা আরবি 'suda' শব্দ থেকে এসেছে; এর অর্থ মাথাব্যথা। সোডিয়ামের রাসায়নিক প্রতীক Na এসেছে এর লাতিন নাম natrium থেকে।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "sodium-biological-role",
+      "title_en": "Biological importance of sodium ions",
+      "content_en": "Sodium is essential for living organisms. In the human body, sodium ions (Na⁺) help nerve cells transmit electrical signals and contribute to the regulation of water balance in tissues and blood. These biological functions involve sodium ions, not metallic sodium.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sodium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সোডিয়াম আয়নের জৈবিক গুরুত্ব",
+      "content_bn": "জীবদেহের জন্য সোডিয়াম অপরিহার্য। মানবদেহে সোডিয়াম আয়ন (Na⁺) স্নায়ুকোষের বৈদ্যুতিক সংকেত পরিবহনে সাহায্য করে এবং টিস্যু ও রক্তে পানির ভারসাম্য নিয়ন্ত্রণে ভূমিকা রাখে। এসব জৈবিক কাজ সোডিয়াম আয়নের মাধ্যমে সম্পন্ন হয়, ধাতব সোডিয়ামের মাধ্যমে নয়।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "sodium-natural-occurrence",
+      "title_en": "Natural occurrence of sodium",
+      "content_en": "Sodium makes up approximately 2.6% of Earth's crust by mass. Because it is highly reactive, it does not normally occur as free metallic sodium in nature. It is found in compounds such as sodium chloride and in minerals including cryolite, zeolites and sodalite.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sodium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সোডিয়ামের প্রাকৃতিক উপস্থিতি",
+      "content_bn": "ভর অনুযায়ী পৃথিবীর ভূত্বকের প্রায় ২.৬ শতাংশ সোডিয়াম। অত্যন্ত সক্রিয় হওয়ায় প্রকৃতিতে এটি সাধারণত মুক্ত ধাতব অবস্থায় থাকে না। সোডিয়াম ক্লোরাইডের মতো যৌগ এবং ক্রায়োলাইট, জিওলাইট ও সোডালাইটের মতো খনিজে এটি পাওয়া যায়।"
+    },
+    {
+      "claim_id": "sodium-evaporite-deposits",
+      "title_en": "Sodium in seawater and evaporite deposits",
+      "content_en": "Sodium chloride dissolved in seawater can remain behind when ancient bodies of seawater evaporate, contributing to natural salt deposits.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sodium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সমুদ্রের পানি ও বাষ্পীভবনজনিত লবণস্তরে সোডিয়াম",
+      "content_bn": "সমুদ্রের পানিতে দ্রবীভূত সোডিয়াম ক্লোরাইড প্রাচীন সমুদ্র বা জলাশয়ের পানি বাষ্পীভূত হয়ে গেলে অবশিষ্ট থাকতে পারে। এভাবে প্রাকৃতিক লবণের স্তর বা সঞ্চয় তৈরি হয়।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "sodium-sixth-abundant-crust",
+      "title_en": "Abundance in Earth's crust",
+      "content_en": "Sodium is the sixth most abundant element in Earth's crust and accounts for approximately 2.6% of its mass.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sodium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পৃথিবীর ভূত্বকে প্রাচুর্য",
+      "content_bn": "সোডিয়াম পৃথিবীর ভূত্বকের ষষ্ঠ সর্বাধিক প্রাচুর্যপূর্ণ মৌল এবং ভূত্বকের ভরের প্রায় ২.৬ শতাংশ এর দখলে।"
+    },
+    {
+      "claim_id": "sodium-no-free-metal",
+      "title_en": "Why metallic sodium is not found naturally",
+      "content_en": "Although sodium is common in Earth's crust and oceans, its high reactivity means it is normally found chemically combined with other elements rather than as free metal.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sodium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রকৃতিতে মুক্ত ধাতব সোডিয়াম না থাকার কারণ",
+      "content_bn": "পৃথিবীর ভূত্বক ও মহাসাগরে সোডিয়াম প্রচুর থাকলেও এর উচ্চ রাসায়নিক সক্রিয়তার কারণে এটি সাধারণত মুক্ত ধাতু হিসেবে থাকে না। বরং অন্যান্য মৌলের সঙ্গে রাসায়নিকভাবে যুক্ত অবস্থায় পাওয়া যায়।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "sodium-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "সোডিয়ামের ইলেকট্রন বিন্যাস ও রাসায়নিক ধর্ম",
+      "content_bn": "সোডিয়ামের পারমাণবিক সংখ্যা ১১। তাই একটি নিরপেক্ষ সোডিয়াম পরমাণুতে ১১টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস ১s² ২s² ২p⁶ ৩s¹ এবং শক্তিস্তর বিন্যাস ২, ৮, ১। বহিঃস্থ শক্তিস্তরে একটি ইলেকট্রন থাকায় সোডিয়াম সাধারণত একটি ইলেকট্রন ত্যাগ করে +১ আধানযুক্ত Na⁺ আয়ন গঠন করে। এটি পর্যায় সারণির ১ম গ্রুপের একটি ক্ষার ধাতু। সোডিয়াম অত্যন্ত সক্রিয় ধাতু।",
+      "content_en": "Sodium has atomic number 11 and 11 electrons in a neutral atom. Its electron configuration is 1s² 2s² 2p⁶ 3s¹, with shell distribution 2,8,1. It has one valence electron and commonly forms a Na⁺ ion by losing that electron. Sodium belongs to Group 1 and is an alkali metal.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "electron_shell",
+        "valence_electron",
+        "ion",
+        "alkali_metal",
+        "oxidation_state"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-sodium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ]
+}

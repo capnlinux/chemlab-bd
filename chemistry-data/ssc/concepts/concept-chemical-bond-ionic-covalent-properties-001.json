@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-chemical-bond-ionic-covalent-properties-001",
+  "title_en": "Characteristics of Ionic and Covalent Bonds",
+  "title_bn": "আয়নিক ও সমযোজী যৌগের বৈশিষ্ট্য",
+  "description_en": "Ionic and covalent substances differ in properties such as melting and boiling behaviour, solubility and electrical conductivity.",
+  "description_bn": "গলন ও স্ফুটন আচরণ, দ্রাব্যতা এবং বিদ্যুৎ পরিবাহিতার মতো ধর্মে আয়নিক ও সমযোজী পদার্থের পার্থক্য দেখা যায়।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, printed pages 82–108."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, corresponding chapter section."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

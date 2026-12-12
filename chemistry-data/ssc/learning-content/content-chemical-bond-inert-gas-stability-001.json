@@ -1,0 +1,253 @@
+{
+  "content_id": "content-chemical-bond-inert-gas-stability-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Inert Gases and Their Stability",
+  "title_bn": "নিষ্ক্রিয় গ্যাস ও তাদের স্থায়িত্ব",
+  "content_en": {
+    "definition": "Noble gases are Group 18 elements whose filled outer electron shells are associated with relatively low chemical reactivity.",
+    "explanation": [
+      "The textbook lists helium, neon, argon, krypton, xenon and radon as Group 18 elements.",
+      "Helium has two electrons in its only occupied shell. The other noble gases listed in the textbook have eight electrons in their outermost shell.",
+      "A filled outer shell is associated with a relatively stable electron arrangement. Consequently, noble gases generally have low tendency to gain, lose or share electrons in ordinary chemical reactions.",
+      "The textbook uses the noble-gas configurations as reference arrangements when explaining why other atoms may form bonds.",
+      "Low reactivity does not mean that noble gases can never form compounds. The description is a general introductory comparison, not an absolute statement."
+    ],
+    "examples": [
+      {
+        "example": "Helium (He), atomic number 2",
+        "explanation": "Its electron arrangement is 2. Its first and only occupied shell is complete with two electrons."
+      },
+      {
+        "example": "Neon (Ne), atomic number 10",
+        "explanation": "Its shell arrangement is 2, 8, giving it a filled outer shell."
+      },
+      {
+        "example": "Argon (Ar), atomic number 18",
+        "explanation": "Its shell arrangement is 2, 8, 8, with eight electrons in the outermost shell."
+      }
+    ],
+    "summary": "Helium has a stable two-electron first shell, while the other noble gases listed have eight outer-shell electrons. These filled shells help explain their generally low reactivity.",
+    "sections": [
+      {
+        "id": "inert-gas-stability",
+        "title": "Inert Gases and Their Stability",
+        "paragraphs": [
+          "The textbook lists helium, neon, argon, krypton, xenon and radon as Group 18 elements.",
+          "Helium has two electrons in its only occupied shell. The other noble gases listed in the textbook have eight electrons in their outermost shell.",
+          "A filled outer shell is associated with a relatively stable electron arrangement. Consequently, noble gases generally have low tendency to gain, lose or share electrons in ordinary chemical reactions.",
+          "The textbook uses the noble-gas configurations as reference arrangements when explaining why other atoms may form bonds.",
+          "Low reactivity does not mean that noble gases can never form compounds. The description is a general introductory comparison, not an absolute statement."
+        ],
+        "tables": [
+          {
+            "id": "table-5-05-noble-gas-shell-arrangements",
+            "title": "Orbital and Shell Configurations of Group-18 Inert Gases (Section 5.7)",
+            "columns": [
+              "Element",
+              "Symbol (Z)",
+              "Orbital Electronic Configuration",
+              "Outermost Shell",
+              "Stability Type"
+            ],
+            "rows": [
+              [
+                "Helium",
+                "He(2)",
+                "1s²",
+                "2 (1s²)",
+                "Duet (filled K shell)"
+              ],
+              [
+                "Neon",
+                "Ne(10)",
+                "1s² 2s² 2p⁶",
+                "8 (2s² 2p⁶)",
+                "Octet"
+              ],
+              [
+                "Argon",
+                "Ar(18)",
+                "1s² 2s² 2p⁶ 3s² 3p⁶",
+                "8 (3s² 3p⁶)",
+                "Octet"
+              ],
+              [
+                "Krypton",
+                "Kr(36)",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶",
+                "8 (4s² 4p⁶)",
+                "Octet"
+              ],
+              [
+                "Xenon",
+                "Xe(54)",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d¹⁰ 5s² 5p⁶",
+                "8 (5s² 5p⁶)",
+                "Octet"
+              ],
+              [
+                "Radon",
+                "Rn(86)",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d¹⁰ 4f¹⁴ 5s² 5p⁶ 5d¹⁰ 6s² 6p⁶",
+                "8 (6s² 6p⁶)",
+                "Octet"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "Helium (He), atomic number 2",
+            "explanation": "Its electron arrangement is 2. Its first and only occupied shell is complete with two electrons."
+          },
+          {
+            "example": "Neon (Ne), atomic number 10",
+            "explanation": "Its shell arrangement is 2, 8, giving it a filled outer shell."
+          },
+          {
+            "example": "Argon (Ar), atomic number 18",
+            "explanation": "Its shell arrangement is 2, 8, 8, with eight electrons in the outermost shell."
+          }
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "Identify the Group 18 noble gases listed in the textbook.",
+      "Compare helium's duet with the octet of other listed noble gases.",
+      "Determine shell arrangements for selected noble gases.",
+      "Explain the relationship between filled outer shells and low reactivity."
+    ]
+  },
+  "content_bn": {
+    "definition": "নিষ্ক্রিয় গ্যাস হলো পর্যায় সারণির ১৮তম গ্রুপের মৌল। এদের পূর্ণ বহিঃস্থ ইলেকট্রন স্তরের সঙ্গে তুলনামূলক কম রাসায়নিক সক্রিয়তার সম্পর্ক রয়েছে।",
+    "explanation": [
+      "পাঠ্যবইয়ে হিলিয়াম, নিয়ন, আর্গন, ক্রিপ্টন, জেনন ও রেডনকে ১৮তম গ্রুপের মৌল হিসেবে তালিকাভুক্ত করা হয়েছে।",
+      "হিলিয়ামের একমাত্র ইলেকট্রনপূর্ণ কক্ষে দুটি ইলেকট্রন রয়েছে। পাঠ্যবইয়ে উল্লিখিত অন্যান্য নিষ্ক্রিয় গ্যাসের সর্ববহিঃস্থ কক্ষে আটটি ইলেকট্রন থাকে।",
+      "পূর্ণ বহিঃস্থ ইলেকট্রন স্তর তুলনামূলক স্থিতিশীল ইলেকট্রন বিন্যাসের সঙ্গে সম্পর্কিত। তাই সাধারণ রাসায়নিক বিক্রিয়ায় নিষ্ক্রিয় গ্যাসগুলোর ইলেকট্রন গ্রহণ, বর্জন বা ভাগাভাগি করার প্রবণতা কম।",
+      "অন্য পরমাণু কেন রাসায়নিক বন্ধন গঠন করে তা বোঝাতে পাঠ্যবই নিষ্ক্রিয় গ্যাসের ইলেকট্রন বিন্যাসকে তুলনামূলক আদর্শ বিন্যাস হিসেবে ব্যবহার করেছে।",
+      "কম সক্রিয়তার অর্থ এই নয় যে নিষ্ক্রিয় গ্যাস কখনোই যৌগ গঠন করতে পারে না। এটি একটি সাধারণ প্রাথমিক তুলনা, অব্যর্থ বা চূড়ান্ত বক্তব্য নয়।"
+    ],
+    "examples": [
+      {
+        "example": "হিলিয়াম (He), পারমাণবিক সংখ্যা ২",
+        "explanation": "এর ইলেকট্রন বিন্যাস ২। একমাত্র ইলেকট্রনপূর্ণ কক্ষে দুটি ইলেকট্রন থাকায় কক্ষটি পূর্ণ।"
+      },
+      {
+        "example": "নিয়ন (Ne), পারমাণবিক সংখ্যা ১০",
+        "explanation": "এর কক্ষ বিন্যাস ২, ৮; তাই বহিঃস্থ কক্ষ পূর্ণ।"
+      },
+      {
+        "example": "আর্গন (Ar), পারমাণবিক সংখ্যা ১৮",
+        "explanation": "এর কক্ষ বিন্যাস ২, ৮, ৮; সর্ববহিঃস্থ কক্ষে আটটি ইলেকট্রন রয়েছে।"
+      }
+    ],
+    "summary": "হিলিয়ামের প্রথম কক্ষে দুটি ইলেকট্রন থাকে, আর তালিকাভুক্ত অন্যান্য নিষ্ক্রিয় গ্যাসের বহিঃস্থ কক্ষে আটটি ইলেকট্রন থাকে। পূর্ণ কক্ষ তাদের সাধারণত কম সক্রিয়তা ব্যাখ্যা করতে সাহায্য করে।",
+    "sections": [
+      {
+        "id": "inert-gas-stability",
+        "title": "নিষ্ক্রিয় গ্যাস ও তাদের স্থায়িত্ব",
+        "paragraphs": [
+          "পাঠ্যবইয়ে হিলিয়াম, নিয়ন, আর্গন, ক্রিপ্টন, জেনন ও রেডনকে ১৮তম গ্রুপের মৌল হিসেবে তালিকাভুক্ত করা হয়েছে।",
+          "হিলিয়ামের একমাত্র ইলেকট্রনপূর্ণ কক্ষে দুটি ইলেকট্রন রয়েছে। পাঠ্যবইয়ে উল্লিখিত অন্যান্য নিষ্ক্রিয় গ্যাসের সর্ববহিঃস্থ কক্ষে আটটি ইলেকট্রন থাকে।",
+          "পূর্ণ বহিঃস্থ ইলেকট্রন স্তর তুলনামূলক স্থিতিশীল ইলেকট্রন বিন্যাসের সঙ্গে সম্পর্কিত। তাই সাধারণ রাসায়নিক বিক্রিয়ায় নিষ্ক্রিয় গ্যাসগুলোর ইলেকট্রন গ্রহণ, বর্জন বা ভাগাভাগি করার প্রবণতা কম।",
+          "অন্য পরমাণু কেন রাসায়নিক বন্ধন গঠন করে তা বোঝাতে পাঠ্যবই নিষ্ক্রিয় গ্যাসের ইলেকট্রন বিন্যাসকে তুলনামূলক আদর্শ বিন্যাস হিসেবে ব্যবহার করেছে।",
+          "কম সক্রিয়তার অর্থ এই নয় যে নিষ্ক্রিয় গ্যাস কখনোই যৌগ গঠন করতে পারে না। এটি একটি সাধারণ প্রাথমিক তুলনা, অব্যর্থ বা চূড়ান্ত বক্তব্য নয়।"
+        ],
+        "tables": [
+          {
+            "id": "table-5-05-noble-gas-shell-arrangements",
+            "title": "১৮ নং গ্রুপের নিষ্ক্রিয় গ্যাসসমূহের ইলেকট্রন বিন্যাস ও স্থিতিশীলতা (৫.৭)",
+            "columns": [
+              "মৌল",
+              "প্রতীক (পারমাণবিক সংখ্যা)",
+              "অরবিটাল ইলেকট্রন বিন্যাস",
+              "সর্বশেষ শক্তিস্তর",
+              "স্থিতিশীলতার ধরন"
+            ],
+            "rows": [
+              [
+                "হিলিয়াম",
+                "He(2)",
+                "1s²",
+                "2টি (1s²)",
+                "দ্বিত্ব (পূর্ণ K কক্ষপথ)"
+              ],
+              [
+                "নিয়ন",
+                "Ne(10)",
+                "1s² 2s² 2p⁶",
+                "8টি (2s² 2p⁶)",
+                "অষ্টক"
+              ],
+              [
+                "আর্গন",
+                "Ar(18)",
+                "1s² 2s² 2p⁶ 3s² 3p⁶",
+                "8টি (3s² 3p⁶)",
+                "অষ্টক"
+              ],
+              [
+                "ক্রিপটন",
+                "Kr(36)",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶",
+                "8টি (4s² 4p⁶)",
+                "অষ্টক"
+              ],
+              [
+                "জেনন",
+                "Xe(54)",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d¹⁰ 5s² 5p⁶",
+                "8টি (5s² 5p⁶)",
+                "অষ্টক"
+              ],
+              [
+                "রেডন",
+                "Rn(86)",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d¹⁰ 4f¹⁴ 5s² 5p⁶ 5d¹⁰ 6s² 6p⁶",
+                "8টি (6s² 6p⁶)",
+                "অষ্টক"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "হিলিয়াম (He), পারমাণবিক সংখ্যা ২",
+            "explanation": "এর ইলেকট্রন বিন্যাস ২। একমাত্র ইলেকট্রনপূর্ণ কক্ষে দুটি ইলেকট্রন থাকায় কক্ষটি পূর্ণ।"
+          },
+          {
+            "example": "নিয়ন (Ne), পারমাণবিক সংখ্যা ১০",
+            "explanation": "এর কক্ষ বিন্যাস ২, ৮; তাই বহিঃস্থ কক্ষ পূর্ণ।"
+          },
+          {
+            "example": "আর্গন (Ar), পারমাণবিক সংখ্যা ১৮",
+            "explanation": "এর কক্ষ বিন্যাস ২, ৮, ৮; সর্ববহিঃস্থ কক্ষে আটটি ইলেকট্রন রয়েছে।"
+          }
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "পাঠ্যবইয়ে উল্লিখিত ১৮তম গ্রুপের নিষ্ক্রিয় গ্যাস শনাক্ত করতে পারা।",
+      "হিলিয়ামের দুই ইলেকট্রনের বিন্যাসের সঙ্গে অন্যান্য নিষ্ক্রিয় গ্যাসের অষ্টক বিন্যাস তুলনা করতে পারা।",
+      "নির্বাচিত নিষ্ক্রিয় গ্যাসের কক্ষ বিন্যাস নির্ণয় করতে পারা।",
+      "পূর্ণ বহিঃস্থ কক্ষ ও কম রাসায়নিক সক্রিয়তার সম্পর্ক ব্যাখ্যা করতে পারা।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": "91",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 5, Section inert-gas-stability. Original supplementary explanation; textbook used for coverage and verification."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": "91",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, অধ্যায় ৫, Section inert-gas-stability. Original supplementary explanation; textbook used for coverage and verification."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

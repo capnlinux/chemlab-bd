@@ -1,0 +1,348 @@
+{
+  "profile_id": "element-017-profile",
+  "element_id": "element-017",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "chlorine-physical-state",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Gas at 20 °C",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chlorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "The state reported by the Royal Society of Chemistry at 20 °C."
+    },
+    {
+      "property_id": "chlorine-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Yellowish-green gas",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chlorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "Appearance reported by the Royal Society of Chemistry; the element is described as a gas at 20 °C."
+    },
+    {
+      "property_id": "chlorine-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "171.7",
+      "value_type": "quantitative",
+      "unit": "K",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chlorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "notes": "Value reported in the RSC element fact box. Pressure conditions are not specified there and require review.",
+      "conditions": "RSC-reported melting-point value; the source does not specify the pressure conditions."
+    },
+    {
+      "property_id": "chlorine-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "239.5",
+      "value_type": "quantitative",
+      "unit": "K",
+      "source_references": [
+        {
+          "source_id": "src-nist-chlorine-phase-data",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-rsc-chlorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "notes": "NIST reports 239.5 K with a TRC-assigned uncertainty of 0.6 K. The RSC fact box reports 239.11 K. The difference is retained for scientific review; do not confuse the NIST triple point with the melting point.",
+      "conditions": "NIST Chemistry WebBook phase-change record; reported boiling temperature with TRC-assigned uncertainty of 0.6 K. Pressure conditions should be checked during scientific review."
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "chlorine-chemical-diatomic",
+      "title_en": "Diatomic elemental form",
+      "content_en": "Elemental chlorine commonly exists as diatomic molecules, Cl₂. In this elemental form, each chlorine atom has oxidation state zero. This must be distinguished from chloride ions (Cl⁻) and chlorine atoms present in compounds.",
+      "curriculum_alignment": "both",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chlorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "দ্বিপরমাণুক মৌলিক রূপ",
+      "content_bn": "মৌলিক ক্লোরিন সাধারণত Cl₂ দ্বিপরমাণুক অণু হিসেবে থাকে। এই মৌলিক অবস্থায় প্রতিটি ক্লোরিন পরমাণুর জারণ অবস্থা শূন্য। একে ক্লোরাইড আয়ন (Cl⁻) এবং যৌগে থাকা ক্লোরিন পরমাণু থেকে আলাদা করে বুঝতে হবে।"
+    },
+    {
+      "claim_id": "chlorine-chemical-oxidation-states",
+      "title_en": "Common oxidation states",
+      "content_en": "Chlorine commonly has oxidation state −1 in chloride compounds. It can also have positive oxidation states, including +1, +3, +5 and +7, in certain compounds. Its oxidation state depends on the chemical substance in which it occurs.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chlorine-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-ciaaw-chlorine-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "ক্লোরিনের সাধারণ জারণ অবস্থা",
+      "content_bn": "ক্লোরিনের যৌগে সাধারণত জারণ অবস্থা −১ হয়। কিছু যৌগে এর ধনাত্মক জারণ অবস্থাও দেখা যায়, যেমন +১, +৩, +৫ ও +৭। কোন পদার্থে ক্লোরিন রয়েছে তার ওপর জারণ অবস্থা নির্ভর করে।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "chlorine-water-disinfection",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "chlorine-application-water-disinfection",
+        "title_en": "Water disinfection",
+        "content_en": "Chlorine is used in water-treatment systems to help disinfect drinking water and swimming-pool water. This is a controlled public-health and industrial application, not a recommendation for personal handling.",
+        "curriculum_alignment": "both",
+        "source_references": [
+          {
+            "source_id": "src-rsc-chlorine-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "পানি জীবাণুমুক্তকরণ",
+        "content_bn": "পানিশোধন ব্যবস্থায় পানীয় জল ও সুইমিং পুলের পানি জীবাণুমুক্ত করতে ক্লোরিন ব্যবহৃত হয়। এটি নিয়ন্ত্রিত জনস্বাস্থ্য ও শিল্পক্ষেত্রের ব্যবহার; ব্যক্তিগতভাবে ক্লোরিন ব্যবহারের পরামর্শ নয়।"
+      },
+      "limitations": [
+        "Elemental chlorine is a toxic gas and must not be handled outside appropriate professional facilities.",
+        "This educational description does not provide treatment procedures or dosing instructions."
+      ]
+    },
+    {
+      "application_id": "chlorine-pvc-manufacture",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "chlorine-application-pvc",
+        "title_en": "Manufacture of PVC",
+        "content_en": "Chlorine is an important industrial feedstock in the manufacture of polyvinyl chloride (PVC), a widely used polymer. The finished material is a chlorine-containing compound, not elemental chlorine.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-chlorine-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "PVC উৎপাদন",
+        "content_bn": "পলিভিনাইল ক্লোরাইড (PVC) তৈরিতে ক্লোরিন একটি গুরুত্বপূর্ণ শিল্প কাঁচামাল। PVC বহুল ব্যবহৃত একটি পলিমার। তৈরি PVC হলো ক্লোরিনযুক্ত যৌগ, মৌলিক ক্লোরিন নয়।"
+      },
+      "examples": [
+        "Polyvinyl chloride (PVC)"
+      ],
+      "limitations": [
+        "The chlorine-containing polymer must not be confused with elemental chlorine gas."
+      ]
+    },
+    {
+      "application_id": "chlorine-chemical-industry",
+      "application_category": "industrial",
+      "material_scope": "multiple_forms",
+      "claim": {
+        "claim_id": "chlorine-application-chemical-industry",
+        "title_en": "Chemical manufacturing",
+        "content_en": "Chlorine and chlorine-containing compounds are used as starting materials or intermediates in the manufacture of a range of industrial chemicals and other products.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-chlorine-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "রাসায়নিক শিল্পে ব্যবহার",
+        "content_bn": "বিভিন্ন শিল্প রাসায়নিক ও অন্যান্য পণ্য তৈরিতে ক্লোরিন এবং ক্লোরিনযুক্ত যৌগ কাঁচামাল বা মধ্যবর্তী পদার্থ হিসেবে ব্যবহৃত হয়।"
+      },
+      "limitations": [
+        "Specific applications may involve different chlorine-containing substances; they should not all be attributed to elemental Cl₂."
+      ]
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "chlorine-discovery-history",
+      "title_en": "Recognition of chlorine as an element",
+      "content_en": "Carl Wilhelm Scheele first produced and described chlorine in 1774. In 1810, Humphry Davy established that it was an element rather than a compound. These are distinct historical contributions.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chlorine-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-ciaaw-chlorine-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "ক্লোরিনকে মৌল হিসেবে শনাক্তকরণ",
+      "content_bn": "কার্ল উইলহেল্ম শিলে ১৭৭৪ সালে প্রথম ক্লোরিন উৎপাদন ও বর্ণনা করেন। ১৮১০ সালে হামফ্রি ডেভি প্রতিষ্ঠা করেন যে এটি কোনো যৌগ নয়, বরং একটি মৌল। এ দুটি ছিল ইতিহাসের পৃথক অবদান।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "chlorine-name-origin",
+      "title_en": "Origin of the name chlorine",
+      "content_en": "The name chlorine comes from the Greek word chloros, meaning pale green or greenish-yellow, referring to the characteristic colour of the gas.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-chlorine-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-rsc-chlorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "ক্লোরিন নামের উৎপত্তি",
+      "content_bn": "Chlorine নামটি গ্রিক শব্দ chloros থেকে এসেছে, যার অর্থ ফ্যাকাশে সবুজ বা সবুজাভ-হলুদ। গ্যাসটির বৈশিষ্ট্যপূর্ণ রঙের সঙ্গে এই নামের সম্পর্ক রয়েছে।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "chlorine-biological-role",
+      "title_en": "Biological importance of chloride ions",
+      "content_en": "Chloride ions (Cl⁻), formed when chlorine is present in ionic compounds, are important electrolytes in living organisms. They contribute to fluid balance and normal cellular functions. This biological role belongs to chloride ions, not to elemental chlorine gas (Cl₂).",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chlorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "ক্লোরাইড আয়নের জৈবিক গুরুত্ব",
+      "content_bn": "ক্লোরিন আয়নিক যৌগে থাকলে ক্লোরাইড আয়ন (Cl⁻) গঠন করে। জীবদেহে এই আয়ন গুরুত্বপূর্ণ ইলেকট্রোলাইট হিসেবে কাজ করে। এটি দেহের তরলের ভারসাম্য ও কোষের স্বাভাবিক কার্যক্রমে ভূমিকা রাখে। এই জৈবিক ভূমিকা ক্লোরাইড আয়নের, মৌলিক ক্লোরিন গ্যাস (Cl₂)-এর নয়।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "chlorine-environmental-occurrence",
+      "title_en": "Natural occurrence of chlorine",
+      "content_en": "Chlorine is highly reactive and is not normally found as a free element in nature. It occurs mainly in compounds containing chloride ions. Important naturally occurring chloride minerals include halite, sylvite and carnallite.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chlorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রকৃতিতে ক্লোরিনের উপস্থিতি",
+      "content_bn": "ক্লোরিন অত্যন্ত সক্রিয় হওয়ায় প্রকৃতিতে সাধারণত মুক্ত মৌল হিসেবে পাওয়া যায় না। এটি প্রধানত ক্লোরাইড আয়নযুক্ত যৌগে থাকে। প্রাকৃতিক ক্লোরাইড খনিজের গুরুত্বপূর্ণ উদাহরণ হলো হ্যালাইট, সিলভাইট ও কার্নালাইট।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "chlorine-stable-isotopes",
+      "title_en": "Two stable isotopes",
+      "content_en": "Naturally occurring chlorine has two stable isotopes: chlorine-35 and chlorine-37. Their relative abundances vary within the ranges documented by CIAAW.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-chlorine-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "দুটি স্থিতিশীল আইসোটোপ",
+      "content_bn": "প্রাকৃতিক ক্লোরিনের দুটি স্থিতিশীল আইসোটোপ রয়েছে: ক্লোরিন-৩৫ ও ক্লোরিন-৩৭। CIAAW-এ নথিভুক্ত সীমার মধ্যে এদের আপেক্ষিক প্রাচুর্য পরিবর্তিত হতে পারে।"
+    },
+    {
+      "claim_id": "chlorine-periodic-position",
+      "title_en": "Seven valence electrons",
+      "content_en": "A neutral chlorine atom has 17 electrons, with shell distribution 2, 8, 7. Its seven outer-shell electrons help explain why chlorine belongs to Group 17, the halogens.",
+      "curriculum_alignment": "both",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chlorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সাতটি যোজ্যতা ইলেকট্রন",
+      "content_bn": "একটি নিরপেক্ষ ক্লোরিন পরমাণুতে ১৭টি ইলেকট্রন থাকে এবং খোলক বিন্যাস ২, ৮, ৭। বহিঃস্থ খোলকের সাতটি ইলেকট্রন ব্যাখ্যা করে কেন ক্লোরিন পর্যায় সারণির ১৭তম গ্রুপের হ্যালোজেন মৌলের অন্তর্ভুক্ত।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "chlorine-ssc-introduction",
+      "learning_level": "ssc",
+      "title_bn": "ক্লোরিন: পরিচিতি ও ইলেকট্রন বিন্যাস",
+      "content_bn": "ক্লোরিনের পারমাণবিক সংখ্যা ১৭। একটি নিরপেক্ষ ক্লোরিন পরমাণুতে ১৭টি প্রোটন ও ১৭টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস 1s² 2s² 2p⁶ 3s² 3p⁵ এবং খোলকভিত্তিক বিন্যাস ২, ৮, ৭। বাইরের খোলকে ৭টি ইলেকট্রন থাকায় ক্লোরিন পর্যায় সারণির ১৭তম গ্রুপ বা হ্যালোজেন পরিবারের সদস্য। সাধারণ তাপমাত্রায় মৌলিক ক্লোরিন Cl₂ অণু হিসেবে গ্যাস অবস্থায় থাকে। ক্লোরিন গ্যাস এবং ক্লোরাইড আয়ন (Cl⁻) এক জিনিস নয়: জীবদেহে গুরুত্বপূর্ণ ভূমিকা পালন করে ক্লোরাইড আয়ন।",
+      "content_en": "Chlorine has atomic number 17. A neutral chlorine atom has 17 protons and 17 electrons. Its electron configuration is 1s² 2s² 2p⁶ 3s² 3p⁵, and its shell distribution is 2, 8, 7. Seven electrons in the outer shell place chlorine in Group 17, the halogen family. At ordinary temperatures, elemental chlorine exists as diatomic Cl₂ gas. Chlorine gas and chloride ions (Cl⁻) are not the same: chloride ions have important biological roles.",
+      "curriculum_alignment": "both",
+      "source_references": [
+        {
+          "source_id": "src-rsc-chlorine-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "key_concepts": [
+        "atomic number",
+        "electron configuration",
+        "shell distribution",
+        "valence electrons",
+        "Group 17",
+        "halogens",
+        "Cl2 and Cl- distinction"
+      ]
+    }
+  ],
+  "notes": [
+    "This profile is an educational draft, not a scientifically reviewed or published record.",
+    "Chlorine gas (Cl2) and chloride ions (Cl-) must be distinguished consistently.",
+    "The NIST boiling-point value and RSC fact-box values require scientific review before publication.",
+    "The Bengali element name should be checked against the relevant NCTB textbook before publication.",
+    "No instructions for producing, handling or using chlorine gas are included."
+  ]
+}

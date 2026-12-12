@@ -1,0 +1,53 @@
+{
+  "element_id": "element-001",
+  "atomic_number": 1,
+  "symbol": "H",
+  "name_en": "Hydrogen",
+  "name_bn": "হাইড্রোজেন",
+  "group": 1,
+  "period": 1,
+  "block": "s",
+  "element_category": "reactive_nonmetal",
+  "standard_atomic_weight": {
+    "status": "interval",
+    "lower": "1.00784",
+    "upper": "1.00811"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "full_orbital_notation",
+    "value": "1s1"
+  },
+  "shell_distribution": [
+    1
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the standard atomic weight interval."
+    },
+    {
+      "source_id": "src-nist-periodic-table",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for atomic properties and ground-state electron configuration."
+    },
+    {
+      "source_id": "src-iupac-periodic-table",
+      "reference_role": "supporting_source",
+      "notes": "Supporting reference for periodic-table conventions."
+    },
+    {
+      "source_id": "src-rsc-hydrogen-element",
+      "reference_role": "supporting_source",
+      "notes": "Documents hydrogen's occurrence mainly in Earth's water and living matter, with less than 1 ppm by volume in the atmosphere."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the NCTB textbook.",
+    "Scientific record requires review before publication."
+  ],
+  "natural_occurrence_status": "established"
+}

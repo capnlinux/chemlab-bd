@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-chemical-bond-valency-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-005",
+  "concept_id": "concept-chemical-bond-valency-001",
+  "title_en": "Valency",
+  "title_bn": "যোজনী বা যোজ্যতা",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Explain the meaning of valency.",
+    "Determine valency from the combining behaviour shown in textbook examples.",
+    "Recognise that some elements can show more than one valency."
+  ],
+  "prerequisites": [],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-chemical-bond-valency-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, section 2 of 13."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

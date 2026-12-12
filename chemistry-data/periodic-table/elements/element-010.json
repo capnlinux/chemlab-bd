@@ -1,0 +1,49 @@
+{
+  "element_id": "element-010",
+  "atomic_number": 10,
+  "symbol": "Ne",
+  "name_en": "Neon",
+  "name_bn": "নিয়ন",
+  "group": 18,
+  "period": 2,
+  "block": "p",
+  "element_category": "noble_gas",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "20.1797"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[He] 2s2 2p6"
+  },
+  "shell_distribution": [
+    2,
+    8
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-neon-element",
+      "reference_role": "supporting_source",
+      "notes": "Documents neon at about 18 parts per million in Earth's atmosphere; the page also reports very low crustal abundance."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 20.1797(6), with parenthetical uncertainty ±0.0006. CIAAW footnotes g and m also apply: isotopic composition can differ in certain geological/biological materials and modified commercial materials.",
+    "Scientific record requires review before publication."
+  ],
+  "natural_occurrence_status": "trace"
+}

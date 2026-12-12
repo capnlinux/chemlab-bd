@@ -1,0 +1,51 @@
+{
+  "element_id": "element-049",
+  "atomic_number": 49,
+  "symbol": "In",
+  "name_en": "Indium",
+  "name_bn": "ইন্ডিয়াম",
+  "group": 13,
+  "period": 5,
+  "block": "p",
+  "element_category": "post_transition_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "114.818"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Kr] 4d10 5s2 5p1"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    18,
+    3
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for standard atomic weight and its uncertainty or assignment status."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-indium-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 114.818(1), uncertainty ±0.001.",
+    "Scientific record requires review before publication."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-003",
+  "curriculum_id": "nctb-ssc-chemistry-2026-english",
+  "chapter_number": 3,
+  "title_en": "Structure of Matter",
+  "title_bn": "পদার্থের গঠন",
+  "textbook_page_start": 35,
+  "textbook_page_end": 58,
+  "content_status": "indexed",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-002",
+    "topic-chemistry-fundamentals-003",
+    "topic-chemistry-fundamentals-004",
+    "topic-chemistry-fundamentals-005",
+    "topic-chemistry-fundamentals-006",
+    "topic-chemistry-fundamentals-007"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "Chapter title, printed page range and chapter topic outline."
+    }
+  ]
+}

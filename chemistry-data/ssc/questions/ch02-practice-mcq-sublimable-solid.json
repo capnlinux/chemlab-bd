@@ -1,0 +1,79 @@
+{
+  "question_id": "ch02-practice-mcq-sublimable-solid",
+  "topic_ids": [
+    "topic-states-of-matter-001",
+    "topic-states-of-matter-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "difficulty": "easy",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 30
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 30
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "Which group of substances undergoes sublimation directly from solid to gas upon heating?",
+    "bn": "তাপ দিলে নিচের কোন পদার্থগুলো কঠিন থেকে সরাসরি বাষ্পে পরিণত হয়?"
+  },
+  "explanation": {
+    "en": "NH₄Cl, camphor, and naphthalene sublime directly without forming a liquid.",
+    "bn": "NH₄Cl, কর্পূর ও ন্যাপথালিনের সরাসরি ঊর্ধ্বপাতন ঘটে।"
+  },
+  "options": [
+    {
+      "option_id": "ch02-practice-mcq-sublimable-solid-a",
+      "text": {
+        "en": "NaCl, Urea, Ice",
+        "bn": "NaCl, ইউরিয়া, বরফ"
+      },
+      "explanation": {
+        "en": "These melt first.",
+        "bn": "এগুলো আগে গলে তরল হয়।"
+      }
+    },
+    {
+      "option_id": "ch02-practice-mcq-sublimable-solid-b",
+      "text": {
+        "en": "NH₄Cl, Camphor, Naphthalene",
+        "bn": "NH₄Cl, কর্পূর, ন্যাপথালিন"
+      },
+      "explanation": {
+        "en": "Correct.",
+        "bn": "সঠিক।"
+      }
+    },
+    {
+      "option_id": "ch02-practice-mcq-sublimable-solid-c",
+      "text": {
+        "en": "Wax, Sugar, Iron",
+        "bn": "মোম, চিনি, লোহা"
+      },
+      "explanation": {
+        "en": "Do not sublime at 1 atm.",
+        "bn": "স্বাভাবিক চাপে ঊর্ধ্বপাতিত হয় না।"
+      }
+    },
+    {
+      "option_id": "ch02-practice-mcq-sublimable-solid-d",
+      "text": {
+        "en": "Water, Ethanol, Mercury",
+        "bn": "পানি, ইথানল, পারদ"
+      },
+      "explanation": {
+        "en": "Liquids at room temperature.",
+        "bn": "কক্ষ তাপমাত্রায় তরল।"
+      }
+    }
+  ],
+  "correct_answer": "ch02-practice-mcq-sublimable-solid-b"
+}

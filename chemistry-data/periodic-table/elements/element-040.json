@@ -1,0 +1,52 @@
+{
+  "element_id": "element-040",
+  "atomic_number": 40,
+  "symbol": "Zr",
+  "name_en": "Zirconium",
+  "name_bn": "জিরকোনিয়াম",
+  "group": 4,
+  "period": 5,
+  "block": "d",
+  "element_category": "transition_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "91.222"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Kr] 4d2 5s2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    10,
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-zirconium-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 91.222(3), with parenthetical uncertainty ±0.003. This value reflects the 2024 CIAAW revision; older references may show 91.224.",
+    "CIAAW footnote g: geological and biological materials may have isotope compositions outside the normal range, with deviations that can exceed the stated uncertainty.",
+    "Scientific record requires review before publication."
+  ]
+}

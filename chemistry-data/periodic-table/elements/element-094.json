@@ -1,0 +1,64 @@
+{
+  "element_id": "element-094",
+  "atomic_number": 94,
+  "symbol": "Pu",
+  "name_en": "Plutonium",
+  "name_bn": "প্লুটোনিয়াম",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "element_category": "actinoid",
+  "standard_atomic_weight": {
+    "status": "not_assigned"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Rn] 5f6 7s2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    32,
+    24,
+    8,
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for standard atomic weight and assignment status."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-plutonium-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and representative mass number where applicable."
+    },
+    {
+      "source_id": "src-dixon-natural-technetium-plutonium-1997",
+      "reference_role": "scientific_clarification",
+      "notes": "Reports naturally produced plutonium in uncontaminated geological materials."
+    },
+    {
+      "source_id": "src-nps-plutonium-laboratory-synthesis",
+      "reference_role": "scientific_clarification",
+      "notes": "Historical reference documenting the first laboratory synthesis of plutonium in 1941."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW assigns no standard atomic weight. Representative mass number [244] is recorded separately.",
+    "Scientific record requires review before publication."
+  ],
+  "representative_mass_number": 244,
+  "natural_occurrence_status": "trace"
+}

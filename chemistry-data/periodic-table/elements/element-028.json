@@ -1,0 +1,51 @@
+{
+  "element_id": "element-028",
+  "atomic_number": 28,
+  "symbol": "Ni",
+  "name_en": "Nickel",
+  "name_bn": "নিকেল",
+  "group": 10,
+  "period": 4,
+  "block": "d",
+  "element_category": "transition_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "58.6934"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ar] 3d8 4s2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    16,
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-nickel-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 58.6934(4), with parenthetical uncertainty ±0.0004.",
+    "CIAAW footnote r: variation in isotopic composition of normal terrestrial material limits the precision of the standard atomic weight; the tabulated value and uncertainty apply to normal materials.",
+    "Scientific record requires review before publication."
+  ]
+}

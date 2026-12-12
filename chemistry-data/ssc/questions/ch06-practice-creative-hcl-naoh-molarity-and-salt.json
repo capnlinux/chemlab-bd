@@ -1,0 +1,88 @@
+{
+  "question_id": "ch06-practice-creative-hcl-naoh-molarity-and-salt",
+  "topic_ids": [
+    "topic-mole-percentage-composition-empirical-molecular-001",
+    "topic-mole-percentage-composition-empirical-molecular-001-bengali",
+    "topic-mole-molar-solution-and-molarity-001",
+    "topic-mole-molar-solution-and-molarity-001-bengali"
+  ],
+  "question_type": "creative",
+  "difficulty": "challenging",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 141
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 141
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "Analyze the two 100 mL solutions in the stem and answer the four questions.",
+    "bn": "উদ্দীপকের দুটি 100 mL দ্রবণ বিশ্লেষণ করে চারটি প্রশ্নের উত্তর দাও।"
+  },
+  "explanation": {
+    "en": "Tests mole definition, empirical vs molecular formula, NaCl % composition, and molarity comparison.",
+    "bn": "মোলের সংজ্ঞা, স্থূল ও আণবিক সংকেত, NaCl-এর শতকরা সংযুতি ও মোলারিটি তুলনা যাচাই করে।"
+  },
+  "scenario": {
+    "en": "Bottle A contains 4 g HCl in 100 mL aqueous solution, and Bottle B contains 4 g NaOH in 100 mL aqueous solution.",
+    "bn": "পাত্র A-তে 100 mL দ্রবণে 4 g HCl এবং পাত্র B-তে 100 mL দ্রবণে 4 g NaOH দ্রবীভূত আছে।"
+  },
+  "subquestions": [
+    {
+      "label": "a",
+      "suggested_marks": 1,
+      "question_text": {
+        "en": "What is a mole?",
+        "bn": "মোল কাকে বলে?"
+      },
+      "model_answer": {
+        "en": "The amount of substance containing Avogadro's number (6.023 × 10²³) of particles is 1 mole.",
+        "bn": "কোনো পদার্থের যে পরিমাণে 6.023 × 10²³ টি কণা থাকে তাকে ১ মোল বলে।"
+      }
+    },
+    {
+      "label": "b",
+      "suggested_marks": 2,
+      "question_text": {
+        "en": "Write empirical and molecular formula with examples.",
+        "bn": "স্থূল সংকেত ও আণবিক সংকেত উদাহরণসহ লেখো।"
+      },
+      "model_answer": {
+        "en": "Empirical formula shows simplest atom ratio (CH), while molecular formula shows actual atom count (C₆H₆).",
+        "bn": "পরমাণুর সরল অনুপাতের সংকেতকে স্থূল সংকেত (CH) এবং প্রকৃত সংখ্যার সংকেতকে আণবিক সংকেত (C₆H₆) বলে।"
+      }
+    },
+    {
+      "label": "c",
+      "suggested_marks": 3,
+      "question_text": {
+        "en": "Determine the percentage composition of the salt formed on mixing.",
+        "bn": "দ্রবণদ্বয় মিশ্রিত করলে উৎপন্ন লবণের শতকরা সংযুতি নির্ণয় করো।"
+      },
+      "model_answer": {
+        "en": "Salt is NaCl (M = 58.5): % Na = (23×100)/58.5 = 39.32%, % Cl = (35.5×100)/58.5 = 60.68%.",
+        "bn": "উৎপন্ন লবণ NaCl (M = 58.5): Na = 39.32%, Cl = 60.68%।"
+      }
+    },
+    {
+      "label": "d",
+      "suggested_marks": 4,
+      "question_text": {
+        "en": "Will the molarities of both solutions be equal? Justify.",
+        "bn": "দ্রবণ দুটির মোলারিটি সমান হবে কি না গাণিতিক যুক্তি দাও।"
+      },
+      "model_answer": {
+        "en": "S(HCl) = (1000×4)/(100×36.5) = 1.096 M; S(NaOH) = (1000×4)/(100×40) = 1.0 M. Not equal because molar masses differ.",
+        "bn": "S(HCl) = 1.096 M এবং S(NaOH) = 1.0 M। আণবিক ভর ভিন্ন হওয়ায় মোলারিটি সমান নয়।"
+      }
+    }
+  ]
+}

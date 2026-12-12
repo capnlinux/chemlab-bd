@@ -1,0 +1,9 @@
+{
+  "source_id": "src-nist-neon-phase-data",
+  "source_title": "Neon: Phase Change Data",
+  "source_reference_type": "scientific_reference",
+  "publisher": "National Institute of Standards and Technology",
+  "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7440019&Mask=1C",
+  "access_date": "2026-11-26",
+  "notes": "Reports neon triple-point temperature of 24.56 K and triple-point pressure of 0.4337 bar, with uncertainty assigned by the Thermodynamics Research Center. The triple-point temperature must not be represented as a normal-pressure melting point."
+}

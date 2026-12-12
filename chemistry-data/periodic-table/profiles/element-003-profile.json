@@ -1,0 +1,256 @@
+{
+  "profile_id": "element-003-profile",
+  "element_id": "element-003",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "lithium-state-20c",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "conditions": "At 20 °C and 1 atm.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-lithium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "catalogue_property_id": "physical-state"
+    },
+    {
+      "property_id": "lithium-appearance",
+      "property_name": "Appearance",
+      "value": "Silvery-white metal",
+      "value_type": "qualitative",
+      "conditions": "Freshly exposed metallic surface at ordinary room conditions.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-lithium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "catalogue_property_id": "appearance"
+    },
+    {
+      "property_id": "lithium-melting-point-1atm",
+      "property_name": "Melting point",
+      "value": "453.61",
+      "value_type": "quantitative",
+      "unit": "K",
+      "conditions": "Normal melting point at 1 atm (101.325 kPa).",
+      "source_references": [
+        {
+          "source_id": "src-nist-alkali-metal-transition-temperatures",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "notes": "NIST recommended value; expanded uncertainty 0.14 K.",
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "catalogue_property_id": "melting-point"
+    },
+    {
+      "property_id": "lithium-boiling-point-1atm",
+      "property_name": "Boiling point",
+      "value": "1617.2",
+      "value_type": "quantitative",
+      "unit": "K",
+      "conditions": "Normal boiling point at 1 atm (101.325 kPa).",
+      "source_references": [
+        {
+          "source_id": "src-nist-alkali-metal-transition-temperatures",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "notes": "NIST recommended value; expanded uncertainty 3.3 K.",
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "catalogue_property_id": "boiling-point"
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "lithium-chemical-water-reactivity",
+      "title_en": "Reaction with water",
+      "content_en": "Lithium reacts with water, producing lithium hydroxide and hydrogen. This behaviour is characteristic of alkali metals.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-lithium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পানির সঙ্গে বিক্রিয়া",
+      "content_bn": "লিথিয়াম পানির সঙ্গে বিক্রিয়া করে লিথিয়াম হাইড্রোক্সাইড ও হাইড্রোজেন উৎপন্ন করে। এই আচরণ ক্ষার ধাতুগুলোর একটি বৈশিষ্ট্য।"
+    },
+    {
+      "claim_id": "lithium-chemical-oxidation-state",
+      "title_en": "Common oxidation state",
+      "content_en": "Lithium commonly has an oxidation state of +1. Its single outer-shell electron explains why it commonly forms lithium ions with a +1 charge.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-lithium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সাধারণ জারণ অবস্থা",
+      "content_bn": "লিথিয়ামের সাধারণ জারণ অবস্থা +1। এর সর্ববহিঃস্থ শক্তিস্তরে একটি ইলেকট্রন থাকায় এটি সাধারণত +1 আধানযুক্ত লিথিয়াম আয়ন গঠন করে।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "lithium-application-rechargeable-batteries",
+      "application_category": "technological",
+      "material_scope": "multiple_forms",
+      "claim": {
+        "claim_id": "lithium-use-rechargeable-batteries",
+        "title_en": "Rechargeable batteries",
+        "content_en": "Lithium-containing materials are important components of rechargeable batteries used in mobile phones, laptops and electric vehicles. Different lithium-containing materials serve different roles inside a battery.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-lithium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "রিচার্জযোগ্য ব্যাটারি",
+        "content_bn": "লিথিয়ামযুক্ত পদার্থ মোবাইল ফোন, ল্যাপটপ ও বৈদ্যুতিক গাড়িতে ব্যবহৃত রিচার্জযোগ্য ব্যাটারির গুরুত্বপূর্ণ উপাদান। ব্যাটারির ভেতরে বিভিন্ন লিথিয়ামযুক্ত পদার্থ বিভিন্ন ভূমিকা পালন করে।"
+      }
+    },
+    {
+      "application_id": "lithium-application-glass-ceramics",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "lithium-use-glass-ceramics",
+        "title_en": "Glass and ceramics",
+        "content_en": "Lithium compounds, including lithium oxide, are used in the manufacture of glass and glass-ceramic materials.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-lithium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "কাচ ও সিরামিক উৎপাদন",
+        "content_bn": "লিথিয়াম অক্সাইডসহ বিভিন্ন লিথিয়াম যৌগ কাচ এবং গ্লাস-সিরামিক উপাদান তৈরিতে ব্যবহৃত হয়।"
+      }
+    },
+    {
+      "application_id": "lithium-application-lightweight-alloys",
+      "application_category": "technological",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "lithium-use-lightweight-alloys",
+        "title_en": "Lightweight metal alloys",
+        "content_en": "Lithium can be combined with metals such as aluminium to produce lightweight alloys. Aluminium-lithium alloys are used in aircraft applications.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-lithium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "হালকা ধাতব সংকর",
+        "content_bn": "লিথিয়ামকে অ্যালুমিনিয়ামের মতো ধাতুর সঙ্গে মিশিয়ে হালকা সংকর ধাতু তৈরি করা যায়। অ্যালুমিনিয়াম-লিথিয়াম সংকর ধাতু উড়োজাহাজ তৈরিতে ব্যবহৃত হয়।"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "lithium-discovery-history",
+      "title_en": "Identification and isolation of lithium",
+      "content_en": "The mineral petalite was discovered on the Swedish island of Utö in the 1790s. In 1817, Johan August Arfvedson analysed petalite and identified evidence of a previously unknown element, which he named lithium. In 1821, William Brande obtained a small amount of lithium by electrolysis. In 1855, Robert Bunsen and Augustus Matthiessen obtained lithium in bulk by electrolysis of molten lithium chloride.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-lithium-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "লিথিয়ামের শনাক্তকরণ ও পৃথকীকরণ",
+      "content_bn": "১৭৯০-এর দশকে সুইডেনের উতো (Utö) দ্বীপে পেটালাইট খনিজ আবিষ্কৃত হয়। ১৮১৭ সালে ইয়োহান অগাস্ট আরফভেডসন পেটালাইট বিশ্লেষণ করে একটি অজানা মৌলের উপস্থিতির প্রমাণ শনাক্ত করেন এবং এর নাম দেন লিথিয়াম। ১৮২১ সালে উইলিয়াম ব্র্যান্ড তড়িৎ বিশ্লেষণের মাধ্যমে অল্প পরিমাণ লিথিয়াম সংগ্রহ করেন। ১৮৫৫ সালে রবার্ট বুনসেন ও অগাস্টুস ম্যাথিসেন গলিত লিথিয়াম ক্লোরাইডের তড়িৎ বিশ্লেষণের মাধ্যমে অধিক পরিমাণে লিথিয়াম সংগ্রহ করেন।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "lithium-name-origin",
+      "title_en": "Origin of the name",
+      "content_en": "The name lithium comes from the Greek word 'lithos', meaning 'stone'. The name reflects the discovery of lithium in a mineral rather than in plant material.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-lithium-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "লিথিয়াম নামের উৎপত্তি",
+      "content_bn": "লিথিয়াম নামটি গ্রিক শব্দ 'লিথোস' (lithos) থেকে এসেছে, যার অর্থ পাথর। উদ্ভিদজাত পদার্থের পরিবর্তে একটি খনিজ থেকে লিথিয়াম আবিষ্কৃত হওয়ার বিষয়টি এই নামের মাধ্যমে প্রতিফলিত হয়েছে।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "lithium-lightest-metal",
+      "title_en": "The lightest metal",
+      "content_en": "Lithium is the lightest metal. It is a soft, silvery-white metal with a particularly low density.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-lithium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সবচেয়ে হালকা ধাতু",
+      "content_bn": "লিথিয়াম সবচেয়ে হালকা ধাতু। এটি একটি নরম, রুপালি-সাদা ধাতু এবং এর ঘনত্ব অত্যন্ত কম।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "lithium-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "লিথিয়ামের ইলেকট্রন বিন্যাস ও রাসায়নিক ধর্ম",
+      "content_bn": "লিথিয়ামের পারমাণবিক সংখ্যা ৩। তাই একটি নিরপেক্ষ লিথিয়াম পরমাণুতে ৩টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস ১s² ২s¹ এবং শক্তিস্তর বিন্যাস ২, ১। বহিঃস্থ শক্তিস্তরে একটি ইলেকট্রন থাকায় লিথিয়াম সাধারণত সেই ইলেকট্রন ত্যাগ করে +১ আধানযুক্ত Li⁺ আয়ন গঠন করে। লিথিয়াম পর্যায় সারণির ১ম গ্রুপের একটি ক্ষার ধাতু। এটি পানির সঙ্গে বিক্রিয়া করে।",
+      "content_en": "Lithium has atomic number 3 and three electrons. Its electron configuration is 1s² 2s¹, with shell distribution 2,1. It commonly loses its single outer-shell electron to form a Li⁺ ion. Lithium belongs to Group 1 and is an alkali metal that reacts with water.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "electron_shell",
+        "valence_electron",
+        "ion",
+        "alkali_metal",
+        "chemical_reactivity"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-lithium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ]
+}

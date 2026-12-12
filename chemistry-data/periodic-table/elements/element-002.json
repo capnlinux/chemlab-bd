@@ -1,0 +1,53 @@
+{
+  "element_id": "element-002",
+  "atomic_number": 2,
+  "symbol": "He",
+  "name_en": "Helium",
+  "name_bn": "হিলিয়াম",
+  "group": 18,
+  "period": 1,
+  "block": "s",
+  "element_category": "noble_gas",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "4.002602"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "full_orbital_notation",
+    "value": "1s2"
+  },
+  "shell_distribution": [
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source reports the standard atomic weight as 4.002602(2); the dataset stores the central value."
+    },
+    {
+      "source_id": "src-nist-periodic-table",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for atomic properties and ground-state electron configuration."
+    },
+    {
+      "source_id": "src-iupac-periodic-table",
+      "reference_role": "supporting_source",
+      "notes": "Supporting reference for periodic-table conventions."
+    },
+    {
+      "source_id": "src-rsc-helium-element",
+      "reference_role": "supporting_source",
+      "notes": "Documents natural helium production through radioactive decay and its occurrence in the atmosphere and natural-gas deposits."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the NCTB textbook.",
+    "CIAAW reports 4.002602(2); the stored value is the central value without a separate uncertainty field.",
+    "Scientific record requires review before publication."
+  ],
+  "natural_occurrence_status": "established"
+}

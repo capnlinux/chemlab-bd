@@ -1,0 +1,52 @@
+{
+  "element_id": "element-036",
+  "atomic_number": 36,
+  "symbol": "Kr",
+  "name_en": "Krypton",
+  "name_bn": "ক্রিপ্টন",
+  "group": 18,
+  "period": 4,
+  "block": "p",
+  "element_category": "noble_gas",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "83.798"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ar] 3d10 4s2 4p6"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    8
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-krypton-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 83.798(2), with parenthetical uncertainty ±0.002.",
+    "CIAAW footnote g: geological and biological materials may have isotope compositions outside the normal range, with deviations that can exceed the stated uncertainty.",
+    "CIAAW footnote m: modified isotopic compositions may occur in commercial material due to isotopic fractionation; substantial deviations are possible.",
+    "Scientific record requires review before publication."
+  ]
+}

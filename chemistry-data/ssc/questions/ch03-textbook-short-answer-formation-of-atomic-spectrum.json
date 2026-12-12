@@ -1,0 +1,41 @@
+{
+  "question_id": "ch03-textbook-short-answer-formation-of-atomic-spectrum",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-005",
+    "topic-chemistry-fundamentals-005-bengali"
+  ],
+  "question_type": "short_answer",
+  "question_text": {
+    "en": "When does a spectrum form in an atom? Explain.",
+    "bn": "পরমাণুতে কখন বর্ণালি সৃষ্টি হয়? ব্যাখ্যা করো।"
+  },
+  "explanation": {
+    "en": "An atomic spectrum is produced when electrons transition between allowed energy levels. The atom absorbs energy during an upward transition and emits a photon during a downward transition. The photon energy equals the difference between the two levels.",
+    "bn": "ইলেকট্রন অনুমোদিত শক্তিস্তরের মধ্যে স্থানান্তরিত হলে পরমাণুর বর্ণালি সৃষ্টি হয়। উচ্চতর শক্তিস্তরে যাওয়ার সময় পরমাণু শক্তি শোষণ করে এবং নিম্নতর শক্তিস্তরে ফেরার সময় ফোটন নিঃসরণ করে। ফোটনের শক্তি দুই শক্তিস্তরের পার্থক্যের সমান।"
+  },
+  "difficulty": "medium",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 57
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 57
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "related_topic_ids": [
+    "topic-chemistry-fundamentals-004",
+    "topic-chemistry-fundamentals-004-bengali"
+  ],
+  "model_answer": {
+    "en": "A spectrum forms when electrons absorb or emit photons during transitions between allowed energy levels.",
+    "bn": "অনুমোদিত শক্তিস্তরের মধ্যে ইলেকট্রনের স্থানান্তরের সময় ফোটন শোষণ বা নিঃসরণ হলে বর্ণালি সৃষ্টি হয়।"
+  },
+  "suggested_marks": 2
+}

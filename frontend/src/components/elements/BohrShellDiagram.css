@@ -1,0 +1,130 @@
+.bohr-shell-panel {
+  margin: 24px 0;
+  padding: 20px;
+  border: 1px solid #cbd9e8;
+  border-radius: 14px;
+  background: #f7faff;
+}
+
+.bohr-shell-panel > h3 {
+  margin: 0 0 14px;
+}
+
+.bohr-shell-select-label {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.bohr-shell-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.bohr-shell-controls button {
+  min-width: 48px;
+  padding: 8px 14px;
+  border: 1px solid #9aacc1;
+  border-radius: 8px;
+  background: white;
+  color: #20364d;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.bohr-shell-controls button.active {
+  border-color: #245b91;
+  background: #245b91;
+  color: white;
+}
+
+.bohr-shell-controls button:focus-visible {
+  outline: 3px solid #e5a93d;
+  outline-offset: 3px;
+}
+
+.bohr-shell-content {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(180px, 1fr);
+  align-items: center;
+  gap: 20px;
+}
+
+.bohr-shell-graphic {
+  width: 100%;
+  max-width: 340px;
+  margin: 0 auto;
+}
+
+.bohr-shell-graphic svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bohr-shell-ring {
+  fill: none;
+  stroke: #91a9c2;
+  stroke-width: 1.5;
+}
+
+.bohr-shell-electron {
+  fill: #2474bd;
+  stroke: white;
+  stroke-width: 1;
+}
+
+.bohr-shell-nucleus {
+  fill: #f0c66e;
+  stroke: #9c7023;
+  stroke-width: 1.5;
+}
+
+.bohr-shell-symbol {
+  fill: #35280e;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.bohr-shell-information h4 {
+  margin-top: 0;
+}
+
+.bohr-shell-counts {
+  display: grid;
+  gap: 6px;
+  padding: 0;
+  list-style: none;
+}
+
+.bohr-shell-counts li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: white;
+}
+
+.bohr-shell-configuration {
+  overflow-wrap: anywhere;
+}
+
+.bohr-shell-note {
+  margin: 16px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid #d5dfeb;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .bohr-shell-content {
+    grid-template-columns: 1fr;
+  }
+
+  .bohr-shell-graphic {
+    max-width: 300px;
+  }
+}

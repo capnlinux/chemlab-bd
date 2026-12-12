@@ -1,0 +1,37 @@
+{
+  "question_id": "ch04-practice-short-answer-periodic-radius-trend",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "question_type": "short_answer",
+  "question_text": {
+    "en": "Describe the general trend in atomic radius from left to right across a period and from top to bottom down a group.",
+    "bn": "একটি পর্যায়ে বাম থেকে ডানে এবং একটি গ্রুপে ওপর থেকে নিচে গেলে পারমাণবিক ব্যাসার্ধের সাধারণ প্রবণতা বর্ণনা করো।"
+  },
+  "explanation": {
+    "en": "Atomic radius generally decreases across a period and increases down a group.",
+    "bn": "একটি পর্যায়ে সাধারণত পারমাণবিক ব্যাসার্ধ কমে এবং একটি গ্রুপে ওপর থেকে নিচে বাড়ে।"
+  },
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 71
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 71
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "model_answer": {
+    "en": "Across a period from left to right, atomic radius generally decreases. Down a group, atomic radius generally increases because additional occupied electron shells are added. These are general trends, and individual cases can require closer examination.",
+    "bn": "একটি পর্যায়ে বাম থেকে ডানে গেলে সাধারণত পারমাণবিক ব্যাসার্ধ কমে। একটি গ্রুপে ওপর থেকে নিচে গেলে নতুন ইলেকট্রন শক্তিস্তর যুক্ত হওয়ায় সাধারণত পারমাণবিক ব্যাসার্ধ বাড়ে। এগুলো সাধারণ প্রবণতা; কোনো কোনো ক্ষেত্রে বিশেষভাবে বিবেচনা করতে হয়।"
+  },
+  "suggested_marks": 3
+}

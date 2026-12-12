@@ -1,0 +1,50 @@
+{
+  "element_id": "element-024",
+  "atomic_number": 24,
+  "symbol": "Cr",
+  "name_en": "Chromium",
+  "name_bn": "ক্রোমিয়াম",
+  "group": 6,
+  "period": 4,
+  "block": "d",
+  "element_category": "transition_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "51.9961"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ar] 3d5 4s1"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    13,
+    1
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-chromium-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 51.9961(6), with parenthetical uncertainty ±0.0006.",
+    "Scientific record requires review before publication."
+  ]
+}

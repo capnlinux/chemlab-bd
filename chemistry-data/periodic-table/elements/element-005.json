@@ -1,0 +1,50 @@
+{
+  "element_id": "element-005",
+  "atomic_number": 5,
+  "symbol": "B",
+  "name_en": "Boron",
+  "name_bn": "বোরন",
+  "group": 13,
+  "period": 2,
+  "block": "p",
+  "element_category": "metalloid",
+  "standard_atomic_weight": {
+    "status": "interval",
+    "lower": "10.806",
+    "upper": "10.821"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[He] 2s2 2p1"
+  },
+  "shell_distribution": [
+    2,
+    3
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-boron-element",
+      "reference_role": "supporting_source",
+      "notes": "Documents boron in volcanic spring waters, borate minerals and extensive natural deposits."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW marks this interval with footnote m: modified isotopic compositions may occur in commercial materials.",
+    "Scientific record requires review before publication."
+  ],
+  "natural_occurrence_status": "established"
+}

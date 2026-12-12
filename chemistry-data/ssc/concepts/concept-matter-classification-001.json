@@ -1,0 +1,16 @@
+{
+  "concept_id": "concept-matter-classification-001",
+  "title_en": "Classification of Matter",
+  "title_bn": "পদার্থের শ্রেণিবিভাগ",
+  "description_en": "The organisation of matter into pure substances and mixtures according to its composition.",
+  "description_bn": "পদার্থের গঠনগত উপাদানের ভিত্তিতে বিশুদ্ধ পদার্থ ও মিশ্রণ হিসেবে পদার্থকে শ্রেণিবদ্ধ করার পদ্ধতি।",
+  "source_references": [
+    {
+      "source_id": "src-openstax-chemistry-2e-2019",
+      "reference_role": "supporting_source",
+      "notes": "Supports classification of matter into pure substances and mixtures."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

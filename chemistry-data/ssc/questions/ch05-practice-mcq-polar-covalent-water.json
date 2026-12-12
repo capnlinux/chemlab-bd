@@ -1,0 +1,79 @@
+{
+  "question_id": "ch05-practice-mcq-polar-covalent-water",
+  "topic_ids": [
+    "topic-chemical-bond-chemical-bond-formation-001",
+    "topic-chemical-bond-chemical-bond-formation-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 102
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 102
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "Why is water (H₂O) a polar covalent molecule capable of dissolving NaCl?",
+    "bn": "পানি (H₂O) কেন একটি পোলার সমযোজী অণু এবং NaCl-কে দ্রবীভূত করতে পারে?"
+  },
+  "explanation": {
+    "en": "Oxygen is more electronegative than hydrogen, creating partial negative (δ−) and positive (δ+) poles.",
+    "bn": "অক্সিজেনের তড়িৎ ঋণাত্মকতা হাইড্রোজেনের চেয়ে বেশি হওয়ায় আংশিক ঋণাত্মক (δ−) ও ধনাত্মক (δ+) প্রান্ত সৃষ্টি হয়।"
+  },
+  "options": [
+    {
+      "option_id": "ch05-practice-mcq-polar-covalent-water-a",
+      "text": {
+        "en": "It contains ionic bonds",
+        "bn": "এতে আয়নিক বন্ধন আছে"
+      },
+      "explanation": {
+        "en": "H₂O is covalent, not ionic.",
+        "bn": "H₂O সমযোজী যৌগ।"
+      }
+    },
+    {
+      "option_id": "ch05-practice-mcq-polar-covalent-water-b",
+      "text": {
+        "en": "Higher electronegativity of oxygen creates δ− and δ+ poles",
+        "bn": "অক্সিজেনের উচ্চ তড়িৎ ঋণাত্মকতায় δ− ও δ+ প্রান্ত সৃষ্টি হয়"
+      },
+      "explanation": {
+        "en": "Correct.",
+        "bn": "সঠিক।"
+      }
+    },
+    {
+      "option_id": "ch05-practice-mcq-polar-covalent-water-c",
+      "text": {
+        "en": "Hydrogen donates its electron completely",
+        "bn": "হাইড্রোজেন সম্পূর্ণ ইলেকট্রন দান করে"
+      },
+      "explanation": {
+        "en": "Electrons are shared unequally.",
+        "bn": "ইলেকট্রন অসমভাবে শেয়ার হয়।"
+      }
+    },
+    {
+      "option_id": "ch05-practice-mcq-polar-covalent-water-d",
+      "text": {
+        "en": "It has delocalized metallic electrons",
+        "bn": "এতে সঞ্চরণশীল ধাতব ইলেকট্রন আছে"
+      },
+      "explanation": {
+        "en": "Only metals have delocalized electrons.",
+        "bn": "ধাতব বন্ধনে এটি থাকে।"
+      }
+    }
+  ],
+  "correct_answer": "ch05-practice-mcq-polar-covalent-water-b"
+}

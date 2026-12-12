@@ -1,0 +1,37 @@
+{
+  "question_id": "ch03-practice-numerical-weighted-isotope-mass",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-006",
+    "topic-chemistry-fundamentals-006-bengali"
+  ],
+  "question_type": "numerical",
+  "question_text": {
+    "en": "An element has two isotopes of mass numbers 10 and 11, with natural abundances of 20% and 80%, respectively. Calculate its relative atomic mass.",
+    "bn": "একটি মৌলের ১০ ও ১১ ভরসংখ্যাবিশিষ্ট দুটি আইসোটোপের প্রাকৃতিক প্রাচুর্য যথাক্রমে ২০% ও ৮০%। মৌলটির আপেক্ষিক পারমাণবিক ভর নির্ণয় করো।"
+  },
+  "explanation": {
+    "en": "The relative atomic mass is the abundance-weighted average of the isotope masses.",
+    "bn": "আপেক্ষিক পারমাণবিক ভর হলো আইসোটোপগুলোর ভরের প্রাচুর্য-নির্ভর ওজনযুক্ত গড়।"
+  },
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 52
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 52
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "model_answer": {
+    "en": "[(10 × 20) + (11 × 80)] ÷ 100 = (200 + 880) ÷ 100 = 10.8.",
+    "bn": "[(১০ × ২০) + (১১ × ৮০)] ÷ ১০০ = (২০০ + ৮৮০) ÷ ১০০ = ১০.৮।"
+  },
+  "suggested_marks": 3
+}

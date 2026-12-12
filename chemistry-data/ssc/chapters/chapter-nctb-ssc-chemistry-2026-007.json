@@ -1,0 +1,18 @@
+{
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-007",
+  "curriculum_id": "nctb-ssc-chemistry-2026-english",
+  "chapter_number": 7,
+  "title_en": "Chemical Reactions",
+  "title_bn": "রাসায়নিক বিক্রিয়া",
+  "textbook_page_start": 142,
+  "textbook_page_end": 167,
+  "content_status": "indexed",
+  "topic_ids": [],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "Chapter title and printed page range."
+    }
+  ]
+}

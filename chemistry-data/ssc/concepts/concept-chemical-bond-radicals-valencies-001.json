@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-chemical-bond-radicals-valencies-001",
+  "title_en": "Radicals and Their Valencies",
+  "title_bn": "যৌগমূলক ও তাদের যোজনী",
+  "description_en": "A radical is an atom or group of atoms that acts as a unit in a compound and has a characteristic charge and valency.",
+  "description_bn": "যৌগমূলক হলো এক বা একাধিক পরমাণুর এমন একটি দল, যা যৌগে একক হিসেবে কাজ করে এবং নির্দিষ্ট আধান ও যোজনী প্রকাশ করে।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, printed pages 82–108."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, corresponding chapter section."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

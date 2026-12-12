@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-chemical-bond-covalent-bond-001",
+  "title_en": "Covalent Bond",
+  "title_bn": "সমযোজী বন্ধন",
+  "description_en": "A covalent bond forms when atoms share one or more pairs of electrons.",
+  "description_bn": "পরমাণুগুলো এক বা একাধিক জোড়া ইলেকট্রন ভাগাভাগি করলে সমযোজী বন্ধন গঠিত হয়।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, printed pages 82–108."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, corresponding chapter section."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

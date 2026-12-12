@@ -1,0 +1,81 @@
+{
+  "content_id": "content-mole-percentage-yield-and-practicals-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Percentage Yield and Laboratory Practicals",
+  "title_bn": "উৎপাদের শতকরা পরিমাণ ও ব্যবহারিক পরীক্ষণ",
+  "content_en": {
+    "definition": "Percentage yield is (Actual yield × 100) / Theoretical yield; primary standard Na₂CO₃ (0.1 M) and blue vitriol (CuSO₄·5H₂O) crystallization water are determined experimentally.",
+    "explanation": [
+      "Analar grade chemicals are 99% pure. Because reactants are rarely 100% pure, actual yield is lower than theoretical yield.",
+      "Practical 1 (Fig 6.03): Dissolve 2.65 g pure dry Na₂CO₃ in distilled water inside a 250 mL volumetric flask and fill to the 250 mL mark to prepare 0.1 M Na₂CO₃.",
+      "Practical 2 (Fig 6.04): Heating blue CuSO₄·5H₂O drives off 5H₂O vapor, leaving white anhydrous CuSO₄; % water of crystallization = [(b − c) / (b − a)] × 100% (theoretical = 90 / 249.5 × 100 = 36.07%)."
+    ],
+    "examples": [
+      {
+        "example": "2 g Mg yields 3.25 g MgO (theoretical 3.33 g)",
+        "explanation": "% yield = (3.25 × 100) / 3.33 = 97.6%."
+      },
+      {
+        "example": "80 g CaCO₃ yields 39 g CaO (theoretical 44.8 g)",
+        "explanation": "% yield = (39 × 100) / 44.8 = 87.05%."
+      }
+    ],
+    "summary": "Percentage yield measures reaction efficiency, while volumetric and gravimetric practicals apply mole calculations in the lab.",
+    "sections": [
+      {
+        "id": "percentage-yield-and-practicals",
+        "title": "Percentage Yield and Laboratory Practicals",
+        "paragraphs": [
+          "Analar grade chemicals are 99% pure. Because reactants are rarely 100% pure, actual yield is lower than theoretical yield.",
+          "Practical 1 (Fig 6.03): Dissolve 2.65 g pure dry Na₂CO₃ in distilled water inside a 250 mL volumetric flask and fill to the 250 mL mark to prepare 0.1 M Na₂CO₃.",
+          "Practical 2 (Fig 6.04): Heating blue CuSO₄·5H₂O drives off 5H₂O vapor, leaving white anhydrous CuSO₄; % water of crystallization = [(b − c) / (b − a)] × 100% (theoretical = 90 / 249.5 × 100 = 36.07%)."
+        ]
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "উৎপাদের শতকরা পরিমাণ = (প্রাপ্ত প্রকৃত উৎপাদ × 100) / হিসাবকৃত তাত্ত্বিক উৎপাদ; পাশাপাশি 0.1 M Na₂CO₃ দ্রবণ ও তুঁতের কেলাস পানি নির্ণয় করা হয়।",
+    "explanation": [
+      "99% বিশুদ্ধ বিকারককে অ্যানালার গ্রেড বলে। বিক্রিয়ক শতভাগ বিশুদ্ধ না হওয়ায় প্রকৃত উৎপাদ তাত্ত্বিক উৎপাদের চেয়ে কম হয়।",
+      "পরীক্ষণ ১ (চিত্র ৬.০৩): 250 mL আয়তনিক ফ্লাস্কে 2.65 g বিশুদ্ধ শুষ্ক Na₂CO₃ দ্রবীভূত করে দাগ পর্যন্ত পানি পূর্ণ করলে 0.1 M দ্রবণ তৈরি হয়।",
+      "পরীক্ষণ ২ (চিত্র ৬.০৪): নীল তুঁতেকে (CuSO₄·5H₂O) তাপ দিলে ৫ অণু পানি বাষ্পীভূত হয়ে সাদা অনার্দ্র CuSO₄ থাকে; কেলাস পানির শতকরা পরিমাণ = [(b − c) / (b − a)] × 100%।"
+    ],
+    "examples": [
+      {
+        "example": "2 g Mg থেকে 3.25 g MgO প্রাপ্তি",
+        "explanation": "উৎপাদের শতকরা পরিমাণ = (3.25 × 100) / 3.33 = 97.6%।"
+      },
+      {
+        "example": "80 g CaCO₃ থেকে 39 g CaO প্রাপ্তি",
+        "explanation": "উৎপাদের শতকরা পরিমাণ = (39 × 100) / 44.8 = 87.05%।"
+      }
+    ],
+    "summary": "উৎপাদের শতকরা পরিমাণ বিক্রিয়ার দক্ষতা নির্দেশ করে এবং ব্যবহারিক পরীক্ষণে মোল গণনার প্রয়োগ ঘটায়।",
+    "sections": [
+      {
+        "id": "percentage-yield-and-practicals",
+        "title": "উৎপাদের শতকরা পরিমাণ ও ব্যবহারিক পরীক্ষণ",
+        "paragraphs": [
+          "99% বিশুদ্ধ বিকারককে অ্যানালার গ্রেড বলে। বিক্রিয়ক শতভাগ বিশুদ্ধ না হওয়ায় প্রকৃত উৎপাদ তাত্ত্বিক উৎপাদের চেয়ে কম হয়।",
+          "পরীক্ষণ ১ (চিত্র ৬.০৩): 250 mL আয়তনিক ফ্লাস্কে 2.65 g বিশুদ্ধ শুষ্ক Na₂CO₃ দ্রবীভূত করে দাগ পর্যন্ত পানি পূর্ণ করলে 0.1 M দ্রবণ তৈরি হয়।",
+          "পরীক্ষণ ২ (চিত্র ৬.০৪): নীল তুঁতেকে (CuSO₄·5H₂O) তাপ দিলে ৫ অণু পানি বাষ্পীভূত হয়ে সাদা অনার্দ্র CuSO₄ থাকে; কেলাস পানির শতকরা পরিমাণ = [(b − c) / (b − a)] × 100%।"
+        ]
+      }
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 125–139."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 125–139."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

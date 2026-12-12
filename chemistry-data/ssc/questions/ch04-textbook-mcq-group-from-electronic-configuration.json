@@ -1,0 +1,79 @@
+{
+  "question_id": "ch04-textbook-mcq-group-from-electronic-configuration",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "An element has the electronic configuration 1s² 2s² 2p⁶ 3s² 3p⁶ 3d³ 4s². Which group does it belong to?",
+    "bn": "A → 1s² 2s² 2p⁶ 3s² 3p⁶ 3d³ 4s² ইলেকট্রন বিন্যাসবিশিষ্ট মৌলটি পর্যায় সারণির কোন গ্রুপে অবস্থিত?"
+  },
+  "explanation": {
+    "en": "The configuration has 3d³ and 4s² electrons. For this d-block element, the group number is 3 + 2 = 5.",
+    "bn": "এখানে 3d উপস্তরে ৩টি এবং 4s উপস্তরে ২টি ইলেকট্রন আছে। এই d-ব্লক মৌলের গ্রুপ সংখ্যা = ৩ + ২ = ৫।"
+  },
+  "difficulty": "medium",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 80
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 80
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "options": [
+    {
+      "option_id": "ch04-mcq2-a",
+      "text": {
+        "en": "Group 2",
+        "bn": "Group-2"
+      },
+      "explanation": {
+        "en": "This does not account for the 3d electrons.",
+        "bn": "এতে 3d উপস্তরের ইলেকট্রন বিবেচনা করা হয়নি।"
+      }
+    },
+    {
+      "option_id": "ch04-mcq2-b",
+      "text": {
+        "en": "Group 5",
+        "bn": "Group-5"
+      },
+      "explanation": {
+        "en": "Correct: 3d³ + 4s² gives group 5.",
+        "bn": "সঠিক: 3d³ + 4s² = গ্রুপ ৫।"
+      }
+    },
+    {
+      "option_id": "ch04-mcq2-c",
+      "text": {
+        "en": "Group 11",
+        "bn": "Group-11"
+      },
+      "explanation": {
+        "en": "The configuration does not correspond to group 11.",
+        "bn": "এই ইলেকট্রন বিন্যাস গ্রুপ ১১-এর নয়।"
+      }
+    },
+    {
+      "option_id": "ch04-mcq2-d",
+      "text": {
+        "en": "Group 13",
+        "bn": "Group-13"
+      },
+      "explanation": {
+        "en": "The configuration does not correspond to group 13.",
+        "bn": "এই ইলেকট্রন বিন্যাস গ্রুপ ১৩-এর নয়।"
+      }
+    }
+  ],
+  "correct_answer": "ch04-mcq2-b"
+}

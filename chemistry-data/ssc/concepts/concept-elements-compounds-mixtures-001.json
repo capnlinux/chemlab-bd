@@ -1,0 +1,16 @@
+{
+  "concept_id": "concept-elements-compounds-mixtures-001",
+  "title_en": "Elements, Compounds and Mixtures",
+  "title_bn": "মৌল, যৌগ ও মিশ্রণ",
+  "description_en": "The distinction between elements and compounds as pure substances and mixtures as physical combinations of substances.",
+  "description_bn": "বিশুদ্ধ পদার্থ হিসেবে মৌল ও যৌগ এবং পদার্থের ভৌত সমন্বয় হিসেবে মিশ্রণের পার্থক্য।",
+  "source_references": [
+    {
+      "source_id": "src-openstax-chemistry-2e-2019",
+      "reference_role": "supporting_source",
+      "notes": "Section 1.2 supports the scientific distinctions between elements, compounds and mixtures."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

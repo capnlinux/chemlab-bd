@@ -1,0 +1,141 @@
+{
+  "records": [
+    {
+      "element_id": "element-004",
+      "physical_properties": [
+        {
+          "property_id": "beryllium-state-20c",
+          "property_name": "Physical state",
+          "value": "Solid",
+          "value_type": "qualitative",
+          "conditions": "At 20 °C.",
+          "source_references": [
+            {
+              "source_id": "src-rsc-beryllium-element",
+              "reference_role": "supporting_source"
+            }
+          ]
+        },
+        {
+          "property_id": "beryllium-appearance",
+          "property_name": "Appearance",
+          "value": "Silvery-white metal",
+          "value_type": "qualitative",
+          "conditions": "As described by the RSC; surface condition not specified.",
+          "source_references": [
+            {
+              "source_id": "src-rsc-beryllium-element",
+              "reference_role": "supporting_source"
+            }
+          ]
+        },
+        {
+          "property_id": "beryllium-density",
+          "property_name": "Density",
+          "value": "1850",
+          "value_type": "quantitative",
+          "unit": "kg/m3",
+          "conditions": "RSC-reported elemental density; measurement temperature and pressure are not specified.",
+          "source_references": [
+            {
+              "source_id": "src-rsc-beryllium-element",
+              "reference_role": "supporting_source"
+            }
+          ],
+          "notes": "Converted from 1.85 g/cm3. Conditions are not supplied by the cited RSC page."
+        }
+      ]
+    },
+    {
+      "element_id": "element-005",
+      "physical_properties": [
+        {
+          "property_id": "boron-state-20c",
+          "property_name": "Physical state",
+          "value": "Solid",
+          "value_type": "qualitative",
+          "conditions": "At 20 °C.",
+          "source_references": [
+            {
+              "source_id": "src-rsc-boron-element",
+              "reference_role": "supporting_source"
+            }
+          ]
+        },
+        {
+          "property_id": "boron-appearance-allotropes",
+          "property_name": "Appearance",
+          "value": "Allotrope-dependent: amorphous boron is a black or dark-brown powder; α-rhombohedral boron forms clear red crystals; α-tetragonal boron forms black opaque crystals with metallic lustre; β-rhombohedral boron is black.",
+          "value_type": "qualitative",
+          "conditions": "Descriptions refer to the specific elemental boron allotropes listed by ATSDR.",
+          "source_references": [
+            {
+              "source_id": "src-atsdr-boron-toxicological-profile-2010",
+              "reference_role": "supporting_source"
+            }
+          ]
+        },
+        {
+          "property_id": "boron-density-amorphous",
+          "property_name": "Density",
+          "value": "2350",
+          "value_type": "quantitative",
+          "unit": "kg/m3",
+          "conditions": "Amorphous elemental boron; measurement temperature and pressure not specified by ATSDR.",
+          "source_references": [
+            {
+              "source_id": "src-atsdr-boron-toxicological-profile-2010",
+              "reference_role": "supporting_source"
+            }
+          ],
+          "notes": "Converted from 2.350 g/cm3."
+        },
+        {
+          "property_id": "boron-density-alpha-rhombohedral",
+          "property_name": "Density",
+          "value": "2460",
+          "value_type": "quantitative",
+          "unit": "kg/m3",
+          "conditions": "α-rhombohedral elemental boron; measurement temperature and pressure not specified by ATSDR.",
+          "source_references": [
+            {
+              "source_id": "src-atsdr-boron-toxicological-profile-2010",
+              "reference_role": "supporting_source"
+            }
+          ],
+          "notes": "Converted from 2.46 g/cm3."
+        },
+        {
+          "property_id": "boron-density-alpha-tetragonal",
+          "property_name": "Density",
+          "value": "2310",
+          "value_type": "quantitative",
+          "unit": "kg/m3",
+          "conditions": "α-tetragonal elemental boron; measurement temperature and pressure not specified by ATSDR.",
+          "source_references": [
+            {
+              "source_id": "src-atsdr-boron-toxicological-profile-2010",
+              "reference_role": "supporting_source"
+            }
+          ],
+          "notes": "Converted from 2.31 g/cm3."
+        },
+        {
+          "property_id": "boron-density-beta-rhombohedral",
+          "property_name": "Density",
+          "value": "2350",
+          "value_type": "quantitative",
+          "unit": "kg/m3",
+          "conditions": "β-rhombohedral elemental boron; measurement temperature and pressure not specified by ATSDR.",
+          "source_references": [
+            {
+              "source_id": "src-atsdr-boron-toxicological-profile-2010",
+              "reference_role": "supporting_source"
+            }
+          ],
+          "notes": "Converted from 2.35 g/cm3."
+        }
+      ]
+    }
+  ]
+}

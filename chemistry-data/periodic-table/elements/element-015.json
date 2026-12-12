@@ -1,0 +1,50 @@
+{
+  "element_id": "element-015",
+  "atomic_number": 15,
+  "symbol": "P",
+  "name_en": "Phosphorus",
+  "name_bn": "ফসফরাস",
+  "group": 15,
+  "period": 3,
+  "block": "p",
+  "element_category": "reactive_nonmetal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "30.973761998"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ne] 3s2 3p3"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    5
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-phosphorus-element",
+      "reference_role": "supporting_source",
+      "notes": "Documents phosphorus in natural minerals, especially phosphate rock containing apatite minerals."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 30.973761998(5), with parenthetical uncertainty ±0.000000005.",
+    "Scientific record requires review before publication."
+  ],
+  "natural_occurrence_status": "established"
+}

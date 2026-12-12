@@ -1,0 +1,50 @@
+{
+  "element_id": "element-016",
+  "atomic_number": 16,
+  "symbol": "S",
+  "name_en": "Sulfur",
+  "name_bn": "সালফার",
+  "group": 16,
+  "period": 3,
+  "block": "p",
+  "element_category": "reactive_nonmetal",
+  "standard_atomic_weight": {
+    "status": "interval",
+    "lower": "32.059",
+    "upper": "32.076"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ne] 3s2 3p4"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    6
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-sulfur-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and classification."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW standard atomic-weight interval [32.059, 32.076].",
+    "Scientific record requires review before publication."
+  ]
+}

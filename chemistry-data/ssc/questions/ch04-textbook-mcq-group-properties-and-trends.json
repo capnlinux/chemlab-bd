@@ -1,0 +1,79 @@
+{
+  "question_id": "ch04-textbook-mcq-group-properties-and-trends",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "The elements shown are in the same group: (i) they have one electron in the outer shell; (ii) element Y is more reactive than element X; (iii) atomic radius decreases from top to bottom. Which statements are correct?",
+    "bn": "উদ্দীপকের মৌলগুলোর ক্ষেত্রে— (i) সর্ববহিঃস্থ স্তরে ১টি ইলেকট্রন আছে; (ii) Y মৌলটি X মৌল অপেক্ষা বেশি সক্রিয়; (iii) পারমাণবিক আকার উপর থেকে নিচে ক্রমশ হ্রাস পায়। নিচের কোনটি সঠিক?"
+  },
+  "explanation": {
+    "en": "K, Rb and Cs are Group 1 elements. They have one outer-shell electron, and reactivity generally increases down the group. Atomic radius also increases, not decreases, down the group.",
+    "bn": "K, Rb ও Cs গ্রুপ ১-এর মৌল। এদের সর্ববহিঃস্থ স্তরে একটি ইলেকট্রন থাকে এবং গ্রুপে নিচের দিকে গেলে সক্রিয়তা সাধারণত বাড়ে। পারমাণবিক ব্যাসার্ধও নিচের দিকে বাড়ে, কমে না।"
+  },
+  "difficulty": "medium",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 80
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 80
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "options": [
+    {
+      "option_id": "ch04-mcq4-a",
+      "text": {
+        "en": "i and ii",
+        "bn": "i ও ii"
+      },
+      "explanation": {
+        "en": "Correct: statements i and ii are true; iii is false.",
+        "bn": "সঠিক: i ও ii সত্য, iii মিথ্যা।"
+      }
+    },
+    {
+      "option_id": "ch04-mcq4-b",
+      "text": {
+        "en": "ii and iii",
+        "bn": "ii ও iii"
+      },
+      "explanation": {
+        "en": "Statement iii is false because radius increases down the group.",
+        "bn": "iii মিথ্যা, কারণ গ্রুপে নিচের দিকে ব্যাসার্ধ বাড়ে।"
+      }
+    },
+    {
+      "option_id": "ch04-mcq4-c",
+      "text": {
+        "en": "i and iii",
+        "bn": "i ও iii"
+      },
+      "explanation": {
+        "en": "Statement ii is true, while iii is false.",
+        "bn": "ii সত্য, কিন্তু iii মিথ্যা।"
+      }
+    },
+    {
+      "option_id": "ch04-mcq4-d",
+      "text": {
+        "en": "i, ii and iii",
+        "bn": "i, ii ও iii"
+      },
+      "explanation": {
+        "en": "Statement iii is false.",
+        "bn": "iii মিথ্যা।"
+      }
+    }
+  ],
+  "correct_answer": "ch04-mcq4-a"
+}

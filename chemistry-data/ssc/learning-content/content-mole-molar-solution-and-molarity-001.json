@@ -1,0 +1,81 @@
+{
+  "content_id": "content-mole-molar-solution-and-molarity-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Molar Solution and Molarity",
+  "title_bn": "মোলার দ্রবণ ও মোলারিটি",
+  "content_en": {
+    "definition": "Molarity (S) is the number of moles of solute dissolved in 1 liter (1000 mL) of solution at a fixed temperature.",
+    "explanation": [
+      "Solution = Solute + Solvent. At equal volume, a solution with less solute is dilute and one with more solute is concentrated (Fig 6.01).",
+      "1 molar (1 M) = 1 mol/L; semimolar = 0.5 M; decimolar = 0.1 M.",
+      "Standard solution formula: w = (S × V × M) / 1000, where w = solute mass (g), S = molarity (mol/L), V = solution volume (mL), M = molar mass."
+    ],
+    "examples": [
+      {
+        "example": "250 mL of 0.2 M NaCl (M = 58.5)",
+        "explanation": "w = (0.2 × 250 × 58.5) / 1000 = 2.925 g NaCl."
+      },
+      {
+        "example": "20 g Na₂CO₃ in 250 mL (M = 106)",
+        "explanation": "S = (20 × 1000) / (250 × 106) = 0.75 M."
+      }
+    ],
+    "summary": "Use w = SVM / 1000 to solve molarity, solute mass, volume, or molar mass problems.",
+    "sections": [
+      {
+        "id": "molar-solution-and-molarity",
+        "title": "Molar Solution and Molarity",
+        "paragraphs": [
+          "Solution = Solute + Solvent. At equal volume, a solution with less solute is dilute and one with more solute is concentrated (Fig 6.01).",
+          "1 molar (1 M) = 1 mol/L; semimolar = 0.5 M; decimolar = 0.1 M.",
+          "Standard solution formula: w = (S × V × M) / 1000, where w = solute mass (g), S = molarity (mol/L), V = solution volume (mL), M = molar mass."
+        ]
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "নির্দিষ্ট তাপমাত্রায় ১ লিটার (1000 mL) দ্রবণে যত মোল দ্রব দ্রবীভূত থাকে তাকে ঐ দ্রবণের মোলারিটি (S) বলে।",
+    "explanation": [
+      "দ্রবণ = দ্রব + দ্রাবক। নির্দিষ্ট আয়তনে দ্রব কম থাকলে লঘু দ্রবণ এবং বেশি থাকলে গাঢ় দ্রবণ হয় (চিত্র ৬.০১)।",
+      "মোলার দ্রবণ = 1 M, সেমিমোলার দ্রবণ = 0.5 M এবং ডেসিমোলার দ্রবণ = 0.1 M।",
+      "প্রমাণ দ্রবণের সূত্র: w = (S × V × M) / 1000; যেখানে w = দ্রবের ভর (g), S = মোলারিটি, V = আয়তন (mL), M = আণবিক ভর।"
+    ],
+    "examples": [
+      {
+        "example": "250 mL 0.2 M NaCl দ্রবণ",
+        "explanation": "w = (0.2 × 250 × 58.5) / 1000 = 2.925 g NaCl।"
+      },
+      {
+        "example": "250 mL দ্রবণে 20 g Na₂CO₃",
+        "explanation": "S = (20 × 1000) / (250 × 106) = 0.75 M।"
+      }
+    ],
+    "summary": "ঘনমাত্রা ও দ্রবণ প্রস্তুতির সকল সমস্যায় w = SVM / 1000 সূত্রটি ব্যবহৃত হয়।",
+    "sections": [
+      {
+        "id": "molar-solution-and-molarity",
+        "title": "মোলার দ্রবণ ও মোলারিটি",
+        "paragraphs": [
+          "দ্রবণ = দ্রব + দ্রাবক। নির্দিষ্ট আয়তনে দ্রব কম থাকলে লঘু দ্রবণ এবং বেশি থাকলে গাঢ় দ্রবণ হয় (চিত্র ৬.০১)।",
+          "মোলার দ্রবণ = 1 M, সেমিমোলার দ্রবণ = 0.5 M এবং ডেসিমোলার দ্রবণ = 0.1 M।",
+          "প্রমাণ দ্রবণের সূত্র: w = (S × V × M) / 1000; যেখানে w = দ্রবের ভর (g), S = মোলারিটি, V = আয়তন (mL), M = আণবিক ভর।"
+        ]
+      }
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 115–125."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 115–125."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

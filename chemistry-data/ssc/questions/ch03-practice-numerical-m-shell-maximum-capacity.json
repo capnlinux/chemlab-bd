@@ -1,0 +1,37 @@
+{
+  "question_id": "ch03-practice-numerical-m-shell-maximum-capacity",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-005",
+    "topic-chemistry-fundamentals-005-bengali"
+  ],
+  "question_type": "numerical",
+  "question_text": {
+    "en": "Using the shell-capacity formula 2n², calculate the maximum number of electrons in the M shell.",
+    "bn": "শক্তিস্তরের ধারণক্ষমতার সূত্র 2n² ব্যবহার করে M শক্তিস্তরে সর্বোচ্চ ইলেকট্রন সংখ্যা নির্ণয় করো।"
+  },
+  "explanation": {
+    "en": "The M shell is the third shell, so its principal quantum number is 3.",
+    "bn": "M শক্তিস্তর হলো তৃতীয় শক্তিস্তর, তাই এর প্রধান কোয়ান্টাম সংখ্যা ৩।"
+  },
+  "difficulty": "easy",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 46
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 46
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "model_answer": {
+    "en": "For the M shell, n = 3. Maximum capacity = 2 × 3² = 2 × 9 = 18 electrons.",
+    "bn": "M শক্তিস্তরের জন্য n = ৩। সর্বোচ্চ ধারণক্ষমতা = ২ × ৩² = ২ × ৯ = ১৮টি ইলেকট্রন।"
+  },
+  "suggested_marks": 2
+}

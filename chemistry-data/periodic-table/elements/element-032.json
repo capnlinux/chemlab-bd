@@ -1,0 +1,50 @@
+{
+  "element_id": "element-032",
+  "atomic_number": 32,
+  "symbol": "Ge",
+  "name_en": "Germanium",
+  "name_bn": "জার্মেনিয়াম",
+  "group": 14,
+  "period": 4,
+  "block": "p",
+  "element_category": "metalloid",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "72.630"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ar] 3d10 4s2 4p2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    4
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-germanium-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 72.630(8), with parenthetical uncertainty ±0.008.",
+    "Scientific record requires review before publication."
+  ]
+}

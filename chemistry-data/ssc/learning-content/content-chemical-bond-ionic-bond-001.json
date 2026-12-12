@@ -1,0 +1,247 @@
+{
+  "content_id": "content-chemical-bond-ionic-bond-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Ionic Bond or Electrovalent Bond",
+  "title_bn": "আয়নিক বন্ধন বা তড়িৎযোজী বন্ধন",
+  "content_en": {
+    "definition": "An ionic bond is the electrostatic attraction between oppositely charged ions formed when electrons are transferred from one atom to another.",
+    "explanation": [
+      "An atom may transfer one or more electrons to another atom. The atom that loses electrons becomes a positive ion, while the atom that gains electrons becomes a negative ion.",
+      "The oppositely charged ions attract each other through electrostatic force. This attraction is called an ionic or electrovalent bond.",
+      "In sodium chloride formation, sodium transfers one electron to chlorine. The resulting Na⁺ and Cl⁻ ions attract each other.",
+      "In magnesium oxide, magnesium forms Mg²⁺ by losing two electrons and oxygen forms O²⁻ by gaining two electrons. Their charges balance in a 1:1 ratio.",
+      "Ionic compounds are commonly represented by formula units showing the simplest whole-number ratio of ions, rather than by separate molecules.",
+      "Sodium hydride (NaH) is an ionic compound represented by Na⁺ and H⁻ ions. Their +1 and −1 charges balance in a 1:1 ratio.",
+      "Calcium oxide (CaO) contains Ca²⁺ and O²⁻ ions. Their +2 and −2 charges balance in a 1:1 ratio."
+    ],
+    "examples": [
+      {
+        "example": "Na → Na⁺ + e⁻; Cl + e⁻ → Cl⁻",
+        "explanation": "Sodium loses one electron and chlorine gains it. The attraction between Na⁺ and Cl⁻ forms the ionic bond in sodium chloride."
+      },
+      {
+        "example": "Mg → Mg²⁺ + 2e⁻; O + 2e⁻ → O²⁻",
+        "explanation": "Magnesium transfers two electrons to oxygen. The resulting ions combine in a 1:1 ratio to form MgO."
+      },
+      {
+        "example": "Na⁺ + H⁻ → NaH",
+        "explanation": "Sodium hydride is represented by sodium ions and hydride ions in a 1:1 ratio. The total charge is zero."
+      },
+      {
+        "example": "Ca²⁺ + O²⁻ → CaO",
+        "explanation": "Calcium oxide contains calcium ions and oxide ions in a 1:1 ratio. Their charges balance."
+      }
+    ],
+    "summary": "Ionic bonding involves electron transfer and electrostatic attraction between oppositely charged ions. The resulting compound is electrically neutral overall.",
+    "sections": [
+      {
+        "id": "ionic-bond",
+        "title": "Ionic Bond or Electrovalent Bond",
+        "paragraphs": [
+          "Electron transfer can produce positive and negative ions from different atoms.",
+          "Electrostatic attraction between these oppositely charged ions is the ionic bond.",
+          "In NaCl, sodium forms Na⁺ and chlorine forms Cl⁻ after transfer of one electron.",
+          "In MgO, magnesium forms Mg²⁺ and oxygen forms O²⁻ after transfer of two electrons.",
+          "The total positive and negative charges in an ionic compound balance, giving an electrically neutral formula unit.",
+          "NaH is an example of an ionic compound containing Na⁺ and H⁻ ions in a 1:1 ratio.",
+          "CaO is an example of an ionic compound containing Ca²⁺ and O²⁻ ions in a 1:1 ratio."
+        ],
+        "tables": [
+          {
+            "id": "table-5-10-ionic-bond-examples",
+            "title": "Textbook Ionic Bond Formation Examples (Section 5.10)",
+            "columns": [
+              "Compound",
+              "Cation Half-Reaction",
+              "Anion Half-Reaction",
+              "Inert Gas Configurations Achieved"
+            ],
+            "rows": [
+              [
+                "Sodium chloride (NaCl, Fig 5.06)",
+                "Na → Na⁺ + e⁻",
+                "Cl + e⁻ → Cl⁻",
+                "Na⁺ → Ne (2, 8); Cl⁻ → Ar (2, 8, 8)"
+              ],
+              [
+                "Magnesium oxide (MgO, Fig 5.07)",
+                "Mg → Mg²⁺ + 2e⁻",
+                "O + 2e⁻ → O²⁻",
+                "Mg²⁺ → Ne (2, 8); O²⁻ → Ne (2, 8)"
+              ],
+              [
+                "Sodium hydride (NaH)",
+                "Na → Na⁺ + e⁻",
+                "H + e⁻ → H⁻",
+                "Na⁺ → Ne (octet); H⁻ → He (duet)"
+              ],
+              [
+                "Calcium oxide (CaO)",
+                "Ca → Ca²⁺ + 2e⁻",
+                "O + 2e⁻ → O²⁻",
+                "Ca²⁺ → Ar (2, 8, 8); O²⁻ → Ne (2, 8)"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "Na⁺ + Cl⁻ → NaCl",
+            "explanation": "One positive charge and one negative charge balance in the formula unit."
+          },
+          {
+            "example": "Mg²⁺ + O²⁻ → MgO",
+            "explanation": "The +2 and −2 charges balance in a 1:1 ratio."
+          },
+          {
+            "example": "Na⁺ + H⁻ → NaH",
+            "explanation": "Sodium hydride is represented by sodium ions and hydride ions in a 1:1 ratio. The total charge is zero."
+          },
+          {
+            "example": "Ca²⁺ + O²⁻ → CaO",
+            "explanation": "Calcium oxide contains calcium ions and oxide ions in a 1:1 ratio. Their charges balance."
+          }
+        ],
+        "bullet_points": [
+          "Ionic bond definition: The strong electrostatic (Coulomb) force of attraction that holds oppositely charged cations and anions together after electron transfer from a metal to a non-metal.",
+          "Periodic table pattern & exception: Metals of Groups 1 and 2 typically form ionic bonds with non-metals of Groups 16 and 17. As an exception, Aluminium (Al) in Group 13 also forms ionic bonds.",
+          "Because ionic bonds arise from strong electrostatic attraction between full positive and negative charges, ionic bonds are very strong."
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "Define ionic or electrovalent bonding.",
+      "Explain ionic bond formation using sodium chloride and magnesium oxide.",
+      "Identify the ions formed through electron transfer and relate their charges to a compound's formula."
+    ]
+  },
+  "content_bn": {
+    "definition": "একটি পরমাণু থেকে অন্য পরমাণুতে ইলেকট্রন স্থানান্তরের ফলে সৃষ্ট বিপরীত আধানযুক্ত আয়নগুলোর মধ্যকার স্থির বৈদ্যুতিক আকর্ষণকে আয়নিক বন্ধন বলে।",
+    "explanation": [
+      "একটি পরমাণু এক বা একাধিক ইলেকট্রন অন্য পরমাণুতে স্থানান্তর করতে পারে। ইলেকট্রন ত্যাগকারী পরমাণু ধনাত্মক আয়নে এবং ইলেকট্রন গ্রহণকারী পরমাণু ঋণাত্মক আয়নে পরিণত হয়।",
+      "বিপরীত আধানযুক্ত আয়নগুলোর মধ্যে স্থির বৈদ্যুতিক আকর্ষণ সৃষ্টি হয়। এই আকর্ষণকে আয়নিক বা তড়িৎযোজী বন্ধন বলে।",
+      "সোডিয়াম ক্লোরাইড গঠনের সময় সোডিয়াম একটি ইলেকট্রন ক্লোরিনকে দেয়। ফলে Na⁺ ও Cl⁻ আয়ন তৈরি হয় এবং তারা পরস্পরকে আকর্ষণ করে।",
+      "ম্যাগনেসিয়াম অক্সাইডে ম্যাগনেসিয়াম দুটি ইলেকট্রন ত্যাগ করে Mg²⁺ এবং অক্সিজেন দুটি ইলেকট্রন গ্রহণ করে O²⁻ আয়ন গঠন করে। এদের আধান ১:১ অনুপাতে সাম্যাবস্থায় থাকে।",
+      "আয়নিক যৌগের সংকেত সাধারণত আয়নগুলোর সরলতম পূর্ণসংখ্যার অনুপাত প্রকাশ করে; এটি পৃথক অণুর সংখ্যা নির্দেশ করে না।",
+      "সোডিয়াম হাইড্রাইড (NaH) একটি আয়নিক যৌগ, যা Na⁺ ও H⁻ আয়ন দিয়ে গঠিত। এদের +1 ও −1 আধান ১:১ অনুপাতে সাম্যাবস্থায় থাকে।",
+      "ক্যালসিয়াম অক্সাইডে (CaO) Ca²⁺ ও O²⁻ আয়ন থাকে। এদের +2 ও −2 আধান ১:১ অনুপাতে সাম্যাবস্থায় থাকে।"
+    ],
+    "examples": [
+      {
+        "example": "Na → Na⁺ + e⁻; Cl + e⁻ → Cl⁻",
+        "explanation": "সোডিয়াম একটি ইলেকট্রন ত্যাগ করে এবং ক্লোরিন সেটি গ্রহণ করে। Na⁺ ও Cl⁻ আয়নের আকর্ষণে সোডিয়াম ক্লোরাইডের আয়নিক বন্ধন গঠিত হয়।"
+      },
+      {
+        "example": "Mg → Mg²⁺ + 2e⁻; O + 2e⁻ → O²⁻",
+        "explanation": "ম্যাগনেসিয়াম দুটি ইলেকট্রন অক্সিজেনকে দেয়। উৎপন্ন আয়ন দুটি ১:১ অনুপাতে MgO গঠন করে।"
+      },
+      {
+        "example": "Na⁺ + H⁻ → NaH",
+        "explanation": "সোডিয়াম হাইড্রাইডে Na⁺ ও H⁻ আয়ন ১:১ অনুপাতে থাকে। যৌগটির মোট আধান শূন্য।"
+      },
+      {
+        "example": "Ca²⁺ + O²⁻ → CaO",
+        "explanation": "ক্যালসিয়াম অক্সাইডে Ca²⁺ ও O²⁻ আয়ন ১:১ অনুপাতে থাকে। তাদের আধান পরস্পরকে সাম্যাবস্থায় রাখে।"
+      }
+    ],
+    "summary": "আয়নিক বন্ধনে ইলেকট্রন স্থানান্তরিত হয় এবং বিপরীত আধানযুক্ত আয়নের মধ্যে স্থির বৈদ্যুতিক আকর্ষণ সৃষ্টি হয়। আয়নিক যৌগের মোট আধান শূন্য থাকে।",
+    "sections": [
+      {
+        "id": "ionic-bond",
+        "title": "আয়নিক বন্ধন বা তড়িৎযোজী বন্ধন",
+        "paragraphs": [
+          "ইলেকট্রন স্থানান্তরের মাধ্যমে ভিন্ন পরমাণু থেকে ধনাত্মক ও ঋণাত্মক আয়ন তৈরি হতে পারে।",
+          "বিপরীত আধানযুক্ত এই আয়নগুলোর মধ্যকার স্থির বৈদ্যুতিক আকর্ষণই আয়নিক বন্ধন।",
+          "NaCl গঠনের সময় সোডিয়াম একটি ইলেকট্রন ত্যাগ করে Na⁺ এবং ক্লোরিন একটি ইলেকট্রন গ্রহণ করে Cl⁻ গঠন করে।",
+          "MgO গঠনের সময় ম্যাগনেসিয়াম দুটি ইলেকট্রন ত্যাগ করে Mg²⁺ এবং অক্সিজেন দুটি ইলেকট্রন গ্রহণ করে O²⁻ গঠন করে।",
+          "আয়নিক যৌগে মোট ধনাত্মক ও ঋণাত্মক আধান পরস্পরকে সাম্যাবস্থায় রাখে। তাই যৌগটি সামগ্রিকভাবে বৈদ্যুতিকভাবে নিরপেক্ষ।",
+          "NaH একটি আয়নিক যৌগের উদাহরণ, যাতে Na⁺ ও H⁻ আয়ন ১:১ অনুপাতে থাকে।",
+          "CaO একটি আয়নিক যৌগের উদাহরণ, যাতে Ca²⁺ ও O²⁻ আয়ন ১:১ অনুপাতে থাকে।"
+        ],
+        "tables": [
+          {
+            "id": "table-5-10-ionic-bond-examples",
+            "title": "পাঠ্যবইয়ের আয়নিক বন্ধন গঠনের উদাহরণসমূহ (৫.১০)",
+            "columns": [
+              "আয়নিক যৌগ",
+              "ক্যাটায়ন গঠন (ইলেকট্রন বর্জন)",
+              "অ্যানায়ন গঠন (ইলেকট্রন গ্রহণ)",
+              "অর্জিত নিষ্ক্রিয় গ্যাসের বিন্যাস"
+            ],
+            "rows": [
+              [
+                "সোডিয়াম ক্লোরাইড (NaCl, চিত্র ৫.০৬)",
+                "Na → Na⁺ + e⁻",
+                "Cl + e⁻ → Cl⁻",
+                "Na⁺ → Ne (2, 8); Cl⁻ → Ar (2, 8, 8)"
+              ],
+              [
+                "ম্যাগনেসিয়াম অক্সাইড (MgO, চিত্র ৫.০৭)",
+                "Mg → Mg²⁺ + 2e⁻",
+                "O + 2e⁻ → O²⁻",
+                "Mg²⁺ → Ne (2, 8); O²⁻ → Ne (2, 8)"
+              ],
+              [
+                "সোডিয়াম হাইড্রাইড (NaH)",
+                "Na → Na⁺ + e⁻",
+                "H + e⁻ → H⁻",
+                "Na⁺ → Ne (অষ্টক); H⁻ → He (দ্বিত্ব)"
+              ],
+              [
+                "ক্যালসিয়াম অক্সাইড (CaO)",
+                "Ca → Ca²⁺ + 2e⁻",
+                "O + 2e⁻ → O²⁻",
+                "Ca²⁺ → Ar (2, 8, 8); O²⁻ → Ne (2, 8)"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "Na⁺ + Cl⁻ → NaCl",
+            "explanation": "একটি ধনাত্মক ও একটি ঋণাত্মক আধান যৌগের সংকেতে সাম্যাবস্থায় থাকে।"
+          },
+          {
+            "example": "Mg²⁺ + O²⁻ → MgO",
+            "explanation": "+2 ও −2 আধান ১:১ অনুপাতে সাম্যাবস্থায় থাকে।"
+          },
+          {
+            "example": "Na⁺ + H⁻ → NaH",
+            "explanation": "সোডিয়াম হাইড্রাইডে Na⁺ ও H⁻ আয়ন ১:১ অনুপাতে থাকে। যৌগটির মোট আধান শূন্য।"
+          },
+          {
+            "example": "Ca²⁺ + O²⁻ → CaO",
+            "explanation": "ক্যালসিয়াম অক্সাইডে Ca²⁺ ও O²⁻ আয়ন ১:১ অনুপাতে থাকে। তাদের আধান পরস্পরকে সাম্যাবস্থায় রাখে।"
+          }
+        ],
+        "bullet_points": [
+          "আয়নিক বন্ধন: ধাতব পরমাণু থেকে অধাতব পরমাণুতে ইলেকট্রন স্থানান্তরের মাধ্যমে সৃষ্ট ক্যাটায়ন ও অ্যানায়নের মধ্যকার স্থির বৈদ্যুতিক (কুলম্ব) আকর্ষণ বলকে আয়নিক বা তড়িৎযোজী বন্ধন বলে।",
+          "পর্যায় সারণির অবস্থান ও ব্যতিক্রম: সাধারণত ১ ও ২ নং গ্রুপের ধাতু এবং ১৬ ও ১৭ নং গ্রুপের অধাতুসমূহ আয়নিক বন্ধন গঠন করে; তবে ব্যতিক্রম হিসেবে ১৩ নং গ্রুপের Al মৌলটিও আয়নিক বন্ধন তৈরি করে।",
+          "স্থির বৈদ্যুতিক আকর্ষণের মাধ্যমে গঠিত হওয়ায় আয়নিক বন্ধন খুবই শক্তিশালী হয়।"
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "আয়নিক বা তড়িৎযোজী বন্ধনের সংজ্ঞা দিতে পারা।",
+      "সোডিয়াম ক্লোরাইড ও ম্যাগনেসিয়াম অক্সাইডের উদাহরণ দিয়ে আয়নিক বন্ধন গঠন ব্যাখ্যা করতে পারা।",
+      "ইলেকট্রন স্থানান্তরে সৃষ্ট আয়ন শনাক্ত করতে এবং আয়নের আধানের সঙ্গে যৌগের সংকেতের সম্পর্ক বুঝতে পারা।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": "94-97",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 5, Section ionic-bond. Original supplementary explanation; textbook used for coverage and verification."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": "94-97",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, অধ্যায় ৫, Section ionic-bond. Original supplementary explanation; textbook used for coverage and verification."
+    }
+  ],
+  "verification_status": "image_verification_pending",
+  "publication_status": "draft"
+}

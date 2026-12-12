@@ -1,0 +1,387 @@
+{
+  "profile_id": "element-006-profile",
+  "element_id": "element-006",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "carbon-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "conditions": "At 20 °C; pressure condition is not specified by the RSC source.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-carbon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "carbon-appearance-diamond",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Colourless, transparent crystalline solid",
+      "value_type": "qualitative",
+      "conditions": "Diamond allotrope.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-carbon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "carbon-appearance-graphite",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Black, shiny and soft solid",
+      "value_type": "qualitative",
+      "conditions": "Graphite allotrope.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-carbon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "carbon-density-diamond",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "3513",
+      "value_type": "quantitative",
+      "conditions": "Diamond allotrope; the RSC source reports density at room temperature but does not specify pressure.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-carbon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "kg/m3",
+      "notes": "Converted from 3.513 g/cm³ reported by RSC."
+    },
+    {
+      "property_id": "carbon-density-graphite",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "2200",
+      "value_type": "quantitative",
+      "conditions": "Graphite allotrope; the RSC source reports density at room temperature but does not specify pressure.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-carbon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "kg/m3",
+      "notes": "Converted from 2.2 g/cm³ reported by RSC."
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "carbon-covalent-bonding",
+      "title_en": "Covalent bonding and chain formation",
+      "content_en": "Carbon forms strong covalent bonds with other carbon atoms and with many other elements. Its ability to form chains and rings produces an exceptionally large variety of compounds. This property is central to organic chemistry.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-carbon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সমযোজী বন্ধন ও শৃঙ্খল গঠন",
+      "content_bn": "কার্বন অন্য কার্বন পরমাণুর সঙ্গে এবং আরও অনেক মৌলের সঙ্গে শক্তিশালী সমযোজী বন্ধন গঠন করে। এর শৃঙ্খল ও বলয় গঠনের ক্ষমতার কারণে বিপুল বৈচিত্র্যের যৌগ তৈরি হয়। এই বৈশিষ্ট্য জৈব রসায়নের অন্যতম ভিত্তি।"
+    },
+    {
+      "claim_id": "carbon-oxidation-states",
+      "title_en": "Variable oxidation states",
+      "content_en": "Carbon can exhibit several oxidation states in its compounds, including values from −4 to +4. The oxidation state depends on the chemical environment and the atoms bonded to carbon.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-carbon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পরিবর্তনশীল জারণ অবস্থা",
+      "content_bn": "কার্বন তার বিভিন্ন যৌগে একাধিক জারণ অবস্থা প্রদর্শন করতে পারে। এর মধ্যে −4 থেকে +4 পর্যন্ত জারণ অবস্থা অন্তর্ভুক্ত। কোন জারণ অবস্থা দেখা যাবে, তা নির্ভর করে কার্বনের রাসায়নিক পরিবেশ এবং এর সঙ্গে যুক্ত পরমাণুগুলোর ওপর।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "carbon-application-graphite",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "carbon-use-graphite",
+        "title_en": "Uses of graphite",
+        "content_en": "Graphite is used in pencil cores, motor brushes and furnace linings. These applications use a particular allotrope of elemental carbon rather than carbon compounds.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-carbon-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "গ্রাফাইটের ব্যবহার",
+        "content_bn": "পেন্সিলের শিস, বৈদ্যুতিক মোটরের ব্রাশ এবং চুল্লির আস্তরণ তৈরিতে গ্রাফাইট ব্যবহৃত হয়। এসব ক্ষেত্রে কার্বনের যৌগ নয়, বরং মৌলিক কার্বনের একটি বিশেষ রূপ বা অ্যালোট্রপ গ্রাফাইট ব্যবহার করা হয়।"
+      }
+    },
+    {
+      "application_id": "carbon-application-diamond",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "carbon-use-diamond",
+        "title_en": "Industrial diamond",
+        "content_en": "Diamond is used in cutting and drilling tools because of its exceptional hardness. These applications use the diamond allotrope of elemental carbon.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-carbon-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "শিল্পক্ষেত্রে হীরার ব্যবহার",
+        "content_bn": "অত্যন্ত বেশি কঠোরতার কারণে হীরা কাটার ও খনন করার যন্ত্রে ব্যবহৃত হয়। এসব ক্ষেত্রে মৌলিক কার্বনের অ্যালোট্রপ হীরা ব্যবহার করা হয়।"
+      }
+    },
+    {
+      "application_id": "carbon-application-activated-charcoal",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "carbon-use-activated-charcoal",
+        "title_en": "Activated charcoal and filtration",
+        "content_en": "Activated charcoal is used in purification and filtration because its porous structure can retain many substances on its surface. It is a processed form of carbon.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-carbon-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "সক্রিয় কাঠকয়লা ও পরিস্রাবণ",
+        "content_bn": "ছিদ্রযুক্ত গঠনের কারণে সক্রিয় কাঠকয়লা তার পৃষ্ঠে অনেক পদার্থ আটকে রাখতে পারে। তাই এটি বিশুদ্ধকরণ ও পরিস্রাবণের কাজে ব্যবহৃত হয়। এটি প্রক্রিয়াজাত কার্বনের একটি রূপ।"
+      }
+    },
+    {
+      "application_id": "carbon-application-hydrocarbons",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "carbon-use-hydrocarbons",
+        "title_en": "Hydrocarbons and fuels",
+        "content_en": "Hydrocarbons are compounds made from carbon and hydrogen. Many fossil fuels contain hydrocarbons, which are used as energy sources and as feedstocks for the petrochemical industry. These are applications of carbon-containing compounds, not pure elemental carbon.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-carbon-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "হাইড্রোকার্বন ও জ্বালানি",
+        "content_bn": "হাইড্রোকার্বন হলো কার্বন ও হাইড্রোজেন দিয়ে গঠিত যৌগ। অনেক জীবাশ্ম জ্বালানিতে হাইড্রোকার্বন থাকে। এগুলো শক্তির উৎস এবং পেট্রোরসায়ন শিল্পের কাঁচামাল হিসেবে ব্যবহৃত হয়। এসব ক্ষেত্রে বিশুদ্ধ মৌলিক কার্বন নয়, বরং কার্বনযুক্ত যৌগ ব্যবহার করা হয়।"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "carbon-known-since-antiquity",
+      "title_en": "Known since ancient times",
+      "content_en": "Carbon was known in several forms, including charcoal, soot, graphite and diamond, long before it was recognised as a chemical element. Its history therefore does not begin with a single modern discovery.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-carbon-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রাচীনকাল থেকেই পরিচিত",
+      "content_bn": "কয়লা, কালিকণা, গ্রাফাইট ও হীরাসহ বিভিন্ন রূপে কার্বন রাসায়নিক মৌল হিসেবে স্বীকৃতি পাওয়ার অনেক আগে থেকেই মানুষের পরিচিত ছিল। তাই কার্বনের ইতিহাস কোনো একক আধুনিক আবিষ্কারের মাধ্যমে শুরু হয়নি।"
+    },
+    {
+      "claim_id": "carbon-diamond-identification-1796",
+      "title_en": "Tennant's investigation of diamond",
+      "content_en": "In 1796, Smithson Tennant showed that diamond consists of carbon by demonstrating that its combustion produces carbon dioxide. This helped establish the chemical identity of diamond; it was not the discovery of carbon itself.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-carbon-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "হীরা নিয়ে টেন্যান্টের গবেষণা",
+      "content_bn": "১৭৯৬ সালে স্মিথসন টেন্যান্ট দেখান যে হীরা কার্বন দিয়ে গঠিত। তিনি প্রমাণ করেন, হীরা দহন করলে কার্বন ডাই-অক্সাইড উৎপন্ন হয়। এর মাধ্যমে হীরার রাসায়নিক পরিচয় প্রতিষ্ঠিত হয়; তবে এটি কার্বন মৌলের আবিষ্কার ছিল না।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "carbon-basis-of-life",
+      "title_en": "Carbon as the basis of organic molecules",
+      "content_en": "Carbon is essential to known life. Its ability to form stable chains and rings allows it to serve as the structural basis of many biological molecules, including carbohydrates, proteins and nucleic acids such as DNA and RNA.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-carbon-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nasa-carbon-cycle",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "জৈব অণুর ভিত্তি হিসেবে কার্বন",
+      "content_bn": "পরিচিত সব ধরনের জীবনের জন্য কার্বন অপরিহার্য। স্থিতিশীল শৃঙ্খল ও বলয় গঠনের ক্ষমতার কারণে কার্বন অনেক জৈব অণুর কাঠামোগত ভিত্তি হিসেবে কাজ করে। এসব অণুর মধ্যে রয়েছে শর্করা, প্রোটিন এবং DNA ও RNA-এর মতো নিউক্লিক অ্যাসিড।"
+    },
+    {
+      "claim_id": "carbon-photosynthesis-entry",
+      "title_en": "Carbon enters food webs through photosynthesis",
+      "content_en": "Plants and other photosynthetic organisms take in carbon dioxide and use its carbon to build organic molecules. Carbon can then pass through food webs as organisms consume plants or other organisms.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-carbon-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nasa-carbon-cycle",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সালোকসংশ্লেষণের মাধ্যমে খাদ্যজালে কার্বনের প্রবেশ",
+      "content_bn": "উদ্ভিদ ও অন্যান্য সালোকসংশ্লেষণকারী জীব কার্বন ডাই-অক্সাইড গ্রহণ করে এবং এর কার্বন ব্যবহার করে জৈব অণু তৈরি করে। এরপর উদ্ভিদ বা অন্যান্য জীবকে খাদ্য হিসেবে গ্রহণ করার মাধ্যমে কার্বন খাদ্যজালের বিভিন্ন স্তরে স্থানান্তরিত হয়।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "carbon-cycle",
+      "title_en": "The carbon cycle",
+      "content_en": "Carbon moves through Earth's atmosphere, oceans, living organisms and geological reservoirs. Processes such as photosynthesis, respiration, decomposition and the exchange of carbon dioxide between the atmosphere and oceans are parts of this cycle.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-nasa-carbon-cycle",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "কার্বন চক্র",
+      "content_bn": "কার্বন পৃথিবীর বায়ুমণ্ডল, মহাসাগর, জীবজগৎ এবং ভূতাত্ত্বিক ভান্ডারের মধ্যে চলাচল করে। সালোকসংশ্লেষণ, শ্বসন, পচন এবং বায়ুমণ্ডল ও মহাসাগরের মধ্যে কার্বন ডাই-অক্সাইডের আদান-প্রদানের মতো প্রক্রিয়াগুলো এই চক্রের অংশ।"
+    },
+    {
+      "claim_id": "carbon-fossil-fuels-and-atmosphere",
+      "title_en": "Fossil carbon and the atmosphere",
+      "content_en": "Fossil fuels contain carbon that has been stored underground over geological timescales. Burning these fuels transfers some of that carbon into the atmosphere as carbon dioxide, affecting the global carbon cycle.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-nasa-carbon-cycle",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "জীবাশ্ম কার্বন ও বায়ুমণ্ডল",
+      "content_bn": "জীবাশ্ম জ্বালানিতে এমন কার্বন থাকে, যা ভূতাত্ত্বিক দীর্ঘ সময় ধরে ভূগর্ভে সঞ্চিত ছিল। এসব জ্বালানি পোড়ালে সেই কার্বনের একটি অংশ কার্বন ডাই-অক্সাইড হিসেবে বায়ুমণ্ডলে প্রবেশ করে এবং বৈশ্বিক কার্বন চক্রকে প্রভাবিত করে।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "carbon-allotropy",
+      "title_en": "Diamond and graphite are both carbon",
+      "content_en": "Diamond and graphite are made of the same element, carbon, but their atoms are arranged differently. This difference in atomic structure gives the two allotropes very different physical properties.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-carbon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "হীরা ও গ্রাফাইট উভয়ই কার্বন",
+      "content_bn": "হীরা ও গ্রাফাইট একই মৌল কার্বন দিয়ে গঠিত, কিন্তু এদের পরমাণুর বিন্যাস আলাদা। পরমাণুর গঠনের এই পার্থক্যের কারণে অ্যালোট্রপ দুটির ভৌত বৈশিষ্ট্যও অনেক আলাদা।"
+    },
+    {
+      "claim_id": "carbon-sublimation",
+      "title_en": "Sublimation at high temperature",
+      "content_en": "The RSC reports that carbon sublimes at approximately 4098 K. Sublimation is a change directly from solid to gas; it is not the same as melting followed by boiling. This reported value should not be presented as an ordinary melting point or boiling point.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-carbon-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "উচ্চ তাপমাত্রায় ঊর্ধ্বপাতন",
+      "content_bn": "RSC-এর তথ্য অনুযায়ী, প্রায় ৪০৯৮ K তাপমাত্রায় কার্বনের ঊর্ধ্বপাতন ঘটে। ঊর্ধ্বপাতন হলো কঠিন পদার্থ থেকে সরাসরি গ্যাসে রূপান্তরিত হওয়ার প্রক্রিয়া। এটি প্রথমে গলে পরে ফুটে বাষ্প হওয়ার মতো নয়। এই তাপমাত্রাকে সাধারণ গলনাঙ্ক বা স্ফুটনাঙ্ক হিসেবে উপস্থাপন করা উচিত নয়।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "carbon-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "কার্বনের ইলেকট্রন বিন্যাস ও সমযোজী বন্ধন",
+      "content_bn": "কার্বনের পারমাণবিক সংখ্যা ৬। তাই একটি নিরপেক্ষ কার্বন পরমাণুতে ৬টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস ১s² ২s² ২p² এবং শক্তিস্তর বিন্যাস ২, ৪। কার্বনের বহিঃস্থ শক্তিস্তরে ৪টি ইলেকট্রন থাকে। তাই এটি সাধারণত ইলেকট্রন ভাগাভাগির মাধ্যমে সমযোজী বন্ধন গঠন করে। কার্বনের দুটি পরিচিত রূপ হলো হীরা ও গ্রাফাইট। উভয়ই কার্বন দিয়ে গঠিত, কিন্তু তাদের পরমাণুর বিন্যাস আলাদা হওয়ায় ধর্মও আলাদা। জীবদেহের অনেক গুরুত্বপূর্ণ জৈব যৌগের গঠনেও কার্বন রয়েছে।",
+      "content_en": "Carbon has atomic number 6 and six electrons in a neutral atom. Its electron configuration is 1s² 2s² 2p², with shell distribution 2,4. It has four electrons in its outer shell and commonly forms covalent bonds by sharing electrons. Diamond and graphite are two allotropes of carbon with different atomic arrangements and properties. Carbon is also a fundamental part of many molecules found in living organisms.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-carbon-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nasa-carbon-cycle",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "shell_distribution",
+        "valence_electrons",
+        "covalent_bonding",
+        "allotropy",
+        "organic_compounds"
+      ]
+    }
+  ]
+}

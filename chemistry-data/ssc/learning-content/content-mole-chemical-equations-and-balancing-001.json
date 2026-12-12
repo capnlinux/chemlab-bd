@@ -1,0 +1,77 @@
+{
+  "content_id": "content-mole-chemical-equations-and-balancing-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Chemical Reactions and Balancing Equations",
+  "title_bn": "রাসায়নিক বিক্রিয়া ও সমীকরণের সমতাকরণ",
+  "content_en": {
+    "definition": "A chemical equation expresses reactants and products using symbols and formulae; balancing equalizes atom counts on both sides per the Law of Conservation of Mass.",
+    "explanation": [
+      "Physical states are shown in parentheses: (s) solid, (l) liquid, (g) gas, (aq) aqueous solution, and Δ above the arrow indicates heating.",
+      "Balancing steps: write correct formulae, balance atoms in compound molecules first and elemental molecules last using whole-number coefficients."
+    ],
+    "examples": [
+      {
+        "example": "Mg + 2HCl = MgCl₂ + H₂",
+        "explanation": "Balancing Cl and H with coefficient 2 equalizes atoms on both sides."
+      },
+      {
+        "example": "Al₂O₃ + 6HCl = 2AlCl₃ + 3H₂O",
+        "explanation": "Balance Al (2), then Cl (6), then H and O (3 H₂O)."
+      }
+    ],
+    "summary": "Balanced equations preserve every atom across reactants and products.",
+    "sections": [
+      {
+        "id": "chemical-equations-and-balancing",
+        "title": "Chemical Reactions and Balancing Equations",
+        "paragraphs": [
+          "Physical states are shown in parentheses: (s) solid, (l) liquid, (g) gas, (aq) aqueous solution, and Δ above the arrow indicates heating.",
+          "Balancing steps: write correct formulae, balance atoms in compound molecules first and elemental molecules last using whole-number coefficients."
+        ]
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "প্রতীক ও সংকেতের মাধ্যমে রাসায়নিক বিক্রিয়া প্রকাশকে রাসায়নিক সমীকরণ বলে এবং ভরের সংরক্ষণ সূত্র মেনে উভয় পাশের পরমাণু সংখ্যা সমান করাকে সমতাকরণ বলে।",
+    "explanation": [
+      "ভৌত অবস্থা বন্ধনীতে লেখা হয়: (s) কঠিন, (l) তরল, (g) গ্যাসীয়, (aq) জলীয় দ্রবণ এবং তীরের উপর Δ চিহ্ন তাপ বোঝায়।",
+      "সমতাকরণের নিয়ম: প্রথমে যৌগিক অণুর পরমাণু এবং পরে মৌলিক অণুর পরমাণু পূর্ণসংখ্যা দ্বারা গুণ করে সমান করতে হয়।"
+    ],
+    "examples": [
+      {
+        "example": "Mg + 2HCl = MgCl₂ + H₂",
+        "explanation": "HCl-কে 2 দ্বারা গুণ করলে উভয় পাশে পরমাণু সমান হয়।"
+      },
+      {
+        "example": "Al₂O₃ + 6HCl = 2AlCl₃ + 3H₂O",
+        "explanation": "প্রথমে Al (2), এরপর Cl (6) এবং শেষে H ও O (3 H₂O) সমতা করা হয়।"
+      }
+    ],
+    "summary": "সমতাযুক্ত সমীকরণে বিক্রিয়ক ও উৎপাদের প্রতিটি মৌলের পরমাণু সংখ্যা সমান থাকে।",
+    "sections": [
+      {
+        "id": "chemical-equations-and-balancing",
+        "title": "রাসায়নিক বিক্রিয়া ও সমীকরণের সমতাকরণ",
+        "paragraphs": [
+          "ভৌত অবস্থা বন্ধনীতে লেখা হয়: (s) কঠিন, (l) তরল, (g) গ্যাসীয়, (aq) জলীয় দ্রবণ এবং তীরের উপর Δ চিহ্ন তাপ বোঝায়।",
+          "সমতাকরণের নিয়ম: প্রথমে যৌগিক অণুর পরমাণু এবং পরে মৌলিক অণুর পরমাণু পূর্ণসংখ্যা দ্বারা গুণ করে সমান করতে হয়।"
+        ]
+      }
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 125–139."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 125–139."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

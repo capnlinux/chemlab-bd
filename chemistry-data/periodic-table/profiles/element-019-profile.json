@@ -1,0 +1,328 @@
+{
+  "profile_id": "element-019-profile",
+  "element_id": "element-019",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "potassium-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "conditions": "At 20 °C and approximately 1 atm.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-potassium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "potassium-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Soft, silvery metal",
+      "value_type": "qualitative",
+      "conditions": "Description of the metallic element; its surface changes when exposed to air.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-potassium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "potassium-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "336.84",
+      "value_type": "quantitative",
+      "unit": "K",
+      "conditions": "Recommended melting-point value from NIST Technical Note 2273.",
+      "source_references": [
+        {
+          "source_id": "src-nist-potassium-alkali-metal-phase-data",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "notes": "NIST assigned uncertainty ±0.24 K. RSC reports 336.7 K; the NIST review discusses the spread of experimental determinations.",
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "potassium-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "1031.45",
+      "value_type": "quantitative",
+      "unit": "K",
+      "conditions": "Recommended normal boiling-point value at approximately 1 atm.",
+      "source_references": [
+        {
+          "source_id": "src-nist-potassium-alkali-metal-phase-data",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "notes": "NIST assigned uncertainty ±0.7 K. RSC reports 1032 K; the NIST Chemistry WebBook lists a separate value of 1037 ±1 K. These differences require scientific review before publication.",
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "potassium-common-oxidation-state",
+      "title_en": "Common oxidation state",
+      "content_en": "Potassium commonly has an oxidation state of +1 in its compounds. Its single outer-shell electron is associated with the formation of K⁺ ions.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-potassium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পটাশিয়ামের সাধারণ জারণ অবস্থা",
+      "content_bn": "পটাশিয়ামের যৌগে সাধারণত জারণ অবস্থা +১ হয়। এর বহিঃস্থ খোলকের একমাত্র ইলেকট্রন K⁺ আয়ন গঠনের সঙ্গে সম্পর্কিত।"
+    },
+    {
+      "claim_id": "potassium-alkali-metal-reactivity",
+      "title_en": "Chemical reactivity",
+      "content_en": "Potassium is a highly reactive alkali metal. It readily forms compounds and is not normally found as free metallic potassium in nature. Its chemical behaviour is associated with its single valence electron.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-potassium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-ciaaw-potassium-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "রাসায়নিক সক্রিয়তা",
+      "content_bn": "পটাশিয়াম অত্যন্ত সক্রিয় একটি ক্ষার ধাতু। এটি সহজেই যৌগ গঠন করে এবং প্রকৃতিতে সাধারণত মুক্ত ধাতব পটাশিয়াম হিসেবে পাওয়া যায় না। এর রাসায়নিক আচরণ বহিঃস্থ খোলকের একমাত্র যোজ্যতা ইলেকট্রনের সঙ্গে সম্পর্কিত।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "potassium-application-fertilisers",
+      "application_category": "agricultural",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "potassium-use-fertilisers",
+        "title_en": "Potassium compounds in fertilisers",
+        "content_en": "Potassium-bearing salts are important components of agricultural fertilisers. Potash is a commercial term for mined and manufactured potassium-bearing salts that provide soluble potassium as a plant nutrient. This is an application of potassium compounds, not metallic potassium.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-usgs-potash-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "সারে পটাশিয়াম যৌগের ব্যবহার",
+        "content_bn": "কৃষি সারের গুরুত্বপূর্ণ উপাদান হলো পটাশিয়ামযুক্ত লবণ। Potash হলো খনি থেকে আহরিত বা শিল্পে প্রস্তুত পটাশিয়ামযুক্ত লবণের একটি বাণিজ্যিক নাম, যা উদ্ভিদকে দ্রবণীয় পটাশিয়াম পুষ্টি সরবরাহ করে। এটি পটাশিয়াম যৌগের ব্যবহার, ধাতব পটাশিয়ামের নয়।"
+      }
+    },
+    {
+      "application_id": "potassium-application-glass",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "potassium-use-glass",
+        "title_en": "Glass manufacture",
+        "content_en": "Potassium carbonate and other potassium compounds are used in some glass-manufacturing processes. This application involves potassium compounds rather than elemental potassium.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-potassium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "কাচ উৎপাদন",
+        "content_bn": "কিছু কাচ উৎপাদন প্রক্রিয়ায় পটাশিয়াম কার্বনেট ও অন্যান্য পটাশিয়াম যৌগ ব্যবহৃত হয়। এই ব্যবহারে মৌলিক পটাশিয়াম নয়, পটাশিয়াম যৌগ ব্যবহৃত হয়।"
+      }
+    },
+    {
+      "application_id": "potassium-application-soap",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "potassium-use-soap",
+        "title_en": "Liquid soap and detergent manufacture",
+        "content_en": "Potassium hydroxide is used in the manufacture of liquid soaps and some detergents. This is an application of a potassium compound, not the metallic element.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-potassium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "তরল সাবান ও ডিটারজেন্ট উৎপাদন",
+        "content_bn": "তরল সাবান ও কিছু ডিটারজেন্ট তৈরিতে পটাশিয়াম হাইড্রোক্সাইড ব্যবহৃত হয়। এটি পটাশিয়াম যৌগের ব্যবহার, ধাতব পটাশিয়ামের নয়।"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "potassium-discovery-1807",
+      "title_en": "Isolation by Humphry Davy",
+      "content_en": "In 1807, Humphry Davy isolated potassium and identified it as a new metallic element. His work used electrolysis and helped establish that potash contained a previously unisolated metal.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-potassium-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-ciaaw-potassium-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "হামফ্রি ডেভির মাধ্যমে পৃথকীকরণ",
+      "content_bn": "১৮০৭ সালে হামফ্রি ডেভি পটাশিয়ামকে পৃথক করেন এবং নতুন ধাতব মৌল হিসেবে শনাক্ত করেন। তিনি তড়িৎ বিশ্লেষণ পদ্ধতি ব্যবহার করেন। তাঁর কাজের মাধ্যমে প্রতিষ্ঠিত হয় যে পটাশে আগে পৃথক করা হয়নি এমন একটি ধাতু রয়েছে।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "potassium-name-origin",
+      "title_en": "Origin of the name and symbol",
+      "content_en": "The name potassium comes from potash, an older name associated with material obtained from wood ashes. Its chemical symbol K comes from kalium, a Latin form related to the Arabic word al-qalyah, meaning plant ashes.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-potassium-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-rsc-potassium-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "নাম ও প্রতীকের উৎপত্তি",
+      "content_bn": "Potassium নামটি potash শব্দ থেকে এসেছে, যা কাঠের ছাই থেকে পাওয়া পদার্থের একটি পুরোনো নাম। এর রাসায়নিক প্রতীক K এসেছে kalium থেকে, যা আরবি al-qalyah শব্দের সঙ্গে সম্পর্কিত; এর অর্থ উদ্ভিদের ছাই।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "potassium-biological-role",
+      "title_en": "Importance of potassium ions in living organisms",
+      "content_en": "Potassium ions (K⁺) are essential for normal cell function. They are the major positively charged ions inside many animal cells and contribute to cellular fluid balance and electrical gradients across cell membranes. These gradients are important for nerve signalling and muscle contraction. These biological roles involve potassium ions, not metallic potassium.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-nih-potassium-fact-sheet",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "জীবদেহে পটাশিয়াম আয়নের গুরুত্ব",
+      "content_bn": "স্বাভাবিক কোষীয় কার্যক্রমের জন্য পটাশিয়াম আয়ন (K⁺) অপরিহার্য। অনেক প্রাণিকোষের ভেতরে এটি প্রধান ধনাত্মক আয়ন হিসেবে থাকে এবং কোষের তরলের ভারসাম্য ও কোষঝিল্লির দুই পাশে বৈদ্যুতিক বিভব পার্থক্য বজায় রাখতে ভূমিকা রাখে। এই বিভব পার্থক্য স্নায়ু সংকেত পরিবহন ও পেশির সংকোচনের জন্য গুরুত্বপূর্ণ। এসব জৈবিক ভূমিকা পটাশিয়াম আয়নের, ধাতব পটাশিয়ামের নয়।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "potassium-natural-occurrence",
+      "title_en": "Natural occurrence of potassium",
+      "content_en": "Potassium is present in Earth's crust in minerals and potassium-bearing salts. Because metallic potassium is highly reactive, it is not normally found as a free element in nature. Important potassium-bearing minerals include sylvite and carnallite.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-potassium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-ciaaw-potassium-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রকৃতিতে পটাশিয়ামের উপস্থিতি",
+      "content_bn": "পৃথিবীর ভূত্বকে পটাশিয়াম বিভিন্ন খনিজ ও পটাশিয়ামযুক্ত লবণে থাকে। ধাতব পটাশিয়াম অত্যন্ত সক্রিয় হওয়ায় প্রকৃতিতে সাধারণত মুক্ত মৌল হিসেবে পাওয়া যায় না। গুরুত্বপূর্ণ পটাশিয়ামযুক্ত খনিজের মধ্যে সিলভাইট ও কার্নালাইট রয়েছে।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "potassium-isotopes",
+      "title_en": "Three naturally occurring isotopes",
+      "content_en": "Naturally occurring potassium includes three isotopes: potassium-39, potassium-40 and potassium-41. Potassium-40 is radioactive, while potassium-39 and potassium-41 are stable.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-potassium-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রাকৃতিকভাবে পাওয়া তিনটি আইসোটোপ",
+      "content_bn": "প্রাকৃতিক পটাশিয়ামে তিনটি আইসোটোপ রয়েছে: পটাশিয়াম-৩৯, পটাশিয়াম-৪০ ও পটাশিয়াম-৪১। পটাশিয়াম-৪০ তেজস্ক্রিয়, অন্যদিকে পটাশিয়াম-৩৯ ও পটাশিয়াম-৪১ স্থিতিশীল।"
+    },
+    {
+      "claim_id": "potassium-flame-colour",
+      "title_en": "Characteristic spectral colour",
+      "content_en": "Potassium and some of its compounds produce characteristic violet or lilac spectral emission. This colour is associated with light emitted by excited potassium atoms.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-potassium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "বৈশিষ্ট্যপূর্ণ বর্ণালি রং",
+      "content_bn": "পটাশিয়াম ও এর কিছু যৌগ থেকে বেগুনি বা হালকা বেগুনি বর্ণের বৈশিষ্ট্যপূর্ণ বর্ণালি নির্গমন দেখা যায়। উত্তেজিত পটাশিয়াম পরমাণু থেকে নির্গত আলোর সঙ্গে এই রঙের সম্পর্ক রয়েছে।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "potassium-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "পটাশিয়ামের ইলেকট্রন বিন্যাস ও রাসায়নিক ধর্ম",
+      "content_bn": "পটাশিয়ামের পারমাণবিক সংখ্যা ১৯। তাই একটি নিরপেক্ষ পটাশিয়াম পরমাণুতে ১৯টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস [Ar] 4s¹ এবং শক্তিস্তর বিন্যাস ২, ৮, ৮, ১। বহিঃস্থ শক্তিস্তরে একটি ইলেকট্রন থাকায় পটাশিয়াম সাধারণত একটি ইলেকট্রন ত্যাগ করে +১ আধানযুক্ত K⁺ আয়ন গঠন করে। এটি পর্যায় সারণির ১ম গ্রুপের একটি ক্ষার ধাতু এবং ৪র্থ পর্যায়ে অবস্থিত। পটাশিয়াম অত্যন্ত সক্রিয় ধাতু; প্রকৃতিতে এটি সাধারণত বিভিন্ন যৌগের মধ্যে পাওয়া যায়।",
+      "content_en": "Potassium has atomic number 19, so a neutral potassium atom has 19 electrons. Its electron configuration is [Ar] 4s¹ and its shell distribution is 2,8,8,1. It has one valence electron and commonly forms a K⁺ ion by losing that electron. Potassium belongs to Group 1, Period 4, and is an alkali metal. Because it is highly reactive, it is normally found in compounds rather than as free metal in nature.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "electron_shell",
+        "valence_electron",
+        "ion",
+        "alkali_metal",
+        "oxidation_state"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-potassium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ]
+}

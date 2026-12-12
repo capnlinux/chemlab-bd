@@ -1,0 +1,56 @@
+{
+  "element_id": "element-003",
+  "atomic_number": 3,
+  "symbol": "Li",
+  "name_en": "Lithium",
+  "name_bn": "লিথিয়াম",
+  "group": 1,
+  "period": 2,
+  "block": "s",
+  "element_category": "alkali_metal",
+  "standard_atomic_weight": {
+    "status": "interval",
+    "lower": "6.938",
+    "upper": "6.997"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[He] 2s1"
+  },
+  "shell_distribution": [
+    2,
+    1
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the standard atomic-weight interval."
+    },
+    {
+      "source_id": "src-nist-lithium-atomic-data",
+      "reference_role": "scientific_clarification",
+      "notes": "Independent reference for lithium isotopic composition and standard atomic weight."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-lithium-element",
+      "reference_role": "supporting_source",
+      "notes": "Documents lithium in igneous rocks, mineral-spring waters and minerals including spodumene, petalite, lepidolite and amblygonite."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the NCTB textbook.",
+    "The standard atomic weight is stored as the CIAAW interval rather than a rounded single value.",
+    "Historical discovery information will be documented separately in the extended element profile.",
+    "Scientific record requires review before publication."
+  ],
+  "natural_occurrence_status": "established"
+}

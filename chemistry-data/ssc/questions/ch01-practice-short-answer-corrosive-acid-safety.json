@@ -1,0 +1,37 @@
+{
+  "question_id": "ch01-practice-short-answer-corrosive-acid-safety",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-001",
+    "topic-chemistry-fundamentals-001-bengali"
+  ],
+  "question_type": "short_answer",
+  "difficulty": "easy",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 11
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 11
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "Why should safety goggles, gloves, and an apron be worn when handling concentrated H₂SO₄?",
+    "bn": "গাঢ় H₂SO₄ ব্যবহারের সময় কেন সেফটি গগলস, গ্লাভস ও অ্যাপ্রোন পরা উচিত?"
+  },
+  "explanation": {
+    "en": "Concentrated H₂SO₄ is corrosive and causes severe chemical burns.",
+    "bn": "গাঢ় H₂SO₄ তীব্র ক্ষয়কারক পদার্থ।"
+  },
+  "model_answer": {
+    "en": "Concentrated H₂SO₄ is a corrosive chemical that burns skin and clothing on contact. Goggles shield eyes from splashes, gloves protect hands, and an apron protects the body.",
+    "bn": "গাঢ় H₂SO₄ একটি ক্ষয়কারক পদার্থ যা ত্বক ও কাপড় পুড়িয়ে দেয়। সেফটি গগলস চোখকে, গ্লাভস হাতকে এবং অ্যাপ্রোন শরীর ও পোশাককে সুরক্ষিত রাখে।"
+  },
+  "suggested_marks": 2
+}

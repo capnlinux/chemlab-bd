@@ -1,0 +1,315 @@
+function ResearchProcess({ items, language }) {
+  return (
+    <div className="lesson-research-process">
+      <h3>
+        {language === 'bn'
+          ? 'গবেষণা প্রক্রিয়ার প্রধান ধাপ'
+          : 'Main stages of the research process'}
+      </h3>
+
+      <ol>
+        {items.map((item, index) => (
+          <li key={index}>
+            <span className="research-step-number">{index + 1}</span>
+            <span>{item}</span>
+          </li>
+        ))}
+      </ol>
+
+      <p className="lesson-visual-note">
+        {language === 'bn'
+          ? 'গবেষণার প্রয়োজনে ধাপগুলো পুনরায় করা বা সংশোধন করা যেতে পারে।'
+          : 'Researchers may repeat or revise stages when further evidence is needed.'}
+      </p>
+    </div>
+  )
+}
+
+function LaboratorySafety({ categories, equipment, symbolNote, language }) {
+  const isBangla = language === 'bn'
+
+  return (
+    <div className="lesson-safety-panel">
+      <h3>
+        {isBangla ? 'পরীক্ষাগারের সুরক্ষামূলক সরঞ্জাম' : 'Laboratory protective equipment'}
+      </h3>
+
+      <div className="lesson-equipment-grid">
+        {equipment?.map((item) => (
+          <article className="lesson-equipment-card" key={item.id}>
+            <h4>{item.name}</h4>
+            <p>{item.meaning}</p>
+          </article>
+        ))}
+      </div>
+
+      <h3>
+        {isBangla ? 'বিপদসংকেত ও তাদের অর্থ' : 'Hazard symbols and their meanings'}
+      </h3>
+
+      <div className="lesson-hazard-grid">
+        {categories.map((category) => (
+          <article className="lesson-hazard-card" key={category.id}>
+            <div
+              className={`lesson-hazard-symbol lesson-hazard-symbol-${category.id}`}
+              role="img"
+              aria-label={category.name}
+            >
+              <span>{category.symbol}</span>
+            </div>
+            <h4>{category.name}</h4>
+            <p>{category.meaning}</p>
+          </article>
+        ))}
+      </div>
+
+      <p className="lesson-symbol-note">{symbolNote}</p>
+
+      <p className="lesson-safety-note">
+        {isBangla
+          ? 'মনে রাখবে: বিপদসংকেত সতর্কবার্তা, কোনো পদার্থ নিজে ব্যবহার বা পরীক্ষা করার অনুমতি নয়।'
+          : 'Remember: a hazard symbol is a warning, not permission to handle or experiment with a chemical.'}
+      </p>
+    </div>
+  )
+}
+
+
+function FamousChemists({ language }) {
+  const isBangla = language === 'bn'
+
+  const scientists = [
+    {
+      id: 'lavoisier',
+      name: 'Antoine Lavoisier',
+      nameBn: 'অঁতোয়ান ল্যাভয়সিয়ে',
+      dates: '1743–1794',
+      contribution: 'Foundations of modern chemistry and conservation of mass.',
+      contributionBn: 'আধুনিক রসায়নের ভিত্তি ও ভর সংরক্ষণ সূত্র।',
+      image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Lavoisier.jpg',
+      alt: 'Historical portrait of Antoine Lavoisier',
+    },
+    {
+      id: 'mendeleev',
+      name: 'Dmitri Mendeleev',
+      nameBn: 'দিমিত্রি মেন্ডেলিভ',
+      dates: '1834–1907',
+      contribution: 'Developed the periodic law and an influential periodic table.',
+      contributionBn: 'পর্যায় সূত্র প্রণয়ন এবং গুরুত্বপূর্ণ পর্যায় সারণি তৈরি।',
+      image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Dmitri_Mendeleev.jpg',
+      alt: 'Historical portrait of Dmitri Mendeleev',
+    },
+    {
+      id: 'curie',
+      name: 'Marie Curie',
+      nameBn: 'মেরি কুরি',
+      dates: '1867–1934',
+      contribution: 'Pioneering research on radioactivity; discovered polonium and radium with Pierre Curie.',
+      contributionBn: 'তেজস্ক্রিয়তা নিয়ে পথিকৃৎ গবেষণা; পিয়ের কুরির সঙ্গে পোলোনিয়াম ও রেডিয়াম আবিষ্কার।',
+      image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Marie_Curie.jpg',
+      alt: 'Historical portrait of Marie Curie',
+    },
+    {
+      id: 'zewail',
+      name: 'Ahmed Zewail',
+      nameBn: 'আহমেদ জেওয়াইল',
+      dates: '1946–2016',
+      contribution: 'Pioneered femtochemistry and received the 1999 Nobel Prize in Chemistry.',
+      contributionBn: 'ফেমটোকেমিস্ট্রির পথিকৃৎ; ১৯৯৯ সালে রসায়নে নোবেল পুরস্কার লাভ করেন।',
+      image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ahmed_Zewail.jpg',
+      alt: 'Portrait of Ahmed Zewail',
+    },
+  ]
+
+  return (
+    <section className="lesson-scientists">
+      <div className="lesson-scientists-heading">
+        <span aria-hidden="true">✦</span>
+        <div>
+          <h2>{isBangla ? 'বিখ্যাত রসায়নবিদ' : 'Famous Chemists'}</h2>
+          <p>
+            {isBangla
+              ? 'রসায়নের অগ্রযাত্রায় অবদান রাখা কয়েকজন বিজ্ঞানী'
+              : 'Scientists whose work helped shape chemistry'}
+          </p>
+        </div>
+      </div>
+
+      <div className="lesson-scientist-grid">
+        {scientists.map((scientist) => (
+          <article className="lesson-scientist-card" key={scientist.id}>
+            <img
+              src={scientist.image}
+              alt={scientist.alt}
+              loading="lazy"
+              referrerPolicy="no-referrer"
+            />
+            <div className="lesson-scientist-info">
+              <h3>{isBangla ? scientist.nameBn : scientist.name}</h3>
+              <span className="lesson-scientist-dates">{scientist.dates}</span>
+              <p>{isBangla ? scientist.contributionBn : scientist.contribution}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+function ChapterLesson({ record, language = 'en', onBack }) {
+  const isBangla = language === 'bn'
+  const content = isBangla ? record.contentBn : record.contentEn
+
+  const labels = isBangla
+    ? {
+        back: '← অধ্যায়ে ফিরে যান',
+        objectives: 'এই পাঠ শেষে যা শিখবে',
+        keyTerms: 'গুরুত্বপূর্ণ পরিভাষা',
+        examples: 'উদাহরণ',
+        summary: 'মূল কথা',
+        draft: 'এটি সম্পূরক শিক্ষাসামগ্রীর খসড়া। বিষয়বস্তুটি এখনো চূড়ান্তভাবে যাচাই করা হয়নি এবং এটি NCTB-এর আনুষ্ঠানিক শিক্ষাসামগ্রী নয়।',
+      }
+    : {
+        back: '← Back to chapter',
+        objectives: 'What you will learn',
+        keyTerms: 'Key terms',
+        examples: 'Examples',
+        summary: 'Key takeaways',
+        draft: 'This is draft supplementary learning content. It has not yet completed final verification and is not official NCTB material.',
+      }
+
+  return (
+    <section className="chapter-lesson">
+      <button type="button" className="chapter-back-button" onClick={onBack}>
+        {labels.back}
+      </button>
+
+      <article className="chapter-lesson-content">
+        <div className="chapter-lesson-hero">
+          <img
+            src="/illustrations/chemistry-hero.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <div className="chapter-lesson-hero-copy">
+            <span>{isBangla ? 'অধ্যায় ১' : 'CHAPTER 1'}</span>
+            <p>
+              {isBangla
+                ? 'পদার্থের বিজ্ঞান অন্বেষণ করো'
+                : 'Explore the science of matter'}
+            </p>
+          </div>
+        </div>
+
+        <p className="eyebrow">
+          {isBangla ? 'অধ্যায় ১ · পাঠ' : 'CHAPTER 1 · LESSON'}
+        </p>
+
+        <h1>{isBangla ? record.titleBn : record.titleEn}</h1>
+
+        {content?.definition && (
+          <section className="chapter-lesson-intro">
+            <p>{content.definition}</p>
+          </section>
+        )}
+
+        {content?.learning_objectives?.length > 0 && (
+          <section className="chapter-lesson-section lesson-objectives">
+            <h2>{labels.objectives}</h2>
+            <ul>
+              {content.learning_objectives.map((objective, index) => (
+                <li key={index}>{objective}</li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        <FamousChemists language={language} />
+
+        {content?.sections?.map((section, index) => (
+          <details
+            className="chapter-lesson-section lesson-topic-section lesson-collapsible"
+            key={section.id}
+            open={index === 0}
+          >
+            <summary>
+              <h2>{section.title}</h2>
+            </summary>
+
+            <div className="lesson-collapsible-content">
+              {section.paragraphs?.map((paragraph, paragraphIndex) => (
+                <p key={paragraphIndex}>{paragraph}</p>
+              ))}
+
+              {section.bullet_points?.length > 0 && (
+                <ul>
+                  {section.bullet_points.map((point, pointIndex) => (
+                    <li key={pointIndex}>{point}</li>
+                  ))}
+                </ul>
+              )}
+
+              {section.visual_type === 'research-process' && (
+                <ResearchProcess
+                  items={section.bullet_points || []}
+                  language={language}
+                />
+              )}
+
+              {section.visual_type === 'laboratory-safety' && (
+                <LaboratorySafety
+                  categories={section.hazard_categories || []}
+                  equipment={section.protective_equipment || []}
+                  symbolNote={section.symbol_note}
+                  language={language}
+                />
+              )}
+
+              {section.examples?.length > 0 && (
+                <div className="chapter-lesson-examples">
+                  <h3>{labels.examples}</h3>
+
+                  {section.examples.map((item, exampleIndex) => (
+                    <article className="chapter-lesson-example" key={exampleIndex}>
+                      <h4>{item.example}</h4>
+                      <p>{item.explanation}</p>
+                    </article>
+                  ))}
+                </div>
+              )}
+            </div>
+          </details>
+        ))}
+
+        {content?.key_terms?.length > 0 && (
+          <section className="chapter-lesson-section lesson-key-terms">
+            <h2>{labels.keyTerms}</h2>
+
+            <dl>
+              {content.key_terms.map((item, index) => (
+                <div className="lesson-key-term" key={index}>
+                  <dt>{item.term}</dt>
+                  <dd>{item.meaning}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
+
+        {content?.summary && (
+          <section className="chapter-lesson-section chapter-lesson-summary">
+            <h2>{labels.summary}</h2>
+            <p>{content.summary}</p>
+          </section>
+        )}
+
+        <aside className="chapter-lesson-draft">
+          <span>ⓘ</span>
+          <p>{labels.draft}</p>
+        </aside>
+      </article>
+    </section>
+  )
+}
+
+export default ChapterLesson

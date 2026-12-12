@@ -1,0 +1,79 @@
+{
+  "question_id": "ch03-textbook-mcq-n-shell-subshell-count",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-005",
+    "topic-chemistry-fundamentals-005-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "How many subshells are there in the N shell of an atom?",
+    "bn": "পরমাণুর N শক্তিস্তরে কয়টি উপশক্তিস্তর থাকে?"
+  },
+  "explanation": {
+    "en": "The N shell has n = 4, so it contains four subshells: s, p, d and f.",
+    "bn": "N শক্তিস্তরের n = 4। তাই এতে s, p, d ও f—মোট চারটি উপশক্তিস্তর থাকে।"
+  },
+  "difficulty": "easy",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 57
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 57
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "options": [
+    {
+      "option_id": "ch03-textbook-mcq-n-shell-subshell-count-option-a",
+      "text": {
+        "en": "1",
+        "bn": "১"
+      },
+      "explanation": {
+        "en": "Incorrect. The N shell has principal quantum number n = 4.",
+        "bn": "ভুল। N শক্তিস্তরের প্রধান কোয়ান্টাম সংখ্যা n = 4।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-n-shell-subshell-count-option-b",
+      "text": {
+        "en": "2",
+        "bn": "২"
+      },
+      "explanation": {
+        "en": "Incorrect. The number of subshells equals n.",
+        "bn": "ভুল। উপশক্তিস্তরের সংখ্যা প্রধান কোয়ান্টাম সংখ্যা n-এর সমান।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-n-shell-subshell-count-option-c",
+      "text": {
+        "en": "3",
+        "bn": "৩"
+      },
+      "explanation": {
+        "en": "Incorrect. The N shell has four subshells.",
+        "bn": "ভুল। N শক্তিস্তরে চারটি উপশক্তিস্তর থাকে।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-n-shell-subshell-count-option-d",
+      "text": {
+        "en": "4",
+        "bn": "৪"
+      },
+      "explanation": {
+        "en": "Correct. The number of subshells in a shell is n; for N, n = 4.",
+        "bn": "সঠিক। কোনো শক্তিস্তরে উপশক্তিস্তরের সংখ্যা n; N শক্তিস্তরের ক্ষেত্রে n = 4।"
+      }
+    }
+  ],
+  "correct_answer": "ch03-textbook-mcq-n-shell-subshell-count-option-d"
+}

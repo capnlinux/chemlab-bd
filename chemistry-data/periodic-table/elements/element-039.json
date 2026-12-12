@@ -1,0 +1,51 @@
+{
+  "element_id": "element-039",
+  "atomic_number": 39,
+  "symbol": "Y",
+  "name_en": "Yttrium",
+  "name_bn": "ইট্রিয়াম",
+  "group": 3,
+  "period": 5,
+  "block": "d",
+  "element_category": "transition_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "88.905838"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Kr] 4d1 5s2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    9,
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-yttrium-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 88.905838(2), with parenthetical uncertainty ±0.000002.",
+    "Scientific record requires review before publication."
+  ]
+}

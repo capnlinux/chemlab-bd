@@ -1,0 +1,80 @@
+{
+  "experiment_id": "experiment-mole-001",
+  "title_en": "Preparation of 250 mL 0.1 M Sodium Carbonate Solution",
+  "title_bn": "২৫০ মিলিলিটার আয়তনিক ফ্লাস্কে ০.১ মোলার সোডিয়াম কার্বনেট দ্রবণ প্রস্তুতি",
+  "topic_ids": [
+    "topic-mole-percentage-yield-and-practicals-001",
+    "topic-mole-percentage-yield-and-practicals-001-bengali"
+  ],
+  "simulation_type": "qualitative_virtual_lab",
+  "objective": {
+    "en": "Understand how to prepare 250 mL of a 0.1 M standard solution of primary standard Na₂CO₃ using w = SVM / 1000.",
+    "bn": "w = SVM / 1000 সূত্র ব্যবহার করে প্রাইমারি স্ট্যান্ডার্ড পদার্থ Na₂CO₃-এর ২৫০ মিলিলিটার ০.১ মোলার দ্রবণ প্রস্তুতির পদ্ধতি বোঝা।"
+  },
+  "textbook_observations": {
+    "en": [
+      "Required mass: w = (0.1 × 250 × 106) / 1000 = 2.65 g anhydrous Na₂CO₃.",
+      "Transferring 2.65 g Na₂CO₃ via funnel into a 250 mL volumetric flask, dissolving in distilled water, and filling to the 250 mL mark produces a clear 0.1 M solution."
+    ],
+    "bn": [
+      "প্রয়োজনীয় ভর: w = (0.1 × 250 × 106) / 1000 = 2.65 g বিশুদ্ধ শুষ্ক Na₂CO₃।",
+      "ফানেলের সাহায্যে 250 mL আয়তনিক ফ্লাস্কে 2.65 g Na₂CO₃ নিয়ে পাতিত পানিতে দ্রবীভূত করে 250 mL দাগ পর্যন্ত পূর্ণ করলে স্বচ্ছ 0.1 M দ্রবণ তৈরি হয়।"
+    ]
+  },
+  "simulated_observations": {
+    "en": [
+      "Virtual balance shows 2.65 g Na₂CO₃ transferred cleanly.",
+      "Meniscus aligns at the 250 mL calibration line after swirling."
+    ],
+    "bn": [
+      "ভার্চুয়াল নিক্তিতে 2.65 g Na₂CO₃ পরিমাপ দেখানো হয়।",
+      "ঝাঁকিয়ে দ্রবীভূত করার পর তরলের অবতল তল 250 mL দাগে স্থির হয়।"
+    ]
+  },
+  "simulation_assumptions": {
+    "en": [
+      "Assumes 100% pure, dry anhydrous Na₂CO₃ (M = 106) and constant room temperature."
+    ],
+    "bn": [
+      "১০০% বিশুদ্ধ ও শুষ্ক অনার্দ্র Na₂CO₃ (M = 106) এবং স্থির তাপমাত্রা ধরা হয়েছে।"
+    ]
+  },
+  "explanation": {
+    "en": [
+      "Sodium carbonate is a primary standard substance because it is stable, non-hygroscopic, and easily weighed accurately on a chemical balance."
+    ],
+    "bn": [
+      "সোডিয়াম কার্বনেট একটি প্রাইমারি স্ট্যান্ডার্ড পদার্থ কারণ এটি বিশুদ্ধ ও শুষ্ক অবস্থায় পাওয়া যায় এবং এর ঘনমাত্রা দীর্ঘদিন অপরিবর্তিত থাকে।"
+    ]
+  },
+  "scientific_notes": {
+    "en": [
+      "Never fill water past the 250 mL calibration mark or the molarity will drop below 0.1 M."
+    ],
+    "bn": [
+      "পানি 250 mL দাগের উপরে উঠে গেলে দ্রবণের ঘনমাত্রা 0.1 M-এর চেয়ে কমে যাবে।"
+    ]
+  },
+  "safety_notes": {
+    "en": [
+      "Educational virtual model; use distilled water and clean dry glassware in school labs."
+    ],
+    "bn": [
+      "শিক্ষামূলক ভার্চুয়াল মডেল; ল্যাবে শুষ্ক ও পরিষ্কার কাচপাত্র এবং পাতিত পানি ব্যবহার করতে হবে।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 136–139."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 136–139."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-chemical-bond-inert-gas-stability-001",
+  "title_en": "Inert Gases and Their Stability",
+  "title_bn": "নিষ্ক্রিয় গ্যাস ও তাদের স্থায়িত্ব",
+  "description_en": "The stability of noble gases is associated with their filled outer electron shells: helium has a duet and the other noble gases have octets.",
+  "description_bn": "নিষ্ক্রিয় গ্যাসের স্থায়িত্ব তাদের পূর্ণ বহিঃস্থ ইলেকট্রন খোলকের সঙ্গে সম্পর্কিত: হিলিয়ামের দ্বিত্ব এবং অন্যান্য নিষ্ক্রিয় গ্যাসের অষ্টক বিন্যাস থাকে।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, printed pages 82–108."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, corresponding chapter section."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

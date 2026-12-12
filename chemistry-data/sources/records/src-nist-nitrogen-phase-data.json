@@ -1,0 +1,9 @@
+{
+  "source_id": "src-nist-nitrogen-phase-data",
+  "source_title": "Nitrogen: Phase Change Data",
+  "source_reference_type": "scientific_reference",
+  "publisher": "National Institute of Standards and Technology",
+  "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7727379&Mask=C0F&Units=CAL",
+  "access_date": "2026-11-25",
+  "notes": "Reference for nitrogen's melting and boiling temperatures, with reported experimental data."
+}

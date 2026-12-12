@@ -1,0 +1,20 @@
+{
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-004",
+  "curriculum_id": "nctb-ssc-chemistry-2026-english",
+  "chapter_number": 4,
+  "title_en": "Periodic Table",
+  "title_bn": "পর্যায় সারণি",
+  "textbook_page_start": 59,
+  "textbook_page_end": 81,
+  "content_status": "indexed",
+  "topic_ids": [
+    "topic-periodic-table-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "Chapter title and printed page range."
+    }
+  ]
+}

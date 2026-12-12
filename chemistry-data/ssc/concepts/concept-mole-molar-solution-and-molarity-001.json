@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-mole-molar-solution-and-molarity-001",
+  "title_en": "Molar Solution and Molarity",
+  "title_bn": "মোলার দ্রবণ ও মোলারিটি",
+  "description_en": "Molarity (S) is the number of moles of solute dissolved per liter of solution, calculated using w = SVM / 1000.",
+  "description_bn": "নির্দিষ্ট তাপমাত্রায় ১ লিটার দ্রবণে দ্রবীভূত দ্রবের মোল সংখ্যাকে মোলারিটি (S) বলে, যা w = SVM / 1000 সূত্র দ্বারা হিসাব করা হয়।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 109–141."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 109–141."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

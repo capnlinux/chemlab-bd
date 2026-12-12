@@ -1,0 +1,9 @@
+{
+  "source_id": "src-nist-fluorine-phase-data",
+  "source_title": "Fluorine: Phase Change Data",
+  "source_reference_type": "scientific_reference",
+  "publisher": "National Institute of Standards and Technology",
+  "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782414&Mask=FFF",
+  "access_date": "2026-11-26",
+  "notes": "NIST Chemistry WebBook phase-change data. Melting temperature 55.2 K and boiling temperature 85.2 K. The Thermodynamics Research Center assigns an uncertainty of ±0.3 K to each value. The displayed entries do not specify a pressure condition."
+}

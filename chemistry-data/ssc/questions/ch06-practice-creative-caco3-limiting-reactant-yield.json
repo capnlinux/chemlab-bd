@@ -1,0 +1,88 @@
+{
+  "question_id": "ch06-practice-creative-caco3-limiting-reactant-yield",
+  "topic_ids": [
+    "topic-mole-stoichiometry-and-limiting-reactant-001",
+    "topic-mole-stoichiometry-and-limiting-reactant-001-bengali",
+    "topic-mole-percentage-yield-and-practicals-001",
+    "topic-mole-percentage-yield-and-practicals-001-bengali"
+  ],
+  "question_type": "creative",
+  "difficulty": "challenging",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 141
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 141
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "Read the reaction scenario and answer the four questions.",
+    "bn": "উদ্দীপকটি পড়ে চারটি প্রশ্নের উত্তর দাও।"
+  },
+  "explanation": {
+    "en": "Tests chemical equation, CO₂ molar volume, mole calculation, and limiting reactant.",
+    "bn": "রাসায়নিক সমীকরণ, মোলার আয়তন, মোল গণনা ও লিমিটিং বিক্রিয়ক যাচাই করে।"
+  },
+  "scenario": {
+    "en": "To prepare 10 g CaCO₃, 4.4 g CO₂ and 5 g CaO were mixed, yielding less product than expected.",
+    "bn": "10 g CaCO₃ প্রস্তুত করতে 4.4 g CO₂ ও 5 g CaO মিশ্রিত করায় প্রত্যাশিত উৎপাদ পাওয়া গেল না।"
+  },
+  "subquestions": [
+    {
+      "label": "a",
+      "suggested_marks": 1,
+      "question_text": {
+        "en": "What is a chemical equation?",
+        "bn": "রাসায়নিক সমীকরণ কাকে বলে?"
+      },
+      "model_answer": {
+        "en": "Shorthand representation of a chemical reaction using symbols, formulae, and signs.",
+        "bn": "প্রতীক, সংকেত ও চিহ্নের সাহায্যে রাসায়নিক বিক্রিয়া প্রকাশকে রাসায়নিক সমীকরণ বলে।"
+      }
+    },
+    {
+      "label": "b",
+      "suggested_marks": 2,
+      "question_text": {
+        "en": "Explain the molar volume of CO₂.",
+        "bn": "CO₂-এর মোলার আয়তন ব্যাখ্যা করো।"
+      },
+      "model_answer": {
+        "en": "1 mole (44 g) of CO₂ occupies 22.4 L at STP (0°C, 1 atm).",
+        "bn": "প্রমাণ অবস্থায় (0°C, 1 atm) ১ মোল (44 g) CO₂-এর আয়তন 22.4 L।"
+      }
+    },
+    {
+      "label": "c",
+      "suggested_marks": 3,
+      "question_text": {
+        "en": "Calculate moles of CO₂ used.",
+        "bn": "বিক্রিয়ায় কত মোল CO₂ ব্যবহৃত হয়েছিল নির্ণয় করো।"
+      },
+      "model_answer": {
+        "en": "n = w / M = 4.4 / 44 = 0.1 mol CO₂.",
+        "bn": "n = w / M = 4.4 / 44 = 0.1 মোল CO₂।"
+      }
+    },
+    {
+      "label": "d",
+      "suggested_marks": 4,
+      "question_text": {
+        "en": "Explain why expected product yield was lower.",
+        "bn": "প্রত্যাশিত উৎপাদ কম হওয়ার যৌক্তিক ব্যাখ্যা দাও।"
+      },
+      "model_answer": {
+        "en": "CaO (56 g) + CO₂ (44 g) → CaCO₃ (100 g). 0.1 mol CO₂ needs 5.6 g CaO, but only 5 g CaO is supplied. CaO is limiting, yielding (100×5)/56 = 8.93 g CaCO₃ instead of 10 g.",
+        "bn": "0.1 mol CO₂-এর জন্য 5.6 g CaO প্রয়োজন, কিন্তু আছে 5 g CaO। CaO লিমিটিং হওয়ায় 10 g-এর বদলে 8.93 g CaCO₃ উৎপন্ন হয়।"
+      }
+    }
+  ]
+}

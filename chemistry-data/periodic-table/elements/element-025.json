@@ -1,0 +1,50 @@
+{
+  "element_id": "element-025",
+  "atomic_number": 25,
+  "symbol": "Mn",
+  "name_en": "Manganese",
+  "name_bn": "ম্যাঙ্গানিজ",
+  "group": 7,
+  "period": 4,
+  "block": "d",
+  "element_category": "transition_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "54.938043"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ar] 3d5 4s2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    13,
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-manganese-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 54.938043(2), with parenthetical uncertainty ±0.000002.",
+    "Scientific record requires review before publication."
+  ]
+}

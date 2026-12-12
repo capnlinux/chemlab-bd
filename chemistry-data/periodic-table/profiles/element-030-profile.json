@@ -1,0 +1,446 @@
+{
+  "profile_id": "element-030-profile",
+  "element_id": "element-030",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "zinc-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-zinc-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "At 20 °C."
+    },
+    {
+      "property_id": "zinc-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Bluish-silvery, lustrous metal",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-zinc-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "Elemental metallic zinc."
+    },
+    {
+      "property_id": "zinc-density",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "7140",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-zinc-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; measurement temperature and pressure are not specified in the fact box.",
+      "unit": "kg/m3",
+      "notes": "Converted from 7.14 g/cm³ to 7140 kg/m³."
+    },
+    {
+      "property_id": "zinc-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "692.68",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-zinc-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated.",
+      "unit": "K"
+    },
+    {
+      "property_id": "zinc-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "1180",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-zinc-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated.",
+      "unit": "K"
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "zinc-common-oxidation-state",
+      "title_en": "Common oxidation state",
+      "title_bn": "সাধারণ জারণ অবস্থা",
+      "content_en": "Zinc commonly forms compounds in the +2 oxidation state. In forming Zn²⁺, its two outer 4s electrons are removed, leaving a filled 3d subshell. The properties of a zinc compound depend on its chemical composition and structure.",
+      "content_bn": "দস্তা সাধারণত +২ জারণ অবস্থায় যৌগ গঠন করে। Zn²⁺ আয়ন গঠনের সময় এর বাইরের 4s স্তরের দুটি ইলেকট্রন অপসারিত হয় এবং 3d উপস্তর পূর্ণ থাকে। দস্তার যৌগের বৈশিষ্ট্য তার রাসায়নিক গঠন ও কাঠামোর ওপর নির্ভর করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-zinc-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "zinc-surface-oxidation",
+      "title_en": "Surface oxidation",
+      "title_bn": "পৃষ্ঠের জারণ",
+      "content_en": "Zinc can react with substances in its surroundings and develop surface compounds. The composition and behaviour of these surface layers depend on environmental conditions. This is one reason zinc is useful as a protective coating for iron and steel.",
+      "content_bn": "দস্তা পরিবেশের বিভিন্ন পদার্থের সঙ্গে বিক্রিয়া করে পৃষ্ঠে যৌগের স্তর তৈরি করতে পারে। এসব স্তরের গঠন ও আচরণ পরিবেশের অবস্থার ওপর নির্ভর করে। লোহা ও ইস্পাতের সুরক্ষামূলক আবরণ হিসেবে দস্তা ব্যবহারের এটি একটি কারণ।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-zinc-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-zinc-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "zinc-dblock-transition-distinction",
+      "title_en": "D-block membership and transition-element distinction",
+      "title_bn": "d-ব্লকে অবস্থান ও অবস্থান্তর মৌলের পার্থক্য",
+      "content_en": "Zinc is located in Group 12 of the d-block. However, under the IUPAC definition, a transition element is an element whose atom has an incomplete d subshell or can form cations with an incomplete d subshell. A neutral zinc atom and its common Zn²⁺ ion both have a filled 3d subshell. Therefore, zinc is a d-block element but is not classified as a transition element under this strict definition.",
+      "content_bn": "দস্তা d-ব্লকের ১২তম গ্রুপে অবস্থিত। তবে IUPAC-এর সংজ্ঞা অনুযায়ী, যে মৌলের পরমাণুতে অসম্পূর্ণ d উপস্তর থাকে অথবা অসম্পূর্ণ d উপস্তরযুক্ত ধনায়ন গঠন করতে পারে, তাকে অবস্থান্তর মৌল বলা হয়। নিরপেক্ষ দস্তা পরমাণু এবং এর সাধারণ Zn²⁺ আয়ন—উভয়ের 3d উপস্তর পূর্ণ। তাই কঠোর সংজ্ঞা অনুযায়ী দস্তা d-ব্লকের মৌল হলেও অবস্থান্তর মৌল নয়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-iupac-transition-element-definition",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "zinc-application-galvanising",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "zinc-use-galvanising",
+        "title_en": "Protective coating for iron and steel",
+        "title_bn": "লোহা ও ইস্পাতের সুরক্ষামূলক আবরণ",
+        "content_en": "Zinc is widely used to coat iron and steel in a process known as galvanising. The zinc coating helps protect the underlying metal from corrosion. The performance of the protection depends on the coating and environmental conditions.",
+        "content_bn": "গ্যালভানাইজিং নামের প্রক্রিয়ায় লোহা ও ইস্পাতের ওপর দস্তার আবরণ ব্যবহার করা হয়। দস্তার এই আবরণ নিচের ধাতুকে ক্ষয় থেকে রক্ষা করতে সাহায্য করে। সুরক্ষার কার্যকারিতা আবরণের বৈশিষ্ট্য ও পরিবেশের ওপর নির্ভর করে।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-zinc-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-zinc-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "zinc-application-brass",
+      "application_category": "industrial",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "zinc-use-brass",
+        "title_en": "Brass and other alloys",
+        "title_bn": "পিতল ও অন্যান্য সংকর ধাতু",
+        "content_en": "Zinc is an important component of brass, an alloy mainly made from copper and zinc. Changing the proportions of the constituent metals can produce alloys with different properties. Brass is an alloy, not a pure element.",
+        "content_bn": "দস্তা পিতলের একটি গুরুত্বপূর্ণ উপাদান। পিতল প্রধানত তামা ও দস্তা দিয়ে তৈরি একটি সংকর ধাতু। উপাদান ধাতুগুলোর অনুপাত পরিবর্তন করলে ভিন্ন বৈশিষ্ট্যের সংকর ধাতু তৈরি হতে পারে। পিতল বিশুদ্ধ মৌল নয়, এটি একটি সংকর ধাতু।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-zinc-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-zinc-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "zinc-application-batteries",
+      "application_category": "technological",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "zinc-use-batteries",
+        "title_en": "Battery technologies",
+        "title_bn": "ব্যাটারি প্রযুক্তি",
+        "content_en": "Zinc is used in several battery technologies, including alkaline and zinc-carbon batteries. In these systems, zinc-containing materials take part in the battery's electrochemical operation. The exact role depends on the battery chemistry and design.",
+        "content_bn": "ক্ষারীয় ও জিঙ্ক-কার্বন ব্যাটারিসহ বিভিন্ন ব্যাটারি প্রযুক্তিতে দস্তা ব্যবহৃত হয়। এসব ব্যবস্থায় দস্তাযুক্ত পদার্থ ব্যাটারির তড়িৎ-রাসায়নিক কার্যক্রমে অংশ নেয়। এর নির্দিষ্ট ভূমিকা ব্যাটারির রাসায়নিক গঠন ও নকশার ওপর নির্ভর করে।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-zinc-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-zinc-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "zinc-discovery-history",
+      "title_en": "Recognition as a distinct metal",
+      "title_bn": "স্বতন্ত্র ধাতু হিসেবে শনাক্তকরণ",
+      "content_en": "Zinc-containing materials and brass were known in different ancient societies. German chemist Andreas Sigismund Marggraf is commonly credited with identifying zinc as a distinct metal in 1746. Earlier knowledge and production of zinc-containing materials existed in other regions.",
+      "content_bn": "প্রাচীন বিভিন্ন সমাজে দস্তাযুক্ত পদার্থ ও পিতল পরিচিত ছিল। জার্মান রসায়নবিদ আন্দ্রেয়াস সিগিসমুন্ড মার্গগ্রাফ ১৭৪৬ সালে দস্তাকে স্বতন্ত্র ধাতু হিসেবে শনাক্ত করার কৃতিত্ব পান। তবে বিশ্বের অন্যান্য অঞ্চলে এর আগেও দস্তাযুক্ত পদার্থ সম্পর্কে জ্ঞান ও উৎপাদন ছিল।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-zinc-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-ciaaw-zinc-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "zinc-name-origin",
+      "title_en": "Origin of the name and symbol",
+      "title_bn": "নাম ও প্রতীকের উৎপত্তি",
+      "content_en": "The English name zinc comes from the German word Zink. The deeper origin of the German word is uncertain. The chemical symbol Zn is derived from the element's name.",
+      "content_bn": "ইংরেজি zinc নামটি জার্মান Zink শব্দ থেকে এসেছে। জার্মান শব্দটির আরও প্রাচীন উৎস নিশ্চিতভাবে জানা যায়নি। মৌলের নাম থেকেই Zn রাসায়নিক প্রতীকটি এসেছে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-zinc-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-ciaaw-zinc-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "zinc-biological-role",
+      "title_en": "Zinc in human biology",
+      "title_bn": "মানবদেহে দস্তার ভূমিকা",
+      "content_en": "Zinc is an essential trace element for humans. It is involved in the activity of many enzymes and supports processes including normal growth, immune function, cellular metabolism, and the synthesis of DNA and proteins. Biological importance does not mean that arbitrary zinc-containing materials are suitable for consumption.",
+      "content_bn": "দস্তা মানুষের জন্য একটি অপরিহার্য অণুপুষ্টি উপাদান। এটি বহু এনজাইমের কার্যক্রমে অংশ নেয় এবং স্বাভাবিক বৃদ্ধি, রোগপ্রতিরোধ ব্যবস্থা, কোষীয় বিপাক এবং DNA ও প্রোটিন সংশ্লেষণের মতো প্রক্রিয়ায় ভূমিকা রাখে। দস্তার জৈবিক গুরুত্বের অর্থ এই নয় যে যেকোনো দস্তাযুক্ত পদার্থ খাওয়ার উপযোগী।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-nih-zinc-biological-role",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-atsdr-zinc-toxicological-profile",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "zinc-environmental-occurrence",
+      "title_en": "Natural occurrence and environmental presence",
+      "title_bn": "প্রাকৃতিক উপস্থিতি ও পরিবেশে দস্তা",
+      "content_en": "Zinc occurs naturally in rocks, soil and mineral deposits. It can also enter air, water and soil through natural processes and human activities. Its movement, availability and environmental effects depend on its chemical form, concentration and local conditions.",
+      "content_bn": "শিলা, মাটি ও খনিজ সঞ্চয়ে প্রাকৃতিকভাবে দস্তা পাওয়া যায়। প্রাকৃতিক প্রক্রিয়া ও মানুষের কর্মকাণ্ডের মাধ্যমে এটি বায়ু, পানি ও মাটিতেও প্রবেশ করতে পারে। পরিবেশে এর চলাচল, প্রাপ্যতা ও প্রভাব রাসায়নিক রূপ, ঘনত্ব এবং স্থানীয় অবস্থার ওপর নির্ভর করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-atsdr-zinc-toxicological-profile",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-usgs-zinc-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "zinc-stable-isotopes",
+      "title_en": "Five stable natural isotopes",
+      "title_bn": "পাঁচটি স্থিতিশীল প্রাকৃতিক আইসোটোপ",
+      "content_en": "Naturally occurring zinc has five stable isotopes: zinc-64, zinc-66, zinc-67, zinc-68 and zinc-70. Their relative abundances contribute to the standard atomic weight reported for zinc.",
+      "content_bn": "প্রাকৃতিক দস্তার পাঁচটি স্থিতিশীল আইসোটোপ রয়েছে: দস্তা-৬৪, দস্তা-৬৬, দস্তা-৬৭, দস্তা-৬৮ এবং দস্তা-৭০। এদের আপেক্ষিক প্রাচুর্য দস্তার প্রমাণ পারমাণবিক ভরের সঙ্গে সম্পর্কিত।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-zinc-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-ciaaw-standard-atomic-weights-2024",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "zinc-standard-atomic-weight",
+      "title_en": "Standard atomic weight",
+      "title_bn": "প্রমাণ পারমাণবিক ভর",
+      "content_en": "The standard atomic weight of zinc is 65.38(2). The parenthetical digits indicate an uncertainty of 0.02. The reported value reflects the natural isotopic composition of zinc.",
+      "content_bn": "দস্তার প্রমাণ পারমাণবিক ভর 65.38(2)। বন্ধনীর ভেতরের অঙ্কগুলো 0.02 অনিশ্চয়তা নির্দেশ করে। প্রাকৃতিক দস্তার আইসোটোপিক গঠন এই মানের সঙ্গে সম্পর্কিত।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-zinc-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-ciaaw-standard-atomic-weights-2024",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "zinc-group-position",
+      "title_en": "Group 12 and a filled d subshell",
+      "title_bn": "১২তম গ্রুপ ও পূর্ণ d উপস্তর",
+      "content_en": "Zinc is in Group 12 and Period 4. Its ground-state electron configuration is [Ar] 3d10 4s2. The filled 3d subshell is central to the distinction between being a d-block element and meeting the strict definition of a transition element.",
+      "content_bn": "দস্তা ১২তম গ্রুপ ও ৪র্থ পর্যায়ে অবস্থিত। এর ভূমিস্তরের ইলেকট্রন বিন্যাস [Ar] 3d10 4s2। পূর্ণ 3d উপস্তর থাকার কারণে d-ব্লকের মৌল হওয়া এবং কঠোর সংজ্ঞায় অবস্থান্তর মৌল হওয়ার মধ্যে পার্থক্য তৈরি হয়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-iupac-transition-element-definition",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "zinc-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "দস্তার পারমাণবিক গঠন, ধর্ম ও ব্যবহার",
+      "content_bn": "দস্তার প্রতীক Zn এবং পারমাণবিক সংখ্যা ৩০। তাই একটি নিরপেক্ষ দস্তা পরমাণুতে ৩০টি প্রোটন ও ৩০টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস [Ar] 3d10 4s2 এবং শক্তিস্তর বিন্যাস ২, ৮, ১৮, ২। দস্তা পর্যায় সারণির ১২তম গ্রুপ ও ৪র্থ পর্যায়ের d-ব্লকের মৌল। এর সাধারণ জারণ অবস্থা +২। কঠোর IUPAC সংজ্ঞা অনুযায়ী দস্তা অবস্থান্তর মৌল নয়, কারণ এর পরমাণু ও সাধারণ Zn²⁺ আয়নে d উপস্তর পূর্ণ থাকে। দস্তা লোহা ও ইস্পাতের সুরক্ষামূলক আবরণ, পিতল এবং বিভিন্ন ব্যাটারিতে ব্যবহৃত হয়। মানবদেহে এটি একটি অপরিহার্য অণুপুষ্টি উপাদান।",
+      "content_en": "Zinc has the symbol Zn and atomic number 30. A neutral zinc atom has 30 protons and 30 electrons. Its electron configuration is [Ar] 3d10 4s2 and shell distribution is 2, 8, 18, 2. Zinc is a d-block element in Group 12 and Period 4. Its common oxidation state is +2. Under the strict IUPAC definition, zinc is not a transition element because its atom and common Zn2+ ion have filled d subshells. Zinc is used in protective coatings for iron and steel, brass and several battery technologies. It is also an essential trace element in human biology.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "electron_shell",
+        "periodic_table_group",
+        "periodic_table_period",
+        "d_block",
+        "transition_element",
+        "oxidation_state",
+        "chemical_compound",
+        "alloy",
+        "isotope"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-zinc-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-ciaaw-zinc-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-usgs-zinc-statistics",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nih-zinc-biological-role",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-iupac-transition-element-definition",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "notes": [
+    "All profile content remains draft and requires scientific review.",
+    "CIAAW reports the standard atomic weight as 65.38(2); the parenthetical uncertainty is ±0.02.",
+    "Naturally occurring zinc has five stable isotopes: zinc-64, zinc-66, zinc-67, zinc-68 and zinc-70.",
+    "RSC tabulates density as 7.14 g/cm³; the profile converts this to 7140 kg/m³.",
+    "RSC melting and boiling values are recorded without assuming an unstated pressure condition.",
+    "Zinc commonly exhibits the +2 oxidation state in its compounds.",
+    "Zinc is a Group 12 d-block element, but it does not meet the strict IUPAC definition of a transition element because its atom and common Zn2+ ion have filled d subshells.",
+    "Zinc-containing materials, elemental zinc, zinc compounds and zinc-based alloys are distinct material scopes.",
+    "Zinc is an essential trace element, but this profile does not provide dietary or medical advice.",
+    "The biological role of zinc must not be interpreted as a recommendation to consume arbitrary zinc-containing materials.",
+    "Environmental and health effects depend on chemical form, concentration and exposure context; no handling or experimental instructions are included.",
+    "Bengali terminology and curriculum alignment require review against the relevant NCTB textbook."
+  ]
+}

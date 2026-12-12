@@ -1,0 +1,437 @@
+{
+  "profile_id": "element-029-profile",
+  "element_id": "element-029",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "copper-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-copper-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "At 20 °C."
+    },
+    {
+      "property_id": "copper-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Reddish-gold metal",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-copper-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "Elemental metallic copper."
+    },
+    {
+      "property_id": "copper-density",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "8960",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-copper-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; measurement temperature and pressure are not specified in the fact box.",
+      "unit": "kg/m3",
+      "notes": "Converted from 8.96 g/cm³ to 8960 kg/m³."
+    },
+    {
+      "property_id": "copper-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "1357.77",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-copper-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated.",
+      "unit": "K"
+    },
+    {
+      "property_id": "copper-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "2833",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-copper-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated.",
+      "unit": "K"
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "copper-oxidation-states",
+      "title_en": "Common oxidation states",
+      "title_bn": "সাধারণ জারণ অবস্থা",
+      "content_en": "Copper commonly exhibits the +1 and +2 oxidation states in its compounds. The properties and stability of a copper compound depend on its chemical structure and conditions.",
+      "content_bn": "তামার যৌগে সাধারণত +১ ও +২ জারণ অবস্থা দেখা যায়। কোনো তামার যৌগের বৈশিষ্ট্য ও স্থায়িত্ব তার রাসায়নিক গঠন এবং অবস্থার ওপর নির্ভর করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-copper-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-ciaaw-copper-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "copper-conductivity",
+      "title_en": "Electrical and thermal conductivity",
+      "title_bn": "তড়িৎ ও তাপ পরিবাহিতা",
+      "content_en": "Copper is an excellent conductor of electricity and heat. Its high electrical conductivity makes it especially useful in electrical and electronic applications.",
+      "content_bn": "তামা বিদ্যুৎ ও তাপের উৎকৃষ্ট পরিবাহী। এর উচ্চ তড়িৎ পরিবাহিতার কারণে বৈদ্যুতিক ও ইলেকট্রনিক কাজে এটি বিশেষভাবে গুরুত্বপূর্ণ।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-copper-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-copper-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "copper-surface-changes",
+      "title_en": "Surface changes and corrosion",
+      "title_bn": "পৃষ্ঠের পরিবর্তন ও ক্ষয়",
+      "content_en": "Copper can develop surface layers when it reacts with substances in its environment. The appearance and composition of these layers depend on environmental conditions. This is different from saying that copper instantly loses its identity as a metal.",
+      "content_bn": "পরিবেশের বিভিন্ন পদার্থের সঙ্গে বিক্রিয়ার ফলে তামার পৃষ্ঠে স্তর তৈরি হতে পারে। এসব স্তরের চেহারা ও গঠন পরিবেশের অবস্থার ওপর নির্ভর করে। এতে ধাতু হিসেবে তামার পরিচয় তাৎক্ষণিকভাবে বদলে যায় না।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-copper-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-atsdr-copper-toxicological-profile",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "copper-application-electrical",
+      "application_category": "technological",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "copper-use-electrical",
+        "title_en": "Electrical wiring and electronics",
+        "title_bn": "বৈদ্যুতিক তার ও ইলেকট্রনিকস",
+        "content_en": "Copper is widely used in electrical wiring and electronic components because it conducts electricity very well. Its conductivity and useful mechanical properties make it an important engineering material.",
+        "content_bn": "উচ্চ তড়িৎ পরিবাহিতার কারণে বৈদ্যুতিক তার ও ইলেকট্রনিক উপাদানে তামা ব্যাপকভাবে ব্যবহৃত হয়। এর পরিবাহিতা ও কার্যকর যান্ত্রিক বৈশিষ্ট্য একে গুরুত্বপূর্ণ প্রকৌশল উপাদানে পরিণত করেছে।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-copper-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-copper-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "copper-application-alloys",
+      "application_category": "industrial",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "copper-use-alloys",
+        "title_en": "Brass, bronze and other alloys",
+        "title_bn": "পিতল, ব্রোঞ্জ ও অন্যান্য সংকর ধাতু",
+        "content_en": "Copper is an important component of alloys such as brass and bronze. Brass is mainly an alloy of copper and zinc, while bronze commonly contains copper and tin. These alloys have properties that differ from pure copper.",
+        "content_bn": "পিতল ও ব্রোঞ্জের মতো সংকর ধাতুর গুরুত্বপূর্ণ উপাদান তামা। পিতল প্রধানত তামা ও দস্তার সংকর, আর ব্রোঞ্জে সাধারণত তামা ও টিন থাকে। এসব সংকর ধাতুর বৈশিষ্ট্য বিশুদ্ধ তামা থেকে আলাদা।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-copper-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-copper-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "copper-application-construction",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "copper-use-construction",
+        "title_en": "Construction and industrial equipment",
+        "title_bn": "নির্মাণ ও শিল্প সরঞ্জাম",
+        "content_en": "Copper is used in construction and industrial equipment, including some pipes, roofing materials and heat-transfer components. The choice of material depends on the required properties and application.",
+        "content_bn": "নির্মাণ ও শিল্প সরঞ্জামে তামা ব্যবহৃত হয়। এর মধ্যে কিছু পাইপ, ছাদের উপাদান এবং তাপ স্থানান্তরকারী অংশ রয়েছে। প্রয়োজনীয় বৈশিষ্ট্য ও ব্যবহারের ধরন অনুযায়ী উপাদান নির্বাচন করা হয়।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-copper-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-copper-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "copper-discovery-history",
+      "title_en": "Use since ancient times",
+      "title_bn": "প্রাচীনকাল থেকে ব্যবহার",
+      "content_en": "Copper has been known and used by human societies since ancient times. Because it can occur in a naturally metallic form and can be shaped into useful objects, it became one of the early metals used by people. No single modern discoverer is known.",
+      "content_bn": "প্রাচীনকাল থেকেই মানুষ তামা সম্পর্কে জানত এবং এটি ব্যবহার করত। প্রকৃতিতে ধাতব রূপে পাওয়া যাওয়া এবং বিভিন্ন উপযোগী বস্তুতে রূপ দেওয়ার উপযোগিতার কারণে এটি মানুষের ব্যবহৃত প্রাচীন ধাতুগুলোর একটি। এর কোনো একক আধুনিক আবিষ্কারকের নাম জানা যায় না।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-copper-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-usgs-copper-statistics",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "copper-name-origin",
+      "title_en": "Origin of the name and symbol",
+      "title_bn": "নাম ও প্রতীকের উৎপত্তি",
+      "content_en": "The English name copper is historically connected to the Latin word cuprum, associated with the island of Cyprus, where copper was mined in antiquity. The chemical symbol Cu comes from the Latin name cuprum.",
+      "content_bn": "ইংরেজি copper নামটির ঐতিহাসিক সম্পর্ক লাতিন cuprum শব্দের সঙ্গে, যা প্রাচীনকালে তামা আহরণের জন্য পরিচিত সাইপ্রাস দ্বীপের সঙ্গে সম্পর্কিত। Cu রাসায়নিক প্রতীকটি লাতিন cuprum নাম থেকে এসেছে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-copper-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-ciaaw-copper-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "copper-biological-role",
+      "title_en": "Copper in human biology",
+      "title_bn": "মানবদেহে তামার ভূমিকা",
+      "content_en": "Copper is an essential trace element for humans. It is present in enzymes and proteins involved in processes such as energy production, iron metabolism and normal nervous-system function. The biological role of copper does not mean that elemental copper or arbitrary copper compounds are suitable for consumption.",
+      "content_bn": "তামা মানুষের জন্য একটি অপরিহার্য অণুপুষ্টি উপাদান। শক্তি উৎপাদন, লোহার বিপাক এবং স্নায়ুতন্ত্রের স্বাভাবিক কার্যক্রমে যুক্ত কিছু এনজাইম ও প্রোটিনে তামা থাকে। তামার জৈবিক ভূমিকার অর্থ এই নয় যে মৌলিক তামা বা যেকোনো তামার যৌগ খাওয়ার উপযোগী।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-nih-copper-biological-role",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-atsdr-copper-toxicological-profile",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "copper-environmental-occurrence",
+      "title_en": "Natural occurrence and environmental presence",
+      "title_bn": "প্রাকৃতিক উপস্থিতি ও পরিবেশে তামা",
+      "content_en": "Copper occurs naturally in rocks, soil and mineral deposits. It can also be present in water and living organisms. Its movement and environmental effects depend on its chemical form, concentration and local conditions.",
+      "content_bn": "শিলা, মাটি ও খনিজ সঞ্চয়ে প্রাকৃতিকভাবে তামা পাওয়া যায়। পানি ও জীবদেহেও এটি থাকতে পারে। পরিবেশে এর চলাচল ও প্রভাব রাসায়নিক রূপ, ঘনত্ব এবং স্থানীয় অবস্থার ওপর নির্ভর করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-atsdr-copper-toxicological-profile",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-usgs-copper-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "copper-isotopes",
+      "title_en": "Two stable natural isotopes",
+      "title_bn": "দুটি স্থিতিশীল প্রাকৃতিক আইসোটোপ",
+      "content_en": "Naturally occurring copper has two stable isotopes: copper-63 and copper-65. Their relative abundances contribute to the standard atomic weight reported for copper.",
+      "content_bn": "প্রাকৃতিক তামার দুটি স্থিতিশীল আইসোটোপ রয়েছে: তামা-৬৩ ও তামা-৬৫। এদের আপেক্ষিক প্রাচুর্য তামার প্রমাণ পারমাণবিক ভরের সঙ্গে সম্পর্কিত।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-copper-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-ciaaw-standard-atomic-weights-2024",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "copper-standard-atomic-weight",
+      "title_en": "Standard atomic weight",
+      "title_bn": "প্রমাণ পারমাণবিক ভর",
+      "content_en": "The standard atomic weight of copper is 63.546(3). The parenthetical digits indicate an uncertainty of 0.003. Natural variation in isotopic composition is relevant to the reported value.",
+      "content_bn": "তামার প্রমাণ পারমাণবিক ভর 63.546(3)। বন্ধনীর ভেতরের অঙ্কগুলো 0.003 অনিশ্চয়তা নির্দেশ করে। প্রাকৃতিক আইসোটোপিক গঠনের বৈচিত্র্য এই মানের সঙ্গে সম্পর্কিত।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-copper-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-ciaaw-standard-atomic-weights-2024",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "copper-colour-and-conductivity",
+      "title_en": "Distinctive colour and conductivity",
+      "title_bn": "স্বতন্ত্র রং ও পরিবাহিতা",
+      "content_en": "Copper is notable among common metals for its reddish appearance. It is also an excellent conductor of electricity, which explains its importance in electrical technology.",
+      "content_bn": "পরিচিত ধাতুগুলোর মধ্যে তামা তার লালচে রঙের জন্য স্বতন্ত্র। এটি বিদ্যুতের উৎকৃষ্ট পরিবাহী হওয়ায় বৈদ্যুতিক প্রযুক্তিতে গুরুত্বপূর্ণ ভূমিকা রাখে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-copper-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "copper-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "তামার পারমাণবিক গঠন, ধর্ম ও ব্যবহার",
+      "content_bn": "তামার প্রতীক Cu এবং পারমাণবিক সংখ্যা ২৯। তাই একটি নিরপেক্ষ তামা পরমাণুতে ২৯টি প্রোটন ও ২৯টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস [Ar] 3d¹⁰ 4s¹ এবং শক্তিস্তর বিন্যাস ২, ৮, ১৮, ১। তামা পর্যায় সারণির ১১তম গ্রুপ ও ৪র্থ পর্যায়ের d-ব্লকের একটি অবস্থান্তর ধাতু। এর যৌগে সাধারণত +১ ও +২ জারণ অবস্থা দেখা যায়। তামা বিদ্যুৎ ও তাপের উৎকৃষ্ট পরিবাহী। বৈদ্যুতিক তার, ইলেকট্রনিক উপাদান, পিতল ও ব্রোঞ্জের মতো সংকর ধাতু এবং নির্মাণসামগ্রীতে এটি ব্যবহৃত হয়। তামা মানবদেহের জন্য অপরিহার্য অণুপুষ্টি উপাদানও।",
+      "content_en": "Copper has the symbol Cu and atomic number 29. A neutral copper atom has 29 protons and 29 electrons. Its electron configuration is [Ar] 3d10 4s1 and shell distribution is 2, 8, 18, 1. Copper is a d-block transition metal in Group 11 and Period 4. Its compounds commonly show the +1 and +2 oxidation states. Copper is an excellent conductor of electricity and heat. It is used in electrical wiring, electronic components, alloys such as brass and bronze, and construction materials. Copper is also an essential trace element for humans.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "electron_shell",
+        "periodic_table_group",
+        "periodic_table_period",
+        "transition_metal",
+        "oxidation_state",
+        "chemical_compound",
+        "alloy",
+        "isotope",
+        "electrical_conductivity"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-copper-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-ciaaw-copper-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-usgs-copper-statistics",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nih-copper-biological-role",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "notes": [
+    "All profile content remains draft and requires scientific review.",
+    "CIAAW reports the standard atomic weight as 63.546(3); the parenthetical uncertainty is ±0.003.",
+    "Natural isotopic variation is relevant to the reported standard atomic weight of copper.",
+    "RSC tabulates density as 8.96 g/cm³; the profile converts this to 8960 kg/m³.",
+    "RSC melting and boiling values are recorded without assuming an unstated pressure condition.",
+    "Copper commonly exhibits +1 and +2 oxidation states in its compounds.",
+    "Elemental copper, copper-containing compounds and copper-based alloys are distinct material scopes.",
+    "Copper is an essential trace element, but this profile does not provide dietary or medical advice.",
+    "The biological role of copper must not be interpreted as a recommendation to consume elemental copper or copper compounds.",
+    "Environmental and health effects depend on chemical form and exposure context; no handling or experimental instructions are included.",
+    "Bengali terminology and curriculum alignment require review against the relevant NCTB textbook."
+  ]
+}

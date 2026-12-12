@@ -1,0 +1,392 @@
+{
+  "profile_id": "element-009-profile",
+  "element_id": "element-009",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "fluorine-physical-state",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Gas",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-fluorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "20 °C and approximately 1 atm."
+    },
+    {
+      "property_id": "fluorine-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Very pale yellow-green gas.",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-fluorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "Elemental fluorine gas at approximately 20 °C."
+    },
+    {
+      "property_id": "fluorine-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "55.2",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-nist-fluorine-phase-data",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "K",
+      "conditions": "Pressure condition is not specified in the displayed NIST entry.",
+      "notes": "NIST assigns an uncertainty of ±0.3 K. RSC independently reports 53.48 K; the values are retained as separate source reports."
+    },
+    {
+      "property_id": "fluorine-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "85.2",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-nist-fluorine-phase-data",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "K",
+      "conditions": "Pressure condition is not specified in the displayed NIST entry.",
+      "notes": "NIST assigns an uncertainty of ±0.3 K. RSC independently reports 85.04 K; the values are retained as separate source reports."
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "fluorine-diatomic-molecule",
+      "title_en": "Diatomic elemental molecule",
+      "content_en": "Elemental fluorine exists as diatomic molecules, F₂. In this elemental form, each fluorine atom has an oxidation state of zero.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-fluorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "দ্বিপরমাণুক মৌলিক অণু",
+      "content_bn": "মৌলিক ফ্লোরিন দ্বিপরমাণুক অণু F₂ হিসেবে থাকে। এই মৌলিক অবস্থায় প্রতিটি ফ্লোরিন পরমাণুর জারণ অবস্থা শূন্য।"
+    },
+    {
+      "claim_id": "fluorine-reactivity",
+      "title_en": "Very high chemical reactivity",
+      "content_en": "Fluorine is exceptionally reactive and is the most electronegative element. In its compounds, fluorine commonly has an oxidation state of −1. Its reactivity means that elemental fluorine is not suitable for ordinary classroom handling or experiments.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-fluorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "অত্যন্ত উচ্চ রাসায়নিক সক্রিয়তা",
+      "content_bn": "ফ্লোরিন অত্যন্ত সক্রিয় এবং এটি সর্বাধিক তড়িৎঋণাত্মক মৌল। এর যৌগে ফ্লোরিনের সাধারণ জারণ অবস্থা −১। উচ্চ সক্রিয়তার কারণে মৌলিক ফ্লোরিন সাধারণ শ্রেণিকক্ষে ব্যবহার বা পরীক্ষার জন্য উপযুক্ত নয়।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "fluorine-application-dental-fluoride",
+      "application_category": "medical",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "fluorine-use-dental-fluoride",
+        "title_en": "Fluoride compounds in dental care",
+        "content_en": "Fluoride compounds, such as those used in toothpaste, help protect tooth enamel and reduce the risk of dental cavities. These products contain fluoride compounds or ions; they do not contain elemental fluorine gas.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-fluorine-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "দাঁতের যত্নে ফ্লোরাইড যৌগ",
+        "content_bn": "টুথপেস্টে ব্যবহৃত ফ্লোরাইড যৌগ দাঁতের এনামেল সুরক্ষায় সাহায্য করে এবং দাঁতে ক্ষয় বা ক্যাভিটির ঝুঁকি কমায়। এসব পণ্যে ফ্লোরাইড যৌগ বা আয়ন থাকে; মৌলিক ফ্লোরিন গ্যাস থাকে না।"
+      }
+    },
+    {
+      "application_id": "fluorine-application-fluoropolymers",
+      "application_category": "technological",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "fluorine-use-fluoropolymers",
+        "title_en": "Fluorine-containing polymers",
+        "content_en": "Fluorine-containing compounds are used to manufacture specialised polymers such as polytetrafluoroethylene (PTFE). PTFE is valued for properties including chemical resistance and a low-friction surface. This is an application of a fluorine-containing compound, not elemental fluorine.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-fluorine-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "ফ্লোরিনযুক্ত পলিমার",
+        "content_bn": "পলিটেট্রাফ্লুরোইথিলিন (PTFE)-এর মতো বিশেষ পলিমার তৈরিতে ফ্লোরিনযুক্ত যৌগ ব্যবহৃত হয়। রাসায়নিক প্রতিরোধক্ষমতা ও কম ঘর্ষণযুক্ত পৃষ্ঠের মতো বৈশিষ্ট্যের জন্য PTFE মূল্যবান। এটি ফ্লোরিনযুক্ত যৌগের ব্যবহার, মৌলিক ফ্লোরিনের নয়।"
+      }
+    },
+    {
+      "application_id": "fluorine-application-industrial-fluorochemicals",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "fluorine-use-industrial-fluorochemicals",
+        "title_en": "Industrial fluorochemicals",
+        "content_en": "Fluorine-containing compounds are used in several industrial technologies, including specialised refrigerants, solvents and materials for electrical insulation. Different fluorinated compounds have different properties and environmental impacts, so they should not be treated as one interchangeable group.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-fluorine-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "শিল্পক্ষেত্রে ফ্লোরিনযুক্ত রাসায়নিক",
+        "content_bn": "বিশেষায়িত রেফ্রিজারেন্ট, দ্রাবক এবং বৈদ্যুতিক নিরোধক উপাদানসহ বিভিন্ন শিল্পপ্রযুক্তিতে ফ্লোরিনযুক্ত যৌগ ব্যবহৃত হয়। বিভিন্ন ফ্লোরিনযুক্ত যৌগের বৈশিষ্ট্য ও পরিবেশগত প্রভাব ভিন্ন; তাই এগুলোকে একই ধরনের পদার্থ হিসেবে বিবেচনা করা উচিত নয়।"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "fluorine-history-scheele-1771",
+      "title_en": "Scheele's investigations",
+      "content_en": "In 1771, Swedish chemist Carl Wilhelm Scheele investigated hydrofluoric acid and fluorine-containing materials. These investigations contributed to the understanding of fluorine compounds, but Scheele did not isolate elemental fluorine.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-pubchem-fluorine-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-rsc-fluorine-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "শিলের অনুসন্ধান",
+      "content_bn": "১৭৭১ সালে সুইডিশ রসায়নবিদ কার্ল ভিলহেল্ম শিলে হাইড্রোফ্লোরিক অ্যাসিড ও ফ্লোরিনযুক্ত পদার্থ নিয়ে গবেষণা করেন। তাঁর এসব অনুসন্ধান ফ্লোরিনের যৌগ সম্পর্কে জ্ঞান বৃদ্ধিতে সহায়তা করেছিল, তবে তিনি মৌলিক ফ্লোরিন পৃথক করতে পারেননি।"
+    },
+    {
+      "claim_id": "fluorine-history-ampere-1812",
+      "title_en": "Ampère and the name fluorine",
+      "content_en": "In 1812, André-Marie Ampère proposed the name fluorine for the unknown element believed to be present in hydrofluoric acid. The element itself had not yet been isolated.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-fluorine-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-pubchem-fluorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "অ্যাম্পিয়ার ও ফ্লোরিন নাম",
+      "content_bn": "১৮১২ সালে আন্দ্রে-মারি অ্যাম্পিয়ার হাইড্রোফ্লোরিক অ্যাসিডে উপস্থিত বলে ধারণা করা অজানা মৌলটির নাম ফ্লোরিন প্রস্তাব করেন। তখনও মৌলটিকে পৃথক করা সম্ভব হয়নি।"
+    },
+    {
+      "claim_id": "fluorine-history-moissan-1886",
+      "title_en": "Moissan's isolation of elemental fluorine",
+      "content_en": "In 1886, French chemist Henri Moissan succeeded in isolating elemental fluorine. This was a major achievement after many earlier attempts by chemists had failed.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-fluorine-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-pubchem-fluorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "মোয়াসাঁর মৌলিক ফ্লোরিন পৃথকীকরণ",
+      "content_bn": "১৮৮৬ সালে ফরাসি রসায়নবিদ অঁরি মোয়াসাঁ সফলভাবে মৌলিক ফ্লোরিন পৃথক করেন। বহু রসায়নবিদের আগের ব্যর্থ প্রচেষ্টার পর এটি ছিল একটি গুরুত্বপূর্ণ অর্জন।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "fluorine-name-latin-fluere",
+      "title_en": "Origin of the name fluorine",
+      "content_en": "The name fluorine is connected with the Latin word fluere, meaning 'to flow'. The name relates to fluorite, a mineral historically used as a flux to help materials flow during metal processing.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-pubchem-fluorine-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-rsc-fluorine-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "ফ্লোরিন নামের উৎপত্তি",
+      "content_bn": "ফ্লোরিন নামটি লাতিন fluere শব্দের সঙ্গে সম্পর্কিত, যার অর্থ 'প্রবাহিত হওয়া'। নামটির সম্পর্ক ফ্লোরাইট খনিজের সঙ্গে রয়েছে। ধাতু প্রক্রিয়াজাতকরণের সময় পদার্থের প্রবাহ সহজ করতে এই খনিজ ঐতিহাসিকভাবে ফ্লাক্স হিসেবে ব্যবহৃত হতো।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "fluorine-biological-fluoride-enamel",
+      "title_en": "Fluoride and tooth enamel",
+      "content_en": "Fluoride ions can interact with tooth enamel and help make it more resistant to acid-related damage. Fluoride in dental products is present in chemical compounds; elemental fluorine gas is highly toxic and is not the biological form found in the body.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-fluorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "ফ্লোরাইড ও দাঁতের এনামেল",
+      "content_bn": "ফ্লোরাইড আয়ন দাঁতের এনামেলের সঙ্গে ক্রিয়া করে একে অ্যাসিডজনিত ক্ষতির বিরুদ্ধে আরও প্রতিরোধী করতে সাহায্য করে। দাঁতের যত্নের পণ্যে ফ্লোরাইড রাসায়নিক যৌগের আকারে থাকে; মৌলিক ফ্লোরিন গ্যাস অত্যন্ত বিষাক্ত এবং দেহে পাওয়া জৈবিক রূপটি এটি নয়।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "fluorine-environment-minerals",
+      "title_en": "Natural occurrence in minerals",
+      "content_en": "Fluorine occurs naturally mainly in combined forms in minerals such as fluorite and cryolite. Because elemental fluorine is extremely reactive, it is not normally found as free F₂ in nature.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-fluorine-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-pubchem-fluorine-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "খনিজে ফ্লোরিনের প্রাকৃতিক উপস্থিতি",
+      "content_bn": "প্রকৃতিতে ফ্লোরিন প্রধানত ফ্লোরাইট ও ক্রায়োলাইটের মতো খনিজে যৌগ হিসেবে পাওয়া যায়। মৌলিক ফ্লোরিন অত্যন্ত সক্রিয় হওয়ায় প্রকৃতিতে সাধারণত মুক্ত F₂ হিসেবে থাকে না।"
+    },
+    {
+      "claim_id": "fluorine-environment-ozone-and-cfcs",
+      "title_en": "Environmental effects of some fluorinated compounds",
+      "content_en": "Some older chlorofluorocarbon compounds contributed to stratospheric ozone depletion. This environmental effect belongs to particular compounds and should not be attributed automatically to every substance containing fluorine.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-fluorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "কিছু ফ্লোরিনযুক্ত যৌগের পরিবেশগত প্রভাব",
+      "content_bn": "আগে ব্যবহৃত কিছু ক্লোরোফ্লোরোকার্বন (CFC) যৌগ বায়ুমণ্ডলের স্ট্র্যাটোস্ফিয়ারে ওজোন স্তর ক্ষয়ে ভূমিকা রেখেছিল। এই পরিবেশগত প্রভাব নির্দিষ্ট কিছু যৌগের ক্ষেত্রে প্রযোজ্য; ফ্লোরিনযুক্ত সব পদার্থের ক্ষেত্রে স্বয়ংক্রিয়ভাবে প্রযোজ্য নয়।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "fluorine-fact-electronegativity",
+      "title_en": "Highest electronegativity",
+      "content_en": "Fluorine has the highest electronegativity value on the Pauling scale, approximately 3.98. This helps explain why fluorine attracts shared electrons strongly in chemical bonds.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-fluorine-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সর্বোচ্চ তড়িৎঋণাত্মকতা",
+      "content_bn": "পলিং স্কেলে ফ্লোরিনের তড়িৎঋণাত্মকতার মান সর্বোচ্চ, প্রায় ৩.৯৮। এ কারণে রাসায়নিক বন্ধনে ফ্লোরিন যৌথ ইলেকট্রনকে প্রবলভাবে নিজের দিকে আকর্ষণ করে।"
+    },
+    {
+      "claim_id": "fluorine-fact-mineral-versus-element",
+      "title_en": "Fluorine in minerals is not free fluorine gas",
+      "content_en": "Fluorite is a mineral containing calcium fluoride, CaF₂. Although it contains fluorine atoms, it is chemically very different from elemental fluorine gas, F₂.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-fluorine-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-pubchem-fluorine-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "খনিজের ফ্লোরিন ও মুক্ত ফ্লোরিন গ্যাস এক নয়",
+      "content_bn": "ফ্লোরাইট হলো ক্যালসিয়াম ফ্লোরাইড (CaF₂) সমৃদ্ধ একটি খনিজ। এতে ফ্লোরিন পরমাণু থাকলেও এটি মৌলিক ফ্লোরিন গ্যাস (F₂) থেকে রাসায়নিকভাবে সম্পূর্ণ ভিন্ন।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "fluorine-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "ফ্লোরিনের ইলেকট্রন বিন্যাস ও রাসায়নিক ধর্ম",
+      "content_bn": "ফ্লোরিনের পারমাণবিক সংখ্যা ৯। তাই একটি নিরপেক্ষ ফ্লোরিন পরমাণুতে ৯টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস ১s² ২s² ২p⁵ এবং শক্তিস্তর বিন্যাস ২, ৭। বহিঃস্থ শক্তিস্তরে ৭টি ইলেকট্রন থাকায় ফ্লোরিন সহজে একটি ইলেকট্রন গ্রহণ করে F⁻ আয়ন গঠন করতে পারে। মৌলিক ফ্লোরিন F₂ অণু হিসেবে থাকে এবং অত্যন্ত সক্রিয়। টুথপেস্টে ব্যবহৃত ফ্লোরাইড যৌগ মৌলিক ফ্লোরিন গ্যাসের মতো নয়।",
+      "content_en": "Fluorine has atomic number 9, so a neutral fluorine atom contains nine electrons. Its electron configuration is 1s² 2s² 2p⁵ and its shell distribution is 2,7. With seven electrons in its outer shell, fluorine commonly gains one electron to form an F⁻ ion in compounds. Elemental fluorine exists as F₂ molecules and is extremely reactive. Fluoride compounds used in toothpaste are not the same as elemental fluorine gas.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-fluorine-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "shell_distribution",
+        "valence_electrons",
+        "fluoride_ion",
+        "halogen"
+      ]
+    }
+  ],
+  "notes": [
+    "All claims remain source_identified and draft pending scientific review.",
+    "The profile distinguishes elemental fluorine (F2) from fluoride ions and fluorine-containing compounds.",
+    "NIST phase-change values are recorded separately from RSC values because the sources report slightly different numbers.",
+    "The displayed NIST phase-change entries do not specify pressure; this limitation is stated rather than assuming a pressure.",
+    "No density value is included because measurement conditions have not been established for this profile.",
+    "Bengali explanation is supplementary and requires review against NCTB terminology before publication.",
+    "Elemental fluorine is highly hazardous. This profile is descriptive educational content, not an experiment or handling guide."
+  ]
+}

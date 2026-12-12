@@ -1,0 +1,49 @@
+{
+  "element_id": "element-004",
+  "atomic_number": 4,
+  "symbol": "Be",
+  "name_en": "Beryllium",
+  "name_bn": "বেরিলিয়াম",
+  "group": 2,
+  "period": 2,
+  "block": "s",
+  "element_category": "alkaline_earth_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "9.0121831"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[He] 2s2"
+  },
+  "shell_distribution": [
+    2,
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-beryllium-element",
+      "reference_role": "supporting_source",
+      "notes": "Documents beryllium in about 30 mineral species, especially beryl and bertrandite."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 9.0121831(5), with parenthetical uncertainty ±0.0000005. The core schema stores the nominal value; uncertainty is retained in this note.",
+    "Scientific record requires review before publication."
+  ],
+  "natural_occurrence_status": "established"
+}

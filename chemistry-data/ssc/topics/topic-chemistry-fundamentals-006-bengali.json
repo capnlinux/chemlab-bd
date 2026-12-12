@@ -1,0 +1,39 @@
+{
+  "title_en": "Isotopes and Atomic Mass",
+  "title_bn": "আইসোটোপ ও পারমাণবিক ভর",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "পারমাণবিক সংখ্যা ও ভরসংখ্যার সংজ্ঞা দিতে এবং তাদের পার্থক্য ব্যাখ্যা করতে পারা।",
+    "ভরসংখ্যা ও পারমাণবিক সংখ্যা থেকে নিউট্রন সংখ্যা নির্ণয় করতে পারা।",
+    "আইসোটোপের সংজ্ঞা দিতে এবং নিউক্লাইড সংকেত শনাক্ত করতে পারা।",
+    "প্রোটন ও নিউট্রন সংখ্যার ভিত্তিতে একই মৌলের আইসোটোপগুলোর তুলনা করতে পারা।",
+    "আইসোটোপগুলোর রাসায়নিক বৈশিষ্ট্য সাধারণত কাছাকাছি হলেও ভৌত ও নিউক্লীয় বৈশিষ্ট্যে পার্থক্য কেন হতে পারে তা ব্যাখ্যা করতে পারা।",
+    "স্থিতিশীল ও তেজস্ক্রিয় আইসোটোপের পার্থক্য ব্যাখ্যা করতে পারা।",
+    "আইসোটোপিক ভর, প্রাকৃতিক প্রাচুর্য ও গড় পারমাণবিক ভর ব্যাখ্যা করতে পারা।",
+    "আইসোটোপিক ভর ও ভগ্নাংশে প্রাচুর্য ব্যবহার করে গড় পারমাণবিক ভর নির্ণয় করতে পারা।"
+  ],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-isotopes-atomic-mass-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 3: Structure of Matter."
+    },
+    {
+      "source_id": "src-openstax-chemistry-2e-isotopes-atomic-mass-2019",
+      "reference_role": "supporting_source",
+      "notes": "OpenStax Chemistry 2e, Section 2.3. Supports isotope notation, atomic and mass numbers, isotopic mass, natural abundance and average atomic mass."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "concept_id": "concept-isotopes-atomic-mass-001",
+  "topic_id": "topic-chemistry-fundamentals-006-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-003",
+  "prerequisites": [
+    "topic-chemistry-fundamentals-005-bengali"
+  ]
+}

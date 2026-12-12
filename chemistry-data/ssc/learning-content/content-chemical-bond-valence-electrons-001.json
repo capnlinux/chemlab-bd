@@ -1,0 +1,287 @@
+{
+  "content_id": "content-chemical-bond-valence-electrons-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Valence Electrons",
+  "title_bn": "যোজ্যতা ইলেকট্রন",
+  "content_en": {
+    "definition": "Valence electrons are the electrons present in the outermost occupied shell of an atom.",
+    "explanation": [
+      "Electrons are arranged in shells around the nucleus. The electrons in the outermost occupied shell are called valence electrons.",
+      "Valence electrons are important because they take part in chemical bonding and help determine how an atom combines with other atoms.",
+      "For the shell arrangements used in this chapter, identify the outermost occupied shell and count the electrons in that shell.",
+      "For example, potassium has the shell arrangement 2, 8, 8, 1. Its outermost occupied shell contains one electron, so it has one valence electron. Oxygen has the arrangement 2, 6 and has six valence electrons."
+    ],
+    "examples": [
+      {
+        "example": "Nitrogen (N), 2, 5",
+        "explanation": "The outermost occupied shell contains five electrons."
+      },
+      {
+        "example": "Fluorine (F), 2, 7",
+        "explanation": "The outermost occupied shell contains seven electrons."
+      },
+      {
+        "example": "Phosphorus (P), 2, 8, 5",
+        "explanation": "The outermost occupied shell contains five electrons."
+      },
+      {
+        "example": "Chlorine (Cl), 2, 8, 7",
+        "explanation": "The outermost occupied shell contains seven electrons."
+      },
+      {
+        "example": "Calcium (Ca), 2, 8, 8, 2",
+        "explanation": "The outermost occupied shell contains two electrons."
+      }
+    ],
+    "summary": "Valence electrons occupy the outermost occupied shell. Their number is found by counting the electrons in that shell. They are important in chemical bonding.",
+    "sections": [
+      {
+        "id": "valence-electrons",
+        "title": "Valence Electrons",
+        "paragraphs": [
+          "Electrons are arranged in shells around the nucleus. The electrons in the outermost occupied shell are called valence electrons.",
+          "Valence electrons are important because they take part in chemical bonding and help determine how an atom combines with other atoms.",
+          "For the shell arrangements used in this chapter, identify the outermost occupied shell and count the electrons in that shell.",
+          "For example, potassium has the shell arrangement 2, 8, 8, 1. Its outermost occupied shell contains one electron, so it has one valence electron. Oxygen has the arrangement 2, 6 and has six valence electrons."
+        ],
+        "tables": [
+          {
+            "id": "table-5-01-valence-electrons",
+            "title": "Table 5.01: Valence Electrons of Elements",
+            "columns": [
+              "Element",
+              "K Orbit",
+              "L Orbit",
+              "M Orbit",
+              "N Orbit",
+              "Valence Electron"
+            ],
+            "rows": [
+              [
+                "N(7)",
+                "2",
+                "5",
+                "",
+                "",
+                "5"
+              ],
+              [
+                "F(9)",
+                "2",
+                "7",
+                "",
+                "",
+                "7"
+              ],
+              [
+                "P(15)",
+                "2",
+                "8",
+                "5",
+                "",
+                "5"
+              ],
+              [
+                "Cl(17)",
+                "2",
+                "8",
+                "7",
+                "",
+                "7"
+              ],
+              [
+                "Ca(20)",
+                "2",
+                "8",
+                "8",
+                "2",
+                "2"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "Nitrogen (N), 2, 5",
+            "explanation": "The outermost occupied shell contains five electrons."
+          },
+          {
+            "example": "Fluorine (F), 2, 7",
+            "explanation": "The outermost occupied shell contains seven electrons."
+          },
+          {
+            "example": "Phosphorus (P), 2, 8, 5",
+            "explanation": "The outermost occupied shell contains five electrons."
+          },
+          {
+            "example": "Chlorine (Cl), 2, 8, 7",
+            "explanation": "The outermost occupied shell contains seven electrons."
+          },
+          {
+            "example": "Calcium (Ca), 2, 8, 8, 2",
+            "explanation": "The outermost occupied shell contains two electrons."
+          }
+        ],
+        "bullet_points": [
+          "Potassium K(19) has shell arrangement 2, 8, 8, 1, so it has 1 valence electron (Figure 5.01a).",
+          "Oxygen O(8) has shell arrangement 2, 6, so it has 6 valence electrons (Figure 5.01b).",
+          "Individual Task — Find the number of valence electrons of F, P, Cl and Ca: Fluorine F(9) has 7, Phosphorus P(15) has 5, Chlorine Cl(17) has 7, and Calcium Ca(20) has 2."
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "Define valence electrons.",
+      "Identify the outermost occupied shell in a shell arrangement.",
+      "Determine the number of valence electrons from an electron-shell arrangement."
+    ]
+  },
+  "content_bn": {
+    "definition": "কোনো পরমাণুর সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষে অবস্থিত ইলেকট্রনগুলোকে যোজ্যতা ইলেকট্রন বলে।",
+    "explanation": [
+      "নিউক্লিয়াসের চারপাশে ইলেকট্রন বিভিন্ন কক্ষে বিন্যস্ত থাকে। সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষের ইলেকট্রনগুলোকে যোজ্যতা ইলেকট্রন বলা হয়।",
+      "যোজ্যতা ইলেকট্রন রাসায়নিক বন্ধন গঠনে অংশগ্রহণ করে এবং একটি পরমাণু অন্য পরমাণুর সঙ্গে কীভাবে যুক্ত হবে তা বুঝতে সাহায্য করে।",
+      "এই অধ্যায়ে ব্যবহৃত কক্ষভিত্তিক বিন্যাস থেকে প্রথমে সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষটি শনাক্ত করতে হবে। এরপর ওই কক্ষে ইলেকট্রনের সংখ্যা গণনা করতে হবে।",
+      "যেমন, পটাশিয়ামের কক্ষ বিন্যাস 2, 8, 8, 1। সর্ববহিঃস্থ কক্ষে একটি ইলেকট্রন আছে, তাই এর যোজ্যতা ইলেকট্রন একটি। অক্সিজেনের বিন্যাস 2, 6; তাই এর যোজ্যতা ইলেকট্রন ছয়টি।"
+    ],
+    "examples": [
+      {
+        "example": "নাইট্রোজেন (N), 2, 5",
+        "explanation": "সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষে পাঁচটি ইলেকট্রন রয়েছে।"
+      },
+      {
+        "example": "ফ্লোরিন (F), 2, 7",
+        "explanation": "সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষে সাতটি ইলেকট্রন রয়েছে।"
+      },
+      {
+        "example": "ফসফরাস (P), 2, 8, 5",
+        "explanation": "সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষে পাঁচটি ইলেকট্রন রয়েছে।"
+      },
+      {
+        "example": "ক্লোরিন (Cl), 2, 8, 7",
+        "explanation": "সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষে সাতটি ইলেকট্রন রয়েছে।"
+      },
+      {
+        "example": "ক্যালসিয়াম (Ca), 2, 8, 8, 2",
+        "explanation": "সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষে দুটি ইলেকট্রন রয়েছে।"
+      }
+    ],
+    "summary": "যোজ্যতা ইলেকট্রন সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষে থাকে। ওই কক্ষের ইলেকট্রন গণনা করে এদের সংখ্যা নির্ণয় করা হয়। রাসায়নিক বন্ধনে এদের গুরুত্বপূর্ণ ভূমিকা রয়েছে।",
+    "sections": [
+      {
+        "id": "valence-electrons",
+        "title": "যোজ্যতা ইলেকট্রন",
+        "paragraphs": [
+          "নিউক্লিয়াসের চারপাশে ইলেকট্রন বিভিন্ন কক্ষে বিন্যস্ত থাকে। সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষের ইলেকট্রনগুলোকে যোজ্যতা ইলেকট্রন বলা হয়।",
+          "যোজ্যতা ইলেকট্রন রাসায়নিক বন্ধন গঠনে অংশগ্রহণ করে এবং একটি পরমাণু অন্য পরমাণুর সঙ্গে কীভাবে যুক্ত হবে তা বুঝতে সাহায্য করে।",
+          "এই অধ্যায়ে ব্যবহৃত কক্ষভিত্তিক বিন্যাস থেকে প্রথমে সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষটি শনাক্ত করতে হবে। এরপর ওই কক্ষে ইলেকট্রনের সংখ্যা গণনা করতে হবে।",
+          "যেমন, পটাশিয়ামের কক্ষ বিন্যাস 2, 8, 8, 1। সর্ববহিঃস্থ কক্ষে একটি ইলেকট্রন আছে, তাই এর যোজ্যতা ইলেকট্রন একটি। অক্সিজেনের বিন্যাস 2, 6; তাই এর যোজ্যতা ইলেকট্রন ছয়টি।"
+        ],
+        "tables": [
+          {
+            "id": "table-5-01-valence-electrons",
+            "title": "টেবিল ৫.০১: মৌলের যোজ্যতা ইলেকট্রন",
+            "columns": [
+              "মৌল",
+              "K কক্ষপথ",
+              "L কক্ষপথ",
+              "M কক্ষপথ",
+              "N কক্ষপথ",
+              "যোজ্যতা ইলেকট্রন"
+            ],
+            "rows": [
+              [
+                "N(7)",
+                "2",
+                "5",
+                "",
+                "",
+                "5"
+              ],
+              [
+                "F(9)",
+                "2",
+                "7",
+                "",
+                "",
+                "7"
+              ],
+              [
+                "P(15)",
+                "2",
+                "8",
+                "5",
+                "",
+                "5"
+              ],
+              [
+                "Cl(17)",
+                "2",
+                "8",
+                "7",
+                "",
+                "7"
+              ],
+              [
+                "Ca(20)",
+                "2",
+                "8",
+                "8",
+                "2",
+                "2"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "নাইট্রোজেন (N), 2, 5",
+            "explanation": "সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষে পাঁচটি ইলেকট্রন রয়েছে।"
+          },
+          {
+            "example": "ফ্লোরিন (F), 2, 7",
+            "explanation": "সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষে সাতটি ইলেকট্রন রয়েছে।"
+          },
+          {
+            "example": "ফসফরাস (P), 2, 8, 5",
+            "explanation": "সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষে পাঁচটি ইলেকট্রন রয়েছে।"
+          },
+          {
+            "example": "ক্লোরিন (Cl), 2, 8, 7",
+            "explanation": "সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষে সাতটি ইলেকট্রন রয়েছে।"
+          },
+          {
+            "example": "ক্যালসিয়াম (Ca), 2, 8, 8, 2",
+            "explanation": "সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষে দুটি ইলেকট্রন রয়েছে।"
+          }
+        ],
+        "bullet_points": [
+          "পটাশিয়াম K(19)-এর ইলেকট্রন বিন্যাস 2, 8, 8, 1; তাই এর যোজ্যতা ইলেকট্রন 1টি (চিত্র ৫.০১a)।",
+          "অক্সিজেন O(8)-এর ইলেকট্রন বিন্যাস 2, 6; তাই এর যোজ্যতা ইলেকট্রন 6টি (চিত্র ৫.০১b)।",
+          "একক কাজ — F, P, Cl এবং Ca-এর যোজ্যতা ইলেকট্রনের সংখ্যা নির্ণয়: ফ্লোরিন F(9)-এর 7টি, ফসফরাস P(15)-এর 5টি, ক্লোরিন Cl(17)-এর 7টি এবং ক্যালসিয়াম Ca(20)-এর 2টি।"
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "যোজ্যতা ইলেকট্রনের সংজ্ঞা দিতে পারা।",
+      "কক্ষ বিন্যাস থেকে সর্ববহিঃস্থ ইলেকট্রনপূর্ণ কক্ষ শনাক্ত করতে পারা।",
+      "ইলেকট্রন কক্ষ বিন্যাস থেকে যোজ্যতা ইলেকট্রনের সংখ্যা নির্ণয় করতে পারা।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 5, Section 5.1. Original bilingual explanation; textbook used for curriculum coverage and verification.",
+      "printed_page": "84-85"
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, অধ্যায় ৫, ৫.১. Original bilingual explanation; textbook used for curriculum coverage and verification.",
+      "printed_page": "84-85"
+    }
+  ],
+  "verification_status": "image_verification_pending",
+  "publication_status": "draft"
+}

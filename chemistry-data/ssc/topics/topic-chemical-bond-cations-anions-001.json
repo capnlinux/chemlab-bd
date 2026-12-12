@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-chemical-bond-cations-anions-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-005",
+  "concept_id": "concept-chemical-bond-cations-anions-001",
+  "title_en": "Formation of Cations and Anions",
+  "title_bn": "ক্যাটায়ন ও অ্যানায়ন",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Define cations and anions.",
+    "Explain ion formation through electron loss or gain.",
+    "Interpret the textbook examples of lithium, sodium and chlorine ions."
+  ],
+  "prerequisites": [],
+  "content_status": "indexed",
+  "learning_content_ids": [
+    "content-chemical-bond-cations-anions-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, section 9 of 13."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

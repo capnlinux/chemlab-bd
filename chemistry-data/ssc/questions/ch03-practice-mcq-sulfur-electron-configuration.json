@@ -1,0 +1,79 @@
+{
+  "question_id": "ch03-practice-mcq-sulfur-electron-configuration",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-005",
+    "topic-chemistry-fundamentals-005-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "What is the shell-wise electron configuration of a neutral sulfur atom (atomic number 16)?",
+    "bn": "একটি নিরপেক্ষ সালফার পরমাণুর (পারমাণবিক সংখ্যা ১৬) শক্তিস্তরভিত্তিক ইলেকট্রন বিন্যাস কোনটি?"
+  },
+  "explanation": {
+    "en": "A neutral atom has 16 electrons. Filling the shells gives 2, 8 and 6.",
+    "bn": "নিরপেক্ষ পরমাণুতে ১৬টি ইলেকট্রন থাকে। শক্তিস্তরগুলোতে ইলেকট্রন সাজালে বিন্যাস হয় ২, ৮, ৬।"
+  },
+  "difficulty": "easy",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 46
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 46
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "options": [
+    {
+      "option_id": "ch03-practice-mcq-sulfur-electron-configuration-option-a",
+      "text": {
+        "en": "2, 6, 8",
+        "bn": "২, ৬, ৮"
+      },
+      "explanation": {
+        "en": "Incorrect shell distribution.",
+        "bn": "ভুল শক্তিস্তরভিত্তিক বিন্যাস।"
+      }
+    },
+    {
+      "option_id": "ch03-practice-mcq-sulfur-electron-configuration-option-b",
+      "text": {
+        "en": "2, 8, 6",
+        "bn": "২, ৮, ৬"
+      },
+      "explanation": {
+        "en": "Correct. The total is 16 electrons.",
+        "bn": "সঠিক। মোট ইলেকট্রন ১৬টি।"
+      }
+    },
+    {
+      "option_id": "ch03-practice-mcq-sulfur-electron-configuration-option-c",
+      "text": {
+        "en": "2, 8, 8",
+        "bn": "২, ৮, ৮"
+      },
+      "explanation": {
+        "en": "This distribution contains 18 electrons.",
+        "bn": "এই বিন্যাসে ১৮টি ইলেকট্রন রয়েছে।"
+      }
+    },
+    {
+      "option_id": "ch03-practice-mcq-sulfur-electron-configuration-option-d",
+      "text": {
+        "en": "2, 7, 7",
+        "bn": "২, ৭, ৭"
+      },
+      "explanation": {
+        "en": "Incorrect distribution for sulfur.",
+        "bn": "সালফারের জন্য এই বিন্যাসটি সঠিক নয়।"
+      }
+    }
+  ],
+  "correct_answer": "ch03-practice-mcq-sulfur-electron-configuration-option-b"
+}

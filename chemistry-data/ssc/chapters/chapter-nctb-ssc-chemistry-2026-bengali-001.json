@@ -1,0 +1,20 @@
+{
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-001",
+  "curriculum_id": "nctb-ssc-chemistry-2026-bengali",
+  "chapter_number": 1,
+  "title_en": "Concepts of Chemistry",
+  "title_bn": "রসায়নের ধারণা",
+  "textbook_page_start": 1,
+  "textbook_page_end": 16,
+  "content_status": "indexed",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-001-bengali"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "Chapter title and printed page range."
+    }
+  ]
+}

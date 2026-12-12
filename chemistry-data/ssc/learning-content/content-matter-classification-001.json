@@ -1,0 +1,86 @@
+{
+  "content_id": "content-matter-classification-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Classifying Matter",
+  "title_bn": "পদার্থের শ্রেণিবিভাগ",
+  "content_en": {
+    "definition": "Matter is anything that has mass and occupies space. Based on its composition, matter can be classified as pure substances or mixtures.",
+    "explanation": [
+      "A pure substance has a definite composition and characteristic properties. It is classified as an element or a compound.",
+      "An element consists of one type of atom. It cannot be broken down into simpler substances by ordinary chemical methods. Examples include copper, iron and oxygen.",
+      "A compound contains two or more different elements chemically combined in definite proportions. Its elements can be separated through suitable chemical processes. Examples include water and sodium chloride.",
+      "A mixture contains two or more substances physically combined in variable proportions. Its components retain their chemical identities and can generally be separated by physical methods.",
+      "A homogeneous mixture has a uniform composition throughout. Examples include air and a salt solution.",
+      "A heterogeneous mixture does not have a uniform composition throughout. Examples include sand mixed with water and oil mixed with water.",
+      "Classification by composition is different from classification by physical state. Solids, liquids and gases are discussed separately."
+    ],
+    "examples": [
+      {
+        "example": "Copper",
+        "explanation": "An element because it consists of copper atoms."
+      },
+      {
+        "example": "Distilled water",
+        "explanation": "A compound because hydrogen and oxygen are chemically combined in a definite proportion."
+      },
+      {
+        "example": "Air",
+        "explanation": "A homogeneous mixture of gases with a generally uniform composition."
+      },
+      {
+        "example": "Salt solution",
+        "explanation": "A homogeneous mixture because dissolved salt is distributed throughout the water."
+      },
+      {
+        "example": "Sand and water",
+        "explanation": "A heterogeneous mixture because its composition is not uniform throughout."
+      }
+    ],
+    "summary": "Matter can be classified by composition into pure substances and mixtures. Pure substances are elements or compounds. Mixtures are homogeneous or heterogeneous."
+  },
+  "content_bn": {
+    "definition": "যে বস্তুর ভর আছে এবং যা স্থান দখল করে, তাকে পদার্থ বলে। গঠনগত উপাদানের ভিত্তিতে পদার্থকে বিশুদ্ধ পদার্থ ও মিশ্রণ—এই দুই ভাগে শ্রেণিবদ্ধ করা যায়।",
+    "explanation": [
+      "বিশুদ্ধ পদার্থের নির্দিষ্ট গঠন এবং স্বতন্ত্র বৈশিষ্ট্য থাকে। বিশুদ্ধ পদার্থকে মৌল অথবা যৌগ হিসেবে শ্রেণিবদ্ধ করা হয়।",
+      "মৌল এমন একটি বিশুদ্ধ পদার্থ, যা এক ধরনের পরমাণু দিয়ে গঠিত। সাধারণ রাসায়নিক পদ্ধতিতে একে আরও সরল পদার্থে বিভক্ত করা যায় না। তামা, লোহা ও অক্সিজেন মৌলের উদাহরণ।",
+      "যৌগে দুই বা ততোধিক ভিন্ন মৌল নির্দিষ্ট অনুপাতে রাসায়নিকভাবে যুক্ত থাকে। উপযুক্ত রাসায়নিক প্রক্রিয়ায় যৌগের মৌলগুলোকে পৃথক করা যায়। পানি ও সোডিয়াম ক্লোরাইড যৌগের উদাহরণ।",
+      "মিশ্রণ হলো দুই বা ততোধিক পদার্থের এমন সমন্বয়, যেখানে পদার্থগুলো পরিবর্তনশীল অনুপাতে ভৌতভাবে মিশে থাকে। মিশ্রণের উপাদানগুলো নিজস্ব রাসায়নিক পরিচয় বজায় রাখে এবং সাধারণত ভৌত পদ্ধতিতে পৃথক করা যায়।",
+      "সমসত্ত্ব মিশ্রণের সর্বত্র গঠন ও উপাদানের বণ্টন একই রকম থাকে। বায়ু এবং লবণ-পানি এর উদাহরণ।",
+      "অসমসত্ত্ব মিশ্রণের সর্বত্র গঠন একই রকম থাকে না। বালি ও পানির মিশ্রণ এবং তেল ও পানির মিশ্রণ এর উদাহরণ।",
+      "গঠনগত উপাদানের ভিত্তিতে শ্রেণিবিভাগ এবং ভৌত অবস্থার ভিত্তিতে শ্রেণিবিভাগ এক বিষয় নয়। কঠিন, তরল ও গ্যাসীয় অবস্থা আলাদাভাবে আলোচনা করা হবে।"
+    ],
+    "examples": [
+      {
+        "example": "তামা",
+        "explanation": "এটি একটি মৌল, কারণ এটি তামার পরমাণু দিয়ে গঠিত।"
+      },
+      {
+        "example": "পাতিত পানি",
+        "explanation": "এটি একটি যৌগ, কারণ হাইড্রোজেন ও অক্সিজেন নির্দিষ্ট অনুপাতে রাসায়নিকভাবে যুক্ত থাকে।"
+      },
+      {
+        "example": "বায়ু",
+        "explanation": "এটি বিভিন্ন গ্যাসের একটি সমসত্ত্ব মিশ্রণ, যার গঠন সাধারণত সর্বত্র একই রকম।"
+      },
+      {
+        "example": "লবণ-পানি",
+        "explanation": "এটি একটি সমসত্ত্ব মিশ্রণ, কারণ পানির মধ্যে দ্রবীভূত লবণ সর্বত্র সমভাবে ছড়িয়ে থাকে।"
+      },
+      {
+        "example": "বালি ও পানি",
+        "explanation": "এটি একটি অসমসত্ত্ব মিশ্রণ, কারণ মিশ্রণটির সর্বত্র গঠন একই রকম নয়।"
+      }
+    ],
+    "summary": "গঠনগত উপাদানের ভিত্তিতে পদার্থকে বিশুদ্ধ পদার্থ ও মিশ্রণে ভাগ করা যায়। বিশুদ্ধ পদার্থ হলো মৌল বা যৌগ। মিশ্রণ হলো সমসত্ত্ব বা অসমসত্ত্ব।"
+  },
+  "source_references": [
+    {
+      "source_id": "src-openstax-chemistry-2e-2019",
+      "reference_role": "supporting_source",
+      "notes": "Section 1.2 supports the classification of pure substances, elements, compounds and mixtures. The bilingual explanations are independently written for SSC-level learning."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

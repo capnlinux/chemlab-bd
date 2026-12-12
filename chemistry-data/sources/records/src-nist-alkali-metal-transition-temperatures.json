@@ -1,0 +1,12 @@
+{
+  "source_id": "src-nist-alkali-metal-transition-temperatures",
+  "source_title": "Melting Points and Boiling Points for the Alkali Metals",
+  "source_reference_type": "scientific_reference",
+  "author": "Nikhila Narayana; Donald R. Burgess, Jr.",
+  "publisher": "National Institute of Standards and Technology",
+  "publication_year": 2024,
+  "edition": "NIST Technical Note 2273, February 2024",
+  "url": "https://doi.org/10.6028/NIST.TN.2273",
+  "access_date": "2026-11-19",
+  "notes": "Critically evaluated normal melting and boiling points. Normal transition temperatures are defined at 1 atm (101.325 kPa). Lithium recommended melting point: 453.61 K, expanded uncertainty 0.14 K. Recommended boiling point: 1617.2 K, expanded uncertainty 3.3 K."
+}

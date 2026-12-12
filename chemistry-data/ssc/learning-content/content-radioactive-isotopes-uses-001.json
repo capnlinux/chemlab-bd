@@ -1,0 +1,545 @@
+{
+  "content_id": "content-radioactive-isotopes-uses-001",
+  "content_type": "concept_explanation",
+  "content_origin": "original_supplementary",
+  "title_en": "Radioactive Isotopes and Their Uses",
+  "title_bn": "তেজস্ক্রিয় আইসোটোপ ও এর ব্যবহার",
+  "content_en": {
+    "definition": "Radioactive isotopes are unstable isotopes whose nuclei spontaneously decay and emit ionizing radiation, such as alpha particles, beta particles or gamma rays.",
+    "explanation": [
+      "Radioactive isotopes may occur naturally or be produced artificially. Their properties make them useful in medicine, agriculture, research and other fields.",
+      "Controlled applications also include food and seed preservation, and determining the age of suitable materials using radioactive dating.",
+      "A radioactive tracer helps researchers follow the movement of a substance. A tracer study is different from using radiation to treat disease or to preserve food."
+    ],
+    "examples": [
+      {
+        "example": "Tc-99m in diagnostic imaging",
+        "explanation": "It helps medical professionals obtain information about organ function."
+      },
+      {
+        "example": "P-32 in agricultural research",
+        "explanation": "It can act as a tracer for studying phosphorus movement and plant uptake."
+      }
+    ],
+    "summary": "Radioactive isotopes emit radiation during nuclear decay. They have applications in medical diagnosis and treatment, agricultural research, food and seed preservation, age determination and electricity generation. Their benefits must be balanced with health and environmental protection.",
+    "learning_objectives": [
+      "Identify important medical applications of selected radioisotopes.",
+      "Explain the agricultural use of P-32 as a tracer.",
+      "Distinguish tracer studies, mutation breeding and the sterile insect technique.",
+      "Describe the basic energy conversion process in a nuclear power plant.",
+      "Identify the location and design capacity of Rooppur Nuclear Power Plant.",
+      "Explain the benefits and potential risks of ionizing radiation."
+    ],
+    "sections": [
+      {
+        "id": "medical-applications-of-radioisotopes",
+        "title": "3.10.1 Medical Applications of Radioisotopes",
+        "paragraphs": [
+          "Radioisotopes have applications in medical diagnosis and treatment. The application depends on the radiation emitted, the physical and biological behaviour of the radionuclide, and the medical purpose.",
+          "Technetium-99m (Tc-99m) is widely used in diagnostic imaging. A radiopharmaceutical containing Tc-99m can help produce images that provide information about the function or condition of organs.",
+          "Accuracy correction: the textbook names Technetium-99 and gives a six-hour lifetime. The six-hour medical imaging isotope is Technetium-99m (Tc-99m). Technetium-99 is a different nuclear state with a very long half-life.",
+          "Iodine-131 (I-131) is used in the treatment of certain thyroid conditions, including thyroid cancer. The thyroid gland naturally takes up iodine.",
+          "The textbook also mentions an iridium radioisotope for cancer treatment. Iridium-192 (Ir-192) is used in selected forms of brachytherapy, where a radiation source is placed inside or close to the treatment area under specialist medical control.",
+          "Cobalt-60 (Co-60) is used as a gamma-radiation source in external radiotherapy to treat selected tumours. It is a treatment source, not the usual isotope for diagnostic imaging.",
+          "The textbook names Phosphorus-32 (P-32) for leukemia treatment. P-32 has been used historically for certain blood disorders, including some types of leukemia, but it is not commonly used today.",
+          "All these medical applications require trained professionals, medical justification and appropriate radiation protection."
+        ],
+        "tables": [
+          {
+            "id": "medical-radioisotope-applications",
+            "title": "Examples of medical radioisotopes",
+            "columns": [
+              "Radioisotope",
+              "Application"
+            ],
+            "rows": [
+              [
+                "Technetium-99m (Tc-99m)",
+                "Diagnostic imaging"
+              ],
+              [
+                "Iodine-131 (I-131)",
+                "Treatment of selected thyroid conditions"
+              ],
+              [
+                "Iridium-192 (Ir-192)",
+                "Selected brachytherapy applications"
+              ],
+              [
+                "Cobalt-60 (Co-60)",
+                "External radiotherapy"
+              ],
+              [
+                "Phosphorus-32 (P-32)",
+                "Historical/specialized treatment of selected blood disorders"
+              ]
+            ]
+          }
+        ],
+        "bullet_points": [
+          "Tc-99m is a common diagnostic imaging radionuclide.",
+          "I-131, Ir-192 and Co-60 have therapeutic applications.",
+          "P-32 has a historical/specialized medical use and is not commonly used today.",
+          "Diagnosis and treatment are different medical applications.",
+          "Medical use requires professional supervision and radiation protection."
+        ],
+        "examples": [
+          {
+            "example": "A doctor requests a nuclear medicine scan using a Tc-99m radiopharmaceutical.",
+            "explanation": "The radionuclide helps produce diagnostic information. This is a diagnostic application, not the same as radiotherapy."
+          }
+        ]
+      },
+      {
+        "id": "agricultural-applications-of-radioisotopes",
+        "title": "3.10.2 Agricultural Applications",
+        "paragraphs": [
+          "Radioisotopes and other isotope techniques help researchers study crop nutrition. Applying too much fertilizer can increase cost and environmental harm, while too little can reduce crop production.",
+          "Tracer studies can help determine how nutrients such as nitrogen and phosphorus move through soil and are taken up by plants. A Geiger–Müller counter can detect radiation from a suitable radioactive tracer. The measurement helps researchers study the tracer signal; it does not directly identify every chemical nutrient in soil.",
+          "Phosphorus-32 (P-32) is one example of a radioactive tracer used in controlled agricultural research to study phosphorus movement and plant uptake. The results can help assess fertilizer use and nutrient requirements.",
+          "The textbook discusses the use of radioactive tracers to assess insecticide distribution and the amount needed for a crop. Scientifically, this should be understood as tracer-based research to assess application and distribution—not as a recommendation to add radioactive material to ordinary pesticides.",
+          "Radiation-induced mutation breeding can create genetic variation in plants. Breeders then select and test plants with useful characteristics, including characteristics used in developing improved or hybrid varieties.",
+          "These applications are different: nutrient tracing studies crop nutrition, tracer studies can assess the distribution of agricultural chemicals, and mutation breeding supports crop improvement."
+        ],
+        "tables": [
+          {
+            "id": "agricultural-nuclear-techniques",
+            "title": "Nuclear techniques in agriculture",
+            "columns": [
+              "Application",
+              "Purpose"
+            ],
+            "rows": [
+              [
+                "Nutrient tracer studies",
+                "Study nitrogen and phosphorus movement and crop uptake"
+              ],
+              [
+                "P-32 tracer",
+                "Study phosphorus movement and fertilizer-use efficiency"
+              ],
+              [
+                "Geiger–Müller counter",
+                "Detect radiation from a suitable tracer"
+              ],
+              [
+                "Agricultural chemical tracer studies",
+                "Study distribution and help assess appropriate application"
+              ],
+              [
+                "Mutation breeding",
+                "Create variation for selection of improved crop varieties"
+              ]
+            ]
+          }
+        ],
+        "bullet_points": [
+          "Excess fertilizer can increase costs and environmental harm.",
+          "Insufficient fertilizer can reduce crop production.",
+          "A Geiger–Müller counter detects radiation from a tracer; it does not directly measure all soil nutrients.",
+          "Tracer research can support assessment of fertilizer and agricultural chemical use.",
+          "Mutation breeding involves variation, selection and testing."
+        ],
+        "examples": [
+          {
+            "example": "Researchers use a P-32 tracer study to investigate how effectively a crop takes up phosphorus.",
+            "explanation": "The tracer allows researchers to follow phosphorus in a controlled scientific study."
+          }
+        ]
+      },
+      {
+        "id": "nuclear-energy-and-rooppur-power-plant",
+        "title": "3.10.3 Nuclear Energy and Rooppur Nuclear Power Plant",
+        "paragraphs": [
+          "A nuclear power plant converts energy released by nuclear fission into electrical energy. In a reactor, energy released during fission heats a coolant. The heat is transferred to a system that produces steam, and the steam drives a turbine connected to an electrical generator.",
+          "The turbine converts thermal energy into mechanical energy, while the generator converts mechanical energy into electrical energy.",
+          "Bangladesh's Rooppur Nuclear Power Plant is located in Ishwardi, Pabna. Its design includes two VVER-1200 reactor units. The combined design gross electrical capacity is commonly stated as 2,400 MW, or 1,200 MW per unit.",
+          "The 2,400 MW figure describes the combined design capacity. It should not be interpreted as a statement that both units are continuously producing that amount of electricity.",
+          "The textbook includes Figure 3.05, an illustration of Rooppur Nuclear Power Plant. The learning material describes the plant in words rather than reproducing the textbook image."
+        ],
+        "tables": [
+          {
+            "id": "nuclear-power-energy-conversion",
+            "title": "Energy conversion in a nuclear power plant",
+            "columns": [
+              "Stage",
+              "Energy conversion or function"
+            ],
+            "rows": [
+              [
+                "Nuclear reactor",
+                "Nuclear energy becomes thermal energy"
+              ],
+              [
+                "Steam system",
+                "Transfers thermal energy to steam"
+              ],
+              [
+                "Turbine",
+                "Thermal energy drives mechanical rotation"
+              ],
+              [
+                "Generator",
+                "Mechanical energy becomes electrical energy"
+              ]
+            ]
+          },
+          {
+            "id": "rooppur-design-overview",
+            "title": "Rooppur Nuclear Power Plant: design overview",
+            "columns": [
+              "Feature",
+              "Textbook-aligned description"
+            ],
+            "rows": [
+              [
+                "Location",
+                "Ishwardi, Pabna, Bangladesh"
+              ],
+              [
+                "Reactor units",
+                "Two"
+              ],
+              [
+                "Reactor type",
+                "VVER-1200"
+              ],
+              [
+                "Combined design gross capacity",
+                "2,400 MW"
+              ]
+            ]
+          }
+        ],
+        "bullet_points": [
+          "Nuclear fission releases energy in a reactor.",
+          "A turbine and generator convert the energy into electricity.",
+          "Rooppur is an important part of Bangladesh's electricity infrastructure."
+        ],
+        "examples": [
+          {
+            "example": "Why does a nuclear power plant need a generator?",
+            "explanation": "The turbine rotates the generator, which converts mechanical energy into electrical energy."
+          }
+        ]
+      },
+      {
+        "id": "benefits-risks-and-responsible-use-of-radiation",
+        "title": "3.10.4 Benefits, Risks and Responsible Use of Radiation",
+        "paragraphs": [
+          "Radioisotopes and ionizing radiation provide benefits in medicine, agriculture, industry and scientific research. Their use must be balanced with protection of people and the environment.",
+          "Ionizing radiation can transfer enough energy to damage molecules in living cells, including genetic material. The possible effect depends on factors such as radiation type, absorbed dose, exposure duration and the tissue exposed.",
+          "A higher radiation dose can increase the probability or severity of harmful effects. Some effects may appear later, so radiation protection is important even when no immediate effect is visible.",
+          "Radioactive materials must be controlled by trained and authorized professionals. Appropriate containment, monitoring, shielding, storage and waste management help reduce unnecessary exposure and environmental contamination.",
+          "The scientific lesson is not that all radiation use is harmful or that all uses are automatically safe. Benefits and risks depend on the application and the quality of radiation protection.",
+          "The textbook refers to the atomic bombings of Hiroshima and Nagasaki in 1945 and the Chernobyl nuclear power plant accident in 1986 as historical examples of severe consequences associated with nuclear radiation. These events also show why nuclear safety, radiation protection and environmental monitoring are essential.",
+          "Ionizing radiation can damage cells and genetic material and may increase the risk of cancer. The likelihood and type of effect depend on exposure conditions and absorbed dose."
+        ],
+        "bullet_points": [
+          "Potential benefits include diagnosis, treatment, agricultural research and electricity generation.",
+          "Uncontrolled exposure can damage living tissue and increase health risks.",
+          "Radiation protection aims to obtain useful benefits while minimizing unnecessary exposure.",
+          "Radioactive waste must be managed through regulated systems.",
+          "Historical events such as Hiroshima, Nagasaki and Chernobyl illustrate the importance of nuclear safety and radiation protection."
+        ],
+        "examples": [
+          {
+            "example": "Why is radiation protection required in a hospital using radioisotopes?",
+            "explanation": "Protection helps ensure that patients receive medically justified procedures while workers and the public are protected from unnecessary exposure."
+          }
+        ]
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "তেজস্ক্রিয় আইসোটোপ হলো অস্থিতিশীল আইসোটোপ, যার নিউক্লিয়াস স্বতঃস্ফূর্ত নিউক্লীয় ক্ষয়ের মাধ্যমে আলফা, বিটা বা গামা রশ্মির মতো আয়নকারী বিকিরণ নির্গত করে।",
+    "explanation": [
+      "তেজস্ক্রিয় আইসোটোপ প্রাকৃতিকভাবে পাওয়া যেতে পারে অথবা কৃত্রিমভাবে উৎপাদন করা যায়। চিকিৎসা, কৃষি, গবেষণা ও অন্যান্য ক্ষেত্রে এদের ব্যবহার রয়েছে।",
+      "নিয়ন্ত্রিত প্রয়োগের মধ্যে খাদ্য ও বীজ সংরক্ষণ এবং উপযুক্ত পদার্থের বয়স নির্ণয়ে তেজস্ক্রিয় পদ্ধতির ব্যবহারও রয়েছে।",
+      "তেজস্ক্রিয় ট্রেসারের সাহায্যে কোনো পদার্থের চলাচল অনুসরণ করা যায়। ট্রেসার গবেষণা, রোগের চিকিৎসায় বিকিরণ ব্যবহার এবং খাদ্য সংরক্ষণ একই প্রক্রিয়া নয়।"
+    ],
+    "examples": [
+      {
+        "example": "রোগ নির্ণয়ের ইমেজিংয়ে Tc-99m",
+        "explanation": "এটি চিকিৎসকদের অঙ্গের কার্যকারিতা সম্পর্কে তথ্য পেতে সাহায্য করে।"
+      },
+      {
+        "example": "কৃষি গবেষণায় P-32",
+        "explanation": "ফসফরাসের চলাচল ও উদ্ভিদের গ্রহণ বোঝার জন্য এটি ট্রেসার হিসেবে কাজ করতে পারে।"
+      }
+    ],
+    "summary": "নিউক্লীয় ক্ষয়ের সময় তেজস্ক্রিয় আইসোটোপ বিকিরণ নির্গত করে। রোগ নির্ণয় ও চিকিৎসা, কৃষি গবেষণা, খাদ্য ও বীজ সংরক্ষণ, বয়স নির্ণয় এবং বিদ্যুৎ উৎপাদনে এদের ব্যবহার রয়েছে। এসব ব্যবহারের পাশাপাশি স্বাস্থ্য ও পরিবেশ সুরক্ষা নিশ্চিত করা জরুরি।",
+    "learning_objectives": [
+      "নির্বাচিত তেজস্ক্রিয় আইসোটোপের গুরুত্বপূর্ণ চিকিৎসাগত ব্যবহার শনাক্ত করতে পারা।",
+      "কৃষি গবেষণায় ট্রেসার হিসেবে P-32-এর ব্যবহার ব্যাখ্যা করতে পারা।",
+      "ট্রেসার গবেষণা, মিউটেশন প্রজনন ও স্টেরাইল ইনসেক্ট টেকনিকের পার্থক্য বুঝতে পারা।",
+      "পারমাণবিক বিদ্যুৎকেন্দ্রে শক্তির রূপান্তরের মৌলিক প্রক্রিয়া বর্ণনা করতে পারা।",
+      "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের অবস্থান ও নকশাগত ক্ষমতা উল্লেখ করতে পারা।",
+      "আয়নকারী বিকিরণের উপকারিতা ও সম্ভাব্য ঝুঁকি ব্যাখ্যা করতে পারা।"
+    ],
+    "sections": [
+      {
+        "id": "medical-applications-of-radioisotopes",
+        "title": "৩.১০.১ চিকিৎসাবিজ্ঞানে তেজস্ক্রিয় আইসোটোপের ব্যবহার",
+        "paragraphs": [
+          "রোগ নির্ণয় ও চিকিৎসায় তেজস্ক্রিয় আইসোটোপের ব্যবহার রয়েছে। কোন আইসোটোপ ব্যবহার করা হবে তা নির্ভর করে নির্গত বিকিরণ, নিউক্লাইডটির ভৌত ও জৈবিক আচরণ এবং চিকিৎসার উদ্দেশ্যের ওপর।",
+          "টেকনেশিয়াম-৯৯m (Tc-99m) রোগ নির্ণয়ের ইমেজিংয়ে বহুল ব্যবহৃত। Tc-99m-যুক্ত রেডিওফার্মাসিউটিক্যালের সাহায্যে এমন চিত্র পাওয়া যায়, যা বিভিন্ন অঙ্গের কার্যকারিতা বা অবস্থা সম্পর্কে তথ্য দেয়।",
+          "তথ্যগত সংশোধন: পাঠ্যবইয়ে টেকনেশিয়াম-৯৯-এর নামের পাশে ছয় ঘণ্টার স্থায়িত্বের কথা বলা হয়েছে। প্রায় ছয় ঘণ্টার অর্ধায়ুবিশিষ্ট চিকিৎসায় ব্যবহৃত আইসোটোপটি হলো টেকনেশিয়াম-৯৯m (Tc-99m)। টেকনেশিয়াম-৯৯ একটি ভিন্ন নিউক্লীয় অবস্থা, যার অর্ধায়ু অনেক দীর্ঘ।",
+          "আয়োডিন-১৩১ (I-131) থাইরয়েডের কিছু রোগ, যার মধ্যে থাইরয়েড ক্যানসারও রয়েছে, চিকিৎসায় ব্যবহৃত হয়। থাইরয়েড গ্রন্থি স্বাভাবিকভাবেই আয়োডিন গ্রহণ করে।",
+          "পাঠ্যবইয়ে ক্যানসার চিকিৎসায় ইরিডিয়াম আইসোটোপের ব্যবহারের কথাও উল্লেখ আছে। ইরিডিয়াম-১৯২ (Ir-192) নির্দিষ্ট ধরনের ব্র্যাকিথেরাপিতে ব্যবহৃত হয়। এ পদ্ধতিতে বিশেষজ্ঞ চিকিৎসকের নিয়ন্ত্রণে বিকিরণ উৎসকে চিকিৎসার স্থানের ভেতরে বা কাছাকাছি স্থাপন করা হয়।",
+          "কোবাল্ট-৬০ (Co-60) নির্বাচিত টিউমারের বাহ্যিক রেডিওথেরাপিতে গামা বিকিরণের উৎস হিসেবে ব্যবহৃত হয়। এটি চিকিৎসার উৎস, সাধারণ রোগ নির্ণয়ের ইমেজিং আইসোটোপ নয়।",
+          "পাঠ্যবইয়ে লিউকেমিয়া চিকিৎসায় ফসফরাস-৩২ (P-32)-এর কথা বলা হয়েছে। P-32 অতীতে কিছু রক্তরোগ, যার মধ্যে লিউকেমিয়ার কিছু ধরন রয়েছে, চিকিৎসায় ব্যবহৃত হয়েছে; তবে বর্তমানে এটি সচরাচর ব্যবহৃত হয় না।",
+          "এসব চিকিৎসাগত ব্যবহার প্রশিক্ষিত পেশাজীবী, যথাযথ চিকিৎসাগত প্রয়োজনীয়তা এবং বিকিরণ সুরক্ষার আওতায় সম্পন্ন হয়।"
+        ],
+        "tables": [
+          {
+            "id": "medical-radioisotope-applications",
+            "title": "চিকিৎসায় ব্যবহৃত কয়েকটি তেজস্ক্রিয় আইসোটোপ",
+            "columns": [
+              "তেজস্ক্রিয় আইসোটোপ",
+              "ব্যবহার"
+            ],
+            "rows": [
+              [
+                "টেকনেশিয়াম-৯৯m (Tc-99m)",
+                "রোগ নির্ণয়ের ইমেজিং"
+              ],
+              [
+                "আয়োডিন-১৩১ (I-131)",
+                "থাইরয়েডের নির্বাচিত রোগের চিকিৎসা"
+              ],
+              [
+                "ইরিডিয়াম-১৯২ (Ir-192)",
+                "নির্বাচিত ব্র্যাকিথেরাপি"
+              ],
+              [
+                "কোবাল্ট-৬০ (Co-60)",
+                "বাহ্যিক রেডিওথেরাপি"
+              ],
+              [
+                "ফসফরাস-৩২ (P-32)",
+                "নির্বাচিত রক্তরোগের ঐতিহাসিক/বিশেষায়িত চিকিৎসা"
+              ]
+            ]
+          }
+        ],
+        "bullet_points": [
+          "Tc-99m রোগ নির্ণয়ের ইমেজিংয়ে বহুল ব্যবহৃত।",
+          "I-131, Ir-192 ও Co-60-এর চিকিৎসাগত ব্যবহার রয়েছে।",
+          "P-32 অতীতে কিছু রক্তরোগের বিশেষায়িত চিকিৎসায় ব্যবহৃত হয়েছে; বর্তমানে সচরাচর ব্যবহৃত হয় না।",
+          "রোগ নির্ণয় ও রোগের চিকিৎসা দুটি পৃথক প্রয়োগ।",
+          "চিকিৎসায় বিশেষজ্ঞের তত্ত্বাবধান ও বিকিরণ সুরক্ষা প্রয়োজন।"
+        ],
+        "examples": [
+          {
+            "example": "একজন চিকিৎসক Tc-99m রেডিওফার্মাসিউটিক্যাল ব্যবহার করে রোগ নির্ণয়ের স্ক্যান করতে বললেন।",
+            "explanation": "নিউক্লাইডটি রোগ নির্ণয়ের জন্য তথ্য বা চিত্র পেতে সাহায্য করে। এটি রেডিওথেরাপির মতো নয়।"
+          }
+        ]
+      },
+      {
+        "id": "agricultural-applications-of-radioisotopes",
+        "title": "৩.১০.২ কৃষিক্ষেত্রে ব্যবহার",
+        "paragraphs": [
+          "তেজস্ক্রিয় আইসোটোপ ও অন্যান্য আইসোটোপ-প্রযুক্তি ফসলের পুষ্টি নিয়ে গবেষণায় সাহায্য করে। অতিরিক্ত সার ব্যবহারে খরচ ও পরিবেশের ক্ষতি বাড়তে পারে, আবার প্রয়োজনের তুলনায় কম সার দিলে ফসলের উৎপাদন কমে যেতে পারে।",
+          "ট্রেসার গবেষণার মাধ্যমে মাটিতে নাইট্রোজেন ও ফসফরাসের মতো পুষ্টি উপাদানের চলাচল এবং উদ্ভিদের গ্রহণ সম্পর্কে জানা যায়। উপযুক্ত তেজস্ক্রিয় ট্রেসার থেকে নির্গত বিকিরণ গাইগার-মুলার কাউন্টার দিয়ে শনাক্ত করা যায়। এই পরিমাপ ট্রেসারের সংকেত সম্পর্কে তথ্য দেয়; এটি সরাসরি মাটির সব রাসায়নিক পুষ্টি উপাদান শনাক্ত করে না।",
+          "ফসফরাস-৩২ (P-32) নিয়ন্ত্রিত কৃষি গবেষণায় ব্যবহৃত একটি তেজস্ক্রিয় ট্রেসারের উদাহরণ। এর সাহায্যে ফসফরাসের চলাচল ও উদ্ভিদের গ্রহণ সম্পর্কে গবেষণা করা যায়। ফলাফল থেকে সার ব্যবহারের দক্ষতা ও পুষ্টির প্রয়োজনীয়তা মূল্যায়নে সহায়তা পাওয়া যায়।",
+          "পাঠ্যবইয়ে কীটনাশকের বিস্তার এবং ফসলের জন্য প্রয়োজনীয় পরিমাণ নির্ধারণে তেজস্ক্রিয় ট্রেসার ব্যবহারের আলোচনা রয়েছে। বৈজ্ঞানিকভাবে এটিকে ট্রেসারের সাহায্যে কৃষি রাসায়নিকের বিস্তার ও প্রয়োগের পরিমাণ মূল্যায়নের গবেষণা হিসেবে বুঝতে হবে—সাধারণ কীটনাশকে তেজস্ক্রিয় পদার্থ মেশানোর পরামর্শ হিসেবে নয়।",
+          "বিকিরণ-প্ররোচিত মিউটেশন প্রজননের মাধ্যমে উদ্ভিদে জিনগত বৈচিত্র্য সৃষ্টি করা যায়। এরপর প্রজননবিদেরা উপযোগী বৈশিষ্ট্যের গাছ নির্বাচন ও পরীক্ষা করেন। উন্নত বা সংকর জাত উদ্ভাবনের কাজে এসব বৈশিষ্ট্য ব্যবহার করা যেতে পারে।",
+          "এগুলো পৃথক প্রয়োগ: পুষ্টি উপাদানের ট্রেসার গবেষণা ফসলের পুষ্টি বোঝায়, কৃষি রাসায়নিকের ট্রেসার গবেষণা এর বিস্তার মূল্যায়নে সাহায্য করে এবং মিউটেশন প্রজনন ফসলের উন্নয়নে সহায়তা করে।"
+        ],
+        "tables": [
+          {
+            "id": "agricultural-nuclear-techniques",
+            "title": "কৃষিক্ষেত্রে নিউক্লীয় প্রযুক্তির ব্যবহার",
+            "columns": [
+              "প্রয়োগ",
+              "উদ্দেশ্য"
+            ],
+            "rows": [
+              [
+                "পুষ্টি উপাদানের ট্রেসার গবেষণা",
+                "নাইট্রোজেন ও ফসফরাসের চলাচল এবং ফসলের গ্রহণ বোঝা"
+              ],
+              [
+                "P-32 ট্রেসার",
+                "ফসফরাসের চলাচল ও সার ব্যবহারের দক্ষতা অধ্যয়ন"
+              ],
+              [
+                "গাইগার-মুলার কাউন্টার",
+                "উপযুক্ত ট্রেসার থেকে নির্গত বিকিরণ শনাক্ত করা"
+              ],
+              [
+                "কৃষি রাসায়নিকের ট্রেসার গবেষণা",
+                "বিস্তার অধ্যয়ন ও উপযুক্ত প্রয়োগের পরিমাণ মূল্যায়ন"
+              ],
+              [
+                "মিউটেশন প্রজনন",
+                "উন্নত ফসলের জাত নির্বাচনের জন্য বৈচিত্র্য সৃষ্টি"
+              ]
+            ]
+          }
+        ],
+        "bullet_points": [
+          "অতিরিক্ত সার ব্যবহারে খরচ ও পরিবেশের ক্ষতি বাড়তে পারে।",
+          "প্রয়োজনের তুলনায় কম সার দিলে ফসলের উৎপাদন কমতে পারে।",
+          "গাইগার-মুলার কাউন্টার ট্রেসারের বিকিরণ শনাক্ত করে; মাটির সব পুষ্টি সরাসরি পরিমাপ করে না।",
+          "ট্রেসার গবেষণা সার ও কৃষি রাসায়নিকের ব্যবহার মূল্যায়নে সাহায্য করতে পারে।",
+          "মিউটেশন প্রজননে বৈচিত্র্য সৃষ্টি, নির্বাচন ও পরীক্ষা করা হয়।"
+        ],
+        "examples": [
+          {
+            "example": "গবেষকেরা ফসলে ফসফরাস গ্রহণের দক্ষতা জানার জন্য P-32 ট্রেসার ব্যবহার করে গবেষণা করেন।",
+            "explanation": "নিয়ন্ত্রিত বৈজ্ঞানিক গবেষণায় ট্রেসার অনুসরণ করে ফসফরাসের গতিপথ বোঝা যায়।"
+          }
+        ]
+      },
+      {
+        "id": "nuclear-energy-and-rooppur-power-plant",
+        "title": "৩.১০.৩ পারমাণবিক শক্তি ও রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র",
+        "paragraphs": [
+          "পারমাণবিক বিদ্যুৎকেন্দ্রে নিউক্লীয় বিভাজন থেকে নির্গত শক্তিকে বৈদ্যুতিক শক্তিতে রূপান্তর করা হয়। চুল্লিতে বিভাজনের ফলে উৎপন্ন তাপ একটি শীতলককে উত্তপ্ত করে। এই তাপের সাহায্যে বাষ্প তৈরি হয় এবং বাষ্প একটি টারবাইন ঘোরায়। টারবাইনের সঙ্গে যুক্ত জেনারেটর বিদ্যুৎ উৎপন্ন করে।",
+          "টারবাইন তাপীয় শক্তিকে যান্ত্রিক শক্তিতে রূপান্তর করে এবং জেনারেটর যান্ত্রিক শক্তিকে বৈদ্যুতিক শক্তিতে রূপান্তর করে।",
+          "বাংলাদেশের রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র পাবনার ঈশ্বরদীতে অবস্থিত। এর নকশায় দুটি VVER-1200 চুল্লি রয়েছে। দুটি ইউনিটের সম্মিলিত নকশাগত মোট বৈদ্যুতিক উৎপাদনক্ষমতা ২,৪০০ মেগাওয়াট বা প্রতিটি ইউনিটে ১,২০০ মেগাওয়াট।",
+          "২,৪০০ মেগাওয়াট হলো দুটি ইউনিটের সম্মিলিত নকশাগত ক্ষমতা। এর অর্থ এই নয় যে উভয় ইউনিট সব সময় এই পরিমাণ বিদ্যুৎ উৎপাদন করছে।",
+          "পাঠ্যবইয়ে চিত্র ৩.০৫-এ রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের একটি চিত্র রয়েছে। এখানে পাঠ্যবইয়ের ছবি অনুলিপি না করে কেন্দ্রটির বর্ণনা দিয়ে বিষয়টি শেখানো হয়েছে।"
+        ],
+        "tables": [
+          {
+            "id": "nuclear-power-energy-conversion",
+            "title": "পারমাণবিক বিদ্যুৎকেন্দ্রে শক্তির রূপান্তর",
+            "columns": [
+              "ধাপ",
+              "শক্তির রূপান্তর বা কাজ"
+            ],
+            "rows": [
+              [
+                "পারমাণবিক চুল্লি",
+                "নিউক্লীয় শক্তি তাপীয় শক্তিতে রূপান্তরিত হয়"
+              ],
+              [
+                "বাষ্প ব্যবস্থা",
+                "তাপীয় শক্তি বাষ্পে স্থানান্তরিত হয়"
+              ],
+              [
+                "টারবাইন",
+                "তাপীয় শক্তি থেকে যান্ত্রিক ঘূর্ণন সৃষ্টি হয়"
+              ],
+              [
+                "জেনারেটর",
+                "যান্ত্রিক শক্তি বৈদ্যুতিক শক্তিতে রূপান্তরিত হয়"
+              ]
+            ]
+          },
+          {
+            "id": "rooppur-design-overview",
+            "title": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র: নকশার সংক্ষিপ্ত তথ্য",
+            "columns": [
+              "বৈশিষ্ট্য",
+              "তথ্য"
+            ],
+            "rows": [
+              [
+                "অবস্থান",
+                "ঈশ্বরদী, পাবনা, বাংলাদেশ"
+              ],
+              [
+                "চুল্লির ইউনিট",
+                "দুটি"
+              ],
+              [
+                "চুল্লির ধরন",
+                "VVER-1200"
+              ],
+              [
+                "সম্মিলিত নকশাগত মোট ক্ষমতা",
+                "২,৪০০ মেগাওয়াট"
+              ]
+            ]
+          }
+        ],
+        "bullet_points": [
+          "পারমাণবিক চুল্লিতে নিউক্লীয় বিভাজনের ফলে শক্তি নির্গত হয়।",
+          "টারবাইন ও জেনারেটর শক্তিকে বিদ্যুতে রূপান্তর করে।",
+          "রূপপুর বাংলাদেশের বিদ্যুৎ অবকাঠামোর একটি গুরুত্বপূর্ণ অংশ।"
+        ],
+        "examples": [
+          {
+            "example": "পারমাণবিক বিদ্যুৎকেন্দ্রে জেনারেটর কেন প্রয়োজন?",
+            "explanation": "টারবাইন জেনারেটরকে ঘোরায় এবং জেনারেটর যান্ত্রিক শক্তিকে বৈদ্যুতিক শক্তিতে রূপান্তর করে।"
+          }
+        ]
+      },
+      {
+        "id": "benefits-risks-and-responsible-use-of-radiation",
+        "title": "৩.১০.৪ বিকিরণের উপকারিতা, ঝুঁকি ও দায়িত্বশীল ব্যবহার",
+        "paragraphs": [
+          "চিকিৎসা, কৃষি, শিল্প ও বৈজ্ঞানিক গবেষণায় তেজস্ক্রিয় আইসোটোপ এবং আয়নকারী বিকিরণের উপকারিতা রয়েছে। তবে মানুষের স্বাস্থ্য ও পরিবেশের সুরক্ষার সঙ্গে এসব উপকারের ভারসাম্য রাখতে হয়।",
+          "আয়নকারী বিকিরণ জীবন্ত কোষের অণু, এমনকি জিনগত উপাদানেরও ক্ষতি করতে পারে। সম্ভাব্য প্রভাব নির্ভর করে বিকিরণের ধরন, শোষিত মাত্রা, সংস্পর্শের সময় এবং কোন টিস্যু উন্মুক্ত হয়েছে তার ওপর।",
+          "বিকিরণের মাত্রা বেশি হলে ক্ষতিকর প্রভাবের সম্ভাবনা বা তীব্রতা বাড়তে পারে। কিছু প্রভাব অনেক পরে দেখা দিতে পারে। তাই তাৎক্ষণিক কোনো প্রভাব দেখা না গেলেও বিকিরণ সুরক্ষা গুরুত্বপূর্ণ।",
+          "তেজস্ক্রিয় পদার্থ প্রশিক্ষিত ও অনুমোদিত পেশাজীবীদের নিয়ন্ত্রণে রাখতে হয়। উপযুক্ত আবদ্ধকরণ, পর্যবেক্ষণ, আড়াল, সংরক্ষণ এবং বর্জ্য ব্যবস্থাপনা অপ্রয়োজনীয় বিকিরণ ও পরিবেশদূষণ কমাতে সাহায্য করে।",
+          "বৈজ্ঞানিকভাবে সঠিক ধারণা হলো—বিকিরণের সব ব্যবহার ক্ষতিকর নয়, আবার সব ব্যবহার স্বয়ংক্রিয়ভাবে নিরাপদও নয়। প্রয়োগের ধরন ও সুরক্ষাব্যবস্থার ওপর উপকারিতা ও ঝুঁকি নির্ভর করে।",
+          "পাঠ্যবইয়ে ১৯৪৫ সালে হিরোশিমা ও নাগাসাকিতে পারমাণবিক বোমা বিস্ফোরণ এবং ১৯৮৬ সালে চেরনোবিল পারমাণবিক বিদ্যুৎকেন্দ্রের দুর্ঘটনাকে পারমাণবিক বিকিরণের গুরুতর পরিণতির ঐতিহাসিক উদাহরণ হিসেবে উল্লেখ করা হয়েছে। এসব ঘটনা পারমাণবিক নিরাপত্তা, বিকিরণ সুরক্ষা ও পরিবেশ পর্যবেক্ষণের গুরুত্ব বোঝায়।",
+          "আয়নকারী বিকিরণ কোষ ও জিনগত উপাদানের ক্ষতি করতে পারে এবং ক্যানসারের ঝুঁকি বাড়াতে পারে। প্রভাবের ধরন ও সম্ভাবনা সংস্পর্শের পরিস্থিতি এবং শোষিত বিকিরণমাত্রার ওপর নির্ভর করে।"
+        ],
+        "bullet_points": [
+          "রোগ নির্ণয়, চিকিৎসা, কৃষি গবেষণা ও বিদ্যুৎ উৎপাদন সম্ভাব্য উপকারের উদাহরণ।",
+          "নিয়ন্ত্রণহীন বিকিরণ জীবন্ত টিস্যুর ক্ষতি করতে এবং স্বাস্থ্যঝুঁকি বাড়াতে পারে।",
+          "বিকিরণ সুরক্ষার উদ্দেশ্য হলো অপ্রয়োজনীয় সংস্পর্শ কমিয়ে উপকার পাওয়া।",
+          "তেজস্ক্রিয় বর্জ্য নিয়ন্ত্রিত ব্যবস্থায় পরিচালনা করতে হয়।",
+          "হিরোশিমা, নাগাসাকি ও চেরনোবিলের মতো ঐতিহাসিক ঘটনা পারমাণবিক নিরাপত্তা ও বিকিরণ সুরক্ষার গুরুত্ব তুলে ধরে।"
+        ],
+        "examples": [
+          {
+            "example": "তেজস্ক্রিয় আইসোটোপ ব্যবহারকারী হাসপাতালে বিকিরণ সুরক্ষা কেন জরুরি?",
+            "explanation": "এর মাধ্যমে রোগীর প্রয়োজনীয় চিকিৎসা নিশ্চিত করার পাশাপাশি কর্মী ও সাধারণ মানুষকে অপ্রয়োজনীয় বিকিরণ থেকে সুরক্ষিত রাখা যায়।"
+          }
+        ]
+      }
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 3, Section 3.10, printed pages 54–56. Textbook coverage checked; scientific corrections are identified in the lesson."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 3, Section 3.10, printed pages 54–56. Textbook coverage checked; scientific corrections are identified in the lesson."
+    },
+    {
+      "source_id": "src-iaea-applications-research-reactors-2014",
+      "reference_role": "supporting_source",
+      "notes": "Medical applications of radioisotopes."
+    },
+    {
+      "source_id": "src-iaea-isotope-radiation-agriculture-2001",
+      "reference_role": "supporting_source",
+      "notes": "Phosphorus-32 tracer and agricultural applications."
+    },
+    {
+      "source_id": "src-fao-iaea-nuclear-techniques-agriculture",
+      "reference_role": "supporting_source",
+      "notes": "Crop improvement and insect pest control."
+    },
+    {
+      "source_id": "src-iaea-bangladesh-nuclear-safety-report-2022",
+      "reference_role": "supporting_source",
+      "notes": "Rooppur Nuclear Power Plant and electricity generation."
+    },
+    {
+      "source_id": "src-who-ionizing-radiation-health-effects-2023",
+      "reference_role": "supporting_source",
+      "notes": "Health effects and radiation protection context."
+    },
+    {
+      "source_id": "src-nci-phosphorus-p32",
+      "reference_role": "supporting_source",
+      "notes": "Qualification of the textbook's P-32 medical example: historical/specialized use for selected blood disorders; not commonly used today."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

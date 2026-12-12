@@ -1,0 +1,79 @@
+{
+  "question_id": "ch06-practice-mcq-hydrogen-volume-stp",
+  "topic_ids": [
+    "topic-mole-mole-and-molar-volume-001",
+    "topic-mole-mole-and-molar-volume-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "difficulty": "easy",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 140
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 140
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "What is the volume in liters of 2 g hydrogen gas (H₂) at STP?",
+    "bn": "প্রমাণ অবস্থায় 2 গ্রাম হাইড্রোজেন গ্যাসের (H₂) আয়তন কত লিটার?"
+  },
+  "explanation": {
+    "en": "2 g H₂ (M = 2) equals 1 mole, which occupies 22.4 L at STP.",
+    "bn": "2 g H₂ (M = 2) = 1 মোল; প্রমাণ অবস্থায় ১ মোল গ্যাসের আয়তন 22.4 লিটার।"
+  },
+  "options": [
+    {
+      "option_id": "ch06-practice-mcq-hydrogen-volume-stp-a",
+      "text": {
+        "en": "2.24",
+        "bn": "2.24"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-hydrogen-volume-stp-b",
+      "text": {
+        "en": "11.2",
+        "bn": "11.2"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-hydrogen-volume-stp-c",
+      "text": {
+        "en": "22.4",
+        "bn": "22.4"
+      },
+      "explanation": {
+        "en": "2 g H₂ (M = 2) equals 1 mole, which occupies 22.4 L at STP.",
+        "bn": "2 g H₂ (M = 2) = 1 মোল; প্রমাণ অবস্থায় ১ মোল গ্যাসের আয়তন 22.4 লিটার।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-hydrogen-volume-stp-d",
+      "text": {
+        "en": "44.8",
+        "bn": "44.8"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    }
+  ],
+  "correct_answer": "ch06-practice-mcq-hydrogen-volume-stp-c"
+}

@@ -1,0 +1,9 @@
+{
+  "source_id": "src-nist-aluminium-phase-data",
+  "source_title": "Aluminium: Phase Change Data",
+  "source_reference_type": "scientific_reference",
+  "publisher": "National Institute of Standards and Technology",
+  "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7429905&Mask=C",
+  "access_date": "2026-11-26",
+  "notes": "NIST Chemistry WebBook, SRD 69. Reports fusion temperature 933.45 K with TRC-assigned uncertainty ±0.2 K and boiling temperature 2793 K with TRC-assigned uncertainty ±4 K. Pressure is not explicitly stated alongside these phase-change entries."
+}

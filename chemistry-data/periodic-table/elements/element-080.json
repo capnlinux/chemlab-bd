@@ -1,0 +1,52 @@
+{
+  "element_id": "element-080",
+  "atomic_number": 80,
+  "symbol": "Hg",
+  "name_en": "Mercury",
+  "name_bn": "পারদ",
+  "group": 12,
+  "period": 6,
+  "block": "d",
+  "element_category": "transition_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "200.592"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Xe] 4f14 5d10 6s2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for standard atomic weight and its uncertainty."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-mercury-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 200.592(3); uncertainty ±0.003.",
+    "Scientific record requires review before publication."
+  ]
+}

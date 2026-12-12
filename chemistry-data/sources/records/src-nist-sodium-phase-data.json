@@ -1,0 +1,11 @@
+{
+  "source_id": "src-nist-sodium-phase-data",
+  "source_title": "Melting Points and Boiling Points for the Alkali Metals",
+  "source_reference_type": "scientific_reference",
+  "author": "Nikhila Narayana; Donald R. Burgess Jr.",
+  "publisher": "National Institute of Standards and Technology",
+  "publication_year": 2024,
+  "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2273.pdf",
+  "access_date": "2026-11-26",
+  "notes": "NIST Technical Note 2273. Evaluated recommended sodium melting point 370.93 K with assigned uncertainty 0.06 K, and recommended boiling point 1156.09 K with uncertainty 0.19 K."
+}

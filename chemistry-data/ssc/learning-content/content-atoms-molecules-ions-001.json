@@ -1,0 +1,238 @@
+{
+  "content_id": "content-atoms-molecules-ions-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Understanding Atoms, Molecules and Ions",
+  "title_bn": "পরমাণু, অণু ও আয়ন সম্পর্কে ধারণা",
+  "content_en": {
+    "definition": "Atoms, molecules and ions are different types of chemical particles. Their structures and electrical charges help explain how substances are formed.",
+    "explanation": [
+      "An atom is the smallest unit of an element that retains the chemical identity of that element. Atoms contain a central nucleus, which has protons and usually neutrons, surrounded by electrons.",
+      "An ordinary atom is electrically neutral because it has equal numbers of positively charged protons and negatively charged electrons.",
+      "A molecule is a neutral group of two or more atoms held together by chemical bonds. The atoms may belong to the same element or to different elements.",
+      "Some elements exist as molecules. For example, oxygen gas (O₂) contains two oxygen atoms chemically bonded together. It is a molecular element, not a compound.",
+      "Molecular compounds contain atoms of different elements bonded together. Water (H₂O) is an example: each molecule contains two hydrogen atoms and one oxygen atom.",
+      "An ion is an atom or group of atoms with a net electrical charge. An ion forms when electrons are lost or gained. In ordinary chemical processes, the number of protons in the nucleus does not change.",
+      "A cation is a positively charged ion formed when an atom or group of atoms loses electrons. An anion is a negatively charged ion formed when an atom or group of atoms gains electrons.",
+      "Ions may consist of a single atom or several atoms. For example, Na⁺ and Cl⁻ are single-atom ions, while NH₄⁺ (ammonium) and SO₄²⁻ (sulfate) are polyatomic ions.",
+      "Not every compound consists of molecules. Solid sodium chloride (NaCl) contains a repeating crystal lattice of sodium and chloride ions. Its formula represents the simplest whole-number ratio of these ions, not a separate NaCl molecule."
+    ],
+    "examples": [
+      {
+        "example": "A helium atom (He)",
+        "explanation": "A neutral helium atom has two protons and two electrons."
+      },
+      {
+        "example": "Oxygen gas (O₂)",
+        "explanation": "A molecule made of two atoms of the same element. It is a molecular element."
+      },
+      {
+        "example": "Water (H₂O)",
+        "explanation": "A molecular compound containing hydrogen and oxygen atoms chemically bonded together."
+      },
+      {
+        "example": "Sodium ion (Na⁺)",
+        "explanation": "A cation formed when a sodium atom loses one electron."
+      },
+      {
+        "example": "Chloride ion (Cl⁻)",
+        "explanation": "An anion formed when a chlorine atom gains one electron."
+      },
+      {
+        "example": "Ammonium ion (NH₄⁺)",
+        "explanation": "A positively charged group of nitrogen and hydrogen atoms."
+      },
+      {
+        "example": "Solid sodium chloride (NaCl)",
+        "explanation": "An ionic compound consisting of sodium and chloride ions arranged in a crystal lattice, not separate NaCl molecules."
+      }
+    ],
+    "summary": "An atom retains the chemical identity of an element. A molecule is a neutral group of chemically bonded atoms. An ion is an atom or group of atoms with a net electrical charge. Cations are positive and anions are negative. Some elements and compounds exist as molecules, while ionic compounds such as sodium chloride form crystal lattices.",
+    "sections": [
+      {
+        "id": "atoms-and-molecules-32",
+        "title": "3.2 Atoms and Molecules",
+        "paragraphs": [
+          "An atom is the smallest unit of an element that retains the characteristic chemical identity of that element. For example, a nitrogen atom retains the chemical identity of nitrogen, while an oxygen atom retains the identity of oxygen.",
+          "When two or more atoms are joined to one another by chemical bonds, they form a molecule. The atoms in a molecule may belong to the same element or to different elements.",
+          "When atoms of the same element combine, they form a molecule of that element. An oxygen molecule (O₂), for example, contains two oxygen atoms joined by a chemical bond. It is a molecule of an element, not a compound.",
+          "When atoms of different elements combine, they form a molecule of a compound. A carbon dioxide molecule (CO₂) contains one carbon atom chemically bonded to two oxygen atoms.",
+          "Therefore, the presence of more than one atom in a molecule does not automatically make it a compound. The key question is whether the bonded atoms belong to the same element or to different elements.",
+          "Some substances exist as individual atoms, while others exist as molecules or as extended structures such as ionic crystal lattices. A molecule and an ionic formula unit should not be treated as the same thing."
+        ],
+        "tables": [
+          {
+            "id": "molecules-of-elements-and-compounds",
+            "title": "Molecules of elements and compounds",
+            "columns": [
+              "Type",
+              "Atoms present",
+              "Example",
+              "Explanation"
+            ],
+            "rows": [
+              [
+                "Molecule of an element",
+                "Atoms of the same element",
+                "O₂",
+                "Two oxygen atoms are chemically bonded."
+              ],
+              [
+                "Molecule of a compound",
+                "Atoms of different elements",
+                "CO₂",
+                "One carbon atom is bonded to two oxygen atoms."
+              ],
+              [
+                "Molecule of a compound",
+                "Atoms of different elements",
+                "H₂O",
+                "Two hydrogen atoms are bonded to one oxygen atom."
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "Nitrogen atom (N)",
+            "explanation": "It is an atom of the element nitrogen and retains nitrogen's chemical identity."
+          },
+          {
+            "example": "Oxygen molecule (O₂)",
+            "explanation": "It contains two atoms of the same element, so it is a molecule of an element."
+          },
+          {
+            "example": "Carbon dioxide molecule (CO₂)",
+            "explanation": "It contains carbon and oxygen atoms chemically bonded together, so it is a molecule of a compound."
+          }
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "Define an atom and a molecule.",
+      "Explain how molecules of elements differ from molecules of compounds.",
+      "Identify the atoms present in O₂, CO₂ and H₂O.",
+      "Distinguish a molecule from an ionic crystal structure."
+    ]
+  },
+  "content_bn": {
+    "definition": "পরমাণু, অণু ও আয়ন হলো বিভিন্ন ধরনের রাসায়নিক কণা। তাদের গঠন ও বৈদ্যুতিক আধানের পার্থক্য পদার্থ কীভাবে গঠিত হয় তা বুঝতে সাহায্য করে।",
+    "explanation": [
+      "পরমাণু হলো কোনো মৌলের এমন ক্ষুদ্রতম একক, যা ওই মৌলের রাসায়নিক পরিচয় বজায় রাখে। পরমাণুর কেন্দ্রে প্রোটন ও সাধারণত নিউট্রন নিয়ে গঠিত নিউক্লিয়াস থাকে এবং এর চারপাশে ইলেকট্রন থাকে।",
+      "একটি সাধারণ পরমাণু বৈদ্যুতিকভাবে নিরপেক্ষ থাকে, কারণ এতে ধনাত্মক আধানযুক্ত প্রোটন ও ঋণাত্মক আধানযুক্ত ইলেকট্রনের সংখ্যা সমান।",
+      "অণু হলো রাসায়নিক বন্ধনে যুক্ত দুই বা ততোধিক পরমাণুর এমন একটি গোষ্ঠী, যার মোট বৈদ্যুতিক আধান শূন্য। পরমাণুগুলো একই মৌল অথবা ভিন্ন মৌলের হতে পারে।",
+      "কিছু মৌল অণু হিসেবে থাকে। যেমন, অক্সিজেন গ্যাসের (O₂) প্রতিটি অণুতে দুটি অক্সিজেন পরমাণু রাসায়নিক বন্ধনে যুক্ত থাকে। এটি একটি আণবিক মৌল, যৌগ নয়।",
+      "আণবিক যৌগে ভিন্ন মৌলের পরমাণু রাসায়নিক বন্ধনে যুক্ত থাকে। পানি (H₂O) এর উদাহরণ। পানির প্রতিটি অণুতে দুটি হাইড্রোজেন পরমাণু ও একটি অক্সিজেন পরমাণু থাকে।",
+      "আয়ন হলো এমন একটি পরমাণু বা পরমাণুগোষ্ঠী, যার মোট বৈদ্যুতিক আধান রয়েছে। ইলেকট্রন বর্জন বা গ্রহণের ফলে আয়ন তৈরি হয়। সাধারণ রাসায়নিক প্রক্রিয়ায় নিউক্লিয়াসে প্রোটনের সংখ্যা পরিবর্তিত হয় না।",
+      "কোনো পরমাণু বা পরমাণুগোষ্ঠী ইলেকট্রন বর্জন করলে ধনাত্মক আধানযুক্ত ক্যাটায়ন তৈরি হয়। ইলেকট্রন গ্রহণ করলে ঋণাত্মক আধানযুক্ত অ্যানায়ন তৈরি হয়।",
+      "আয়ন একটি পরমাণু অথবা একাধিক পরমাণু নিয়ে গঠিত হতে পারে। যেমন, Na⁺ ও Cl⁻ একক পরমাণুর আয়ন। অন্যদিকে, NH₄⁺ (অ্যামোনিয়াম, একটি নাইট্রোজেন ও চারটি হাইড্রোজেন পরমাণু নিয়ে গঠিত) এবং SO₄²⁻ (সালফেট) হলো বহুপরমাণুক আয়ন।",
+      "সব যৌগ অণু দিয়ে গঠিত নয়। কঠিন সোডিয়াম ক্লোরাইডে (NaCl) সোডিয়াম ও ক্লোরাইড আয়ন সুশৃঙ্খলভাবে সাজিয়ে একটি বিস্তৃত স্ফটিক জালক তৈরি করে। এর রাসায়নিক সংকেত আয়নগুলোর সরলতম পূর্ণসংখ্যার অনুপাত প্রকাশ করে; পৃথক NaCl অণু নয়।"
+    ],
+    "examples": [
+      {
+        "example": "হিলিয়াম পরমাণু (He)",
+        "explanation": "একটি নিরপেক্ষ হিলিয়াম পরমাণুতে দুটি প্রোটন ও দুটি ইলেকট্রন থাকে।"
+      },
+      {
+        "example": "অক্সিজেন গ্যাস (O₂)",
+        "explanation": "এটি একই মৌলের দুটি পরমাণু দিয়ে গঠিত একটি অণু। এটি একটি আণবিক মৌল।"
+      },
+      {
+        "example": "পানি (H₂O)",
+        "explanation": "এটি একটি আণবিক যৌগ, যার অণুতে হাইড্রোজেন ও অক্সিজেন পরমাণু রাসায়নিক বন্ধনে যুক্ত থাকে।"
+      },
+      {
+        "example": "সোডিয়াম আয়ন (Na⁺)",
+        "explanation": "সোডিয়াম পরমাণু একটি ইলেকট্রন বর্জন করলে এই ক্যাটায়ন তৈরি হয়।"
+      },
+      {
+        "example": "ক্লোরাইড আয়ন (Cl⁻)",
+        "explanation": "ক্লোরিন পরমাণু একটি ইলেকট্রন গ্রহণ করলে এই অ্যানায়ন তৈরি হয়।"
+      },
+      {
+        "example": "অ্যামোনিয়াম আয়ন (NH₄⁺)",
+        "explanation": "এটি নাইট্রোজেন ও হাইড্রোজেন পরমাণু দিয়ে গঠিত একটি ধনাত্মক আধানযুক্ত গোষ্ঠী।"
+      },
+      {
+        "example": "কঠিন সোডিয়াম ক্লোরাইড (NaCl)",
+        "explanation": "এটি সোডিয়াম ও ক্লোরাইড আয়ন দিয়ে গঠিত একটি আয়নিক যৌগ। আয়নগুলো স্ফটিক জালকে সজ্জিত থাকে; পৃথক NaCl অণু হিসেবে নয়।"
+      }
+    ],
+    "summary": "পরমাণু কোনো মৌলের রাসায়নিক পরিচয় বজায় রাখে। অণু হলো রাসায়নিক বন্ধনে যুক্ত পরমাণুর এমন একটি গোষ্ঠী, যার মোট বৈদ্যুতিক আধান শূন্য। আয়ন হলো আধানযুক্ত পরমাণু বা পরমাণুগোষ্ঠী। ক্যাটায়ন ধনাত্মক এবং অ্যানায়ন ঋণাত্মক আধানযুক্ত। কিছু মৌল ও যৌগ অণু হিসেবে থাকে, আবার সোডিয়াম ক্লোরাইডের মতো আয়নিক যৌগ স্ফটিক জালক তৈরি করে।",
+    "sections": [
+      {
+        "id": "atoms-and-molecules-32",
+        "title": "৩.২ পরমাণু ও অণু",
+        "paragraphs": [
+          "পরমাণু হলো কোনো মৌলের এমন ক্ষুদ্রতম একক, যার মধ্যে ওই মৌলের বৈশিষ্ট্যপূর্ণ রাসায়নিক পরিচয় বজায় থাকে। যেমন, নাইট্রোজেন পরমাণুতে নাইট্রোজেনের এবং অক্সিজেন পরমাণুতে অক্সিজেনের রাসায়নিক পরিচয় বজায় থাকে।",
+          "দুই বা ততোধিক পরমাণু রাসায়নিক বন্ধনের মাধ্যমে পরস্পরের সঙ্গে যুক্ত হলে অণু গঠিত হয়। একটি অণুর পরমাণুগুলো একই মৌলের অথবা ভিন্ন মৌলের হতে পারে।",
+          "একই মৌলের পরমাণুগুলো যুক্ত হলে ওই মৌলের অণু তৈরি হয়। যেমন, অক্সিজেন অণুতে (O₂) দুটি অক্সিজেন পরমাণু রাসায়নিক বন্ধনে যুক্ত থাকে। এটি একটি মৌলের অণু, যৌগের অণু নয়।",
+          "ভিন্ন মৌলের পরমাণু যুক্ত হলে যৌগের অণু তৈরি হয়। যেমন, কার্বন ডাই-অক্সাইড অণুতে (CO₂) একটি কার্বন পরমাণু দুটি অক্সিজেন পরমাণুর সঙ্গে রাসায়নিকভাবে যুক্ত থাকে।",
+          "তাই কোনো অণুতে একাধিক পরমাণু থাকলেই সেটি যৌগ হয়ে যায় না। যুক্ত পরমাণুগুলো একই মৌলের নাকি ভিন্ন মৌলের, সেটিই এখানে মূল পার্থক্য।",
+          "কিছু পদার্থ পৃথক পরমাণু হিসেবে থাকে, কিছু পদার্থ অণু হিসেবে থাকে এবং কিছু পদার্থ আয়নিক স্ফটিক জালকের মতো বিস্তৃত কাঠামো তৈরি করে। অণু ও আয়নিক যৌগের সংকেতকে একই অর্থে ব্যবহার করা উচিত নয়।"
+        ],
+        "tables": [
+          {
+            "id": "molecules-of-elements-and-compounds",
+            "title": "মৌলের অণু ও যৌগের অণু",
+            "columns": [
+              "ধরন",
+              "উপস্থিত পরমাণু",
+              "উদাহরণ",
+              "ব্যাখ্যা"
+            ],
+            "rows": [
+              [
+                "মৌলের অণু",
+                "একই মৌলের পরমাণু",
+                "O₂",
+                "দুটি অক্সিজেন পরমাণু রাসায়নিক বন্ধনে যুক্ত।"
+              ],
+              [
+                "যৌগের অণু",
+                "ভিন্ন মৌলের পরমাণু",
+                "CO₂",
+                "একটি কার্বন পরমাণু দুটি অক্সিজেন পরমাণুর সঙ্গে যুক্ত।"
+              ],
+              [
+                "যৌগের অণু",
+                "ভিন্ন মৌলের পরমাণু",
+                "H₂O",
+                "দুটি হাইড্রোজেন পরমাণু একটি অক্সিজেন পরমাণুর সঙ্গে যুক্ত।"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "নাইট্রোজেন পরমাণু (N)",
+            "explanation": "এটি নাইট্রোজেন মৌলের একটি পরমাণু এবং এতে নাইট্রোজেনের রাসায়নিক পরিচয় বজায় থাকে।"
+          },
+          {
+            "example": "অক্সিজেন অণু (O₂)",
+            "explanation": "এতে একই মৌলের দুটি পরমাণু যুক্ত থাকে। তাই এটি একটি মৌলের অণু।"
+          },
+          {
+            "example": "কার্বন ডাই-অক্সাইড অণু (CO₂)",
+            "explanation": "এতে কার্বন ও অক্সিজেনের পরমাণু রাসায়নিকভাবে যুক্ত থাকে। তাই এটি একটি যৌগের অণু।"
+          }
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "পরমাণু ও অণুর সংজ্ঞা দিতে পারা।",
+      "মৌলের অণু ও যৌগের অণুর পার্থক্য ব্যাখ্যা করতে পারা।",
+      "O₂, CO₂ ও H₂O-তে উপস্থিত পরমাণু শনাক্ত করতে পারা।",
+      "অণু ও আয়নিক স্ফটিক কাঠামোর পার্থক্য বুঝতে পারা।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-openstax-chemistry-2e-atoms-molecules-ions-2019",
+      "reference_role": "supporting_source",
+      "notes": "OpenStax Chemistry 2e, Chapter 2, Sections 2.3 and 2.4. Supports explanations of atoms, molecules, ions, cations, anions and chemical formulas."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

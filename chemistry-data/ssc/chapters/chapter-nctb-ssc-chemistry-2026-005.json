@@ -1,0 +1,32 @@
+{
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-005",
+  "curriculum_id": "nctb-ssc-chemistry-2026-english",
+  "chapter_number": 5,
+  "title_en": "Chemical Bond",
+  "title_bn": "রাসায়নিক বন্ধন",
+  "textbook_page_start": 82,
+  "textbook_page_end": 108,
+  "content_status": "indexed",
+  "topic_ids": [
+    "topic-chemical-bond-valence-electrons-001",
+    "topic-chemical-bond-valency-001",
+    "topic-chemical-bond-radicals-valencies-001",
+    "topic-chemical-bond-chemical-formulae-001",
+    "topic-chemical-bond-molecular-structural-formulae-001",
+    "topic-chemical-bond-octet-duet-rules-001",
+    "topic-chemical-bond-inert-gas-stability-001",
+    "topic-chemical-bond-chemical-bond-formation-001",
+    "topic-chemical-bond-cations-anions-001",
+    "topic-chemical-bond-ionic-bond-001",
+    "topic-chemical-bond-covalent-bond-001",
+    "topic-chemical-bond-ionic-covalent-properties-001",
+    "topic-chemical-bond-metallic-bond-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "Chapter title and printed page range."
+    }
+  ]
+}

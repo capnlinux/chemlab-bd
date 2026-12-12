@@ -1,0 +1,93 @@
+{
+  "content_id": "content-mole-mole-and-molar-volume-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Mole and Molar Volume of Gases",
+  "title_bn": "মোল ও গ্যাসের মোলার আয়তন",
+  "content_en": {
+    "definition": "A mole is the chemical counting unit containing Avogadro's number (6.023 × 10²³) of particles, and 1 mole of any gas at STP (0°C, 1 atm) occupies 22.4 L.",
+    "explanation": [
+      "6.023 × 10²³ particles (atoms, molecules, or ions) equal 1 mole. This constant is Avogadro's number (Nₐ).",
+      "Atomic or molecular mass expressed in grams equals 1 mole: 12 g C = 1 mol C, 18 g H₂O = 1 mol H₂O, 71 g Cl₂ = 1 mol Cl₂, 58.5 g NaCl = 1 mol NaCl, 249.5 g CuSO₄·5H₂O = 1 mol CuSO₄·5H₂O.",
+      "At Standard Temperature and Pressure (STP: 0°C, 1 atm), 1 mole of any gas occupies 22.4 L (molar volume).",
+      "Unified mole equation: n = w / M = V / 22.4 = N / (6.023 × 10²³)."
+    ],
+    "examples": [
+      {
+        "example": "Mass of 1 H₂O molecule",
+        "explanation": "18 g / (6.023 × 10²³) = 2.99 × 10⁻²³ g."
+      },
+      {
+        "example": "Molecules in 1 g H₂SO₄ (M = 98)",
+        "explanation": "(6.023 × 10²³) / 98 = 6.14 × 10²¹ molecules."
+      },
+      {
+        "example": "Volume of 10 g H₂ at STP (M = 2)",
+        "explanation": "n = 10 / 2 = 5 mol → V = 5 × 22.4 L = 112 L."
+      }
+    ],
+    "summary": "1 mole = molar mass in grams = 6.023 × 10²³ particles = 22.4 L gas at STP.",
+    "sections": [
+      {
+        "id": "mole-and-molar-volume",
+        "title": "Mole and Molar Volume of Gases",
+        "paragraphs": [
+          "6.023 × 10²³ particles (atoms, molecules, or ions) equal 1 mole. This constant is Avogadro's number (Nₐ).",
+          "Atomic or molecular mass expressed in grams equals 1 mole: 12 g C = 1 mol C, 18 g H₂O = 1 mol H₂O, 71 g Cl₂ = 1 mol Cl₂, 58.5 g NaCl = 1 mol NaCl, 249.5 g CuSO₄·5H₂O = 1 mol CuSO₄·5H₂O.",
+          "At Standard Temperature and Pressure (STP: 0°C, 1 atm), 1 mole of any gas occupies 22.4 L (molar volume).",
+          "Unified mole equation: n = w / M = V / 22.4 = N / (6.023 × 10²³)."
+        ]
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "কোনো পদার্থের যে পরিমাণে অ্যাভোগেড্রোর সংখ্যা (6.023 × 10²³) সংখ্যক কণা থাকে তাকে ১ মোল বলে এবং প্রমাণ অবস্থায় (0°C, 1 atm) ১ মোল গ্যাসের আয়তন 22.4 লিটার।",
+    "explanation": [
+      "6.023 × 10²³ টি পরমাণু, অণু বা আয়নে ১ মোল হয়। এই সংখ্যাটিকে অ্যাভোগেড্রোর সংখ্যা বলে।",
+      "পারমাণবিক বা আণবিক ভরকে গ্রামে প্রকাশ করলে ১ মোল পাওয়া যায়: 12 g C = 1 mol C, 18 g H₂O = 1 mol H₂O, 71 g Cl₂ = 1 mol Cl₂, 58.5 g NaCl = 1 mol NaCl, 249.5 g CuSO₄·5H₂O = 1 mol CuSO₄·5H₂O।",
+      "প্রমাণ তাপমাত্রা ও চাপে (0°C, 1 atm) ১ মোল গ্যাসীয় পদার্থের আয়তন 22.4 লিটার।",
+      "মোল সংখ্যার সমন্বিত সূত্র: n = w / M = V / 22.4 = N / (6.023 × 10²³)।"
+    ],
+    "examples": [
+      {
+        "example": "১টি H₂O অণুর ভর",
+        "explanation": "18 / (6.023 × 10²³) = 2.99 × 10⁻²³ g।"
+      },
+      {
+        "example": "1 g H₂SO₄-এ অণুর সংখ্যা",
+        "explanation": "(6.023 × 10²³) / 98 = 6.14 × 10²¹ টি অণু।"
+      },
+      {
+        "example": "প্রমাণ অবস্থায় 10 g H₂ গ্যাসের আয়তন",
+        "explanation": "n = 10 / 2 = 5 mol → V = 5 × 22.4 = 112 L।"
+      }
+    ],
+    "summary": "১ মোল = গ্রাম আণবিক ভর = 6.023 × 10²³ টি কণা = প্রমাণ অবস্থায় 22.4 L গ্যাস।",
+    "sections": [
+      {
+        "id": "mole-and-molar-volume",
+        "title": "মোল ও গ্যাসের মোলার আয়তন",
+        "paragraphs": [
+          "6.023 × 10²³ টি পরমাণু, অণু বা আয়নে ১ মোল হয়। এই সংখ্যাটিকে অ্যাভোগেড্রোর সংখ্যা বলে।",
+          "পারমাণবিক বা আণবিক ভরকে গ্রামে প্রকাশ করলে ১ মোল পাওয়া যায়: 12 g C = 1 mol C, 18 g H₂O = 1 mol H₂O, 71 g Cl₂ = 1 mol Cl₂, 58.5 g NaCl = 1 mol NaCl, 249.5 g CuSO₄·5H₂O = 1 mol CuSO₄·5H₂O।",
+          "প্রমাণ তাপমাত্রা ও চাপে (0°C, 1 atm) ১ মোল গ্যাসীয় পদার্থের আয়তন 22.4 লিটার।",
+          "মোল সংখ্যার সমন্বিত সূত্র: n = w / M = V / 22.4 = N / (6.023 × 10²³)।"
+        ]
+      }
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 111–115."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 111–115."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

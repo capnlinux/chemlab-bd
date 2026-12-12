@@ -30,3 +30,11 @@ Thumbs.db
 # Editor settings
 .vscode/
 .idea/
+
+# Local backup snapshots (preserve locally, exclude from Git)
+*.backup-*
+*.before-*
+*.audit-backup-*
+chemistry-data/periodic-table/profile-backups/
+chemistry-data/sources/backups/
+documentation/backups/

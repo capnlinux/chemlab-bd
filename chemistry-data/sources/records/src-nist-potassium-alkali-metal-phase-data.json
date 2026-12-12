@@ -1,0 +1,10 @@
+{
+  "source_id": "src-nist-potassium-alkali-metal-phase-data",
+  "source_title": "Melting Points and Boiling Points for the Alkali Metals",
+  "source_reference_type": "scientific_reference",
+  "publisher": "National Institute of Standards and Technology",
+  "publication_year": 2024,
+  "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2273.pdf",
+  "access_date": "2026-11-27",
+  "notes": "NIST Technical Note 2273. Reports recommended potassium melting point 336.84 ± 0.24 K and normal boiling point 1031.45 ± 0.7 K. The report discusses variation among experimental determinations."
+}

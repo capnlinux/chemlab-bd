@@ -1,0 +1,53 @@
+{
+  "element_id": "element-079",
+  "atomic_number": 79,
+  "symbol": "Au",
+  "name_en": "Gold",
+  "name_bn": "সোনা",
+  "group": 11,
+  "period": 6,
+  "block": "d",
+  "element_category": "transition_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "196.966570"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Xe] 4f14 5d10 6s1"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    1
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for standard atomic weight and its uncertainty."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-gold-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 196.966570(4); uncertainty ±0.000004.",
+    "The ground-state electron configuration is retained as reported; gold is an exception to the simple Aufbau filling sequence.",
+    "Scientific record requires review before publication."
+  ]
+}

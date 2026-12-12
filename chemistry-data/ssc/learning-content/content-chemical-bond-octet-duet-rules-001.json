@@ -1,0 +1,253 @@
+{
+  "content_id": "content-chemical-bond-octet-duet-rules-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Octet and Duet Rules",
+  "title_bn": "অষ্টক ও দুই-এর নিয়ম",
+  "content_en": {
+    "definition": "The octet rule describes the tendency of atoms to attain eight electrons in their outermost shell through electron transfer or sharing. The duet rule describes stability associated with two electrons in the first shell.",
+    "explanation": [
+      "In the introductory model used in this chapter, atoms tend to attain an electronic arrangement similar to that of a nearby noble gas.",
+      "In methane (CH₄), the carbon atom shares electrons with four hydrogen atoms. Four shared pairs surround carbon, giving it an octet in the model. Each hydrogen has access to one shared pair and attains a duet.",
+      "The textbook discusses the duet rule as a broader description of atoms having one or more pairs of electrons in their outermost energy level. In standard chemistry, however, the duet rule specifically refers to a stable two-electron first shell, as in hydrogen's bonding arrangement and helium.",
+      "The octet rule is a useful introductory model, not a universal law. The textbook illustrates this with BeCl₂ and BF₃: the central Be atom has four electrons around it in the simplified model, while the central B atom has six. These are electron-deficient examples.",
+      "The textbook also notes that elements 1–20 generally follow the octet and duet patterns discussed in this section. This should not be interpreted as a rule that predicts every compound or every bonding arrangement."
+    ],
+    "examples": [
+      {
+        "example": "Methane (CH₄)",
+        "explanation": "Carbon is surrounded by four shared electron pairs, giving it an octet; each hydrogen participates in one shared pair."
+      },
+      {
+        "example": "Beryllium chloride (BeCl₂)",
+        "explanation": "In the simplified textbook model, the central beryllium atom has four electrons around it, so it does not complete an octet."
+      },
+      {
+        "example": "Boron trifluoride (BF₃)",
+        "explanation": "In the simplified textbook model, the central boron atom has six electrons around it, illustrating an incomplete octet."
+      }
+    ],
+    "summary": "The octet and duet rules are introductory models for understanding stable electron arrangements. Methane illustrates shared electron pairs, while BeCl₂ and BF₃ show that an octet is not universal.",
+    "sections": [
+      {
+        "id": "octet-duet-rules",
+        "title": "Octet and Duet Rules",
+        "paragraphs": [
+          "In the introductory model used in this chapter, atoms tend to attain an electronic arrangement similar to that of a nearby noble gas.",
+          "In methane (CH₄), the carbon atom shares electrons with four hydrogen atoms. Four shared pairs surround carbon, giving it an octet in the model. Each hydrogen has access to one shared pair and attains a duet.",
+          "The textbook discusses the duet rule as a broader description of atoms having one or more pairs of electrons in their outermost energy level. In standard chemistry, however, the duet rule specifically refers to a stable two-electron first shell, as in hydrogen's bonding arrangement and helium.",
+          "The octet rule is a useful introductory model, not a universal law. The textbook illustrates this with BeCl₂ and BF₃: the central Be atom has four electrons around it in the simplified model, while the central B atom has six. These are electron-deficient examples.",
+          "The textbook also notes that elements 1–20 generally follow the octet and duet patterns discussed in this section. This should not be interpreted as a rule that predicts every compound or every bonding arrangement."
+        ],
+        "tables": [
+          {
+            "id": "table-5-06-octet-duet-examples",
+            "title": "Application of Octet and Duet Rules in Textbook Molecules",
+            "columns": [
+              "Molecule",
+              "Atom Observed",
+              "Valence Electron Pairs",
+              "Total Valence Electrons",
+              "Rule Satisfied"
+            ],
+            "rows": [
+              [
+                "CH₄ (Figure 5.02)",
+                "Central C",
+                "4 pairs",
+                "8 electrons",
+                "Both Octet and Duet rules"
+              ],
+              [
+                "CH₄ (Figure 5.02)",
+                "Each H",
+                "1 pair",
+                "2 electrons",
+                "Duet rule (He configuration)"
+              ],
+              [
+                "BeCl₂",
+                "Central Be",
+                "2 pairs",
+                "4 electrons",
+                "Duet rule (exception to Octet)"
+              ],
+              [
+                "BeCl₂",
+                "Each Cl",
+                "4 pairs",
+                "8 electrons",
+                "Both Octet and Duet rules"
+              ],
+              [
+                "BF₃",
+                "Central B",
+                "3 pairs",
+                "6 electrons",
+                "Duet rule (exception to Octet)"
+              ],
+              [
+                "BF₃",
+                "Each F",
+                "4 pairs",
+                "8 electrons",
+                "Both Octet and Duet rules"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "Methane (CH₄)",
+            "explanation": "Carbon is surrounded by four shared electron pairs, giving it an octet; each hydrogen participates in one shared pair."
+          },
+          {
+            "example": "Beryllium chloride (BeCl₂)",
+            "explanation": "In the simplified textbook model, the central beryllium atom has four electrons around it, so it does not complete an octet."
+          },
+          {
+            "example": "Boron trifluoride (BF₃)",
+            "explanation": "In the simplified textbook model, the central boron atom has six electrons around it, illustrating an incomplete octet."
+          }
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "Explain the octet rule and the conventional duet rule.",
+      "Use methane to describe shared electron pairs.",
+      "Identify the incomplete-octet examples BeCl₂ and BF₃.",
+      "Recognise the limitations of the octet rule."
+    ]
+  },
+  "content_bn": {
+    "definition": "অষ্টক নিয়ম অনুসারে পরমাণু ইলেকট্রন গ্রহণ, বর্জন বা ভাগাভাগির মাধ্যমে সর্ববহিঃস্থ শক্তিস্তরে আটটি ইলেকট্রন অর্জনের প্রবণতা দেখায়। দুই-এর নিয়ম প্রথম শক্তিস্তরে দুটি ইলেকট্রন থাকার স্থায়িত্ব বোঝায়।",
+    "explanation": [
+      "এই অধ্যায়ের প্রাথমিক মডেল অনুসারে পরমাণু নিকটবর্তী নিষ্ক্রিয় গ্যাসের মতো ইলেকট্রন বিন্যাস অর্জনের প্রবণতা দেখায়।",
+      "মিথেন (CH₄) অণুতে কার্বন পরমাণু চারটি হাইড্রোজেন পরমাণুর সঙ্গে ইলেকট্রন ভাগাভাগি করে। সরল মডেলে কার্বনের চারপাশে চার জোড়া ইলেকট্রন থাকে, অর্থাৎ অষ্টক পূর্ণ হয়। প্রতিটি হাইড্রোজেন একটি ভাগাভাগি করা ইলেকট্রন জোড়ার মাধ্যমে দুই ইলেকট্রনের বিন্যাস পায়।",
+      "পাঠ্যবইয়ে দুই-এর নিয়মকে সর্ববহিঃস্থ শক্তিস্তরে এক বা একাধিক ইলেকট্রন জোড়া থাকার বিস্তৃত ধারণা হিসেবে আলোচনা করা হয়েছে। তবে প্রচলিত রসায়নে দুই-এর নিয়ম বলতে বিশেষভাবে প্রথম শক্তিস্তরে দুটি ইলেকট্রনের স্থায়িত্ব বোঝায়, যেমন হাইড্রোজেনের বন্ধন বিন্যাস ও হিলিয়ামের ক্ষেত্রে।",
+      "অষ্টক নিয়ম একটি কার্যকর প্রাথমিক মডেল, সর্বজনীন সূত্র নয়। পাঠ্যবইয়ে BeCl₂ ও BF₃-এর উদাহরণ দিয়ে এর সীমাবদ্ধতা দেখানো হয়েছে। সরল মডেলে BeCl₂-এর কেন্দ্রীয় Be পরমাণুর চারপাশে চারটি এবং BF₃-এর কেন্দ্রীয় B পরমাণুর চারপাশে ছয়টি ইলেকট্রন থাকে।",
+      "পাঠ্যবইয়ে আরও বলা হয়েছে, ১–২০ পারমাণবিক সংখ্যার মৌলগুলো সাধারণত এই অধ্যায়ে আলোচিত অষ্টক ও দুই-এর বিন্যাস অনুসরণ করে। তবে এই প্রবণতাকে সব যৌগ ও সব বন্ধনের জন্য অব্যর্থ নিয়ম হিসেবে ধরা যাবে না।"
+    ],
+    "examples": [
+      {
+        "example": "মিথেন (CH₄)",
+        "explanation": "কার্বনের চারপাশে চার জোড়া ভাগাভাগি করা ইলেকট্রন থাকে, ফলে অষ্টক পূর্ণ হয়; প্রতিটি হাইড্রোজেন একটি ভাগাভাগি করা জোড়ায় অংশ নেয়।"
+      },
+      {
+        "example": "বেরিলিয়াম ক্লোরাইড (BeCl₂)",
+        "explanation": "পাঠ্যবইয়ের সরল মডেলে কেন্দ্রীয় বেরিলিয়াম পরমাণুর চারপাশে চারটি ইলেকট্রন থাকে; তাই এর অষ্টক পূর্ণ হয় না।"
+      },
+      {
+        "example": "বোরন ট্রাইফ্লোরাইড (BF₃)",
+        "explanation": "পাঠ্যবইয়ের সরল মডেলে কেন্দ্রীয় বোরন পরমাণুর চারপাশে ছয়টি ইলেকট্রন থাকে; এটি অসম্পূর্ণ অষ্টকের উদাহরণ।"
+      }
+    ],
+    "summary": "অষ্টক ও দুই-এর নিয়ম স্থিতিশীল ইলেকট্রন বিন্যাস বোঝার প্রাথমিক মডেল। মিথেন ভাগাভাগি করা ইলেকট্রন জোড়ার উদাহরণ এবং BeCl₂ ও BF₃ দেখায় যে অষ্টক নিয়ম সর্বজনীন নয়।",
+    "sections": [
+      {
+        "id": "octet-duet-rules",
+        "title": "অষ্টক ও দুই-এর নিয়ম",
+        "paragraphs": [
+          "এই অধ্যায়ের প্রাথমিক মডেল অনুসারে পরমাণু নিকটবর্তী নিষ্ক্রিয় গ্যাসের মতো ইলেকট্রন বিন্যাস অর্জনের প্রবণতা দেখায়।",
+          "মিথেন (CH₄) অণুতে কার্বন পরমাণু চারটি হাইড্রোজেন পরমাণুর সঙ্গে ইলেকট্রন ভাগাভাগি করে। সরল মডেলে কার্বনের চারপাশে চার জোড়া ইলেকট্রন থাকে, অর্থাৎ অষ্টক পূর্ণ হয়। প্রতিটি হাইড্রোজেন একটি ভাগাভাগি করা ইলেকট্রন জোড়ার মাধ্যমে দুই ইলেকট্রনের বিন্যাস পায়।",
+          "পাঠ্যবইয়ে দুই-এর নিয়মকে সর্ববহিঃস্থ শক্তিস্তরে এক বা একাধিক ইলেকট্রন জোড়া থাকার বিস্তৃত ধারণা হিসেবে আলোচনা করা হয়েছে। তবে প্রচলিত রসায়নে দুই-এর নিয়ম বলতে বিশেষভাবে প্রথম শক্তিস্তরে দুটি ইলেকট্রনের স্থায়িত্ব বোঝায়, যেমন হাইড্রোজেনের বন্ধন বিন্যাস ও হিলিয়ামের ক্ষেত্রে।",
+          "অষ্টক নিয়ম একটি কার্যকর প্রাথমিক মডেল, সর্বজনীন সূত্র নয়। পাঠ্যবইয়ে BeCl₂ ও BF₃-এর উদাহরণ দিয়ে এর সীমাবদ্ধতা দেখানো হয়েছে। সরল মডেলে BeCl₂-এর কেন্দ্রীয় Be পরমাণুর চারপাশে চারটি এবং BF₃-এর কেন্দ্রীয় B পরমাণুর চারপাশে ছয়টি ইলেকট্রন থাকে।",
+          "পাঠ্যবইয়ে আরও বলা হয়েছে, ১–২০ পারমাণবিক সংখ্যার মৌলগুলো সাধারণত এই অধ্যায়ে আলোচিত অষ্টক ও দুই-এর বিন্যাস অনুসরণ করে। তবে এই প্রবণতাকে সব যৌগ ও সব বন্ধনের জন্য অব্যর্থ নিয়ম হিসেবে ধরা যাবে না।"
+        ],
+        "tables": [
+          {
+            "id": "table-5-06-octet-duet-examples",
+            "title": "পাঠ্যবইয়ের অণুসমূহে অষ্টক ও দুই-এর নিয়মের প্রয়োগ",
+            "columns": [
+              "অণু",
+              "বিবেচ্য পরমাণু",
+              "যোজ্যতা ইলেকট্রন জোড়া",
+              "মোট যোজ্যতা ইলেকট্রন",
+              "অনুসৃত নিয়ম"
+            ],
+            "rows": [
+              [
+                "CH₄ (চিত্র ৫.০২)",
+                "কেন্দ্রীয় C",
+                "৪ জোড়া",
+                "৮টি ইলেকট্রন",
+                "অষ্টক ও দুই-এর উভয় নিয়ম"
+              ],
+              [
+                "CH₄ (চিত্র ৫.০২)",
+                "প্রতিটি H",
+                "১ জোড়া",
+                "২টি ইলেকট্রন",
+                "দুই-এর নিয়ম (He বিন্যাস)"
+              ],
+              [
+                "BeCl₂",
+                "কেন্দ্রীয় Be",
+                "২ জোড়া",
+                "৪টি ইলেকট্রন",
+                "দুই-এর নিয়ম (অষ্টকের ব্যতিক্রম)"
+              ],
+              [
+                "BeCl₂",
+                "প্রতিটি Cl",
+                "৪ জোড়া",
+                "৮টি ইলেকট্রন",
+                "অষ্টক ও দুই-এর উভয় নিয়ম"
+              ],
+              [
+                "BF₃",
+                "কেন্দ্রীয় B",
+                "৩ জোড়া",
+                "৬টি ইলেকট্রন",
+                "দুই-এর নিয়ম (অষ্টকের ব্যতিক্রম)"
+              ],
+              [
+                "BF₃",
+                "প্রতিটি F",
+                "৪ জোড়া",
+                "৮টি ইলেকট্রন",
+                "অষ্টক ও দুই-এর উভয় নিয়ম"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "মিথেন (CH₄)",
+            "explanation": "কার্বনের চারপাশে চার জোড়া ভাগাভাগি করা ইলেকট্রন থাকে, ফলে অষ্টক পূর্ণ হয়; প্রতিটি হাইড্রোজেন একটি ভাগাভাগি করা জোড়ায় অংশ নেয়।"
+          },
+          {
+            "example": "বেরিলিয়াম ক্লোরাইড (BeCl₂)",
+            "explanation": "পাঠ্যবইয়ের সরল মডেলে কেন্দ্রীয় বেরিলিয়াম পরমাণুর চারপাশে চারটি ইলেকট্রন থাকে; তাই এর অষ্টক পূর্ণ হয় না।"
+          },
+          {
+            "example": "বোরন ট্রাইফ্লোরাইড (BF₃)",
+            "explanation": "পাঠ্যবইয়ের সরল মডেলে কেন্দ্রীয় বোরন পরমাণুর চারপাশে ছয়টি ইলেকট্রন থাকে; এটি অসম্পূর্ণ অষ্টকের উদাহরণ।"
+          }
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "অষ্টক নিয়ম ও প্রচলিত দুই-এর নিয়ম ব্যাখ্যা করতে পারা।",
+      "মিথেনের উদাহরণ দিয়ে ভাগাভাগি করা ইলেকট্রন জোড়া ব্যাখ্যা করতে পারা।",
+      "অসম্পূর্ণ অষ্টকের উদাহরণ BeCl₂ ও BF₃ শনাক্ত করতে পারা।",
+      "অষ্টক নিয়মের সীমাবদ্ধতা বুঝতে পারা।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": "90-91",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 5, Section octet-duet-rules. Original supplementary explanation; textbook used for coverage and verification."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": "90-91",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, অধ্যায় ৫, Section octet-duet-rules. Original supplementary explanation; textbook used for coverage and verification."
+    }
+  ],
+  "verification_status": "image_verification_pending",
+  "publication_status": "draft"
+}

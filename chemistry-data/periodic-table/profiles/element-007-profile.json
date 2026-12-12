@@ -1,0 +1,338 @@
+{
+  "profile_id": "element-007-profile",
+  "element_id": "element-007",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "nitrogen-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Gas",
+      "value_type": "qualitative",
+      "conditions": "At 20 °C and approximately 1 atm.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-nitrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "nitrogen-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Colourless, odourless gas",
+      "value_type": "qualitative",
+      "conditions": "Nitrogen gas under ordinary conditions.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-nitrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "nitrogen-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "63.3",
+      "value_type": "quantitative",
+      "conditions": "Reported experimental fusion temperature; pressure condition is not specified in the cited record.",
+      "source_references": [
+        {
+          "source_id": "src-nist-nitrogen-phase-data",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "K",
+      "notes": "Representative NIST experimental value. RSC independently reports 63.2 K."
+    },
+    {
+      "property_id": "nitrogen-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "77.34",
+      "value_type": "quantitative",
+      "conditions": "Normal boiling-point value; approximately 1 atm.",
+      "source_references": [
+        {
+          "source_id": "src-nist-nitrogen-phase-data",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "K",
+      "notes": "Representative value near the normal boiling point."
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "nitrogen-triple-bond",
+      "title_en": "Triple covalent bond in nitrogen",
+      "content_en": "A nitrogen molecule (N₂) contains two nitrogen atoms joined by a triple covalent bond. This strong bond makes nitrogen gas relatively unreactive under ordinary conditions.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-nitrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "নাইট্রোজেনে ত্রিসমযোজী বন্ধন",
+      "content_bn": "একটি নাইট্রোজেন অণুতে (N₂) দুটি নাইট্রোজেন পরমাণু ত্রিসমযোজী বন্ধনের মাধ্যমে যুক্ত থাকে। এই বন্ধন অত্যন্ত শক্তিশালী হওয়ায় সাধারণ অবস্থায় নাইট্রোজেন গ্যাস তুলনামূলকভাবে কম সক্রিয় থাকে।"
+    },
+    {
+      "claim_id": "nitrogen-oxidation-states",
+      "title_en": "Variable oxidation states",
+      "content_en": "Nitrogen exhibits several oxidation states in its compounds, ranging from −3 to +5. Its oxidation state depends on the chemical environment and the atoms bonded to it.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-nitrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পরিবর্তনশীল জারণ অবস্থা",
+      "content_bn": "নাইট্রোজেন তার বিভিন্ন যৌগে একাধিক জারণ অবস্থা প্রদর্শন করে, যার পরিসর −3 থেকে +5 পর্যন্ত। কোন জারণ অবস্থা দেখা যাবে, তা নির্ভর করে রাসায়নিক পরিবেশ এবং নাইট্রোজেনের সঙ্গে যুক্ত পরমাণুগুলোর ওপর।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "nitrogen-application-fertiliser",
+      "application_category": "agricultural",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "nitrogen-use-fertilisers",
+        "title_en": "Nitrogen compounds in fertilisers",
+        "content_en": "Nitrogen-containing compounds are important ingredients in many agricultural fertilisers. Plants use available nitrogen compounds to build proteins, nucleic acids and other essential molecules. These applications involve nitrogen compounds rather than atmospheric nitrogen gas directly.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-nitrogen-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-noaa-nitrogen-cycle",
+            "reference_role": "scientific_clarification"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "সারে নাইট্রোজেনের যৌগ",
+        "content_bn": "নাইট্রোজেনযুক্ত যৌগ অনেক কৃষি সারের গুরুত্বপূর্ণ উপাদান। উদ্ভিদ সহজলভ্য নাইট্রোজেন যৌগ ব্যবহার করে প্রোটিন, নিউক্লিক অ্যাসিড এবং অন্যান্য প্রয়োজনীয় অণু তৈরি করে। এসব ক্ষেত্রে সরাসরি বায়ুমণ্ডলীয় নাইট্রোজেন গ্যাস নয়, বরং নাইট্রোজেনের যৌগ ব্যবহার করা হয়।"
+      }
+    },
+    {
+      "application_id": "nitrogen-application-inert-atmosphere",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "nitrogen-use-inert-atmosphere",
+        "title_en": "Protective inert atmosphere",
+        "content_en": "Nitrogen gas is used to provide protective atmospheres in some industrial processes and food packaging. Its relatively low reactivity under ordinary conditions helps limit unwanted reactions with oxygen.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-nitrogen-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "নিষ্ক্রিয় সুরক্ষামূলক পরিবেশ",
+        "content_bn": "কিছু শিল্পপ্রক্রিয়া এবং খাদ্য প্যাকেজিংয়ে সুরক্ষামূলক পরিবেশ তৈরি করতে নাইট্রোজেন গ্যাস ব্যবহার করা হয়। সাধারণ অবস্থায় এর তুলনামূলক কম রাসায়নিক সক্রিয়তা অক্সিজেনের সঙ্গে অনাকাঙ্ক্ষিত বিক্রিয়া সীমিত রাখতে সাহায্য করে।"
+      }
+    },
+    {
+      "application_id": "nitrogen-application-liquid-cooling",
+      "application_category": "scientific",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "nitrogen-use-liquid-cooling",
+        "title_en": "Liquid nitrogen for cooling",
+        "content_en": "Liquid nitrogen is used as a very low-temperature cooling medium in scientific and industrial applications. Its normal boiling temperature is approximately 77 K.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-nitrogen-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-nist-nitrogen-phase-data",
+            "reference_role": "scientific_clarification"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "শীতলীকরণে তরল নাইট্রোজেন",
+        "content_bn": "বৈজ্ঞানিক ও শিল্পক্ষেত্রে অত্যন্ত নিম্ন তাপমাত্রার শীতলকারী মাধ্যম হিসেবে তরল নাইট্রোজেন ব্যবহৃত হয়। স্বাভাবিক স্ফুটনাঙ্কে এর তাপমাত্রা প্রায় ৭৭ K।"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "nitrogen-discovery-1772",
+      "title_en": "Daniel Rutherford's investigation",
+      "content_en": "In 1772, Scottish physician Daniel Rutherford described an air component that did not support combustion or respiration. His experiments contributed to the identification of nitrogen as a distinct component of air. Other scientists were investigating the composition of air during the same period.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-nitrogen-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "ড্যানিয়েল রাদারফোর্ডের গবেষণা",
+      "content_bn": "১৭৭২ সালে স্কটিশ চিকিৎসক ড্যানিয়েল রাদারফোর্ড বায়ুর এমন একটি উপাদান বর্ণনা করেন, যা দহন বা শ্বসনকে সমর্থন করে না। তাঁর পরীক্ষাগুলো বায়ুর একটি স্বতন্ত্র উপাদান হিসেবে নাইট্রোজেনকে শনাক্ত করতে সাহায্য করে। একই সময়ে আরও কয়েকজন বিজ্ঞানী বায়ুর গঠন নিয়ে গবেষণা করছিলেন।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "nitrogen-biological-molecules",
+      "title_en": "Nitrogen in living organisms",
+      "content_en": "Nitrogen is an essential component of amino acids, proteins and nucleic acids such as DNA and RNA. It is therefore necessary for the structure and function of living organisms.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-nitrogen-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-noaa-nitrogen-cycle",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "জীবদেহের অণুতে নাইট্রোজেন",
+      "content_bn": "অ্যামিনো অ্যাসিড, প্রোটিন এবং DNA ও RNA-এর মতো নিউক্লিক অ্যাসিডের অপরিহার্য উপাদান হলো নাইট্রোজেন। তাই জীবদেহের গঠন ও কার্যক্রমের জন্য এটি প্রয়োজনীয়।"
+    },
+    {
+      "claim_id": "nitrogen-plant-uptake",
+      "title_en": "Nitrogen uptake by plants",
+      "content_en": "Plants generally absorb nitrogen from soil in inorganic forms such as nitrate and ammonium ions. They use this nitrogen to synthesise organic molecules needed for growth.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-noaa-nitrogen-cycle",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "উদ্ভিদের নাইট্রোজেন শোষণ",
+      "content_bn": "উদ্ভিদ সাধারণত মাটি থেকে নাইট্রেট ও অ্যামোনিয়াম আয়নের মতো অজৈব রূপে নাইট্রোজেন শোষণ করে। বৃদ্ধির জন্য প্রয়োজনীয় জৈব অণু সংশ্লেষণে তারা এই নাইট্রোজেন ব্যবহার করে।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "nitrogen-atmospheric-abundance",
+      "title_en": "Nitrogen in Earth's atmosphere",
+      "content_en": "Nitrogen gas makes up approximately 78% of Earth's atmosphere by volume. Most atmospheric nitrogen exists as N₂, which is relatively unreactive under ordinary conditions.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-nitrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পৃথিবীর বায়ুমণ্ডলে নাইট্রোজেন",
+      "content_bn": "আয়তনের হিসাবে পৃথিবীর বায়ুমণ্ডলের প্রায় ৭৮ শতাংশ নাইট্রোজেন গ্যাস। বায়ুমণ্ডলের অধিকাংশ নাইট্রোজেন N₂ অণু হিসেবে থাকে, যা সাধারণ অবস্থায় তুলনামূলকভাবে কম রাসায়নিক সক্রিয়।"
+    },
+    {
+      "claim_id": "nitrogen-cycle",
+      "title_en": "The nitrogen cycle",
+      "content_en": "Nitrogen moves between the atmosphere, soil, water and living organisms through the nitrogen cycle. Important processes include nitrogen fixation, assimilation by plants, ammonification, nitrification and denitrification. These processes make nitrogen available in different chemical forms and return some nitrogen to the atmosphere.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-noaa-nitrogen-cycle",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "নাইট্রোজেন চক্র",
+      "content_bn": "নাইট্রোজেন চক্রের মাধ্যমে নাইট্রোজেন বায়ুমণ্ডল, মাটি, পানি এবং জীবজগতের মধ্যে চলাচল করে। এর গুরুত্বপূর্ণ প্রক্রিয়াগুলোর মধ্যে রয়েছে নাইট্রোজেন স্থিতিকরণ, উদ্ভিদের মাধ্যমে আত্তীকরণ, অ্যামোনিফিকেশন, নাইট্রিফিকেশন এবং ডিনাইট্রিফিকেশন। এসব প্রক্রিয়ায় নাইট্রোজেন বিভিন্ন রাসায়নিক রূপে জীবের ব্যবহারের উপযোগী হয় এবং এর কিছু অংশ আবার বায়ুমণ্ডলে ফিরে যায়।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "nitrogen-air-majority",
+      "title_en": "The major component of air",
+      "content_en": "Although oxygen is essential for human respiration, nitrogen is the most abundant gas in Earth's atmosphere, making up approximately 78% of its volume.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-nitrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "বায়ুর প্রধান উপাদান",
+      "content_bn": "মানুষের শ্বসনের জন্য অক্সিজেন অপরিহার্য হলেও পৃথিবীর বায়ুমণ্ডলে সবচেয়ে বেশি পরিমাণে রয়েছে নাইট্রোজেন। বায়ুমণ্ডলের আয়তনের প্রায় ৭৮ শতাংশই নাইট্রোজেন।"
+    },
+    {
+      "claim_id": "nitrogen-liquid-temperature",
+      "title_en": "Liquid nitrogen is extremely cold",
+      "content_en": "At normal atmospheric pressure, nitrogen becomes liquid at temperatures close to 77 K, or about −196 °C.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-nist-nitrogen-phase-data",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "তরল নাইট্রোজেনের অত্যন্ত নিম্ন তাপমাত্রা",
+      "content_bn": "স্বাভাবিক বায়ুমণ্ডলীয় চাপে প্রায় ৭৭ K বা −১৯৬ °C তাপমাত্রায় নাইট্রোজেন তরলে পরিণত হয়।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "nitrogen-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "নাইট্রোজেনের ইলেকট্রন বিন্যাস ও রাসায়নিক ধর্ম",
+      "content_bn": "নাইট্রোজেনের পারমাণবিক সংখ্যা ৭। তাই একটি নিরপেক্ষ নাইট্রোজেন পরমাণুতে ৭টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস ১s² ২s² ২p³ এবং শক্তিস্তর বিন্যাস ২, ৫। বহিঃস্থ শক্তিস্তরে ৫টি ইলেকট্রন থাকায় নাইট্রোজেন সাধারণত সমযোজী বন্ধন গঠন করে। নাইট্রোজেনের দুটি পরমাণু তিন জোড়া ইলেকট্রন ভাগাভাগি করে N₂ অণুতে ত্রিবন্ধন গঠন করে। বায়ুমণ্ডলের প্রায় ৭৮ শতাংশ নাইট্রোজেন গ্যাস। জীবদেহের প্রোটিন ও নিউক্লিক অ্যাসিডেও নাইট্রোজেন থাকে।",
+      "content_en": "Nitrogen has atomic number 7 and seven electrons in a neutral atom. Its electron configuration is 1s² 2s² 2p³, with shell distribution 2,5. It has five outer-shell electrons and forms covalent bonds. Two nitrogen atoms share three pairs of electrons to form the triple bond in N₂. Nitrogen gas makes up approximately 78% of Earth's atmosphere. Nitrogen is also present in proteins and nucleic acids.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-nitrogen-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-noaa-nitrogen-cycle",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "shell_distribution",
+        "valence_electrons",
+        "covalent_bonding",
+        "triple_bond",
+        "nitrogen_cycle"
+      ]
+    }
+  ]
+}

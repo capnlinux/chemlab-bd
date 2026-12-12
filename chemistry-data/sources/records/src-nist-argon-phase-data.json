@@ -1,0 +1,9 @@
+{
+  "source_id": "src-nist-argon-phase-data",
+  "source_title": "Argon: Phase Change Data",
+  "source_reference_type": "scientific_reference",
+  "publisher": "National Institute of Standards and Technology",
+  "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7440371&Mask=E",
+  "access_date": "2026-11-27",
+  "notes": "NIST Chemistry WebBook phase-change data. Reports fusion temperature 83.8 K with TRC-assigned uncertainty 0.3 K; boiling measurements include 87.5 K with uncertainty 0.3 K and 87.28 K with uncertainty 0.02 K. Retain measurement-specific values and uncertainties."
+}

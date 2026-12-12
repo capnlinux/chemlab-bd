@@ -1,6 +1,11 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import './App.css'
 import SilverChlorideLab from './components/experiments/SilverChlorideLab'
+import ChapterExplorer from './components/curriculum/ChapterExplorer'
+import PeriodicTable from './components/periodic-table/PeriodicTable'
+import AskChemLab from './components/tutor/AskChemLab'
+import FloatingTutor from './components/tutor/FloatingTutor'
+import ScientistGuides from './components/scientists/ScientistGuides'
 
 const experiments = [
   {
@@ -32,8 +37,47 @@ const experiments = [
   },
 ]
 
+function getPageFromHash() {
+  const page = window.location.hash.slice(1)
+  const validPages = [
+    'dashboard',
+    'tutor',
+    'scientist-guides',
+    'chapters',
+    'periodic-table',
+    'experiments',
+    'progress',
+  ]
+
+  return validPages.includes(page) ? page : 'dashboard'
+}
+
 function App() {
   const [activeExperiment, setActiveExperiment] = useState(null)
+  const [activePage, setActivePage] = useState(getPageFromHash)
+  const [language, setLanguage] = useState('en')
+
+  useEffect(() => {
+    const syncPageWithUrl = () => {
+      setActivePage(getPageFromHash())
+      setActiveExperiment(null)
+    }
+
+    window.addEventListener('hashchange', syncPageWithUrl)
+
+    return () => {
+      window.removeEventListener('hashchange', syncPageWithUrl)
+    }
+  }, [])
+
+  const navigateTo = (page) => {
+    setActivePage(page)
+    setActiveExperiment(null)
+
+    if (window.location.hash !== `#${page}`) {
+      window.location.hash = page
+    }
+  }
 
   return (
     <div className="app">
@@ -42,28 +86,79 @@ function App() {
           <span className="brand-icon">⚗</span>
           <div>
             <h2>ChemLab BD</h2>
-            <p>Virtual Chemistry Lab</p>
+            <p>রসায়ন ল্যাব</p>
           </div>
         </div>
 
         <nav>
           <p className="nav-label">MENU</p>
-          <a
-            className={`nav-item ${!activeExperiment ? 'active' : ''}`}
-            href="#dashboard"
-            onClick={() => setActiveExperiment(null)}
+
+          <button
+            className={`nav-item ${activePage === 'dashboard' ? 'active' : ''}`}
+            onClick={() => {
+              navigateTo('dashboard')
+              setActiveExperiment(null)
+            }}
           >
             ▦ Dashboard
-          </a>
-          <a
-            className={`nav-item ${activeExperiment ? 'active' : ''}`}
-            href="#experiments"
-            onClick={() => setActiveExperiment(null)}
+          </button>
+
+          <button
+            className={`nav-item ${activePage === 'tutor' ? 'active' : ''}`}
+            onClick={() => {
+              navigateTo('tutor')
+              setActiveExperiment(null)
+            }}
+          >
+            💬 Ask ChemLab
+          </button>
+
+          <button
+            className={`nav-item ${activePage === 'scientist-guides' ? 'active' : ''}`}
+            onClick={() => navigateTo('scientist-guides')}
+          >
+            🧑‍🔬 Scientist Guides
+          </button>
+
+          <button
+            className={`nav-item ${activePage === 'chapters' ? 'active' : ''}`}
+            onClick={() => {
+              navigateTo('chapters')
+              setActiveExperiment(null)
+            }}
+          >
+            📚 Chapters
+          </button>
+
+          <button
+            className={`nav-item ${activePage === 'periodic-table' ? 'active' : ''}`}
+            onClick={() => {
+              navigateTo('periodic-table')
+              setActiveExperiment(null)
+            }}
+          >
+            ⚛ Periodic Table
+          </button>
+
+          <button
+            className={`nav-item ${activePage === 'experiments' ? 'active' : ''}`}
+            onClick={() => {
+              navigateTo('experiments')
+              setActiveExperiment(null)
+            }}
           >
             🧪 Experiments
-          </a>
-          <a className="nav-item" href="#categories">📚 Categories</a>
-          <a className="nav-item" href="#progress">📊 My Progress</a>
+          </button>
+
+          <button
+            className={`nav-item ${activePage === 'progress' ? 'active' : ''}`}
+            onClick={() => {
+              navigateTo('progress')
+              setActiveExperiment(null)
+            }}
+          >
+            📊 My Progress
+          </button>
         </nav>
 
         <div className="sidebar-footer">
@@ -73,17 +168,42 @@ function App() {
       </aside>
 
       <main className="main-content">
+            <header className="topbar">
+              <span>SSC Chemistry / Virtual Laboratory</span>
+              <div className="language-switch" role="group" aria-label="Select language">
+                <button
+                  type="button"
+                  className={language === 'en' ? 'language-option active' : 'language-option'}
+                  onClick={() => setLanguage('en')}
+                  aria-pressed={language === 'en'}
+                >
+                  English
+                </button>
+                <button
+                  type="button"
+                  className={language === 'bn' ? 'language-option active' : 'language-option'}
+                  onClick={() => setLanguage('bn')}
+                  aria-pressed={language === 'bn'}
+                >
+                  বাংলা
+                </button>
+              </div>
+            </header>
+
         {activeExperiment === 'silver-chloride' ? (
           <SilverChlorideLab
             onBack={() => setActiveExperiment(null)}
           />
+        ) : activePage === 'tutor' ? (
+          <AskChemLab language={language} />
+        ) : activePage === 'scientist-guides' ? (
+          <ScientistGuides language={language} />
+        ) : activePage === 'chapters' ? (
+          <ChapterExplorer language={language} />
+        ) : activePage === 'periodic-table' ? (
+          <PeriodicTable language={language} />
         ) : (
           <>
-            <header className="topbar">
-              <span>SSC Chemistry / Virtual Laboratory</span>
-              <span className="language">EN / বাংলা</span>
-            </header>
-
             <section className="welcome" id="dashboard">
               <div>
                 <p className="eyebrow">WELCOME TO CHEMLAB BD</p>
@@ -166,6 +286,7 @@ function App() {
           </>
         )}
       </main>
+          <FloatingTutor language={language} activePage={activePage} activeExperiment={activeExperiment} />
     </div>
   )
 }

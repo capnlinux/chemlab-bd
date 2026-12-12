@@ -1,0 +1,9 @@
+{
+  "source_id": "src-nist-magnesium-phase-data",
+  "source_title": "Magnesium: Phase Change Data",
+  "source_reference_type": "scientific_reference",
+  "publisher": "National Institute of Standards and Technology",
+  "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7439954&Mask=C",
+  "access_date": "2026-11-26",
+  "notes": "NIST Chemistry WebBook, SRD 69. Reports a magnesium boiling temperature of 1363 K. The Thermodynamics Research Center assigns an uncertainty of 1.5 K. The displayed entry does not explicitly state the pressure condition."
+}

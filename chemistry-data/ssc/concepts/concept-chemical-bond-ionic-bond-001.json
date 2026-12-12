@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-chemical-bond-ionic-bond-001",
+  "title_en": "Ionic Bond or Electrovalent Bond",
+  "title_bn": "আয়নিক বন্ধন বা তড়িৎযোজী বন্ধন",
+  "description_en": "An ionic bond is the electrostatic attraction between oppositely charged ions.",
+  "description_bn": "আয়নিক বন্ধন হলো বিপরীত আধানযুক্ত আয়নের মধ্যকার তড়িৎস্থির আকর্ষণ।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, printed pages 82–108."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, corresponding chapter section."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

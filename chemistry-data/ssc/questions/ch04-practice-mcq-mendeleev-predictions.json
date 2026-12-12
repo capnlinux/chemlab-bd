@@ -1,0 +1,79 @@
+{
+  "question_id": "ch04-practice-mcq-mendeleev-predictions",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "Why did Mendeleev leave gaps in his periodic table?",
+    "bn": "মেন্ডেলিফ তাঁর পর্যায় সারণিতে ফাঁকা স্থান রেখেছিলেন কেন?"
+  },
+  "explanation": {
+    "en": "Mendeleev left gaps for elements that had not yet been discovered and predicted some of their properties.",
+    "bn": "তখনও আবিষ্কৃত হয়নি এমন মৌলের জন্য মেন্ডেলিফ ফাঁকা স্থান রেখেছিলেন এবং কয়েকটির ধর্ম সম্পর্কে পূর্বাভাস দিয়েছিলেন।"
+  },
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 63
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 63
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "options": [
+    {
+      "option_id": "ch04-practice-mcq-mendeleev-predictions-option-a",
+      "text": {
+        "en": "To represent missing electrons",
+        "bn": "অনুপস্থিত ইলেকট্রন বোঝাতে"
+      },
+      "explanation": {
+        "en": "The gaps represented undiscovered elements, not electrons.",
+        "bn": "ফাঁকা স্থানগুলো অনাবিষ্কৃত মৌল বোঝাত, ইলেকট্রন নয়।"
+      }
+    },
+    {
+      "option_id": "ch04-practice-mcq-mendeleev-predictions-option-b",
+      "text": {
+        "en": "For elements expected to be discovered",
+        "bn": "ভবিষ্যতে আবিষ্কৃত হবে বলে ধারণা করা মৌলের জন্য"
+      },
+      "explanation": {
+        "en": "Correct. He left spaces and predicted properties of some missing elements.",
+        "bn": "সঠিক। তিনি ফাঁকা স্থান রেখে কিছু অনাবিষ্কৃত মৌলের ধর্মের পূর্বাভাস দিয়েছিলেন।"
+      }
+    },
+    {
+      "option_id": "ch04-practice-mcq-mendeleev-predictions-option-c",
+      "text": {
+        "en": "To separate metals from non-metals",
+        "bn": "ধাতু ও অধাতুকে আলাদা করতে"
+      },
+      "explanation": {
+        "en": "That was not the reason for the gaps.",
+        "bn": "ফাঁকা স্থান রাখার কারণ এটি ছিল না।"
+      }
+    },
+    {
+      "option_id": "ch04-practice-mcq-mendeleev-predictions-option-d",
+      "text": {
+        "en": "To show the number of periods",
+        "bn": "পর্যায়ের সংখ্যা দেখাতে"
+      },
+      "explanation": {
+        "en": "The gaps were not markers for periods.",
+        "bn": "ফাঁকা স্থানগুলো পর্যায়ের নির্দেশক ছিল না।"
+      }
+    }
+  ],
+  "correct_answer": "ch04-practice-mcq-mendeleev-predictions-option-b"
+}

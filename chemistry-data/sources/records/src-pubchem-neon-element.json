@@ -1,0 +1,9 @@
+{
+  "source_id": "src-pubchem-neon-element",
+  "source_title": "Neon: Element Information",
+  "source_reference_type": "scientific_reference",
+  "publisher": "PubChem",
+  "url": "https://pubchem.ncbi.nlm.nih.gov/element/Ne",
+  "access_date": "2026-11-26",
+  "notes": "Aggregates element information and cited material from sources including Jefferson Lab, Los Alamos National Laboratory and IUPAC. Used for supporting information on neon's history, name origin, uses and natural abundance."
+}

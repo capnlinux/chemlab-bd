@@ -1,0 +1,51 @@
+{
+  "element_id": "element-014",
+  "atomic_number": 14,
+  "symbol": "Si",
+  "name_en": "Silicon",
+  "name_bn": "সিলিকন",
+  "group": 14,
+  "period": 3,
+  "block": "p",
+  "element_category": "metalloid",
+  "standard_atomic_weight": {
+    "status": "interval",
+    "lower": "28.084",
+    "upper": "28.086"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ne] 3s2 3p2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    4
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-silicon-element",
+      "reference_role": "supporting_source",
+      "notes": "Documents silicon as about 27.7% of Earth's crust, chiefly in silica and silicate minerals."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW standard atomic-weight interval [28.084, 28.086].",
+    "Scientific record requires review before publication."
+  ],
+  "natural_occurrence_status": "established"
+}

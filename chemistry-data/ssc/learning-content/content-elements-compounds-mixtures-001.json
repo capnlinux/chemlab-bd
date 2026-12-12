@@ -1,0 +1,1130 @@
+{
+  "content_id": "content-elements-compounds-mixtures-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Understanding Elements, Compounds and Mixtures",
+  "title_bn": "মৌল, যৌগ ও মিশ্রণ সম্পর্কে ধারণা",
+  "content_en": {
+    "definition": "Elements and compounds are pure substances, whereas mixtures contain two or more substances physically combined.",
+    "explanation": [
+      "An element is a pure substance consisting of only one type of atom. It cannot be broken down into simpler substances by ordinary chemical changes. Examples include copper, iron and oxygen.",
+      "An element may exist as individual atoms or as molecules containing atoms of the same element. For example, oxygen gas (O₂) contains molecules made entirely of oxygen atoms. It is still an element, not a compound.",
+      "A compound is a pure substance formed when two or more different elements are chemically combined in fixed proportions. Water (H₂O) and carbon dioxide (CO₂) are examples.",
+      "Compounds have characteristic properties that can differ greatly from the properties of the elements that form them. For example, sodium chloride is a stable crystalline substance, unlike the sodium and chlorine elements from which it is formed.",
+      "A mixture contains two or more substances physically combined in proportions that can vary. The substances do not become a single new compound merely by being mixed.",
+      "The components of a mixture generally retain their chemical identities and can usually be separated by suitable physical methods. For example, salt can be recovered from salt water by evaporation.",
+      "A mixture does not have one fixed chemical formula. Air is a mixture of gases, while brass is an alloy containing mainly copper and zinc. Their compositions can vary.",
+      "A compound and a mixture are therefore different: a compound has a definite chemical composition, while a mixture can have variable proportions of its components."
+    ],
+    "examples": [
+      {
+        "example": "Oxygen gas (O₂)",
+        "explanation": "An element because each molecule contains only oxygen atoms."
+      },
+      {
+        "example": "Water (H₂O)",
+        "explanation": "A compound because hydrogen and oxygen are chemically combined in a fixed ratio."
+      },
+      {
+        "example": "Sodium chloride (NaCl)",
+        "explanation": "A compound made of sodium and chlorine in a definite ratio. In solid sodium chloride, the ions form an extended crystal structure rather than separate NaCl molecules."
+      },
+      {
+        "example": "Salt water",
+        "explanation": "A mixture because salt and water are combined physically, and their proportions can vary."
+      },
+      {
+        "example": "Brass",
+        "explanation": "An alloy and a mixture, mainly containing copper and zinc in proportions that can vary."
+      }
+    ],
+    "summary": "An element contains one type of atom. A compound contains different elements chemically combined in definite proportions. A mixture contains two or more substances physically combined in variable proportions. Compounds and mixtures are not the same.",
+    "sections": [
+      {
+        "id": "symbols-of-elements-and-symbol-writing-rules",
+        "title": "3.3 Symbols of Elements",
+        "paragraphs": [
+          "A chemical symbol is the short notation used to represent an element. It provides a convenient way to identify an element and is also used when writing chemical formulae and equations.",
+          "A chemical symbol represents the element and one atom of that element. For example, H represents hydrogen and one hydrogen atom; O represents oxygen and one oxygen atom.",
+          "Most element symbols contain one or two letters. The first letter is always uppercase. If a second letter is present, it is lowercase. This capitalization is essential because changing the case can change the identity of the symbol.",
+          "Some symbols are based on the English name of an element, while others come from its Latin or historical name. For example, sodium has the symbol Na, potassium K, iron Fe and copper Cu.",
+          "A symbol must be written exactly: C represents carbon, Ca represents calcium, Cl represents chlorine and Co represents cobalt. These are different elements."
+        ],
+        "tables": [
+          {
+            "id": "element-symbol-examples",
+            "title": "Examples of element symbols",
+            "columns": [
+              "Element name",
+              "Symbol",
+              "Symbol origin or note"
+            ],
+            "rows": [
+              [
+                "Hydrogen",
+                "H",
+                "One-letter symbol"
+              ],
+              [
+                "Oxygen",
+                "O",
+                "One-letter symbol"
+              ],
+              [
+                "Nitrogen",
+                "N",
+                "One-letter symbol"
+              ],
+              [
+                "Carbon",
+                "C",
+                "One-letter symbol"
+              ],
+              [
+                "Chlorine",
+                "Cl",
+                "Second letter is lowercase"
+              ],
+              [
+                "Calcium",
+                "Ca",
+                "Second letter is lowercase"
+              ],
+              [
+                "Cobalt",
+                "Co",
+                "Second letter is lowercase; distinct from C"
+              ],
+              [
+                "Cadmium",
+                "Cd",
+                "Second letter is lowercase"
+              ],
+              [
+                "Chromium",
+                "Cr",
+                "Second letter is lowercase"
+              ],
+              [
+                "Sodium",
+                "Na",
+                "Latin name: Natrium"
+              ],
+              [
+                "Copper",
+                "Cu",
+                "Latin name: Cuprum"
+              ],
+              [
+                "Potassium",
+                "K",
+                "Latin name: Kalium"
+              ],
+              [
+                "Silver",
+                "Ag",
+                "Latin name: Argentum"
+              ],
+              [
+                "Tin",
+                "Sn",
+                "Latin name: Stannum"
+              ],
+              [
+                "Antimony",
+                "Sb",
+                "Latin name: Stibium"
+              ],
+              [
+                "Gold",
+                "Au",
+                "Latin name: Aurum"
+              ],
+              [
+                "Lead",
+                "Pb",
+                "Latin name: Plumbum"
+              ],
+              [
+                "Tungsten",
+                "W",
+                "Latin name: Wolfram"
+              ],
+              [
+                "Iron",
+                "Fe",
+                "Latin name: Ferrum"
+              ],
+              [
+                "Mercury",
+                "Hg",
+                "Latin name: Hydrargyrum"
+              ]
+            ],
+            "element_refs": [
+              {
+                "row": 0,
+                "column": 0,
+                "element_id": "element-001"
+              },
+              {
+                "row": 0,
+                "column": 1,
+                "element_id": "element-001"
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "element_id": "element-008"
+              },
+              {
+                "row": 1,
+                "column": 1,
+                "element_id": "element-008"
+              },
+              {
+                "row": 2,
+                "column": 0,
+                "element_id": "element-007"
+              },
+              {
+                "row": 2,
+                "column": 1,
+                "element_id": "element-007"
+              },
+              {
+                "row": 3,
+                "column": 0,
+                "element_id": "element-006"
+              },
+              {
+                "row": 3,
+                "column": 1,
+                "element_id": "element-006"
+              },
+              {
+                "row": 4,
+                "column": 0,
+                "element_id": "element-017"
+              },
+              {
+                "row": 4,
+                "column": 1,
+                "element_id": "element-017"
+              },
+              {
+                "row": 5,
+                "column": 0,
+                "element_id": "element-020"
+              },
+              {
+                "row": 5,
+                "column": 1,
+                "element_id": "element-020"
+              },
+              {
+                "row": 6,
+                "column": 0,
+                "element_id": "element-027"
+              },
+              {
+                "row": 6,
+                "column": 1,
+                "element_id": "element-027"
+              },
+              {
+                "row": 7,
+                "column": 0,
+                "element_id": "element-048"
+              },
+              {
+                "row": 7,
+                "column": 1,
+                "element_id": "element-048"
+              },
+              {
+                "row": 8,
+                "column": 0,
+                "element_id": "element-024"
+              },
+              {
+                "row": 8,
+                "column": 1,
+                "element_id": "element-024"
+              },
+              {
+                "row": 9,
+                "column": 0,
+                "element_id": "element-011"
+              },
+              {
+                "row": 9,
+                "column": 1,
+                "element_id": "element-011"
+              },
+              {
+                "row": 10,
+                "column": 0,
+                "element_id": "element-029"
+              },
+              {
+                "row": 10,
+                "column": 1,
+                "element_id": "element-029"
+              },
+              {
+                "row": 11,
+                "column": 0,
+                "element_id": "element-019"
+              },
+              {
+                "row": 11,
+                "column": 1,
+                "element_id": "element-019"
+              },
+              {
+                "row": 12,
+                "column": 0,
+                "element_id": "element-047"
+              },
+              {
+                "row": 12,
+                "column": 1,
+                "element_id": "element-047"
+              },
+              {
+                "row": 13,
+                "column": 0,
+                "element_id": "element-050"
+              },
+              {
+                "row": 13,
+                "column": 1,
+                "element_id": "element-050"
+              },
+              {
+                "row": 14,
+                "column": 0,
+                "element_id": "element-051"
+              },
+              {
+                "row": 14,
+                "column": 1,
+                "element_id": "element-051"
+              },
+              {
+                "row": 15,
+                "column": 0,
+                "element_id": "element-079"
+              },
+              {
+                "row": 15,
+                "column": 1,
+                "element_id": "element-079"
+              },
+              {
+                "row": 16,
+                "column": 0,
+                "element_id": "element-082"
+              },
+              {
+                "row": 16,
+                "column": 1,
+                "element_id": "element-082"
+              },
+              {
+                "row": 17,
+                "column": 0,
+                "element_id": "element-074"
+              },
+              {
+                "row": 17,
+                "column": 1,
+                "element_id": "element-074"
+              },
+              {
+                "row": 18,
+                "column": 0,
+                "element_id": "element-026"
+              },
+              {
+                "row": 18,
+                "column": 1,
+                "element_id": "element-026"
+              },
+              {
+                "row": 19,
+                "column": 0,
+                "element_id": "element-080"
+              },
+              {
+                "row": 19,
+                "column": 1,
+                "element_id": "element-080"
+              }
+            ]
+          }
+        ],
+        "bullet_points": [
+          "The first letter of an element symbol is uppercase.",
+          "The second letter, when present, is lowercase.",
+          "A symbol represents a particular element and one atom of that element.",
+          "Symbols are internationally used, so the same symbol is understood across languages."
+        ],
+        "examples": [
+          {
+            "example": "C and Ca",
+            "explanation": "C is the symbol for carbon, whereas Ca is the symbol for calcium. The lowercase a is part of the calcium symbol."
+          },
+          {
+            "example": "Co and CO",
+            "explanation": "Co is the symbol for cobalt. CO is a chemical formula containing carbon and oxygen; capitalization changes how the notation is interpreted."
+          },
+          {
+            "example": "Na",
+            "explanation": "Na represents sodium. Its symbol comes from the Latin name natrium."
+          }
+        ]
+      },
+      {
+        "id": "chemical-formulae-and-formula-interpretation",
+        "title": "3.4 Chemical Formulae",
+        "paragraphs": [
+          "A chemical formula is a shorthand representation of a substance using the symbols of its constituent elements and, where needed, numerical subscripts. It identifies which elements are present and expresses their relative numbers or simplest whole-number ratio.",
+          "In a molecular substance, a formula shows the number of atoms of each element in one molecule. For example, H₂O represents a water molecule containing two hydrogen atoms and one oxygen atom. CO₂ represents a carbon dioxide molecule containing one carbon atom and two oxygen atoms.",
+          "A small number written at the lower right of a symbol is called a subscript. It applies to the symbol immediately before it. If no subscript is written, the number of atoms represented is one.",
+          "The formula of an ionic compound, such as sodium chloride (NaCl), represents the simplest whole-number ratio of ions in the compound, not a separate molecule. NaCl indicates a 1:1 ratio of sodium ions to chloride ions in the crystal.",
+          "A chemical formula is different from an element symbol. O represents one oxygen atom, while O₂ represents a molecule containing two oxygen atoms. Both refer to the element oxygen, but they do not mean the same thing."
+        ],
+        "tables": [
+          {
+            "id": "reading-chemical-formulae",
+            "title": "Table 3.04: Examples of chemical formulae",
+            "columns": [
+              "Formula",
+              "Elements present",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "N₂",
+                "Nitrogen",
+                "One molecule contains two nitrogen atoms."
+              ],
+              [
+                "NH₃",
+                "Nitrogen and hydrogen",
+                "One molecule contains one nitrogen atom and three hydrogen atoms."
+              ],
+              [
+                "Cl₂",
+                "Chlorine",
+                "One molecule contains two chlorine atoms."
+              ],
+              [
+                "H₂SO₄",
+                "Hydrogen, sulfur and oxygen",
+                "One molecule contains two hydrogen atoms, one sulfur atom and four oxygen atoms."
+              ],
+              [
+                "HCl",
+                "Hydrogen and chlorine",
+                "One molecule contains one hydrogen atom and one chlorine atom."
+              ],
+              [
+                "H₂",
+                "Hydrogen",
+                "One molecule contains two hydrogen atoms"
+              ],
+              [
+                "O₂",
+                "Oxygen",
+                "One molecule contains two oxygen atoms"
+              ],
+              [
+                "H₂O",
+                "Hydrogen and oxygen",
+                "Two hydrogen atoms and one oxygen atom per molecule"
+              ],
+              [
+                "CO₂",
+                "Carbon and oxygen",
+                "One carbon atom and two oxygen atoms per molecule"
+              ],
+              [
+                "NaCl",
+                "Sodium and chlorine",
+                "A 1:1 ratio of sodium ions to chloride ions in the ionic compound"
+              ]
+            ]
+          }
+        ],
+        "bullet_points": [
+          "Element symbols identify the elements present in a substance.",
+          "Subscripts show the number of atoms represented by the preceding symbol in a molecular formula.",
+          "If a symbol has no subscript, its subscript is understood to be 1.",
+          "The formula of an ionic compound expresses the simplest whole-number ratio of its ions.",
+          "A formula describes composition; it does not by itself show the full arrangement or shape of a substance."
+        ],
+        "examples": [
+          {
+            "example": "H₂O",
+            "explanation": "The subscript 2 applies to H only. The formula represents two hydrogen atoms and one oxygen atom in each water molecule."
+          },
+          {
+            "example": "CO₂",
+            "explanation": "There is no subscript after C, so one carbon atom is represented. The subscript 2 after O represents two oxygen atoms."
+          },
+          {
+            "example": "NaCl",
+            "explanation": "There are no written subscripts, so the simplest ratio is one sodium ion to one chloride ion. Solid sodium chloride forms an extended ionic crystal, not separate NaCl molecules."
+          }
+        ]
+      },
+      {
+        "id": "elements-and-compounds-31",
+        "title": "3.1 Elements and Compounds",
+        "paragraphs": [
+          "An element is a pure substance that cannot be broken down into a simpler substance by ordinary chemical methods. If a piece of pure gold, silver or iron is divided into smaller pieces, the material remains the same element.",
+          "Other examples of elements include nitrogen, phosphorus, carbon, oxygen, helium, argon, calcium, magnesium and sulfur. The 2026 NCTB textbook states that 118 elements have been discovered: 98 occur naturally and the remaining 20 are produced in laboratories. Elements produced artificially are called synthetic elements.",
+          "A compound is a pure substance formed when two or more different elements combine chemically. When water is chemically analysed, hydrogen and oxygen are found in a fixed atomic ratio of 2:1. This composition is the same regardless of where the water sample comes from.",
+          "The elements in a compound do not retain all the physical properties of their separate elemental forms. Hydrogen and oxygen are gases at ordinary room temperature, whereas water is a liquid under the same conditions.",
+          "The distinction is important: an element contains one type of atom, while a compound contains atoms of different elements chemically combined in a definite proportion. A mixture, in contrast, contains substances physically combined in proportions that can vary."
+        ],
+        "tables": [
+          {
+            "id": "elements-and-compounds-comparison",
+            "title": "Elements and compounds compared",
+            "columns": [
+              "Feature",
+              "Element",
+              "Compound"
+            ],
+            "rows": [
+              [
+                "Composition",
+                "One type of atom",
+                "Two or more different elements chemically combined"
+              ],
+              [
+                "Chemical breakdown",
+                "Cannot be broken down by ordinary chemical methods",
+                "Can be decomposed into simpler substances by chemical methods"
+              ],
+              [
+                "Composition ratio",
+                "One type of atom",
+                "Elements are present in a definite ratio"
+              ],
+              [
+                "Properties",
+                "Has its own characteristic properties",
+                "Properties can differ from those of its constituent elements"
+              ],
+              [
+                "Example",
+                "Gold, oxygen, iron",
+                "Water, carbon dioxide, calcium carbonate"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "Pure gold",
+            "explanation": "It is an element. Dividing a piece of pure gold into smaller pieces does not produce a different substance."
+          },
+          {
+            "example": "Water (H₂O)",
+            "explanation": "It is a compound containing hydrogen and oxygen in a fixed atomic ratio of 2:1."
+          },
+          {
+            "example": "Calcium carbonate (CaCO₃)",
+            "explanation": "It is a compound containing calcium, carbon and oxygen."
+          }
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "Explain the conventions used to write element symbols.",
+      "Distinguish between similar-looking element symbols.",
+      "Interpret chemical formulae using element symbols and subscripts.",
+      "Distinguish molecular formulae from formulae of ionic compounds.",
+      "Define an element and a compound.",
+      "Distinguish elements from compounds using their composition and properties.",
+      "Explain why the composition of a compound remains fixed.",
+      "Give examples of naturally occurring and synthetic elements."
+    ]
+  },
+  "content_bn": {
+    "definition": "মৌল ও যৌগ হলো বিশুদ্ধ পদার্থ। অন্যদিকে, মিশ্রণে দুই বা ততোধিক পদার্থ ভৌতভাবে একত্রে থাকে।",
+    "explanation": [
+      "মৌল হলো এমন একটি বিশুদ্ধ পদার্থ, যা শুধু এক ধরনের পরমাণু দিয়ে গঠিত। সাধারণ রাসায়নিক পরিবর্তনের মাধ্যমে একে আরও সরল পদার্থে বিভক্ত করা যায় না। তামা, লোহা ও অক্সিজেন মৌলের উদাহরণ।",
+      "কোনো মৌল পৃথক পরমাণু হিসেবে অথবা একই মৌলের একাধিক পরমাণু দিয়ে গঠিত অণু হিসেবে থাকতে পারে। যেমন, অক্সিজেন গ্যাসের (O₂) প্রতিটি অণু শুধু অক্সিজেন পরমাণু দিয়ে গঠিত। তাই এটি যৌগ নয়, মৌল।",
+      "যৌগ হলো এমন একটি বিশুদ্ধ পদার্থ, যা দুই বা ততোধিক ভিন্ন মৌল নির্দিষ্ট অনুপাতে রাসায়নিকভাবে যুক্ত হয়ে গঠন করে। পানি (H₂O) ও কার্বন ডাই-অক্সাইড (CO₂) যৌগের উদাহরণ।",
+      "যৌগের বৈশিষ্ট্য তার গঠনকারী মৌলগুলোর বৈশিষ্ট্য থেকে অনেক আলাদা হতে পারে। যেমন, সোডিয়াম ক্লোরাইড একটি স্থিতিশীল স্ফটিকাকার পদার্থ; এটি যে সোডিয়াম ও ক্লোরিন মৌল থেকে তৈরি, তাদের বৈশিষ্ট্য এর মতো নয়।",
+      "মিশ্রণ হলো দুই বা ততোধিক পদার্থের ভৌত সমন্বয়, যেখানে উপাদানগুলো পরিবর্তনশীল অনুপাতে থাকতে পারে। শুধু মিশ্রিত হওয়ার কারণে উপাদানগুলো একটি নতুন যৌগে পরিণত হয় না।",
+      "মিশ্রণের উপাদানগুলো সাধারণত নিজস্ব রাসায়নিক পরিচয় বজায় রাখে এবং উপযুক্ত ভৌত পদ্ধতিতে পৃথক করা যায়। যেমন, লবণ-পানি থেকে বাষ্পীভবনের মাধ্যমে লবণ পুনরুদ্ধার করা যায়।",
+      "মিশ্রণের জন্য একটি নির্দিষ্ট রাসায়নিক সংকেত থাকে না। বায়ু বিভিন্ন গ্যাসের মিশ্রণ এবং পিতল প্রধানত তামা ও দস্তার একটি সংকর ধাতু। এসব মিশ্রণের উপাদানগুলোর অনুপাত পরিবর্তিত হতে পারে।",
+      "অতএব, যৌগ ও মিশ্রণ এক নয়। যৌগের রাসায়নিক গঠন নির্দিষ্ট থাকে, কিন্তু মিশ্রণের উপাদানগুলো পরিবর্তনশীল অনুপাতে থাকতে পারে।"
+    ],
+    "examples": [
+      {
+        "example": "অক্সিজেন গ্যাস (O₂)",
+        "explanation": "এটি একটি মৌল, কারণ প্রতিটি অণু শুধু অক্সিজেন পরমাণু দিয়ে গঠিত।"
+      },
+      {
+        "example": "পানি (H₂O)",
+        "explanation": "এটি একটি যৌগ, কারণ হাইড্রোজেন ও অক্সিজেন নির্দিষ্ট অনুপাতে রাসায়নিকভাবে যুক্ত থাকে।"
+      },
+      {
+        "example": "সোডিয়াম ক্লোরাইড (NaCl)",
+        "explanation": "এটি সোডিয়াম ও ক্লোরিনের একটি যৌগ, যার গঠনগত অনুপাত নির্দিষ্ট। কঠিন সোডিয়াম ক্লোরাইডে আয়নগুলো বিস্তৃত স্ফটিক কাঠামো তৈরি করে; পৃথক NaCl অণু হিসেবে থাকে না।"
+      },
+      {
+        "example": "লবণ-পানি",
+        "explanation": "এটি একটি মিশ্রণ, কারণ লবণ ও পানি ভৌতভাবে একত্রে থাকে এবং তাদের অনুপাত পরিবর্তন করা যায়।"
+      },
+      {
+        "example": "পিতল",
+        "explanation": "এটি একটি সংকর ধাতু ও মিশ্রণ, যাতে প্রধানত তামা ও দস্তা থাকে এবং তাদের অনুপাত পরিবর্তিত হতে পারে।"
+      }
+    ],
+    "summary": "মৌল এক ধরনের পরমাণু দিয়ে গঠিত। যৌগে ভিন্ন মৌল নির্দিষ্ট অনুপাতে রাসায়নিকভাবে যুক্ত থাকে। মিশ্রণে দুই বা ততোধিক পদার্থ পরিবর্তনশীল অনুপাতে ভৌতভাবে একত্রে থাকে। যৌগ ও মিশ্রণ এক বিষয় নয়।",
+    "sections": [
+      {
+        "id": "symbols-of-elements-and-symbol-writing-rules",
+        "title": "৩.৩ মৌলের প্রতীক",
+        "paragraphs": [
+          "কোনো মৌলকে সংক্ষেপে প্রকাশ করার জন্য যে সাংকেতিক চিহ্ন ব্যবহার করা হয়, তাকে মৌলের প্রতীক বলে। মৌল শনাক্ত করা এবং রাসায়নিক সংকেত ও সমীকরণ লেখার ক্ষেত্রে প্রতীক ব্যবহার করা হয়।",
+          "একটি মৌলের প্রতীক সেই মৌল এবং ওই মৌলের একটি পরমাণুকে নির্দেশ করে। যেমন, H দ্বারা হাইড্রোজেন এবং O দ্বারা অক্সিজেন বোঝায়।",
+          "অধিকাংশ মৌলের প্রতীক এক বা দুই অক্ষরের হয়। প্রতীকের প্রথম অক্ষরটি সব সময় বড় হাতের হয়। দ্বিতীয় অক্ষর থাকলে সেটি ছোট হাতের হয়। অক্ষরের বড় ও ছোট হাতের ব্যবহার গুরুত্বপূর্ণ, কারণ তা প্রতীকের পরিচয় পরিবর্তন করতে পারে।",
+          "কিছু মৌলের প্রতীক ইংরেজি নাম থেকে এবং কিছু প্রতীক ল্যাটিন বা ঐতিহাসিক নাম থেকে নেওয়া হয়েছে। যেমন, সোডিয়ামের প্রতীক Na, পটাশিয়ামের K, লোহার Fe এবং তামার Cu।",
+          "প্রতীক সঠিকভাবে লিখতে হয়। C হলো কার্বন, Ca হলো ক্যালসিয়াম, Cl হলো ক্লোরিন এবং Co হলো কোবাল্টের প্রতীক। এগুলো ভিন্ন ভিন্ন মৌলকে নির্দেশ করে।"
+        ],
+        "tables": [
+          {
+            "id": "element-symbol-examples",
+            "title": "মৌলের প্রতীকের উদাহরণ",
+            "columns": [
+              "মৌলের নাম",
+              "প্রতীক",
+              "প্রতীকের উৎস বা বৈশিষ্ট্য"
+            ],
+            "rows": [
+              [
+                "হাইড্রোজেন",
+                "H",
+                "এক অক্ষরের প্রতীক"
+              ],
+              [
+                "অক্সিজেন",
+                "O",
+                "এক অক্ষরের প্রতীক"
+              ],
+              [
+                "নাইট্রোজেন",
+                "N",
+                "এক অক্ষরের প্রতীক"
+              ],
+              [
+                "কার্বন",
+                "C",
+                "এক অক্ষরের প্রতীক"
+              ],
+              [
+                "ক্লোরিন",
+                "Cl",
+                "দ্বিতীয় অক্ষর ছোট হাতের"
+              ],
+              [
+                "ক্যালসিয়াম",
+                "Ca",
+                "দ্বিতীয় অক্ষর ছোট হাতের"
+              ],
+              [
+                "কোবাল্ট",
+                "Co",
+                "দ্বিতীয় অক্ষর ছোট হাতের; C থেকে আলাদা"
+              ],
+              [
+                "ক্যাডমিয়াম",
+                "Cd",
+                "দ্বিতীয় অক্ষর ছোট হাতের"
+              ],
+              [
+                "ক্রোমিয়াম",
+                "Cr",
+                "দ্বিতীয় অক্ষর ছোট হাতের"
+              ],
+              [
+                "সোডিয়াম",
+                "Na",
+                "ল্যাটিন নাম Natrium থেকে"
+              ],
+              [
+                "তামা",
+                "Cu",
+                "ল্যাটিন নাম Cuprum থেকে"
+              ],
+              [
+                "পটাশিয়াম",
+                "K",
+                "ল্যাটিন নাম Kalium থেকে"
+              ],
+              [
+                "রূপা",
+                "Ag",
+                "ল্যাটিন নাম Argentum থেকে"
+              ],
+              [
+                "টিন",
+                "Sn",
+                "ল্যাটিন নাম Stannum থেকে"
+              ],
+              [
+                "অ্যান্টিমনি",
+                "Sb",
+                "ল্যাটিন নাম Stibium থেকে"
+              ],
+              [
+                "সোনা",
+                "Au",
+                "ল্যাটিন নাম Aurum থেকে"
+              ],
+              [
+                "সীসা",
+                "Pb",
+                "ল্যাটিন নাম Plumbum থেকে"
+              ],
+              [
+                "টাংস্টেন",
+                "W",
+                "ল্যাটিন নাম Wolfram থেকে"
+              ],
+              [
+                "লোহা",
+                "Fe",
+                "ল্যাটিন নাম Ferrum থেকে"
+              ],
+              [
+                "পারদ",
+                "Hg",
+                "ল্যাটিন নাম Hydrargyrum থেকে"
+              ]
+            ],
+            "element_refs": [
+              {
+                "row": 0,
+                "column": 0,
+                "element_id": "element-001"
+              },
+              {
+                "row": 0,
+                "column": 1,
+                "element_id": "element-001"
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "element_id": "element-008"
+              },
+              {
+                "row": 1,
+                "column": 1,
+                "element_id": "element-008"
+              },
+              {
+                "row": 2,
+                "column": 0,
+                "element_id": "element-007"
+              },
+              {
+                "row": 2,
+                "column": 1,
+                "element_id": "element-007"
+              },
+              {
+                "row": 3,
+                "column": 0,
+                "element_id": "element-006"
+              },
+              {
+                "row": 3,
+                "column": 1,
+                "element_id": "element-006"
+              },
+              {
+                "row": 4,
+                "column": 0,
+                "element_id": "element-017"
+              },
+              {
+                "row": 4,
+                "column": 1,
+                "element_id": "element-017"
+              },
+              {
+                "row": 5,
+                "column": 0,
+                "element_id": "element-020"
+              },
+              {
+                "row": 5,
+                "column": 1,
+                "element_id": "element-020"
+              },
+              {
+                "row": 6,
+                "column": 0,
+                "element_id": "element-027"
+              },
+              {
+                "row": 6,
+                "column": 1,
+                "element_id": "element-027"
+              },
+              {
+                "row": 7,
+                "column": 0,
+                "element_id": "element-048"
+              },
+              {
+                "row": 7,
+                "column": 1,
+                "element_id": "element-048"
+              },
+              {
+                "row": 8,
+                "column": 0,
+                "element_id": "element-024"
+              },
+              {
+                "row": 8,
+                "column": 1,
+                "element_id": "element-024"
+              },
+              {
+                "row": 9,
+                "column": 0,
+                "element_id": "element-011"
+              },
+              {
+                "row": 9,
+                "column": 1,
+                "element_id": "element-011"
+              },
+              {
+                "row": 10,
+                "column": 0,
+                "element_id": "element-029"
+              },
+              {
+                "row": 10,
+                "column": 1,
+                "element_id": "element-029"
+              },
+              {
+                "row": 11,
+                "column": 0,
+                "element_id": "element-019"
+              },
+              {
+                "row": 11,
+                "column": 1,
+                "element_id": "element-019"
+              },
+              {
+                "row": 12,
+                "column": 0,
+                "element_id": "element-047"
+              },
+              {
+                "row": 12,
+                "column": 1,
+                "element_id": "element-047"
+              },
+              {
+                "row": 13,
+                "column": 0,
+                "element_id": "element-050"
+              },
+              {
+                "row": 13,
+                "column": 1,
+                "element_id": "element-050"
+              },
+              {
+                "row": 14,
+                "column": 0,
+                "element_id": "element-051"
+              },
+              {
+                "row": 14,
+                "column": 1,
+                "element_id": "element-051"
+              },
+              {
+                "row": 15,
+                "column": 0,
+                "element_id": "element-079"
+              },
+              {
+                "row": 15,
+                "column": 1,
+                "element_id": "element-079"
+              },
+              {
+                "row": 16,
+                "column": 0,
+                "element_id": "element-082"
+              },
+              {
+                "row": 16,
+                "column": 1,
+                "element_id": "element-082"
+              },
+              {
+                "row": 17,
+                "column": 0,
+                "element_id": "element-074"
+              },
+              {
+                "row": 17,
+                "column": 1,
+                "element_id": "element-074"
+              },
+              {
+                "row": 18,
+                "column": 0,
+                "element_id": "element-026"
+              },
+              {
+                "row": 18,
+                "column": 1,
+                "element_id": "element-026"
+              },
+              {
+                "row": 19,
+                "column": 0,
+                "element_id": "element-080"
+              },
+              {
+                "row": 19,
+                "column": 1,
+                "element_id": "element-080"
+              }
+            ]
+          }
+        ],
+        "bullet_points": [
+          "মৌলের প্রতীকের প্রথম অক্ষর বড় হাতের হয়।",
+          "দ্বিতীয় অক্ষর থাকলে সেটি ছোট হাতের হয়।",
+          "একটি প্রতীক নির্দিষ্ট একটি মৌল ও ওই মৌলের একটি পরমাণুকে নির্দেশ করে।",
+          "মৌলের প্রতীক আন্তর্জাতিকভাবে ব্যবহৃত হয়; তাই বিভিন্ন ভাষায় একই প্রতীক বোঝা যায়।"
+        ],
+        "examples": [
+          {
+            "example": "C ও Ca",
+            "explanation": "C হলো কার্বনের প্রতীক, আর Ca হলো ক্যালসিয়ামের প্রতীক। ক্যালসিয়ামের প্রতীকে ছোট হাতের a রয়েছে।"
+          },
+          {
+            "example": "Co ও CO",
+            "explanation": "Co হলো কোবাল্টের প্রতীক। CO হলো কার্বন ও অক্সিজেন দিয়ে গঠিত একটি রাসায়নিক সংকেত। বড় ও ছোট হাতের অক্ষরের পার্থক্য এখানে গুরুত্বপূর্ণ।"
+          },
+          {
+            "example": "Na",
+            "explanation": "Na হলো সোডিয়ামের প্রতীক। এটি ল্যাটিন নাম natrium থেকে এসেছে।"
+          }
+        ]
+      },
+      {
+        "id": "chemical-formulae-and-formula-interpretation",
+        "title": "৩.৪ রাসায়নিক সংকেত",
+        "paragraphs": [
+          "কোনো পদার্থের উপাদান মৌলগুলোর প্রতীক এবং প্রয়োজন অনুযায়ী নিচে লেখা সংখ্যার সাহায্যে পদার্থটির গঠন সংক্ষেপে প্রকাশ করাকে রাসায়নিক সংকেত বলে। এতে কোন কোন মৌল আছে এবং তাদের পরমাণুর আপেক্ষিক সংখ্যা বা সরলতম পূর্ণসংখ্যার অনুপাত বোঝানো হয়।",
+          "আণবিক পদার্থের ক্ষেত্রে রাসায়নিক সংকেত একটি অণুতে প্রতিটি মৌলের কতটি পরমাণু আছে তা প্রকাশ করে। যেমন, H₂O দ্বারা পানির একটি অণুতে দুটি হাইড্রোজেন ও একটি অক্সিজেন পরমাণু বোঝায়। CO₂ দ্বারা একটি কার্বন ও দুটি অক্সিজেন পরমাণু বোঝায়।",
+          "মৌলের প্রতীকের ডান পাশে নিচে ছোট করে লেখা সংখ্যাকে নিম্নসূচক বলে। এটি তার ঠিক আগের প্রতীকের ক্ষেত্রে প্রযোজ্য। কোনো প্রতীকের পরে নিম্নসূচক না থাকলে তার সংখ্যা ১ ধরা হয়।",
+          "সোডিয়াম ক্লোরাইডের (NaCl) মতো আয়নিক যৌগের সংকেত যৌগে আয়নগুলোর সরলতম পূর্ণসংখ্যার অনুপাত প্রকাশ করে; এটি আলাদা কোনো অণুকে নির্দেশ করে না। NaCl-এ সোডিয়াম আয়ন ও ক্লোরাইড আয়নের অনুপাত ১:১।",
+          "মৌলের প্রতীক ও রাসায়নিক সংকেত এক বিষয় নয়। O একটি অক্সিজেন পরমাণুকে নির্দেশ করে, আর O₂ দুটি অক্সিজেন পরমাণু দিয়ে গঠিত একটি অণুকে নির্দেশ করে। উভয়ই অক্সিজেন মৌলের সঙ্গে সম্পর্কিত, কিন্তু তাদের অর্থ এক নয়।"
+        ],
+        "tables": [
+          {
+            "id": "reading-chemical-formulae",
+            "title": "সারণি ৩.০৪: রাসায়নিক সংকেতের উদাহরণ",
+            "columns": [
+              "সংকেত",
+              "উপস্থিত মৌল",
+              "অর্থ"
+            ],
+            "rows": [
+              [
+                "N₂",
+                "নাইট্রোজেন",
+                "একটি অণুতে দুটি নাইট্রোজেন পরমাণু থাকে।"
+              ],
+              [
+                "NH₃",
+                "নাইট্রোজেন ও হাইড্রোজেন",
+                "একটি অণুতে একটি নাইট্রোজেন ও তিনটি হাইড্রোজেন পরমাণু থাকে।"
+              ],
+              [
+                "Cl₂",
+                "ক্লোরিন",
+                "একটি অণুতে দুটি ক্লোরিন পরমাণু থাকে।"
+              ],
+              [
+                "H₂SO₄",
+                "হাইড্রোজেন, সালফার ও অক্সিজেন",
+                "একটি অণুতে দুটি হাইড্রোজেন, একটি সালফার ও চারটি অক্সিজেন পরমাণু থাকে।"
+              ],
+              [
+                "HCl",
+                "হাইড্রোজেন ও ক্লোরিন",
+                "একটি অণুতে একটি হাইড্রোজেন ও একটি ক্লোরিন পরমাণু থাকে।"
+              ],
+              [
+                "H₂",
+                "হাইড্রোজেন",
+                "একটি অণুতে দুটি হাইড্রোজেন পরমাণু"
+              ],
+              [
+                "O₂",
+                "অক্সিজেন",
+                "একটি অণুতে দুটি অক্সিজেন পরমাণু"
+              ],
+              [
+                "H₂O",
+                "হাইড্রোজেন ও অক্সিজেন",
+                "প্রতি পানির অণুতে দুটি হাইড্রোজেন ও একটি অক্সিজেন পরমাণু"
+              ],
+              [
+                "CO₂",
+                "কার্বন ও অক্সিজেন",
+                "প্রতি অণুতে একটি কার্বন ও দুটি অক্সিজেন পরমাণু"
+              ],
+              [
+                "NaCl",
+                "সোডিয়াম ও ক্লোরিন",
+                "আয়নিক যৌগে সোডিয়াম ও ক্লোরাইড আয়নের ১:১ অনুপাত"
+              ]
+            ]
+          }
+        ],
+        "bullet_points": [
+          "রাসায়নিক সংকেতের মৌল-প্রতীকগুলো পদার্থে কোন কোন মৌল আছে তা নির্দেশ করে।",
+          "আণবিক সংকেতে নিম্নসূচক তার আগের মৌলের পরমাণুর সংখ্যা নির্দেশ করে।",
+          "কোনো প্রতীকের পরে নিম্নসূচক না থাকলে তার মান ১ ধরা হয়।",
+          "আয়নিক যৌগের সংকেত আয়নগুলোর সরলতম পূর্ণসংখ্যার অনুপাত প্রকাশ করে।",
+          "রাসায়নিক সংকেত পদার্থের গঠনগত অনুপাত জানায়; কিন্তু একাই পদার্থের সম্পূর্ণ বিন্যাস বা আকৃতি প্রকাশ করে না।"
+        ],
+        "examples": [
+          {
+            "example": "H₂O",
+            "explanation": "২ সংখ্যাটি শুধু H-এর ক্ষেত্রে প্রযোজ্য। পানির প্রতিটি অণুতে দুটি হাইড্রোজেন ও একটি অক্সিজেন পরমাণু থাকে।"
+          },
+          {
+            "example": "CO₂",
+            "explanation": "C-এর পরে কোনো নিম্নসূচক নেই, তাই একটি কার্বন পরমাণু বোঝায়। O-এর পরে ২ থাকায় দুটি অক্সিজেন পরমাণু বোঝায়।"
+          },
+          {
+            "example": "NaCl",
+            "explanation": "কোনো প্রতীকের পরে নিম্নসূচক নেই, তাই সোডিয়াম ও ক্লোরাইড আয়নের অনুপাত ১:১। কঠিন সোডিয়াম ক্লোরাইডে পৃথক NaCl অণু নয়, বিস্তৃত আয়নিক স্ফটিক কাঠামো থাকে।"
+          }
+        ]
+      },
+      {
+        "id": "elements-and-compounds-31",
+        "title": "৩.১ মৌলিক ও যৌগিক পদার্থ",
+        "paragraphs": [
+          "মৌল হলো এমন একটি বিশুদ্ধ পদার্থ, যাকে সাধারণ রাসায়নিক পদ্ধতিতে আরও সরল পদার্থে বিভক্ত করা যায় না। বিশুদ্ধ সোনা, রূপা বা লোহাকে ছোট ছোট অংশে ভাগ করলেও পদার্থটি একই মৌল থাকে।",
+          "নাইট্রোজেন, ফসফরাস, কার্বন, অক্সিজেন, হিলিয়াম, আর্গন, ক্যালসিয়াম, ম্যাগনেসিয়াম ও সালফারও মৌলের উদাহরণ। ২০২৬ সালের এনসিটিবি পাঠ্যবই অনুযায়ী, মোট ১১৮টি মৌল আবিষ্কৃত হয়েছে; এর মধ্যে ৯৮টি প্রকৃতিতে পাওয়া যায় এবং বাকি ২০টি পরীক্ষাগারে তৈরি করা হয়। কৃত্রিমভাবে তৈরি মৌলকে কৃত্রিম মৌল বা সিন্থেটিক মৌল বলা হয়।",
+          "যৌগ হলো এমন একটি বিশুদ্ধ পদার্থ, যা দুই বা ততোধিক ভিন্ন মৌল রাসায়নিকভাবে যুক্ত হয়ে গঠন করে। পানিকে রাসায়নিকভাবে বিশ্লেষণ করলে হাইড্রোজেন ও অক্সিজেন পাওয়া যায়। পানিতে হাইড্রোজেন ও অক্সিজেন পরমাণুর অনুপাত ২:১। পৃথিবীর যেকোনো স্থান থেকে সংগ্রহ করা বিশুদ্ধ পানির ক্ষেত্রে এই অনুপাত একই থাকে।",
+          "যৌগ গঠনের পর উপাদান মৌলগুলোর সব ভৌত ধর্ম অপরিবর্তিত থাকে না। সাধারণ কক্ষ তাপমাত্রায় হাইড্রোজেন ও অক্সিজেন গ্যাসীয় হলেও পানি তরল।",
+          "অতএব, মৌলে এক ধরনের পরমাণু থাকে, আর যৌগে ভিন্ন মৌলের পরমাণু নির্দিষ্ট অনুপাতে রাসায়নিকভাবে যুক্ত থাকে। মিশ্রণে পদার্থগুলো ভৌতভাবে একত্রে থাকে এবং তাদের অনুপাত পরিবর্তিত হতে পারে।"
+        ],
+        "tables": [
+          {
+            "id": "elements-and-compounds-comparison",
+            "title": "মৌল ও যৌগের তুলনা",
+            "columns": [
+              "বৈশিষ্ট্য",
+              "মৌল",
+              "যৌগ"
+            ],
+            "rows": [
+              [
+                "গঠন",
+                "এক ধরনের পরমাণু",
+                "দুই বা ততোধিক ভিন্ন মৌল রাসায়নিকভাবে যুক্ত"
+              ],
+              [
+                "রাসায়নিক বিভাজন",
+                "সাধারণ রাসায়নিক পদ্ধতিতে সরল পদার্থে বিভক্ত করা যায় না",
+                "রাসায়নিক পদ্ধতিতে সরল পদার্থে বিভক্ত করা যায়"
+              ],
+              [
+                "গঠনগত অনুপাত",
+                "এক ধরনের পরমাণু",
+                "মৌলগুলো নির্দিষ্ট অনুপাতে থাকে"
+              ],
+              [
+                "ধর্ম",
+                "নিজস্ব বৈশিষ্ট্যপূর্ণ ধর্ম থাকে",
+                "উপাদান মৌলগুলোর ধর্ম থেকে ভিন্ন হতে পারে"
+              ],
+              [
+                "উদাহরণ",
+                "সোনা, অক্সিজেন, লোহা",
+                "পানি, কার্বন ডাই-অক্সাইড, ক্যালসিয়াম কার্বনেট"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "বিশুদ্ধ সোনা",
+            "explanation": "এটি একটি মৌল। বিশুদ্ধ সোনাকে ছোট অংশে ভাগ করলেও তা সোনাই থাকে।"
+          },
+          {
+            "example": "পানি (H₂O)",
+            "explanation": "এটি একটি যৌগ। এতে হাইড্রোজেন ও অক্সিজেন পরমাণুর অনুপাত ২:১।"
+          },
+          {
+            "example": "ক্যালসিয়াম কার্বনেট (CaCO₃)",
+            "explanation": "এটি ক্যালসিয়াম, কার্বন ও অক্সিজেন দিয়ে গঠিত একটি যৌগ।"
+          }
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "মৌলের প্রতীক লেখার নিয়ম ব্যাখ্যা করতে পারবে।",
+      "দেখতে কাছাকাছি প্রতীকের মধ্যে পার্থক্য করতে পারবে।",
+      "মৌলের প্রতীক ও নিম্নসূচক ব্যবহার করে রাসায়নিক সংকেতের অর্থ ব্যাখ্যা করতে পারবে।",
+      "আণবিক সংকেত ও আয়নিক যৌগের সংকেতের পার্থক্য বুঝতে পারবে।",
+      "মৌল ও যৌগের সংজ্ঞা দিতে পারা।",
+      "গঠন ও ধর্মের ভিত্তিতে মৌল ও যৌগের পার্থক্য নির্ণয় করতে পারা।",
+      "যৌগের গঠনগত অনুপাত নির্দিষ্ট থাকে কেন তা ব্যাখ্যা করতে পারা।",
+      "প্রাকৃতিক ও কৃত্রিম মৌলের উদাহরণ দিতে পারা।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-openstax-chemistry-2e-2019",
+      "reference_role": "supporting_source",
+      "notes": "Section 1.2 supports the scientific distinctions between elements, compounds and mixtures. The bilingual explanations are independently written for SSC-level learning."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "Primary curriculum alignment for Chapter 3 sections on element symbols and chemical formulae; explanations are independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "Bengali curriculum alignment for Chapter 3 sections on element symbols and chemical formulae; explanations are independently written."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

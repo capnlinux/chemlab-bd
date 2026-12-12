@@ -1,0 +1,34 @@
+{
+  "topic_id": "topic-states-of-matter-001",
+  "concept_id": "concept-states-of-matter-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-002",
+  "title_en": "States of Matter",
+  "title_bn": "পদার্থের অবস্থা",
+  "topic_type": "theory",
+  "learning_objectives": [
+    "Describe the physical properties of solids, liquids and gases using particle theory.",
+    "Explain the kinetic theory of particles and the role of intermolecular attraction.",
+    "Define diffusion and compare its rate in solids, liquids and gases.",
+    "Explain how temperature and particle mass affect diffusion.",
+    "Distinguish diffusion from effusion and identify examples of effusion.",
+    "Explain how burning wax demonstrates three physical states of matter.",
+    "Define melting, melting point, boiling and boiling point.",
+    "Interpret heating and cooling curves and identify phase-change plateaus.",
+    "Explain vaporization, condensation, distillation and sublimation.",
+    "Describe the scientific purpose and observations of the chapter's seven experiments."
+  ],
+  "prerequisites": [],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-states-of-matter-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 2, printed pages 17–34."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

@@ -1,0 +1,79 @@
+{
+  "question_id": "ch03-textbook-mcq-scandium-m-shell-electrons",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-005",
+    "topic-chemistry-fundamentals-005-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "How many electrons are there in the M shell of Sc?",
+    "bn": "Sc-এর M শক্তিস্তরে কয়টি ইলেকট্রন থাকে?"
+  },
+  "explanation": {
+    "en": "Sc has atomic number 21 and shell distribution 2, 8, 9, 2. Therefore, its M shell contains 9 electrons.",
+    "bn": "Sc-এর পারমাণবিক সংখ্যা ২১ এবং শক্তিস্তরভিত্তিক বিন্যাস 2, 8, 9, 2। তাই M শক্তিস্তরে ৯টি ইলেকট্রন থাকে।"
+  },
+  "difficulty": "medium",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 57
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 57
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "options": [
+    {
+      "option_id": "ch03-textbook-mcq-scandium-m-shell-electrons-option-a",
+      "text": {
+        "en": "8",
+        "bn": "৮"
+      },
+      "explanation": {
+        "en": "Incorrect. Sc has the shell distribution 2, 8, 9, 2.",
+        "bn": "ভুল। Sc-এর শক্তিস্তরভিত্তিক বিন্যাস 2, 8, 9, 2।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-scandium-m-shell-electrons-option-b",
+      "text": {
+        "en": "9",
+        "bn": "৯"
+      },
+      "explanation": {
+        "en": "Correct. The third shell (M) contains nine electrons in scandium.",
+        "bn": "সঠিক। স্ক্যান্ডিয়ামের তৃতীয় শক্তিস্তর (M)-এ ৯টি ইলেকট্রন থাকে।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-scandium-m-shell-electrons-option-c",
+      "text": {
+        "en": "10",
+        "bn": "১০"
+      },
+      "explanation": {
+        "en": "Incorrect. The M-shell count is nine.",
+        "bn": "ভুল। M শক্তিস্তরে ইলেকট্রনের সংখ্যা ৯।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-scandium-m-shell-electrons-option-d",
+      "text": {
+        "en": "11",
+        "bn": "১১"
+      },
+      "explanation": {
+        "en": "Incorrect. The M-shell count is nine.",
+        "bn": "ভুল। M শক্তিস্তরে ইলেকট্রনের সংখ্যা ৯।"
+      }
+    }
+  ],
+  "correct_answer": "ch03-textbook-mcq-scandium-m-shell-electrons-option-b"
+}

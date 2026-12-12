@@ -1,0 +1,437 @@
+{
+  "profile_id": "element-001-profile",
+  "element_id": "element-001",
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "discovery_history": [
+    {
+      "claim_id": "hydrogen-history-paracelsus",
+      "title_en": "Early observations",
+      "content_en": "Paracelsus is associated with early observations of flammable gas produced during experiments involving metals and acids in the early sixteenth century. These observations predate the later identification of hydrogen as a distinct substance.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "notes": "The early observation should not be confused with identification of hydrogen as a distinct gas.",
+      "title_bn": "প্রাথমিক পর্যবেক্ষণ",
+      "content_bn": "ষোড়শ শতাব্দীর শুরুর দিকে ধাতু ও অ্যাসিড নিয়ে পরীক্ষার সময় উৎপন্ন দাহ্য গ্যাসের প্রাথমিক পর্যবেক্ষণের সঙ্গে প্যারাসেলসাসের নাম যুক্ত। এসব পর্যবেক্ষণ হাইড্রোজেনকে স্বতন্ত্র পদার্থ হিসেবে শনাক্ত করার আগের ঘটনা।"
+    },
+    {
+      "claim_id": "hydrogen-history-boyle",
+      "title_en": "Robert Boyle's observations",
+      "content_en": "Robert Boyle reported observations of an inflammable gas in 1671. His work represents an earlier stage in the history of hydrogen research.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "রবার্ট বয়েলের পর্যবেক্ষণ",
+      "content_bn": "১৬৭১ সালে রবার্ট বয়েল একটি দাহ্য গ্যাসের পর্যবেক্ষণের কথা উল্লেখ করেন। তাঁর কাজ হাইড্রোজেন গবেষণার ইতিহাসের প্রাথমিক পর্যায়ের একটি গুরুত্বপূর্ণ ঘটনা।"
+    },
+    {
+      "claim_id": "hydrogen-history-cavendish",
+      "title_en": "Henry Cavendish's identification",
+      "content_en": "In 1766, Henry Cavendish investigated the gas and recognised it as a distinct substance. His work was an important step in establishing hydrogen as a separate chemical substance.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-miskowiec-element-naming-history-2023",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "হেনরি ক্যাভেনডিশের শনাক্তকরণ",
+      "content_bn": "১৭৬৬ সালে হেনরি ক্যাভেনডিশ এই গ্যাসটি নিয়ে গবেষণা করেন এবং একে একটি স্বতন্ত্র পদার্থ হিসেবে শনাক্ত করেন। হাইড্রোজেনকে পৃথক রাসায়নিক পদার্থ হিসেবে প্রতিষ্ঠিত করার ক্ষেত্রে তাঁর কাজ গুরুত্বপূর্ণ ভূমিকা রাখে।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "hydrogen-name-origin",
+      "title_en": "Origin of the name hydrogen",
+      "content_en": "The name hydrogen comes from Greek roots associated with water and formation. Antoine Lavoisier is conventionally credited with introducing the name. Historical research by Paweł Miśkowiec traces its first publication to the 1787 work Méthode de nomenclature chimique, in a chapter by Guyton de Morveau. The name reflects the formation of water when hydrogen combines with oxygen.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-miskowiec-element-naming-history-2023",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "notes": "Lavoisier is conventionally associated with the introduction of the name. Miśkowiec identifies its first publication in the 1787 nomenclature work, in a chapter by Guyton de Morveau. Distinguish the conventional attribution from the more specific publication history.",
+      "title_bn": "হাইড্রোজেন নামের উৎপত্তি",
+      "content_bn": "হাইড্রোজেন নামটি গ্রিক ভাষার এমন দুটি শব্দমূল থেকে এসেছে, যেগুলোর অর্থ পানি ও উৎপাদনের সঙ্গে সম্পর্কিত। প্রচলিতভাবে অঁতোয়ান ল্যাভয়জিয়েকে এই নাম প্রবর্তনের কৃতিত্ব দেওয়া হয়। তবে ইতিহাসবিদ পাওয়েল মিশকোভিয়েকের গবেষণা অনুযায়ী, নামটি প্রথম প্রকাশিত হয় ১৭৮৭ সালের Méthode de nomenclature chimique গ্রন্থে, গুইতঁ দ্য মোরভোর একটি অধ্যায়ে। অক্সিজেনের সঙ্গে হাইড্রোজেন যুক্ত হয়ে পানি তৈরি করে—নামটি সেই বিষয়কে নির্দেশ করে।"
+    }
+  ],
+  "physical_properties": [
+    {
+      "property_id": "hydrogen-state-20c",
+      "property_name": "Physical state",
+      "value": "Gas",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "At 20 °C",
+      "catalogue_property_id": "physical-state"
+    },
+    {
+      "property_id": "hydrogen-appearance",
+      "property_name": "Appearance",
+      "value": "Colourless gas",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "At ordinary room conditions",
+      "catalogue_property_id": "appearance"
+    },
+    {
+      "property_id": "hydrogen-melting-point",
+      "property_name": "Melting point",
+      "value": "13.99",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "K",
+      "notes": "Source-reported value.",
+      "catalogue_property_id": "melting-point",
+      "conditions": "Pressure: not specified in the cited RSC entry."
+    },
+    {
+      "property_id": "hydrogen-boiling-point",
+      "property_name": "Boiling point",
+      "value": "20.271",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "K",
+      "notes": "Source-reported value.",
+      "catalogue_property_id": "boiling-point",
+      "conditions": "Pressure: not specified in the cited RSC entry."
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "hydrogen-chemical-diatomic",
+      "title_en": "Diatomic molecular form",
+      "content_en": "Under ordinary conditions, elemental hydrogen commonly exists as diatomic molecules, H₂. Each molecule contains two hydrogen atoms.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-periodic-table",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "দ্বিপরমাণুক আণবিক রূপ",
+      "content_bn": "সাধারণ অবস্থায় মৌলিক হাইড্রোজেন সাধারণত দ্বিপরমাণুক অণু, H₂, হিসেবে থাকে। প্রতিটি অণুতে দুটি হাইড্রোজেন পরমাণু থাকে।"
+    },
+    {
+      "claim_id": "hydrogen-chemical-water-formation",
+      "title_en": "Formation of water",
+      "content_en": "Hydrogen reacts with oxygen to form water. This chemical relationship is important in understanding hydrogen's name and some of its energy-related applications.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পানি গঠন",
+      "content_bn": "হাইড্রোজেন অক্সিজেনের সঙ্গে বিক্রিয়া করে পানি তৈরি করে। হাইড্রোজেনের নামের উৎপত্তি এবং এর কিছু শক্তিসংশ্লিষ্ট ব্যবহার বুঝতে এই রাসায়নিক সম্পর্কটি গুরুত্বপূর্ণ।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "hydrogen-application-ammonia",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "hydrogen-use-ammonia",
+        "title_en": "Ammonia production",
+        "content_en": "Hydrogen is an important industrial feedstock for producing ammonia. Ammonia is widely used in the manufacture of nitrogen-based fertilisers.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-eia-hydrogen-use",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "অ্যামোনিয়া উৎপাদন",
+        "content_bn": "অ্যামোনিয়া উৎপাদনে হাইড্রোজেন একটি গুরুত্বপূর্ণ শিল্প-উপাদান বা কাঁচামাল। অ্যামোনিয়া নাইট্রোজেনযুক্ত সার তৈরিতে ব্যাপকভাবে ব্যবহৃত হয়।"
+      },
+      "notes": "Hydrogen is a feedstock in the industrial process; ammonia is a compound, not elemental hydrogen."
+    },
+    {
+      "application_id": "hydrogen-application-refining",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "hydrogen-use-refining",
+        "title_en": "Petroleum refining",
+        "content_en": "Hydrogen is used in petroleum refining processes, including processes that help remove sulfur from petroleum products.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-eia-hydrogen-use",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-rsc-hydrogen-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "পেট্রোলিয়াম পরিশোধন",
+        "content_bn": "পেট্রোলিয়াম পরিশোধনের বিভিন্ন প্রক্রিয়ায় হাইড্রোজেন ব্যবহৃত হয়। এসব প্রক্রিয়ার মধ্যে পেট্রোলিয়ামজাত পণ্য থেকে সালফার অপসারণে সহায়তাকারী প্রক্রিয়াও রয়েছে।"
+      }
+    },
+    {
+      "application_id": "hydrogen-application-fuel-cells",
+      "application_category": "technological",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "hydrogen-use-fuel-cells",
+        "title_en": "Hydrogen fuel cells",
+        "content_en": "Hydrogen can be used in fuel cells to generate electricity. In a hydrogen fuel cell, hydrogen and oxygen participate in an electrochemical process that produces electricity, water and heat.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-eia-hydrogen-use",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-epa-hydrogen-transport-emissions",
+            "reference_role": "scientific_clarification"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "হাইড্রোজেন জ্বালানি কোষ",
+        "content_bn": "জ্বালানি কোষে হাইড্রোজেন ব্যবহার করে বিদ্যুৎ উৎপাদন করা যায়। হাইড্রোজেন জ্বালানি কোষে হাইড্রোজেন ও অক্সিজেন একটি তড়িৎ-রাসায়নিক প্রক্রিয়ায় অংশ নেয়। এই প্রক্রিয়ায় বিদ্যুৎ, পানি ও তাপ উৎপন্ন হয়।"
+      },
+      "limitations": [
+        "The environmental impact depends partly on how the hydrogen is produced and transported.",
+        "Low or zero vehicle tailpipe emissions do not automatically mean zero lifecycle emissions."
+      ]
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "hydrogen-biological-presence",
+      "title_en": "Hydrogen in living organisms",
+      "content_en": "Hydrogen is present in water and in almost all molecules found in living organisms. In biological systems, it is generally chemically bonded within water and other compounds.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "notes": "This describes hydrogen atoms in biological molecules, not a claim that free hydrogen gas is a nutrient.",
+      "title_bn": "জীবদেহে হাইড্রোজেন",
+      "content_bn": "পানিতে এবং জীবদেহে পাওয়া প্রায় সব অণুতেই হাইড্রোজেন উপস্থিত থাকে। জীবদেহে হাইড্রোজেন সাধারণত পানি ও অন্যান্য যৌগের সঙ্গে রাসায়নিক বন্ধনে যুক্ত অবস্থায় থাকে।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "hydrogen-environment-production",
+      "title_en": "Environmental effects of hydrogen production",
+      "content_en": "The environmental impact of hydrogen depends on the production method and the energy sources used. Hydrogen production and its transport should therefore be considered when evaluating its environmental impact.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-eia-hydrogen-production",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-epa-hydrogen-transport-emissions",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "হাইড্রোজেন উৎপাদনের পরিবেশগত প্রভাব",
+      "content_bn": "হাইড্রোজেনের পরিবেশগত প্রভাব নির্ভর করে এটি কী পদ্ধতিতে উৎপাদন করা হচ্ছে এবং উৎপাদনে কোন শক্তির উৎস ব্যবহার করা হচ্ছে তার ওপর। তাই পরিবেশগত প্রভাব মূল্যায়নের সময় হাইড্রোজেনের উৎপাদন ও পরিবহন—উভয় বিষয় বিবেচনা করা উচিত।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "hydrogen-fact-universe",
+      "title_en": "Hydrogen in the universe",
+      "content_en": "Hydrogen is the most abundant chemical element in the universe. It is a major constituent of stars and was formed in the early universe.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-nasa-hydrogen-cosmic-origin-2026",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "মহাবিশ্বে হাইড্রোজেন",
+      "content_bn": "হাইড্রোজেন মহাবিশ্বের সবচেয়ে বেশি পরিমাণে থাকা রাসায়নিক মৌল। নক্ষত্রের গঠনে এটি একটি প্রধান উপাদান এবং মহাবিশ্বের প্রাথমিক পর্যায়ে হাইড্রোজেনের সৃষ্টি হয়েছিল।"
+    },
+    {
+      "claim_id": "hydrogen-fact-earth",
+      "title_en": "Hydrogen on Earth",
+      "content_en": "Although hydrogen is extremely abundant in the universe, on Earth it is commonly found chemically combined in substances such as water rather than as free elemental hydrogen.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পৃথিবীতে হাইড্রোজেন",
+      "content_bn": "মহাবিশ্বে হাইড্রোজেন অত্যন্ত প্রচুর পরিমাণে থাকলেও পৃথিবীতে এটি সাধারণত পানির মতো পদার্থে রাসায়নিকভাবে যুক্ত অবস্থায় পাওয়া যায়। মুক্ত মৌলিক হাইড্রোজেন হিসেবে এটি তুলনামূলকভাবে কম পাওয়া যায়।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "hydrogen-explanation-general",
+      "learning_level": "general",
+      "title_bn": "হাইড্রোজেন পরিচিতি",
+      "content_bn": "হাইড্রোজেন একটি রাসায়নিক মৌল। এর প্রতীক H এবং পারমাণবিক সংখ্যা ১। সাধারণ অবস্থায় হাইড্রোজেন সাধারণত H₂ অণু হিসেবে থাকে। মহাবিশ্বে হাইড্রোজেন সবচেয়ে বেশি পরিমাণে পাওয়া যায়।",
+      "content_en": "Hydrogen is a chemical element with symbol H and atomic number 1. Under ordinary conditions, elemental hydrogen commonly exists as H₂ molecules.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "chemical element",
+        "atomic number",
+        "chemical symbol",
+        "diatomic molecule"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-periodic-table",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "explanation_id": "hydrogen-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "হাইড্রোজেনের মৌলিক বৈশিষ্ট্য",
+      "content_bn": "হাইড্রোজেনের পারমাণবিক সংখ্যা ১। তাই একটি নিরপেক্ষ হাইড্রোজেন পরমাণুতে একটি প্রোটন ও একটি ইলেকট্রন থাকে। হাইড্রোজেনের রাসায়নিক প্রতীক H। সাধারণ অবস্থায় এর মৌলিক গ্যাসীয় রূপের অণু H₂।",
+      "content_en": "A neutral hydrogen atom has one proton and one electron. Its chemical symbol is H, while its common elemental molecular form is H₂.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic number",
+        "proton",
+        "electron",
+        "chemical symbol",
+        "molecule"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-nist-periodic-table",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-rsc-hydrogen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "explanation_id": "hydrogen-explanation-hsc",
+      "learning_level": "hsc",
+      "title_bn": "হাইড্রোজেন ও শক্তি",
+      "content_bn": "হাইড্রোজেনকে শক্তির বাহক বলা হয়, প্রাথমিক শক্তির উৎস নয়। কারণ ব্যবহারযোগ্য হাইড্রোজেন পেতে সাধারণত পানি বা হাইড্রোকার্বনের মতো যৌগ থেকে এটি উৎপাদন করতে হয় এবং উৎপাদনে শক্তি প্রয়োজন হয়। তাই হাইড্রোজেনের পরিবেশগত প্রভাব নির্ভর করে এটি কীভাবে উৎপাদিত হয়েছে তার ওপর।",
+      "content_en": "Hydrogen is an energy carrier rather than a primary energy source. It must be produced from other substances, and its environmental impact depends partly on the production pathway.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "energy carrier",
+        "hydrogen production",
+        "electrolysis",
+        "steam methane reforming",
+        "lifecycle emissions"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-eia-hydrogen-production",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-epa-hydrogen-transport-emissions",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "notes": [
+    "This is an initial educational profile, not a fully verified or publication-ready profile.",
+    "All claims currently use source_identified and draft statuses pending claim-level scientific and educational review.",
+    "Curriculum alignment is marked supplementary because direct NCTB textbook alignment has not yet been verified.",
+    "Elemental hydrogen must be distinguished from hydrogen contained in water, ammonia, hydrocarbons and other compounds."
+  ]
+}

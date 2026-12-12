@@ -1,0 +1,413 @@
+{
+  "profile_id": "element-020-profile",
+  "element_id": "element-020",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "calcium-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-calcium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "At 20 °C."
+    },
+    {
+      "property_id": "calcium-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Silvery-white, soft metal",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-calcium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "Fresh metallic calcium; its surface tarnishes rapidly in air."
+    },
+    {
+      "property_id": "calcium-density",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "1540",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-calcium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "kg/m3",
+      "conditions": "RSC tabulates 1.54 g/cm³; temperature and pressure are not specified in the displayed fact box.",
+      "notes": "Converted from 1.54 g/cm³ to 1540 kg/m³."
+    },
+    {
+      "property_id": "calcium-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "1115",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-calcium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "K",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated in the displayed fact box."
+    },
+    {
+      "property_id": "calcium-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "1757",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-calcium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "unit": "K",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated in the displayed fact box. Do not label this as a confirmed normal boiling point."
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "calcium-common-oxidation-state",
+      "title_en": "Common oxidation state",
+      "content_en": "Calcium commonly exhibits the +2 oxidation state in its compounds. A calcium atom can lose its two outer 4s electrons to form a Ca²⁺ ion.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-calcium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সাধারণ জারণ অবস্থা",
+      "content_bn": "ক্যালসিয়াম সাধারণত যৌগে +2 জারণ অবস্থা প্রদর্শন করে। একটি ক্যালসিয়াম পরমাণু তার বহিঃস্থ 4s অরবিটালের দুটি ইলেকট্রন ত্যাগ করে Ca²⁺ আয়নে পরিণত হতে পারে।"
+    },
+    {
+      "claim_id": "calcium-reaction-with-air",
+      "title_en": "Reaction with air",
+      "content_en": "Calcium metal tarnishes in air as its surface reacts with components of the atmosphere. This surface change is one reason freshly exposed calcium does not retain its bright metallic appearance for long.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-calcium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "বাতাসের সঙ্গে বিক্রিয়া",
+      "content_bn": "ক্যালসিয়াম ধাতু বাতাসে থাকলে বায়ুমণ্ডলের বিভিন্ন উপাদানের সঙ্গে বিক্রিয়ার কারণে এর পৃষ্ঠ অনুজ্জ্বল হয়ে যায়। এ কারণে সদ্য উন্মুক্ত ক্যালসিয়ামের ধাতব উজ্জ্বলতা বেশিক্ষণ স্থায়ী হয় না।"
+    },
+    {
+      "claim_id": "calcium-reaction-with-water",
+      "title_en": "Reaction with water",
+      "content_en": "Calcium reacts with water to form calcium hydroxide and hydrogen. This illustrates that calcium is a reactive alkaline-earth metal.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-calcium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পানির সঙ্গে বিক্রিয়া",
+      "content_bn": "ক্যালসিয়াম পানির সঙ্গে বিক্রিয়া করে ক্যালসিয়াম হাইড্রোক্সাইড ও হাইড্রোজেন উৎপন্ন করে। এই বিক্রিয়া দেখায় যে ক্যালসিয়াম একটি সক্রিয় ক্ষারীয় মৃত্তিকা ধাতু।"
+    },
+    {
+      "claim_id": "calcium-ionic-compounds",
+      "title_en": "Formation of ionic compounds",
+      "content_en": "Calcium commonly forms compounds containing Ca²⁺ ions. These ions combine with negatively charged ions, such as oxide and carbonate ions, to form electrically neutral compounds.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-calcium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "আয়নিক যৌগ গঠন",
+      "content_bn": "ক্যালসিয়াম সাধারণত Ca²⁺ আয়নযুক্ত যৌগ গঠন করে। এই ধনাত্মক আয়ন অক্সাইড ও কার্বনেট আয়নের মতো ঋণাত্মক আয়নের সঙ্গে যুক্ত হয়ে বৈদ্যুতিকভাবে নিরপেক্ষ যৌগ তৈরি করে।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "calcium-application-alloys",
+      "application_category": "industrial",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "calcium-use-alloying",
+        "title_en": "Alloy production",
+        "content_en": "Calcium metal is used as an alloying agent in certain aluminium, beryllium, copper, lead and magnesium alloys. The resulting material properties depend on the alloy composition.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-calcium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "সংকর ধাতু উৎপাদন",
+        "content_bn": "ক্যালসিয়াম ধাতু অ্যালুমিনিয়াম, বেরিলিয়াম, তামা, সিসা ও ম্যাগনেসিয়ামের নির্দিষ্ট কিছু সংকর ধাতু তৈরিতে সংকর উপাদান হিসেবে ব্যবহৃত হয়। উৎপন্ন পদার্থের বৈশিষ্ট্য সংকর ধাতুর গঠনের ওপর নির্ভর করে।"
+      }
+    },
+    {
+      "application_id": "calcium-application-metal-processing",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "calcium-use-metal-processing",
+        "title_en": "Metal processing",
+        "content_en": "Calcium metal has specialised uses in metallurgical processing, including its role as a reducing agent. This is an industrial application of elemental calcium, not limestone or another calcium compound.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-calcium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "ধাতু প্রক্রিয়াকরণ",
+        "content_bn": "ধাতুবিদ্যায় ক্যালসিয়াম ধাতুর কিছু বিশেষ ব্যবহার রয়েছে, যার মধ্যে বিজারক হিসেবে এর ব্যবহার উল্লেখযোগ্য। এটি মৌলিক ক্যালসিয়াম ধাতুর শিল্পক্ষেত্রের ব্যবহার; চুনাপাথর বা ক্যালসিয়ামের অন্য কোনো যৌগের ব্যবহার নয়।"
+      }
+    },
+    {
+      "application_id": "calcium-application-limestone",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "calcium-use-limestone",
+        "title_en": "Limestone in construction",
+        "content_en": "Limestone is mainly calcium carbonate (CaCO₃), a compound rather than elemental calcium. It is used as a building stone and as an important raw material in cement production.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-calcium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "নির্মাণকাজে চুনাপাথর",
+        "content_bn": "চুনাপাথর প্রধানত ক্যালসিয়াম কার্বনেট (CaCO₃) দিয়ে গঠিত। এটি মৌলিক ক্যালসিয়াম নয়, বরং ক্যালসিয়ামের একটি যৌগ। চুনাপাথর নির্মাণে পাথর হিসেবে এবং সিমেন্ট উৎপাদনের গুরুত্বপূর্ণ কাঁচামাল হিসেবে ব্যবহৃত হয়।"
+      }
+    },
+    {
+      "application_id": "calcium-application-lime",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "calcium-use-lime-compounds",
+        "title_en": "Uses of lime compounds",
+        "content_en": "Quicklime (calcium oxide, CaO) and slaked lime (calcium hydroxide, Ca(OH)₂) are important calcium compounds. They have applications in construction, soil conditioning, water treatment and industrial processes.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-calcium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "চুনের যৌগের ব্যবহার",
+        "content_bn": "পোড়া চুন বা কুইকলাইম (ক্যালসিয়াম অক্সাইড, CaO) এবং নিভানো চুন বা স্লেকড লাইম (ক্যালসিয়াম হাইড্রোক্সাইড, Ca(OH)₂) গুরুত্বপূর্ণ ক্যালসিয়াম যৌগ। এগুলো নির্মাণকাজ, মাটির গুণাগুণ উন্নয়ন, পানি শোধন এবং বিভিন্ন শিল্পপ্রক্রিয়ায় ব্যবহৃত হয়।"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "calcium-history-davy-1808",
+      "title_en": "Isolation of calcium in 1808",
+      "content_en": "British chemist Humphry Davy first isolated calcium in 1808. Jöns Jacob Berzelius and M. M. af Pontin assisted in the work. Earlier experiments had produced a calcium-mercury amalgam, but Davy's later work enabled him to obtain the metal.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-calcium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-ciaaw-calcium-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "১৮০৮ সালে ক্যালসিয়ামের পৃথকীকরণ",
+      "content_bn": "ব্রিটিশ রসায়নবিদ হামফ্রি ডেভি ১৮০৮ সালে প্রথম ক্যালসিয়াম ধাতু পৃথক করেন। এই কাজে ইয়ন্স ইয়াকব বেরজেলিয়াস এবং এম. এম. আফ পন্টিন তাঁকে সহায়তা করেন। এর আগে পরীক্ষায় ক্যালসিয়াম ও পারদের সংকর মিশ্রণ তৈরি হয়েছিল; পরবর্তী গবেষণায় ডেভি ধাতব ক্যালসিয়াম সংগ্রহ করতে সক্ষম হন।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "calcium-name-origin",
+      "title_en": "Latin origin of the name",
+      "content_en": "The name calcium comes from the Latin word calx, meaning lime or limestone. These materials contain calcium compounds, such as calcium oxide and calcium carbonate.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-calcium-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "ল্যাটিন শব্দ থেকে নামের উৎপত্তি",
+      "content_bn": "ক্যালসিয়াম নামটি ল্যাটিন শব্দ 'calx' থেকে এসেছে, যার অর্থ চুন বা চুনাপাথর। এসব পদার্থে ক্যালসিয়াম অক্সাইড ও ক্যালসিয়াম কার্বনেটের মতো ক্যালসিয়াম যৌগ থাকে।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "calcium-biological-role",
+      "title_en": "Importance of calcium ions in living organisms",
+      "content_en": "Calcium is an important mineral in living organisms. In the human body, calcium-containing material provides much of the structure of bones and teeth. Calcium ions (Ca²⁺) also participate in muscle function, nerve transmission, blood clotting and other cellular processes. These biological roles involve calcium ions and compounds, not metallic calcium.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-nih-calcium-fact-sheet",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "জীবদেহে ক্যালসিয়াম আয়নের গুরুত্ব",
+      "content_bn": "জীবদেহে ক্যালসিয়াম একটি গুরুত্বপূর্ণ খনিজ উপাদান। মানবদেহে ক্যালসিয়ামযুক্ত পদার্থ হাড় ও দাঁতের গঠনের প্রধান ভিত্তি তৈরি করে। ক্যালসিয়াম আয়ন (Ca²⁺) পেশির কার্যক্রম, স্নায়ুতে সংকেত পরিবহন, রক্ত জমাট বাঁধা এবং কোষের অন্যান্য প্রক্রিয়াতেও অংশগ্রহণ করে। এসব জৈবিক কাজে ধাতব ক্যালসিয়াম নয়, ক্যালসিয়াম আয়ন ও এর যৌগ ভূমিকা রাখে।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "calcium-natural-occurrence",
+      "title_en": "Natural occurrence of calcium",
+      "content_en": "Calcium is abundant in Earth's crust, mainly in minerals and compounds rather than as free metallic calcium. Important calcium-bearing materials include limestone, chalk, marble and minerals containing calcium carbonate or calcium silicate.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-calcium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রকৃতিতে ক্যালসিয়ামের উপস্থিতি",
+      "content_bn": "পৃথিবীর ভূত্বকে ক্যালসিয়াম প্রচুর পরিমাণে পাওয়া যায়। তবে এটি সাধারণত মুক্ত ধাতু হিসেবে নয়, বিভিন্ন খনিজ ও যৌগের মধ্যে থাকে। চুনাপাথর, চক, মার্বেল এবং ক্যালসিয়াম কার্বনেট বা ক্যালসিয়াম সিলিকেটযুক্ত খনিজ এর উল্লেখযোগ্য উদাহরণ।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "calcium-isotopes",
+      "title_en": "Six naturally occurring isotopes",
+      "content_en": "Naturally occurring calcium has six isotopes: calcium-40, calcium-42, calcium-43, calcium-44, calcium-46 and calcium-48. Calcium-40 is the most abundant, accounting for approximately 96.9% of natural calcium.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-calcium-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রকৃতিতে পাওয়া ছয়টি আইসোটোপ",
+      "content_bn": "প্রাকৃতিক ক্যালসিয়ামের ছয়টি আইসোটোপ রয়েছে: ক্যালসিয়াম-৪০, ক্যালসিয়াম-৪২, ক্যালসিয়াম-৪৩, ক্যালসিয়াম-৪৪, ক্যালসিয়াম-৪৬ এবং ক্যালসিয়াম-৪৮। এদের মধ্যে ক্যালসিয়াম-৪০ সবচেয়ে বেশি পাওয়া যায়; প্রাকৃতিক ক্যালসিয়ামের প্রায় ৯৬.৯% এটি।"
+    },
+    {
+      "claim_id": "calcium-atomic-weight",
+      "title_en": "Standard atomic weight",
+      "content_en": "The standard atomic weight of calcium is 40.078(4). The parenthetical notation indicates an uncertainty of 0.004. CIAAW also notes that some geological and biological materials can have isotopic compositions outside the range represented by the standard value.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-calcium-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রমাণিত পারমাণবিক ভর",
+      "content_bn": "ক্যালসিয়ামের প্রমাণিত পারমাণবিক ভর 40.078(4)। বন্ধনীর মধ্যে থাকা সংখ্যাটি 0.004 অনিশ্চয়তা নির্দেশ করে। CIAAW আরও উল্লেখ করে যে কিছু ভূতাত্ত্বিক ও জৈবিক নমুনায় আইসোটোপের অনুপাত এই প্রমাণিত মানের প্রতিনিধিত্বকারী সীমার বাইরেও হতে পারে।"
+    },
+    {
+      "claim_id": "calcium-group-period",
+      "title_en": "Position in the periodic table",
+      "content_en": "Calcium is in Group 2 and Period 4 of the periodic table. Its two outer-shell electrons help explain why it commonly forms Ca²⁺ ions and belongs to the alkaline-earth metals.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-calcium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পর্যায় সারণিতে অবস্থান",
+      "content_bn": "ক্যালসিয়াম পর্যায় সারণির ২ নম্বর গ্রুপ ও ৪ নম্বর পর্যায়ে অবস্থিত। এর বহিঃস্থ স্তরের দুটি ইলেকট্রন ব্যাখ্যা করে কেন এটি সাধারণত Ca²⁺ আয়ন গঠন করে এবং ক্ষারীয় মৃত্তিকা ধাতুর অন্তর্ভুক্ত।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "calcium-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "ক্যালসিয়ামের ইলেকট্রন বিন্যাস ও রাসায়নিক ধর্ম",
+      "content_bn": "ক্যালসিয়ামের পারমাণবিক সংখ্যা ২০। তাই একটি নিরপেক্ষ ক্যালসিয়াম পরমাণুতে ২০টি প্রোটন ও ২০টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস [Ar] 4s² এবং শক্তিস্তর বিন্যাস ২, ৮, ৮, ২। বহিঃস্থ শক্তিস্তরে দুটি ইলেকট্রন থাকায় ক্যালসিয়াম সাধারণত এই দুটি ইলেকট্রন ত্যাগ করে +২ আধানযুক্ত Ca²⁺ আয়ন গঠন করে। এটি পর্যায় সারণির ২য় গ্রুপের একটি ক্ষারীয় মৃত্তিকা ধাতু এবং ৪র্থ পর্যায়ে অবস্থিত। ক্যালসিয়াম ধাতু এবং ক্যালসিয়ামের যৌগ এক জিনিস নয়। যেমন, চুনাপাথর হলো ক্যালসিয়াম কার্বনেট (CaCO₃), যা একটি যৌগ।",
+      "content_en": "Calcium has atomic number 20, so a neutral calcium atom contains 20 protons and 20 electrons. Its electron configuration is [Ar] 4s² and its shell distribution is 2,8,8,2. It has two valence electrons and commonly forms a Ca²⁺ ion by losing them. Calcium belongs to Group 2, Period 4, and is an alkaline-earth metal. Elemental calcium must be distinguished from calcium compounds: limestone, for example, is calcium carbonate (CaCO₃), not calcium metal.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "electron_shell",
+        "valence_electron",
+        "ion",
+        "alkaline_earth_metal",
+        "oxidation_state"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-calcium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-ciaaw-calcium-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ]
+}

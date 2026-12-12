@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-chemical-bond-cations-anions-001",
+  "title_en": "Formation of Cations and Anions",
+  "title_bn": "ক্যাটায়ন ও অ্যানায়ন",
+  "description_en": "Cations are positively charged ions formed by electron loss, while anions are negatively charged ions formed by electron gain.",
+  "description_bn": "ইলেকট্রন ত্যাগের ফলে ধনাত্মক আধানযুক্ত ক্যাটায়ন এবং ইলেকট্রন গ্রহণের ফলে ঋণাত্মক আধানযুক্ত অ্যানায়ন গঠিত হয়।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, printed pages 82–108."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, corresponding chapter section."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

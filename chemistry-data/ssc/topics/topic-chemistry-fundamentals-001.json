@@ -1,0 +1,32 @@
+{
+  "topic_id": "topic-chemistry-fundamentals-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-001",
+  "title_en": "What Is Chemistry?",
+  "title_bn": "রসায়ন কী?",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Explain what chemistry studies and define matter in a scientific context.",
+    "Describe the composition, structure and properties of matter.",
+    "Distinguish physical changes from chemical changes using examples.",
+    "Identify major fields and applications within the scope of chemistry.",
+    "Explain how chemistry is connected to physics, biology, mathematics, geology and environmental science.",
+    "Describe the importance of chemistry in everyday life, healthcare, agriculture, industry and environmental protection.",
+    "Arrange and explain the main stages of a scientific research process in chemistry.",
+    "Recognise common laboratory hazards and explain the purpose of basic safety measures and hazard symbols."
+  ],
+  "prerequisites": [],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-chemistry-fundamentals-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 1, printed pages 1–16."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "concept_id": "concept-chemistry-fundamentals-001"
+}

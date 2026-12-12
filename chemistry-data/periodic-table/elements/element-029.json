@@ -1,0 +1,51 @@
+{
+  "element_id": "element-029",
+  "atomic_number": 29,
+  "symbol": "Cu",
+  "name_en": "Copper",
+  "name_bn": "তামা",
+  "group": 11,
+  "period": 4,
+  "block": "d",
+  "element_category": "transition_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "63.546"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ar] 3d10 4s1"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    1
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-copper-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 63.546(3), with parenthetical uncertainty ±0.003.",
+    "CIAAW footnote r: variation in isotopic composition of normal terrestrial material limits the precision of the standard atomic weight; the tabulated value and uncertainty apply to normal materials.",
+    "Scientific record requires review before publication."
+  ]
+}

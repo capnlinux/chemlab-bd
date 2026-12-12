@@ -1,0 +1,75 @@
+{
+  "question_id": "ch03-textbook-mcq-relative-mass-from-actual-mass-bn-edition",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-006",
+    "topic-chemistry-fundamentals-006-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "An atom has an actual mass of 4.482 × 10⁻²³ g. What is its relative atomic mass?",
+    "bn": "কোনো মৌলের একটি পরমাণুর প্রকৃত ভর 4.482 × 10⁻²³ গ্রাম হলে এর আপেক্ষিক পারমাণবিক ভর কত?"
+  },
+  "explanation": {
+    "en": "Relative atomic mass = actual atomic mass ÷ (1.66 × 10⁻²⁴ g) = 27.",
+    "bn": "আপেক্ষিক পারমাণবিক ভর = প্রকৃত পারমাণবিক ভর ÷ (1.66 × 10⁻²⁴ গ্রাম) = ২৭।"
+  },
+  "difficulty": "easy",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 57,
+      "notes": "Question appears in the Bengali 2026 textbook edition. English wording is a translation for bilingual platform display; it is not the fifth MCQ printed in the English edition."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "options": [
+    {
+      "option_id": "ch03-textbook-mcq-relative-mass-from-actual-mass-bn-edition-option-a",
+      "text": {
+        "en": "25",
+        "bn": "২৫"
+      },
+      "explanation": {
+        "en": "Incorrect. Divide the actual atomic mass by 1.66 × 10⁻²⁴ g.",
+        "bn": "ভুল। প্রকৃত পারমাণবিক ভরকে 1.66 × 10⁻²⁴ গ্রাম দিয়ে ভাগ করতে হবে।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-relative-mass-from-actual-mass-bn-edition-option-b",
+      "text": {
+        "en": "40",
+        "bn": "৪০"
+      },
+      "explanation": {
+        "en": "Incorrect. The quotient is approximately 27.",
+        "bn": "ভুল। ভাগফল প্রায় ২৭।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-relative-mass-from-actual-mass-bn-edition-option-c",
+      "text": {
+        "en": "29",
+        "bn": "২৯"
+      },
+      "explanation": {
+        "en": "Incorrect. The quotient is approximately 27.",
+        "bn": "ভুল। ভাগফল প্রায় ২৭।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-relative-mass-from-actual-mass-bn-edition-option-d",
+      "text": {
+        "en": "27",
+        "bn": "২৭"
+      },
+      "explanation": {
+        "en": "Correct. (4.482 × 10⁻²³) ÷ (1.66 × 10⁻²⁴) = 27.",
+        "bn": "সঠিক। (4.482 × 10⁻²³) ÷ (1.66 × 10⁻²⁴) = ২৭।"
+      }
+    }
+  ],
+  "correct_answer": "ch03-textbook-mcq-relative-mass-from-actual-mass-bn-edition-option-d"
+}

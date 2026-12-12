@@ -1,0 +1,415 @@
+{
+  "profile_id": "element-023-profile",
+  "element_id": "element-023",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "vanadium-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-vanadium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "At 20 °C and ordinary ambient pressure."
+    },
+    {
+      "property_id": "vanadium-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Silvery metal",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-vanadium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "Elemental metallic form at ordinary conditions."
+    },
+    {
+      "property_id": "vanadium-density",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "6000",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-vanadium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC fact-box value; measurement temperature and pressure are not specified.",
+      "unit": "kg/m3",
+      "notes": "Converted from 6.0 g/cm³ to 6000 kg/m³."
+    },
+    {
+      "property_id": "vanadium-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "2183",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-vanadium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated in the displayed fact box.",
+      "unit": "K"
+    },
+    {
+      "property_id": "vanadium-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "3680",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-vanadium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated in the displayed fact box. Do not label this as a confirmed normal boiling point.",
+      "unit": "K"
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "vanadium-common-oxidation-states",
+      "title_en": "Common oxidation states",
+      "title_bn": "সাধারণ জারণ অবস্থা",
+      "content_en": "Vanadium exhibits several oxidation states. Commonly reported states include +2, +3, +4 and +5. The oxidation state depends on the particular compound.",
+      "content_bn": "ভ্যানাডিয়াম বিভিন্ন জারণ অবস্থা প্রদর্শন করে। এর সাধারণ জারণ অবস্থাগুলোর মধ্যে +২, +৩, +৪ ও +৫ রয়েছে। নির্দিষ্ট যৌগের ওপর জারণ অবস্থা নির্ভর করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-vanadium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "vanadium-corrosion-resistance",
+      "title_en": "Resistance to corrosion",
+      "title_bn": "ক্ষয় প্রতিরোধ ক্ষমতা",
+      "content_en": "Metallic vanadium is described as resistant to corrosion. This is a property of the elemental metal and should not be assumed to apply identically to every vanadium compound.",
+      "content_bn": "ধাতব ভ্যানাডিয়াম ক্ষয় প্রতিরোধী হিসেবে পরিচিত। এটি মৌলিক ধাতব ভ্যানাডিয়ামের একটি ধর্ম; সব ভ্যানাডিয়াম যৌগের ক্ষেত্রে একইভাবে প্রযোজ্য বলে ধরে নেওয়া উচিত নয়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-vanadium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "vanadium-pentoxide-compound",
+      "title_en": "Vanadium pentoxide",
+      "title_bn": "ভ্যানাডিয়াম পেন্টঅক্সাইড",
+      "content_en": "Vanadium forms vanadium pentoxide (V₂O₅), an important compound used in industrial catalysis and in some glass and ceramic applications. V₂O₅ is a compound, not elemental vanadium metal.",
+      "content_bn": "ভ্যানাডিয়াম ভ্যানাডিয়াম পেন্টঅক্সাইড (V₂O₅) গঠন করে। এটি শিল্পক্ষেত্রে অনুঘটক হিসেবে এবং কিছু কাচ ও সিরামিকের কাজে ব্যবহৃত একটি গুরুত্বপূর্ণ যৌগ। V₂O₅ একটি যৌগ, মৌলিক ভ্যানাডিয়াম ধাতু নয়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-vanadium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-vanadium-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "vanadium-application-steel-alloys",
+      "application_category": "industrial",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "vanadium-use-steel-alloys",
+        "title_en": "Steel alloys",
+        "title_bn": "ইস্পাত সংকর ধাতু",
+        "content_en": "A major share of vanadium production is used as an additive in steelmaking. Vanadium-containing steel alloys can have improved strength and toughness, making them useful in engineering applications.",
+        "content_bn": "উৎপাদিত ভ্যানাডিয়ামের একটি বড় অংশ ইস্পাত তৈরিতে সংযোজক হিসেবে ব্যবহৃত হয়। ভ্যানাডিয়ামযুক্ত ইস্পাত সংকর ধাতুর শক্তি ও দৃঢ়তা উন্নত হতে পারে, তাই এগুলো বিভিন্ন প্রকৌশল কাজে ব্যবহৃত হয়।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-vanadium-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-vanadium-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "vanadium-application-catalysts",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "vanadium-use-catalysts",
+        "title_en": "Industrial catalysts",
+        "title_bn": "শিল্পক্ষেত্রে অনুঘটক",
+        "content_en": "Vanadium pentoxide (V₂O₅) is used as a catalyst in certain industrial chemical processes. The application involves the compound V₂O₅, not metallic vanadium.",
+        "content_bn": "ভ্যানাডিয়াম পেন্টঅক্সাইড (V₂O₅) কিছু শিল্প রাসায়নিক প্রক্রিয়ায় অনুঘটক হিসেবে ব্যবহৃত হয়। এই ব্যবহারে V₂O₅ যৌগটি ব্যবহৃত হয়, ধাতব ভ্যানাডিয়াম নয়।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-vanadium-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-vanadium-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "vanadium-application-glass-ceramics",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "vanadium-use-glass-ceramics",
+        "title_en": "Glass and ceramic applications",
+        "title_bn": "কাচ ও সিরামিকে ব্যবহার",
+        "content_en": "Vanadium compounds are used in some glass and ceramic applications, including as colour-producing materials. These uses depend on the chemical compound rather than on the properties of pure vanadium metal.",
+        "content_bn": "কিছু কাচ ও সিরামিকের কাজে ভ্যানাডিয়ামের যৌগ ব্যবহার করা হয়; এর মধ্যে রং সৃষ্টির ব্যবহারও রয়েছে। এসব ব্যবহার বিশুদ্ধ ভ্যানাডিয়াম ধাতুর ধর্মের পরিবর্তে নির্দিষ্ট রাসায়নিক যৌগের ওপর নির্ভর করে।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-vanadium-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "vanadium-application-flow-batteries",
+      "application_category": "technological",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "vanadium-use-redox-flow-batteries",
+        "title_en": "Vanadium redox-flow batteries",
+        "title_bn": "ভ্যানাডিয়াম রেডক্স-ফ্লো ব্যাটারি",
+        "content_en": "Vanadium redox-flow batteries are used for large-scale energy storage. Their operation relies on vanadium ions in different oxidation states. This is an application of vanadium-containing materials, not a use of a piece of vanadium metal as a battery.",
+        "content_bn": "বৃহৎ পরিসরে শক্তি সঞ্চয়ের জন্য ভ্যানাডিয়াম রেডক্স-ফ্লো ব্যাটারি ব্যবহৃত হয়। এতে বিভিন্ন জারণ অবস্থায় থাকা ভ্যানাডিয়াম আয়ন গুরুত্বপূর্ণ ভূমিকা রাখে। এটি ভ্যানাডিয়ামযুক্ত পদার্থের ব্যবহার; ব্যাটারিতে ভ্যানাডিয়াম ধাতুর টুকরা ব্যবহার করা হয় না।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-usgs-vanadium-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "vanadium-discovery-history",
+      "title_en": "Discovery and isolation",
+      "title_bn": "আবিষ্কার ও পৃথকীকরণ",
+      "content_en": "Andrés Manuel del Río identified a new element in a lead-containing mineral in 1801 and initially named it erythronium. The finding was later mistaken for chromium. Swedish chemist Nils Gabriel Sefström rediscovered the element around 1830–1831 and named it vanadium. Henry Enfield Roscoe produced the metal in a relatively pure form in 1869.",
+      "content_bn": "১৮০১ সালে আন্দ্রেস ম্যানুয়েল দেল রিও সিসাযুক্ত একটি খনিজে নতুন একটি মৌল শনাক্ত করেন এবং প্রথমে এর নাম দেন এরিথ্রোনিয়াম। পরে এটিকে ভুলভাবে ক্রোমিয়াম বলে মনে করা হয়। সুইডিশ রসায়নবিদ নিলস গ্যাব্রিয়েল সেফস্ট্রöm ১৮৩০–১৮৩১ সালের দিকে মৌলটি পুনরায় শনাক্ত করে ভ্যানাডিয়াম নাম দেন। ১৮৬৯ সালে হেনরি এনফিল্ড রসকো তুলনামূলক বিশুদ্ধ ধাতু প্রস্তুত করেন।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-vanadium-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-ciaaw-vanadium-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "vanadium-name-origin",
+      "title_en": "Name from Vanadis",
+      "title_bn": "ভ্যানাডিস থেকে নাম",
+      "content_en": "The name vanadium comes from Vanadis, an alternative name for Freyja, a goddess in Scandinavian mythology. The name was inspired by the beautiful colours of some vanadium compounds.",
+      "content_bn": "ভ্যানাডিয়াম নামটি স্ক্যান্ডিনেভীয় পুরাণের দেবী ফ্রেয়ার আরেক নাম ভ্যানাডিস থেকে এসেছে। ভ্যানাডিয়ামের কিছু যৌগের সুন্দর রঙের বৈশিষ্ট্য নামটির অনুপ্রেরণা ছিল।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-vanadium-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-rsc-vanadium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "vanadium-biological-role",
+      "title_en": "Biological role in humans",
+      "title_bn": "মানবদেহে জৈবিক ভূমিকা",
+      "content_en": "Vanadium can occur in trace amounts in biological systems, and vanadium-dependent enzymes are known in some organisms. However, an essential biological function for vanadium in humans has not been established. Findings in other organisms should not be presented as proof that it is essential for humans.",
+      "content_bn": "জীবজগতে অতি সামান্য পরিমাণে ভ্যানাডিয়াম থাকতে পারে এবং কিছু জীবের মধ্যে ভ্যানাডিয়াম-নির্ভর এনজাইম পাওয়া যায়। তবে মানুষের জন্য ভ্যানাডিয়ামের অপরিহার্য জৈবিক কাজ প্রতিষ্ঠিত হয়নি। অন্য জীবের গবেষণার ফলকে মানুষের জন্য এর অপরিহার্যতার প্রমাণ হিসেবে দেখানো উচিত নয়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-national-academies-silicon-biological-role",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "vanadium-natural-occurrence",
+      "title_en": "Natural occurrence",
+      "title_bn": "প্রাকৃতিক উপস্থিতি",
+      "content_en": "Vanadium occurs in minerals such as vanadinite, carnotite and patronite. It is also associated with some phosphate rocks, iron ores and other geological materials. The presence of vanadium in a mineral does not mean that the mineral consists entirely of vanadium.",
+      "content_bn": "ভ্যানাডিনাইট, কার্নোটাইট ও প্যাট্রোনাইটের মতো খনিজে ভ্যানাডিয়াম পাওয়া যায়। কিছু ফসফেট শিলা, লৌহ আকরিক ও অন্যান্য ভূতাত্ত্বিক পদার্থেও এটি থাকে। কোনো খনিজে ভ্যানাডিয়াম থাকা মানে এই নয় যে খনিজটি সম্পূর্ণ ভ্যানাডিয়াম দিয়ে গঠিত।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-vanadium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-vanadium-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "vanadium-natural-isotopes",
+      "title_en": "Two naturally occurring isotopes",
+      "title_bn": "প্রকৃতিতে পাওয়া দুটি আইসোটোপ",
+      "content_en": "Natural vanadium consists mainly of two isotopes: vanadium-51, which is stable and has an abundance of about 99.75%, and vanadium-50, which is radioactive and has an abundance of about 0.25%. Vanadium-50 has an extremely long half-life.",
+      "content_bn": "প্রাকৃতিক ভ্যানাডিয়ামের প্রধান দুটি আইসোটোপ হলো ভ্যানাডিয়াম-৫১ ও ভ্যানাডিয়াম-৫০। ভ্যানাডিয়াম-৫১ স্থিতিশীল এবং এর প্রাচুর্য প্রায় ৯৯.৭৫ শতাংশ। ভ্যানাডিয়াম-৫০ তেজস্ক্রিয় এবং এর প্রাচুর্য প্রায় ০.২৫ শতাংশ। ভ্যানাডিয়াম-৫০-এর অর্ধায়ু অত্যন্ত দীর্ঘ।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-vanadium-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-rsc-vanadium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "vanadium-standard-atomic-weight",
+      "title_en": "Standard atomic weight",
+      "title_bn": "প্রমাণ পারমাণবিক ভর",
+      "content_en": "The standard atomic weight of vanadium is 50.9415(1). The parenthetical digit indicates an uncertainty of 0.0001.",
+      "content_bn": "ভ্যানাডিয়ামের প্রমাণ পারমাণবিক ভর 50.9415(1)। বন্ধনীর ভেতরের অঙ্কটি 0.0001 অনিশ্চয়তা নির্দেশ করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-vanadium-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-ciaaw-standard-atomic-weights-2024",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "vanadium-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "ভ্যানাডিয়ামের পারমাণবিক গঠন ও ব্যবহার",
+      "content_bn": "ভ্যানাডিয়ামের পারমাণবিক সংখ্যা ২৩। তাই একটি নিরপেক্ষ ভ্যানাডিয়াম পরমাণুতে ২৩টি প্রোটন ও ২৩টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস [Ar] 3d³ 4s² এবং শক্তিস্তর বিন্যাস ২, ৮, ১১, ২। এটি পর্যায় সারণির ৫ম গ্রুপ ও ৪র্থ পর্যায়ের d-ব্লকের একটি অবস্থান্তর ধাতু। ভ্যানাডিয়াম +২, +৩, +৪ ও +৫ জারণ অবস্থা প্রদর্শন করতে পারে। ইস্পাতের সংকর ধাতু তৈরিতে ভ্যানাডিয়াম ব্যবহৃত হয়। এর একটি গুরুত্বপূর্ণ যৌগ হলো ভ্যানাডিয়াম পেন্টঅক্সাইড (V₂O₅), যা অনুঘটক হিসেবে ব্যবহৃত হয়। মনে রাখতে হবে, ভ্যানাডিয়াম ধাতু ও V₂O₅ এক পদার্থ নয়।",
+      "content_en": "Vanadium has atomic number 23, so a neutral vanadium atom contains 23 protons and 23 electrons. Its electron configuration is [Ar] 3d³ 4s² and its shell distribution is 2,8,11,2. It is a d-block transition metal in Group 5 and Period 4. Vanadium can exhibit the +2, +3, +4 and +5 oxidation states. It is used in steel alloys. An important vanadium compound is vanadium pentoxide (V₂O₅), which is used as a catalyst. Vanadium metal and V₂O₅ are different materials.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "electron_shell",
+        "periodic_table_group",
+        "periodic_table_period",
+        "transition_metal",
+        "oxidation_state",
+        "chemical_compound",
+        "alloy"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-vanadium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-usgs-vanadium-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "notes": [
+    "All profile content remains draft and requires scientific review.",
+    "RSC reports density as 6.0 g/cm³; the profile converts this to 6000 kg/m³.",
+    "RSC melting and boiling values are recorded without assuming an unstated pressure condition.",
+    "CIAAW reports the standard atomic weight as 50.9415(1).",
+    "Natural vanadium contains V-50 and V-51; V-50 is radioactive and V-51 is stable.",
+    "Vanadium metal and vanadium compounds such as V₂O₅ are different materials and their applications must not be conflated.",
+    "The biological section follows the cautious National Academies position: an essential biological function in humans has not been established.",
+    "Discovery accounts differ slightly on whether Sefström's rediscovery is dated to 1830 or 1831; the profile reflects this source difference.",
+    "Bengali terminology and curriculum alignment require review against the relevant NCTB textbook.",
+    "This profile is educational reference material, not an instruction for handling or using chemical substances."
+  ]
+}

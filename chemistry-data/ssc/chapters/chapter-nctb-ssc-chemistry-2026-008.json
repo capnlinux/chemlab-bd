@@ -1,0 +1,18 @@
+{
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-008",
+  "curriculum_id": "nctb-ssc-chemistry-2026-english",
+  "chapter_number": 8,
+  "title_en": "Chemistry and Energy",
+  "title_bn": "রসায়ন ও শক্তি",
+  "textbook_page_start": 168,
+  "textbook_page_end": 205,
+  "content_status": "indexed",
+  "topic_ids": [],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "Chapter title and printed page range."
+    }
+  ]
+}

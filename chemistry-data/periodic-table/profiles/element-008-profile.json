@@ -1,0 +1,405 @@
+{
+  "profile_id": "element-008-profile",
+  "element_id": "element-008",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "oxygen-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Gas",
+      "value_type": "qualitative",
+      "conditions": "At 20 °C; pressure is not specified in the RSC fact box.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "oxygen-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Colourless, odourless gas",
+      "value_type": "qualitative",
+      "conditions": "Oxygen gas under ordinary conditions.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "property_id": "oxygen-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "54.8",
+      "value_type": "quantitative",
+      "unit": "K",
+      "conditions": "NIST compiled experimental fusion temperature; pressure is not specified in the displayed record.",
+      "source_references": [
+        {
+          "source_id": "src-nist-oxygen-phase-data",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "notes": "NIST assigns an uncertainty of 0.2 K. RSC independently reports 54.36 K. These are source-reported values and should not be treated as identical."
+    },
+    {
+      "property_id": "oxygen-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "90.2",
+      "value_type": "quantitative",
+      "unit": "K",
+      "conditions": "NIST compiled experimental boiling temperature; pressure is not specified in the displayed record.",
+      "source_references": [
+        {
+          "source_id": "src-nist-oxygen-phase-data",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "notes": "NIST assigns an uncertainty of 0.2 K. RSC independently reports 90.188 K."
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "oxygen-diatomic-molecule",
+      "title_en": "Diatomic oxygen",
+      "content_en": "Under ordinary conditions, elemental oxygen commonly exists as diatomic molecules (O₂). The two oxygen atoms are joined by a covalent double bond.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "দ্বিপরমাণুক অক্সিজেন অণু",
+      "content_bn": "সাধারণ অবস্থায় মৌলিক অক্সিজেন সাধারণত দ্বিপরমাণুক অণু (O₂) হিসেবে থাকে। এতে দুটি অক্সিজেন পরমাণু সমযোজী দ্বিবন্ধনের মাধ্যমে যুক্ত থাকে।"
+    },
+    {
+      "claim_id": "oxygen-oxidation-states",
+      "title_en": "Common oxidation states",
+      "content_en": "Oxygen commonly has an oxidation state of −2 in compounds. It can also have an oxidation state of −1, as in peroxides. The oxidation state depends on the chemical compound.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সাধারণ জারণ অবস্থা",
+      "content_bn": "যৌগে অক্সিজেনের সাধারণ জারণ অবস্থা −২। পারঅক্সাইডের মতো যৌগে এর জারণ অবস্থা −১-ও হতে পারে। যৌগের প্রকৃতির ওপর অক্সিজেনের জারণ অবস্থা নির্ভর করে।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "oxygen-application-steel",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "oxygen-use-steel-industry",
+        "title_en": "Steel production",
+        "content_en": "Oxygen gas has major commercial use in the steel industry, where it supports industrial steelmaking processes.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-oxygen-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "ইস্পাত উৎপাদন",
+        "content_bn": "ইস্পাত শিল্পে অক্সিজেন গ্যাসের গুরুত্বপূর্ণ বাণিজ্যিক ব্যবহার রয়েছে। শিল্পকারখানায় ইস্পাত উৎপাদনের বিভিন্ন প্রক্রিয়ায় এটি ব্যবহৃত হয়।"
+      }
+    },
+    {
+      "application_id": "oxygen-application-chemical-manufacturing",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "oxygen-use-chemical-manufacturing",
+        "title_en": "Chemical manufacturing",
+        "content_en": "Oxygen gas is used in the manufacture of several important chemicals, including nitric acid and hydrogen peroxide. These are oxygen-related industrial applications, not examples of oxygen being present only as a free element in the final products.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-oxygen-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "রাসায়নিক পদার্থ উৎপাদন",
+        "content_bn": "নাইট্রিক অ্যাসিড ও হাইড্রোজেন পারঅক্সাইডসহ বিভিন্ন গুরুত্বপূর্ণ রাসায়নিক পদার্থ উৎপাদনে অক্সিজেন গ্যাস ব্যবহৃত হয়। এগুলো অক্সিজেনের শিল্পক্ষেত্রে ব্যবহারের উদাহরণ; চূড়ান্ত উৎপাদে অক্সিজেন কেবল মুক্ত মৌল হিসেবে থাকে, এমন নয়।"
+      }
+    },
+    {
+      "application_id": "oxygen-application-water-treatment",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "oxygen-use-wastewater-treatment",
+        "title_en": "Wastewater treatment",
+        "content_en": "Oxygen is used in the treatment of sewage and industrial wastewater. Its role is important in biological treatment processes that support aerobic microorganisms.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-oxygen-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "বর্জ্যপানি পরিশোধন",
+        "content_bn": "পয়ঃবর্জ্য ও শিল্পকারখানার বর্জ্যপানি পরিশোধনে অক্সিজেন ব্যবহৃত হয়। বায়বীয় অণুজীবের কার্যক্রমনির্ভর জৈবিক পরিশোধন প্রক্রিয়ায় অক্সিজেন গুরুত্বপূর্ণ ভূমিকা রাখে।"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "oxygen-early-observation-1608",
+      "title_en": "An earlier observation by Cornelius Drebbel",
+      "content_en": "In 1608, Cornelius Drebbel demonstrated that heating saltpetre released a gas. The gas was oxygen, although it was not identified as a distinct element at that time.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "কর্নেলিস ড্রেবেলের প্রাথমিক পর্যবেক্ষণ",
+      "content_bn": "১৬০৮ সালে কর্নেলিস ড্রেবেল দেখিয়েছিলেন যে সল্টপিটার উত্তপ্ত করলে একটি গ্যাস নির্গত হয়। গ্যাসটি ছিল অক্সিজেন, যদিও তখন এটিকে স্বতন্ত্র মৌল হিসেবে শনাক্ত করা হয়নি।"
+    },
+    {
+      "claim_id": "oxygen-scheele-1771",
+      "title_en": "Carl Wilhelm Scheele's experiments",
+      "content_en": "Carl Wilhelm Scheele produced oxygen in June 1771. He wrote an account of his discovery, but it was not published until 1777.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "কার্ল ভিলহেল্ম শিলের পরীক্ষা",
+      "content_bn": "কার্ল ভিলহেল্ম শিলে ১৭৭১ সালের জুন মাসে অক্সিজেন উৎপাদন করেন। তিনি তাঁর আবিষ্কারের বিবরণ লিখেছিলেন, তবে তা ১৭৭৭ সালের আগে প্রকাশিত হয়নি।"
+    },
+    {
+      "claim_id": "oxygen-priestley-1774",
+      "title_en": "Joseph Priestley's published account",
+      "content_en": "Joseph Priestley independently produced oxygen in 1774 and was the first to publish an account of it. His experiments showed that a candle burned more brightly in the gas.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "জোসেফ প্রিস্টলির প্রকাশিত বিবরণ",
+      "content_bn": "জোসেফ প্রিস্টলি ১৭৭৪ সালে স্বাধীনভাবে অক্সিজেন উৎপাদন করেন এবং এ সম্পর্কে প্রথম প্রকাশিত বিবরণ দেন। তাঁর পরীক্ষায় দেখা যায়, এই গ্যাসে মোমবাতি আরও উজ্জ্বলভাবে জ্বলে।"
+    },
+    {
+      "claim_id": "oxygen-lavoisier-naming",
+      "title_en": "Antoine Lavoisier and the name oxygen",
+      "content_en": "Antoine Lavoisier helped establish oxygen's role in combustion and proposed the name oxy-gène. The name reflected his belief that oxygen was the basis of all acids, a historical explanation that is not scientifically correct.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "অঁতোয়ান ল্যাভয়সিয়ে ও অক্সিজেন নামকরণ",
+      "content_bn": "অঁতোয়ান ল্যাভয়সিয়ে দহনে অক্সিজেনের ভূমিকা প্রতিষ্ঠায় গুরুত্বপূর্ণ অবদান রাখেন এবং oxy-gène নামটি প্রস্তাব করেন। তাঁর ধারণা ছিল, অক্সিজেন সব অ্যাসিডের মূল উপাদান। এটি ছিল ঐতিহাসিক ধারণা, যা পরে বৈজ্ঞানিকভাবে ভুল প্রমাণিত হয়।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "oxygen-name-greek-origin",
+      "title_en": "Origin of the name oxygen",
+      "content_en": "The name oxygen comes through the French oxygène, based on Greek roots meaning approximately 'acid-forming'. Antoine Lavoisier introduced the name because he believed oxygen was present in all acids, although that belief was later shown to be incorrect.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "অক্সিজেন নামের উৎপত্তি",
+      "content_bn": "অক্সিজেন নামটি ফরাসি oxygène শব্দের মাধ্যমে এসেছে, যার উৎস গ্রিক শব্দমূল। এর অর্থ প্রায় 'অ্যাসিড উৎপাদনকারী'। অঁতোয়ান ল্যাভয়সিয়ে নামটি প্রবর্তন করেছিলেন, কারণ তিনি মনে করতেন সব অ্যাসিডে অক্সিজেন থাকে। পরে এই ধারণা ভুল প্রমাণিত হয়।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "oxygen-aerobic-respiration",
+      "title_en": "Oxygen and cellular respiration",
+      "content_en": "Many living organisms use oxygen during aerobic respiration to release energy from food molecules. In this process, oxygen is involved in reactions that ultimately produce water.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "কোষীয় শ্বসনে অক্সিজেন",
+      "content_bn": "অনেক জীব খাদ্য অণু থেকে শক্তি মুক্ত করার জন্য বায়বীয় শ্বসনে অক্সিজেন ব্যবহার করে। এই প্রক্রিয়ায় সংঘটিত বিক্রিয়াগুলোর শেষ পর্যায়ে পানি উৎপন্ন হয়।"
+    },
+    {
+      "claim_id": "oxygen-aquatic-life",
+      "title_en": "Dissolved oxygen in water",
+      "content_en": "Oxygen dissolves in water. Dissolved oxygen supports aerobic organisms living in rivers, lakes and oceans.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পানিতে দ্রবীভূত অক্সিজেন",
+      "content_bn": "অক্সিজেন পানিতে দ্রবীভূত হতে পারে। নদী, হ্রদ ও সমুদ্রে বসবাসকারী বায়বীয় জীবের বেঁচে থাকার জন্য এই দ্রবীভূত অক্সিজেন গুরুত্বপূর্ণ।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "oxygen-atmospheric-abundance",
+      "title_en": "Oxygen in Earth's atmosphere",
+      "content_en": "Oxygen makes up approximately 21% of Earth's atmosphere by volume. Most atmospheric oxygen is present as molecular oxygen (O₂).",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পৃথিবীর বায়ুমণ্ডলে অক্সিজেন",
+      "content_bn": "আয়তনের হিসাবে পৃথিবীর বায়ুমণ্ডলের প্রায় ২১ শতাংশ অক্সিজেন। বায়ুমণ্ডলের অধিকাংশ অক্সিজেন আণবিক অক্সিজেন (O₂) হিসেবে বিদ্যমান।"
+    },
+    {
+      "claim_id": "oxygen-photosynthesis-cycle",
+      "title_en": "Photosynthesis and atmospheric oxygen",
+      "content_en": "Photosynthetic organisms release oxygen into the atmosphere. Oxygen is also consumed during respiration, connecting atmospheric oxygen with biological processes.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সালোকসংশ্লেষণ ও বায়ুমণ্ডলীয় অক্সিজেন",
+      "content_bn": "সালোকসংশ্লেষণকারী জীব বায়ুমণ্ডলে অক্সিজেন ছেড়ে দেয়। অন্যদিকে, শ্বসন প্রক্রিয়ায় অক্সিজেন ব্যবহৃত হয়। এভাবে বায়ুমণ্ডলীয় অক্সিজেন জীবজগতের বিভিন্ন প্রক্রিয়ার সঙ্গে যুক্ত থাকে।"
+    },
+    {
+      "claim_id": "oxygen-ancient-atmosphere",
+      "title_en": "The rise of oxygen in Earth's atmosphere",
+      "content_en": "Oxygen began accumulating in Earth's atmosphere around two billion years ago, associated with photosynthesis by ancient blue-green algae, now known as cyanobacteria.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পৃথিবীর বায়ুমণ্ডলে অক্সিজেনের বৃদ্ধি",
+      "content_bn": "প্রায় দুই বিলিয়ন বছর আগে পৃথিবীর বায়ুমণ্ডলে অক্সিজেন জমা হতে শুরু করে। প্রাচীন নীলাভ-সবুজ শৈবাল, বর্তমানে সায়ানোব্যাকটেরিয়া নামে পরিচিত জীবের সালোকসংশ্লেষণ এই পরিবর্তনের সঙ্গে সম্পর্কিত ছিল।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "oxygen-earth-crust",
+      "title_en": "Oxygen in Earth's crust",
+      "content_en": "Oxygen and its compounds make up approximately 49.2% of Earth's crust by mass. This includes oxygen chemically combined in minerals and rocks, not just oxygen gas.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "ভূত্বকে অক্সিজেনের উপস্থিতি",
+      "content_bn": "ভর অনুযায়ী পৃথিবীর ভূত্বকের প্রায় ৪৯.২ শতাংশ অক্সিজেন ও এর যৌগ দিয়ে গঠিত। এর মধ্যে খনিজ ও শিলার সঙ্গে রাসায়নিকভাবে যুক্ত অক্সিজেনও অন্তর্ভুক্ত; শুধু অক্সিজেন গ্যাস নয়।"
+    },
+    {
+      "claim_id": "oxygen-body-abundance",
+      "title_en": "Oxygen in the human body",
+      "content_en": "Oxygen and oxygen-containing compounds account for approximately two-thirds of the human body by mass, largely because water and many biological molecules contain oxygen.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "মানবদেহে অক্সিজেনের পরিমাণ",
+      "content_bn": "মানবদেহের ভরের প্রায় দুই-তৃতীয়াংশ অক্সিজেন ও অক্সিজেনযুক্ত যৌগ দিয়ে গঠিত। এর প্রধান কারণ হলো পানি এবং দেহের অনেক জৈব অণুতে অক্সিজেনের উপস্থিতি।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "oxygen-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "অক্সিজেনের ইলেকট্রন বিন্যাস ও বৈশিষ্ট্য",
+      "content_bn": "অক্সিজেনের পারমাণবিক সংখ্যা ৮। তাই একটি নিরপেক্ষ অক্সিজেন পরমাণুতে ৮টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস ১s² ২s² ২p⁴ এবং শক্তিস্তর বিন্যাস ২, ৬। বহিঃস্থ শক্তিস্তরে ৬টি ইলেকট্রন থাকায় অক্সিজেন সাধারণত দুটি ইলেকট্রন গ্রহণ বা সমযোজী বন্ধনের মাধ্যমে ইলেকট্রন ভাগাভাগি করে স্থিতিশীল বিন্যাস অর্জন করতে পারে। সাধারণ অবস্থায় অক্সিজেন O₂ দ্বিপরমাণুক অণু হিসেবে থাকে। বায়ুমণ্ডলের প্রায় ২১ শতাংশ অক্সিজেন। জীবের বায়বীয় শ্বসনে অক্সিজেন গুরুত্বপূর্ণ ভূমিকা পালন করে এবং সালোকসংশ্লেষণে অক্সিজেন উৎপন্ন হয়।",
+      "content_en": "Oxygen has atomic number 8, so a neutral oxygen atom has eight electrons. Its electron configuration is 1s² 2s² 2p⁴, with shell distribution 2,6. It has six outer-shell electrons. Under ordinary conditions, elemental oxygen commonly exists as diatomic O₂ molecules. Oxygen makes up approximately 21% of Earth's atmosphere and is important in aerobic respiration. Photosynthesis releases oxygen.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-oxygen-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "shell_distribution",
+        "valence_electrons",
+        "diatomic_molecule",
+        "covalent_bonding",
+        "photosynthesis",
+        "aerobic_respiration"
+      ]
+    }
+  ]
+}

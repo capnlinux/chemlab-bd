@@ -1,0 +1,275 @@
+{
+  "content_id": "content-chemical-bond-radicals-valencies-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Radicals and Their Valencies",
+  "title_bn": "যৌগমূলক ও তাদের যোজনী",
+  "content_en": {
+    "definition": "A radical is an atom or a group of atoms that acts as a unit in a compound and has a characteristic charge and valency.",
+    "explanation": [
+      "A radical may consist of a single atom or a group of atoms. In a compound, a group of atoms may remain together and behave as one unit.",
+      "Positive radicals carry a positive charge, while negative radicals carry a negative charge. The sign indicates the type of charge; the magnitude indicates how many elementary charges are represented.",
+      "Valency is expressed as a number without a sign. For the radicals in this section, the valency corresponds to the magnitude of the radical's charge.",
+      "For example, the sulfate radical SO₄²⁻ has charge −2 and valency 2. The ammonium radical NH₄⁺ has charge +1 and valency 1."
+    ],
+    "examples": [
+      {
+        "example": "Ammonium (NH₄⁺)",
+        "explanation": "It carries a +1 charge and has valency 1."
+      },
+      {
+        "example": "Sulfate (SO₄²⁻)",
+        "explanation": "It carries a −2 charge and has valency 2."
+      },
+      {
+        "example": "Carbonate (CO₃²⁻)",
+        "explanation": "It carries a −2 charge and has valency 2."
+      },
+      {
+        "example": "Phosphate (PO₄³⁻)",
+        "explanation": "It carries a −3 charge and has valency 3."
+      }
+    ],
+    "summary": "Radicals are atoms or groups of atoms that behave as units. Their charge has a sign; their valency is expressed without a sign.",
+    "sections": [
+      {
+        "id": "radicals-valencies",
+        "title": "Radicals and Their Valencies",
+        "paragraphs": [
+          "A radical may consist of a single atom or a group of atoms. In a compound, a group of atoms may remain together and behave as one unit.",
+          "Positive radicals carry a positive charge, while negative radicals carry a negative charge. The sign indicates the type of charge; the magnitude indicates how many elementary charges are represented.",
+          "Valency is expressed as a number without a sign. For the radicals in this section, the valency corresponds to the magnitude of the radical's charge.",
+          "For example, the sulfate radical SO₄²⁻ has charge −2 and valency 2. The ammonium radical NH₄⁺ has charge +1 and valency 1."
+        ],
+        "tables": [
+          {
+            "id": "table-5-04-radicals-valencies",
+            "title": "Table 5.04: Radicals and their charges and valencies",
+            "columns": [
+              "Radical name",
+              "Formula",
+              "Charge",
+              "Valency"
+            ],
+            "rows": [
+              [
+                "Ammonium",
+                "NH₄⁺",
+                "+1",
+                "1"
+              ],
+              [
+                "Carbonate",
+                "CO₃²⁻",
+                "−2",
+                "2"
+              ],
+              [
+                "Hydrogen carbonate",
+                "HCO₃⁻",
+                "−1",
+                "1"
+              ],
+              [
+                "Sulfate",
+                "SO₄²⁻",
+                "−2",
+                "2"
+              ],
+              [
+                "Hydrogen sulfate",
+                "HSO₄⁻",
+                "−1",
+                "1"
+              ],
+              [
+                "Sulfite",
+                "SO₃²⁻",
+                "−2",
+                "2"
+              ],
+              [
+                "Nitrate",
+                "NO₃⁻",
+                "−1",
+                "1"
+              ],
+              [
+                "Nitrite",
+                "NO₂⁻",
+                "−1",
+                "1"
+              ],
+              [
+                "Phosphate",
+                "PO₄³⁻",
+                "−3",
+                "3"
+              ],
+              [
+                "Hydroxide",
+                "OH⁻",
+                "−1",
+                "1"
+              ],
+              [
+                "Phosphonium",
+                "PH₄⁺",
+                "+1",
+                "1"
+              ]
+            ]
+          }
+        ],
+        "examples": []
+      }
+    ],
+    "learning_objectives": [
+      "Define a radical.",
+      "Distinguish positive and negative radicals.",
+      "Read the formula, charge and valency of common radicals in Table 5.04."
+    ]
+  },
+  "content_bn": {
+    "definition": "যে পরমাণু বা পরমাণুগুচ্ছ যৌগে একক হিসেবে আচরণ করে এবং নির্দিষ্ট আধান ও যোজনী প্রকাশ করে, তাকে যৌগমূলক বলে।",
+    "explanation": [
+      "যৌগমূলক একক পরমাণু অথবা একাধিক পরমাণুর সমষ্টি হতে পারে। কোনো যৌগে পরমাণুগুচ্ছ একসঙ্গে থেকে একটি একক হিসেবে আচরণ করতে পারে।",
+      "ধনাত্মক যৌগমূলে ধনাত্মক আধান এবং ঋণাত্মক যৌগমূলে ঋণাত্মক আধান থাকে। আধানের চিহ্ন আধানের প্রকৃতি এবং সংখ্যামান আধানের পরিমাণ নির্দেশ করে।",
+      "যোজনী চিহ্ন ছাড়া সংখ্যা দিয়ে প্রকাশ করা হয়। এই অংশের যৌগমূলকগুলোর ক্ষেত্রে যোজনী তাদের আধানের সংখ্যামানের সমান।",
+      "যেমন, সালফেট যৌগমূলক SO₄²⁻-এর আধান −2 এবং যোজনী 2। অ্যামোনিয়াম যৌগমূলক NH₄⁺-এর আধান +1 এবং যোজনী 1।"
+    ],
+    "examples": [
+      {
+        "example": "অ্যামোনিয়াম (NH₄⁺)",
+        "explanation": "এর আধান +1 এবং যোজনী ১।"
+      },
+      {
+        "example": "সালফেট (SO₄²⁻)",
+        "explanation": "এর আধান −2 এবং যোজনী ২।"
+      },
+      {
+        "example": "কার্বনেট (CO₃²⁻)",
+        "explanation": "এর আধান −2 এবং যোজনী ২।"
+      },
+      {
+        "example": "ফসফেট (PO₄³⁻)",
+        "explanation": "এর আধান −3 এবং যোজনী ৩।"
+      }
+    ],
+    "summary": "যৌগমূলক একক পরমাণু বা পরমাণুগুচ্ছ হিসেবে আচরণ করে। তাদের আধান চিহ্নসহ এবং যোজনী চিহ্ন ছাড়া প্রকাশ করা হয়।",
+    "sections": [
+      {
+        "id": "radicals-valencies",
+        "title": "যৌগমূলক ও তাদের যোজনী",
+        "paragraphs": [
+          "যৌগমূলক একক পরমাণু অথবা একাধিক পরমাণুর সমষ্টি হতে পারে। কোনো যৌগে পরমাণুগুচ্ছ একসঙ্গে থেকে একটি একক হিসেবে আচরণ করতে পারে।",
+          "ধনাত্মক যৌগমূলে ধনাত্মক আধান এবং ঋণাত্মক যৌগমূলে ঋণাত্মক আধান থাকে। আধানের চিহ্ন আধানের প্রকৃতি এবং সংখ্যামান আধানের পরিমাণ নির্দেশ করে।",
+          "যোজনী চিহ্ন ছাড়া সংখ্যা দিয়ে প্রকাশ করা হয়। এই অংশের যৌগমূলকগুলোর ক্ষেত্রে যোজনী তাদের আধানের সংখ্যামানের সমান।",
+          "যেমন, সালফেট যৌগমূলক SO₄²⁻-এর আধান −2 এবং যোজনী 2। অ্যামোনিয়াম যৌগমূলক NH₄⁺-এর আধান +1 এবং যোজনী 1।"
+        ],
+        "tables": [
+          {
+            "id": "table-5-04-radicals-valencies",
+            "title": "টেবিল ৫.০৪: যৌগমূলক, তাদের আধান ও যোজনী",
+            "columns": [
+              "যৌগমূলকের নাম",
+              "সংকেত",
+              "আধান",
+              "যোজনী"
+            ],
+            "rows": [
+              [
+                "অ্যামোনিয়াম",
+                "NH₄⁺",
+                "+1",
+                "1"
+              ],
+              [
+                "কার্বনেট",
+                "CO₃²⁻",
+                "−2",
+                "2"
+              ],
+              [
+                "হাইড্রোজেন কার্বনেট",
+                "HCO₃⁻",
+                "−1",
+                "1"
+              ],
+              [
+                "সালফেট",
+                "SO₄²⁻",
+                "−2",
+                "2"
+              ],
+              [
+                "হাইড্রোজেন সালফেট",
+                "HSO₄⁻",
+                "−1",
+                "1"
+              ],
+              [
+                "সালফাইট",
+                "SO₃²⁻",
+                "−2",
+                "2"
+              ],
+              [
+                "নাইট্রেট",
+                "NO₃⁻",
+                "−1",
+                "1"
+              ],
+              [
+                "নাইট্রাইট",
+                "NO₂⁻",
+                "−1",
+                "1"
+              ],
+              [
+                "ফসফেট",
+                "PO₄³⁻",
+                "−3",
+                "3"
+              ],
+              [
+                "হাইড্রোক্সাইড",
+                "OH⁻",
+                "−1",
+                "1"
+              ],
+              [
+                "ফসফোনিয়াম",
+                "PH₄⁺",
+                "+1",
+                "1"
+              ]
+            ]
+          }
+        ],
+        "examples": []
+      }
+    ],
+    "learning_objectives": [
+      "যৌগমূলকের সংজ্ঞা দিতে পারা।",
+      "ধনাত্মক ও ঋণাত্মক যৌগমূলকের পার্থক্য বুঝতে পারা।",
+      "টেবিল ৫.০৪ থেকে প্রচলিত যৌগমূলকের সংকেত, আধান ও যোজনী পড়তে পারা।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 5, Section 5.3. Original bilingual explanation; textbook used for curriculum coverage and verification.",
+      "printed_page": "87"
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, অধ্যায় ৫, ৫.৩. Original bilingual explanation; textbook used for curriculum coverage and verification.",
+      "printed_page": "87"
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

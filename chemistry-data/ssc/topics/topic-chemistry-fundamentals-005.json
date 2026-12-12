@@ -1,0 +1,52 @@
+{
+  "title_en": "Atomic Structure and Subatomic Particles",
+  "title_bn": "পরমাণুর গঠন ও উপপরমাণুক কণা",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Describe the basic structure of an atom and identify the nucleus.",
+    "Identify protons, neutrons and electrons by their relative charges, approximate masses and locations.",
+    "Explain how proton number determines an element's identity.",
+    "Explain the relationship between proton and electron numbers in a neutral atom and an ion.",
+    "Describe the introductory electron-shell model and distinguish shell capacity from the simplified filling pattern for the first 20 elements.",
+    "Outline the main historical development of atomic models."
+  ],
+  "content_status": "under_review",
+  "learning_content_ids": [
+    "content-atomic-structure-subatomic-particles-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "Chapter 3 curriculum placement and topic alignment."
+    },
+    {
+      "source_id": "src-openstax-chemistry-2e-atomic-theory-2019",
+      "reference_role": "supporting_source",
+      "notes": "OpenStax Chemistry 2e, Section 2.2. Supports historical atomic models and discoveries of subatomic particles."
+    },
+    {
+      "source_id": "src-openstax-chemistry-2e-atoms-molecules-ions-2019",
+      "reference_role": "supporting_source",
+      "notes": "OpenStax Chemistry 2e, Section 2.3. Supports atomic structure, nucleus and subatomic particles."
+    },
+    {
+      "source_id": "src-openstax-chemistry-2e-electron-configuration-2019",
+      "reference_role": "supporting_source",
+      "notes": "OpenStax Chemistry 2e, Section 6.4. Scientific background for electron arrangement; advanced orbital configurations are outside this lesson's scope."
+    },
+    {
+      "source_id": "src-openstax-chemistry-2e-quantum-theory-2019",
+      "reference_role": "supporting_source",
+      "notes": "OpenStax Chemistry 2e, Section 6.3, Example 6.8. Directly supports the maximum shell-capacity rule, 2n², derived from the number of orbitals per shell and two electrons per orbital."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "concept_id": "concept-atomic-structure-subatomic-particles-001",
+  "topic_id": "topic-chemistry-fundamentals-005",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-003",
+  "prerequisites": [
+    "topic-chemistry-fundamentals-004"
+  ]
+}

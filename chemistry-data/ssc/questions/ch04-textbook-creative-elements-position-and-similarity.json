@@ -1,0 +1,91 @@
+{
+  "question_id": "ch04-textbook-creative-elements-position-and-similarity",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "question_type": "creative",
+  "question_text": {
+    "en": "Answer the four questions based on the given atomic-number data.",
+    "bn": "প্রদত্ত পারমাণবিক সংখ্যার তথ্যের আলোকে চারটি প্রশ্নের উত্তর দাও।"
+  },
+  "explanation": {
+    "en": "The stem assesses coinage metals, Group 2 classification, the position of chromium, and the relationship between the chemical properties of magnesium and calcium.",
+    "bn": "উদ্দীপকটি মুদ্রা ধাতু, গ্রুপ ২-এর শ্রেণিবিভাগ, ক্রোমিয়ামের পর্যায় সারণিতে অবস্থান এবং ম্যাগনেসিয়াম ও ক্যালসিয়ামের রাসায়নিক ধর্মের সাদৃশ্য যাচাই করে।"
+  },
+  "difficulty": "medium",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 81
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 81
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "scenario": {
+    "en": "A table lists three elements: X has atomic number 12, Y has atomic number 20, and Z has atomic number 24.",
+    "bn": "একটি সারণিতে তিনটি মৌল দেওয়া আছে: X-এর পারমাণবিক সংখ্যা ১২, Y-এর ২০ এবং Z-এর ২৪।"
+  },
+  "subquestions": [
+    {
+      "label": "a",
+      "question_text": {
+        "en": "What is a coinage metal?",
+        "bn": "মুদ্রা ধাতু কাকে বলে?"
+      },
+      "model_answer": {
+        "en": "Coinage metals are metals historically used to make coins. Copper, silver and gold are the familiar examples.",
+        "bn": "যেসব ধাতু ঐতিহাসিকভাবে মুদ্রা তৈরিতে ব্যবহৃত হয়েছে, সেগুলোকে মুদ্রা ধাতু বলা হয়। তামা, রূপা ও সোনা এর পরিচিত উদাহরণ।"
+      },
+      "suggested_marks": 1
+    },
+    {
+      "label": "b",
+      "question_text": {
+        "en": "Why is barium called an alkaline earth metal? Explain.",
+        "bn": "বেরিয়ামকে মৃৎক্ষার ধাতু বলা হয় কেন? ব্যাখ্যা করো।"
+      },
+      "model_answer": {
+        "en": "Barium is in Group 2. Group 2 elements are called alkaline earth metals because their oxides are generally basic and the elements occur naturally in minerals in the Earth's crust.",
+        "bn": "বেরিয়াম পর্যায় সারণির ২ নম্বর গ্রুপের মৌল। গ্রুপ ২-এর মৌলগুলোর অক্সাইড সাধারণত ক্ষারীয় এবং এগুলো ভূত্বকের খনিজে পাওয়া যায় বলে এদের মৃৎক্ষার ধাতু বলা হয়।"
+      },
+      "suggested_marks": 2
+    },
+    {
+      "label": "c",
+      "question_text": {
+        "en": "Determine the position of element Z in the periodic table.",
+        "bn": "পর্যায় সারণিতে Z মৌলের অবস্থান নির্ণয় করো।"
+      },
+      "model_answer": {
+        "en": "Z has atomic number 24 and is chromium. Its electronic configuration is [Ar] 3d⁵ 4s¹. It is in Period 4 and Group 6.",
+        "bn": "Z-এর পারমাণবিক সংখ্যা ২৪; এটি ক্রোমিয়াম। এর ইলেকট্রন বিন্যাস [Ar] 3d⁵ 4s¹। এটি ৪র্থ পর্যায়ের ৬ নম্বর গ্রুপে অবস্থিত।"
+      },
+      "suggested_marks": 3
+    },
+    {
+      "label": "d",
+      "question_text": {
+        "en": "Analyse whether X and Y can exhibit similar chemical properties.",
+        "bn": "X ও Y মৌল একই রকম রাসায়নিক ধর্ম প্রদর্শন করতে পারে কি না, বিশ্লেষণ করো।"
+      },
+      "model_answer": {
+        "en": "X is magnesium (atomic number 12) and Y is calcium (atomic number 20). Both are Group 2 elements with two outer-shell electrons. They commonly form +2 ions and show similar chemical properties, although their reactivity and some physical properties differ.",
+        "bn": "X হলো ম্যাগনেসিয়াম (পারমাণবিক সংখ্যা ১২) এবং Y হলো ক্যালসিয়াম (পারমাণবিক সংখ্যা ২০)। উভয়ই গ্রুপ ২-এর মৌল এবং এদের সর্ববহিঃস্থ স্তরে দুটি ইলেকট্রন থাকে। এরা সাধারণত +2 আয়ন গঠন করে এবং রাসায়নিক ধর্মে সাদৃশ্য দেখায়, যদিও সক্রিয়তা ও কিছু ভৌত ধর্মে পার্থক্য রয়েছে।"
+      },
+      "suggested_marks": 4
+    }
+  ],
+  "model_answer": {
+    "en": "Use the four subquestion model answers as the marking guide.",
+    "bn": "চারটি উপপ্রশ্নের আদর্শ উত্তরকে মূল্যায়নের নির্দেশিকা হিসেবে ব্যবহার করো।"
+  },
+  "suggested_marks": 10
+}

@@ -1,0 +1,16 @@
+{
+  "concept_id": "concept-isotopes-atomic-mass-001",
+  "title_en": "Isotopes and Atomic Mass",
+  "title_bn": "আইসোটোপ ও পারমাণবিক ভর",
+  "description_en": "Isotopes are atoms of the same element with equal proton numbers but different neutron numbers. Their masses and natural abundances help explain isotopic mass and the average atomic mass of an element.",
+  "description_bn": "একই মৌলের যেসব পরমাণুতে প্রোটন সংখ্যা সমান কিন্তু নিউট্রন সংখ্যা ভিন্ন, তাদের আইসোটোপ বলে। আইসোটোপের ভর ও প্রাকৃতিক প্রাচুর্যের সাহায্যে আইসোটোপিক ভর এবং কোনো মৌলের গড় পারমাণবিক ভর বোঝা যায়।",
+  "source_references": [
+    {
+      "source_id": "src-openstax-chemistry-2e-isotopes-atomic-mass-2019",
+      "reference_role": "supporting_source",
+      "notes": "OpenStax Chemistry 2e, Section 2.3. Supports isotope identity, isotope notation, mass number, isotopic mass and average atomic mass."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

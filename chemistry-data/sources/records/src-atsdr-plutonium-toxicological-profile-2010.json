@@ -1,0 +1,12 @@
+{
+  "source_id": "src-atsdr-plutonium-toxicological-profile-2010",
+  "source_title": "Toxicological Profile for Plutonium",
+  "source_reference_type": "scientific_reference",
+  "author": "Agency for Toxic Substances and Disease Registry",
+  "publisher": "U.S. Department of Health and Human Services",
+  "publication_year": 2010,
+  "edition": "November 2010",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK599400/",
+  "access_date": "2026-11-19",
+  "notes": "Section 6.1 discusses trace plutonium in the environment, stating that worldwide environmental traces are mostly due to atmospheric nuclear-test fallout. This source is useful for environmental context but does not establish primordial natural geological occurrence of plutonium."
+}

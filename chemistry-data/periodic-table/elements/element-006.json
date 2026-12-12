@@ -1,0 +1,50 @@
+{
+  "element_id": "element-006",
+  "atomic_number": 6,
+  "symbol": "C",
+  "name_en": "Carbon",
+  "name_bn": "কার্বন",
+  "group": 14,
+  "period": 2,
+  "block": "p",
+  "element_category": "reactive_nonmetal",
+  "standard_atomic_weight": {
+    "status": "interval",
+    "lower": "12.0096",
+    "upper": "12.0116"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[He] 2s2 2p2"
+  },
+  "shell_distribution": [
+    2,
+    4
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-carbon-element",
+      "reference_role": "supporting_source",
+      "notes": "Documents natural carbon as graphite and diamond, and in living matter, fossil hydrocarbons and carbonate minerals."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW standard atomic-weight interval. Do not replace it with a rounded single value in the scientific record.",
+    "Scientific record requires review before publication."
+  ],
+  "natural_occurrence_status": "established"
+}

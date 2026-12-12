@@ -1,0 +1,51 @@
+{
+  "element_id": "element-053",
+  "atomic_number": 53,
+  "symbol": "I",
+  "name_en": "Iodine",
+  "name_bn": "আয়োডিন",
+  "group": 17,
+  "period": 5,
+  "block": "p",
+  "element_category": "halogen",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "126.90447"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Kr] 4d10 5s2 5p5"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    18,
+    7
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for standard atomic weight and its uncertainty."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-iodine-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 126.90447, uncertainty ±0.00003.",
+    "Scientific record requires review before publication."
+  ]
+}

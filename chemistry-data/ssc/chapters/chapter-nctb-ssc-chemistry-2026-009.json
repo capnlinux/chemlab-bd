@@ -1,0 +1,18 @@
+{
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-009",
+  "curriculum_id": "nctb-ssc-chemistry-2026-english",
+  "chapter_number": 9,
+  "title_en": "Acid-Base Balance",
+  "title_bn": "এসিড-ক্ষারক সাম্যতা",
+  "textbook_page_start": 206,
+  "textbook_page_end": 232,
+  "content_status": "indexed",
+  "topic_ids": [],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "Chapter title and printed page range."
+    }
+  ]
+}

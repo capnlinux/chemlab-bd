@@ -1,0 +1,54 @@
+{
+  "element_id": "element-114",
+  "atomic_number": 114,
+  "symbol": "Fl",
+  "name_en": "Flerovium",
+  "name_bn": "ফ্লেরোভিয়াম",
+  "group": 14,
+  "period": 7,
+  "block": "p",
+  "element_category": "post_transition_metal",
+  "standard_atomic_weight": {
+    "status": "not_assigned"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Rn] 5f14 6d10 7s2 7p2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    4
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "CIAAW assigns no standard atomic weight to this element."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Reference for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-flerovium-element",
+      "reference_role": "supporting_source",
+      "notes": "Reference for element identity, periodic position and representative mass number."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "RSC lists bracketed relative atomic mass [289], stored separately as representative mass number.",
+    "CIAAW assigns no standard atomic weight.",
+    "Scientific record requires review before publication."
+  ],
+  "representative_mass_number": 289
+}

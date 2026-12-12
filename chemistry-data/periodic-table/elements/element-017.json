@@ -1,0 +1,50 @@
+{
+  "element_id": "element-017",
+  "atomic_number": 17,
+  "symbol": "Cl",
+  "name_en": "Chlorine",
+  "name_bn": "ক্লোরিন",
+  "group": 17,
+  "period": 3,
+  "block": "p",
+  "element_category": "halogen",
+  "standard_atomic_weight": {
+    "status": "interval",
+    "lower": "35.446",
+    "upper": "35.457"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ne] 3s2 3p5"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    7
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-chlorine-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and classification."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW standard atomic-weight interval [35.446, 35.457]. CIAAW footnote m applies: modified isotopic compositions may occur in commercial materials.",
+    "Scientific record requires review before publication."
+  ]
+}

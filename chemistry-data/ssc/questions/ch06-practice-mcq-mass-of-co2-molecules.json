@@ -1,0 +1,79 @@
+{
+  "question_id": "ch06-practice-mcq-mass-of-co2-molecules",
+  "topic_ids": [
+    "topic-mole-mole-and-molar-volume-001",
+    "topic-mole-mole-and-molar-volume-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 140
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 140
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "What is the mass of 2 × 10²³ molecules of CO₂ (M = 44)?",
+    "bn": "CO₂-এর 2 × 10²³ টি অণুর ভর কত?"
+  },
+  "explanation": {
+    "en": "w = (2 × 10²³ × 44) / (6.023 × 10²³) = 14.6 g.",
+    "bn": "w = (2 × 10²³ × 44) / (6.023 × 10²³) = 14.6 g।"
+  },
+  "options": [
+    {
+      "option_id": "ch06-practice-mcq-mass-of-co2-molecules-a",
+      "text": {
+        "en": "44 g",
+        "bn": "44 g"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-mass-of-co2-molecules-b",
+      "text": {
+        "en": "22 g",
+        "bn": "22 g"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-mass-of-co2-molecules-c",
+      "text": {
+        "en": "14.6 g",
+        "bn": "14.6 g"
+      },
+      "explanation": {
+        "en": "w = (2 × 10²³ × 44) / (6.023 × 10²³) = 14.6 g.",
+        "bn": "w = (2 × 10²³ × 44) / (6.023 × 10²³) = 14.6 g।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-mass-of-co2-molecules-d",
+      "text": {
+        "en": "12 g",
+        "bn": "12 g"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    }
+  ],
+  "correct_answer": "ch06-practice-mcq-mass-of-co2-molecules-c"
+}

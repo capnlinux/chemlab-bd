@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-states-of-matter-001",
+  "title_en": "States of Matter",
+  "title_bn": "পদার্থের অবস্থা",
+  "description_en": "The physical forms of matter—solid, liquid and gas—and how particle motion, intermolecular attraction and heat explain their properties and changes of state.",
+  "description_bn": "পদার্থের কঠিন, তরল ও গ্যাসীয় অবস্থা এবং কণার গতি, আন্তঃআণবিক আকর্ষণ ও তাপের মাধ্যমে এসব অবস্থার ধর্ম ও অবস্থান্তর ব্যাখ্যা।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 2, printed pages 17–34."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 2, printed pages 17–34."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

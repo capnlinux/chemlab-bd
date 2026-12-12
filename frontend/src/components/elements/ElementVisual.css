@@ -1,0 +1,77 @@
+.element-visual {
+  width: 110px;
+  min-height: 110px;
+  margin: 20px auto 12px;
+  padding: 10px 6px;
+  border: 1px solid #00000012;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #263c32;
+  text-align: center;
+}
+
+.element-visual-number {
+  font-size: 11px;
+}
+
+.element-visual-symbol {
+  font-size: 38px;
+  line-height: 1.2;
+}
+
+.element-visual-name {
+  font-size: 10px;
+  overflow-wrap: anywhere;
+}
+
+.element-visual-category {
+  margin-top: 4px;
+  font-size: 8px;
+  opacity: 0.75;
+}
+
+.element-visual-compact {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 4px 2px;
+  border-radius: 6px;
+}
+
+.element-visual-compact .element-visual-number {
+  align-self: flex-start;
+  font-size: 8px;
+}
+
+.element-visual-compact .element-visual-symbol {
+  font-size: 21px;
+}
+
+.element-visual-compact .element-visual-name {
+  max-width: 100%;
+  overflow: hidden;
+  font-size: 7px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.element-visual-compact .element-visual-category {
+  display: none;
+}
+
+/* Element category colors */
+.element-visual.category-alkali_metal { background: #f8d9d9; }
+.element-visual.category-alkaline_earth_metal { background: #f8e5c7; }
+.element-visual.category-transition_metal { background: #f5edbd; }
+.element-visual.category-post_transition_metal { background: #dcebd0; }
+.element-visual.category-metalloid { background: #cce9df; }
+.element-visual.category-reactive_nonmetal { background: #cce7f5; }
+.element-visual.category-halogen { background: #d9dcf5; }
+.element-visual.category-noble_gas { background: #ead8f2; }
+.element-visual.category-lanthanoid { background: #f3d9e8; }
+.element-visual.category-actinoid { background: #f0d6ce; }

@@ -1,0 +1,83 @@
+{
+  "question_id": "ch03-textbook-mcq-neutrons-isotope-x-146",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-006",
+    "topic-chemistry-fundamentals-006-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "If the atomic number of X is 63, how many neutrons are there in ¹⁴⁶X?",
+    "bn": "X-এর পারমাণবিক সংখ্যা ৬৩ হলে ¹⁴⁶X-এ নিউট্রন সংখ্যা কত?"
+  },
+  "explanation": {
+    "en": "Use N = A − Z. Here A = 146 and Z = 63, so N = 83.",
+    "bn": "N = A − Z সূত্র প্রয়োগ করি। এখানে A = ১৪৬ এবং Z = ৬৩। সুতরাং N = ৮৩।"
+  },
+  "difficulty": "medium",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 57
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 57
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "related_topic_ids": [
+    "topic-chemistry-fundamentals-005",
+    "topic-chemistry-fundamentals-005-bengali"
+  ],
+  "options": [
+    {
+      "option_id": "ch03-textbook-mcq-neutrons-isotope-x-146-option-a",
+      "text": {
+        "en": "83",
+        "bn": "৮৩"
+      },
+      "explanation": {
+        "en": "Correct. Neutrons = mass number − atomic number = 146 − 63 = 83.",
+        "bn": "সঠিক। নিউট্রন সংখ্যা = ভরসংখ্যা − পারমাণবিক সংখ্যা = ১৪৬ − ৬৩ = ৮৩।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-neutrons-isotope-x-146-option-b",
+      "text": {
+        "en": "91",
+        "bn": "৯১"
+      },
+      "explanation": {
+        "en": "Incorrect. Subtract 63 from 146.",
+        "bn": "ভুল। ১৪৬ থেকে ৬৩ বিয়োগ করতে হবে।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-neutrons-isotope-x-146-option-c",
+      "text": {
+        "en": "90",
+        "bn": "৯০"
+      },
+      "explanation": {
+        "en": "Incorrect. The neutron number is 146 − 63 = 83.",
+        "bn": "ভুল। নিউট্রন সংখ্যা ১৪৬ − ৬৩ = ৮৩।"
+      }
+    },
+    {
+      "option_id": "ch03-textbook-mcq-neutrons-isotope-x-146-option-d",
+      "text": {
+        "en": "93",
+        "bn": "৯৩"
+      },
+      "explanation": {
+        "en": "Incorrect. The neutron number is 146 − 63 = 83.",
+        "bn": "ভুল। নিউট্রন সংখ্যা ১৪৬ − ৬৩ = ৮৩।"
+      }
+    }
+  ],
+  "correct_answer": "ch03-textbook-mcq-neutrons-isotope-x-146-option-a"
+}

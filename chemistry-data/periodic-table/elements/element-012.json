@@ -1,0 +1,51 @@
+{
+  "element_id": "element-012",
+  "atomic_number": 12,
+  "symbol": "Mg",
+  "name_en": "Magnesium",
+  "name_bn": "ম্যাগনেসিয়াম",
+  "group": 2,
+  "period": 3,
+  "block": "s",
+  "element_category": "alkaline_earth_metal",
+  "standard_atomic_weight": {
+    "status": "interval",
+    "lower": "24.304",
+    "upper": "24.307"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ne] 3s2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-magnesium-element",
+      "reference_role": "supporting_source",
+      "notes": "Documents magnesium in magnesite and dolomite deposits and in substantial quantities in seawater."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW standard atomic-weight interval [24.304, 24.307].",
+    "Scientific record requires review before publication."
+  ],
+  "natural_occurrence_status": "established"
+}

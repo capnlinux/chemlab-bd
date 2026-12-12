@@ -1,0 +1,320 @@
+{
+  "profile_id": "element-016-profile",
+  "element_id": "element-016",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "sulfur-state-20c",
+      "catalogue_property_id": "physical-state",
+      "value_type": "qualitative",
+      "value": "Solid",
+      "conditions": "At 20 °C; pressure is not specified in the RSC fact box.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sulfur-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "property_name": "Physical state"
+    },
+    {
+      "property_id": "sulfur-appearance",
+      "catalogue_property_id": "appearance",
+      "value_type": "qualitative",
+      "value": "Common solid sulfur is yellow; its allotropes can differ in structure and physical appearance.",
+      "conditions": "Appearance depends on allotrope and physical form.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sulfur-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "property_name": "Appearance"
+    },
+    {
+      "property_id": "sulfur-density-rsc",
+      "catalogue_property_id": "density",
+      "value_type": "quantitative",
+      "value": "2070",
+      "unit": "kg/m3",
+      "conditions": "RSC fact-box value, converted from 2.07 g/cm³. The displayed value does not specify measurement temperature or allotrope; it must not be treated as universal for all sulfur forms.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sulfur-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "property_name": "Density"
+    },
+    {
+      "property_id": "sulfur-melting-point-rsc",
+      "catalogue_property_id": "melting-point",
+      "value_type": "quantitative",
+      "value": "388.36",
+      "unit": "K",
+      "conditions": "RSC fact-box value. The displayed value does not specify pressure or allotrope; phase behaviour depends on sulfur form.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sulfur-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "property_name": "Melting point"
+    },
+    {
+      "property_id": "sulfur-boiling-point-rsc",
+      "catalogue_property_id": "boiling-point",
+      "value_type": "quantitative",
+      "value": "717.76",
+      "unit": "K",
+      "conditions": "RSC fact-box value. The displayed value does not explicitly state pressure.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sulfur-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "property_name": "Boiling point"
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "sulfur-common-oxidation-states",
+      "title_en": "Common oxidation states",
+      "content_en": "Sulfur exhibits several oxidation states. Common examples include −2, +4 and +6, as found in sulfides, sulfur dioxide and sulfates respectively.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sulfur-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সালফারের সাধারণ জারণ অবস্থা",
+      "content_bn": "সালফারের কয়েকটি জারণ অবস্থা রয়েছে। সাধারণ উদাহরণ হলো −২, +৪ ও +৬। যথাক্রমে সালফাইড, সালফার ডাই-অক্সাইড ও সালফেটে এসব জারণ অবস্থা দেখা যায়।"
+    },
+    {
+      "claim_id": "sulfur-allotropy",
+      "title_en": "Allotropy of sulfur",
+      "content_en": "Sulfur exists in different allotropes. Rhombic sulfur and monoclinic sulfur are two well-known crystalline forms. They consist of the same element but differ in crystal structure and stability under different conditions.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sulfur-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সালফারের বহুরূপতা",
+      "content_bn": "সালফার বিভিন্ন রূপে থাকতে পারে, যেগুলোকে অ্যালোট্রপ বলে। রম্বিক সালফার ও মনোক্লিনিক সালফার দুটি পরিচিত স্ফটিকাকার রূপ। এগুলো একই মৌল দিয়ে গঠিত হলেও স্ফটিক কাঠামো এবং বিভিন্ন অবস্থায় স্থিতিশীলতার দিক থেকে আলাদা।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "sulfur-application-sulfuric-acid",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "sulfur-use-sulfuric-acid",
+        "title_en": "Sulfuric acid production",
+        "content_en": "A major industrial use of sulfur is the manufacture of sulfuric acid. Sulfuric acid is an important industrial chemical and is widely used in fertilizer production.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-usgs-sulfur-statistics",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-rsc-sulfur-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "সালফিউরিক অ্যাসিড উৎপাদন",
+        "content_bn": "সালফারের একটি প্রধান শিল্প ব্যবহার হলো সালফিউরিক অ্যাসিড তৈরি করা। সালফিউরিক অ্যাসিড একটি গুরুত্বপূর্ণ শিল্প রাসায়নিক, যা সার উৎপাদনসহ বিভিন্ন কাজে ব্যাপকভাবে ব্যবহৃত হয়।"
+      },
+      "limitations": [
+        "This describes an industrial use of sulfur and sulfur-derived compounds, not a direct use of elemental sulfur in every fertilizer."
+      ]
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "sulfur-history-early-knowledge",
+      "title_en": "An element known since ancient times",
+      "content_en": "Sulfur was known and used in ancient times. Its elemental nature was clarified in the early nineteenth century; French chemists Joseph Louis Gay-Lussac and Louis Jacques Thénard contributed to establishing that sulfur is an element in 1809.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-sulfur-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-rsc-sulfur-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রাচীনকাল থেকে পরিচিত একটি মৌল",
+      "content_bn": "প্রাচীনকাল থেকেই সালফার পরিচিত ছিল এবং বিভিন্ন কাজে ব্যবহৃত হতো। ঊনবিংশ শতাব্দীর শুরুর দিকে এর মৌলিক প্রকৃতি স্পষ্ট হয়। ১৮০৯ সালে ফরাসি রসায়নবিদ জোসেফ লুই গে-লুসাক ও লুই জ্যাক থেনার্ড সালফারকে একটি মৌল হিসেবে প্রতিষ্ঠিত করতে অবদান রাখেন।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "sulfur-name-origin",
+      "title_en": "Historical roots of the name",
+      "content_en": "The English name sulfur has a long linguistic history. CIAAW records Latin sulphurium and Sanskrit sulveri among the historical forms associated with the name.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-sulfur-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সালফার নামের ঐতিহাসিক উৎস",
+      "content_bn": "ইংরেজি Sulfur নামটির দীর্ঘ ভাষাগত ইতিহাস রয়েছে। CIAAW এই নামের সঙ্গে সম্পর্কিত ঐতিহাসিক রূপ হিসেবে লাতিন sulphurium এবং সংস্কৃত sulveri উল্লেখ করেছে।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "sulfur-biological-role",
+      "title_en": "Sulfur in living organisms",
+      "content_en": "Sulfur is an essential element in living organisms. It occurs in the amino acids cysteine and methionine, which are building blocks of proteins, and in several vitamins and coenzymes.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sulfur-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "জীবদেহে সালফার",
+      "content_bn": "সালফার জীবদেহের জন্য একটি অপরিহার্য মৌল। এটি সিস্টেইন ও মেথিওনিন অ্যামিনো অ্যাসিডে থাকে, যেগুলো প্রোটিনের গঠনকারী উপাদান। বিভিন্ন ভিটামিন ও কোএনজাইমেও সালফার পাওয়া যায়।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "sulfur-natural-occurrence",
+      "title_en": "Sulfur in nature",
+      "content_en": "Sulfur occurs naturally in minerals and in compounds such as sulfides and sulfates. It is also present in living organisms and in natural environmental cycles.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sulfur-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রকৃতিতে সালফার",
+      "content_bn": "সালফার প্রাকৃতিকভাবে বিভিন্ন খনিজ এবং সালফাইড ও সালফেটের মতো যৌগে পাওয়া যায়। এটি জীবদেহেও উপস্থিত এবং প্রাকৃতিক পরিবেশগত চক্রের অংশ।"
+    },
+    {
+      "claim_id": "sulfur-dioxide-environment",
+      "title_en": "Sulfur dioxide and the environment",
+      "content_en": "Sulfur dioxide released into the atmosphere can undergo chemical reactions that contribute to the formation of acid deposition. Sulfur compounds therefore play an important role in atmospheric chemistry.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sulfur-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "সালফার ডাই-অক্সাইড ও পরিবেশ",
+      "content_bn": "বায়ুমণ্ডলে নির্গত সালফার ডাই-অক্সাইড রাসায়নিক বিক্রিয়ার মাধ্যমে অম্লীয় অধঃক্ষেপণ সৃষ্টিতে ভূমিকা রাখতে পারে। তাই বায়ুমণ্ডলীয় রসায়নে সালফার যৌগের গুরুত্বপূর্ণ ভূমিকা রয়েছে।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "sulfur-stable-isotopes",
+      "title_en": "Four naturally occurring stable isotopes",
+      "content_en": "Sulfur has four naturally occurring stable isotopes: sulfur-32, sulfur-33, sulfur-34 and sulfur-36. Their relative abundances vary in natural materials.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-sulfur-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "প্রাকৃতিকভাবে পাওয়া চারটি স্থিতিশীল আইসোটোপ",
+      "content_bn": "সালফারের প্রাকৃতিকভাবে পাওয়া চারটি স্থিতিশীল আইসোটোপ হলো সালফার-৩২, সালফার-৩৩, সালফার-৩৪ ও সালফার-৩৬। প্রাকৃতিক পদার্থে এগুলোর আপেক্ষিক প্রাচুর্য ভিন্ন হতে পারে।"
+    },
+    {
+      "claim_id": "sulfur-industrial-importance",
+      "title_en": "An important industrial element",
+      "content_en": "Sulfur is important to modern industry largely because it is used to manufacture sulfuric acid, a chemical used in many industrial processes and in fertilizer production.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-usgs-sulfur-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "শিল্পক্ষেত্রে গুরুত্বপূর্ণ একটি মৌল",
+      "content_bn": "আধুনিক শিল্পে সালফারের গুরুত্বের একটি বড় কারণ হলো সালফিউরিক অ্যাসিড উৎপাদনে এর ব্যবহার। এই অ্যাসিড বহু শিল্পপ্রক্রিয়া এবং সার উৎপাদনে ব্যবহৃত হয়।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "learning_level": "ssc",
+      "content_en": "Sulfur has atomic number 16, so a neutral sulfur atom has 16 protons and 16 electrons. Its electron configuration is 1s² 2s² 2p⁶ 3s² 3p⁴, giving a shell distribution of 2, 8, 6. It has six valence electrons and is located in Group 16 and Period 3 of the periodic table. Sulfur is a reactive nonmetal and occurs in several allotropes.",
+      "content_bn": "সালফারের পারমাণবিক সংখ্যা ১৬। তাই একটি নিরপেক্ষ সালফার পরমাণুতে ১৬টি প্রোটন ও ১৬টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস 1s² 2s² 2p⁶ 3s² 3p⁴ এবং খোলক বিন্যাস ২, ৮, ৬। এর যোজ্যতা ইলেকট্রন ছয়টি। পর্যায় সারণিতে সালফার ১৬তম গ্রুপ ও তৃতীয় পর্যায়ে অবস্থিত। এটি একটি সক্রিয় অধাতু এবং বিভিন্ন অ্যালোট্রপিক রূপে পাওয়া যায়।",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "valence_electrons",
+        "groups",
+        "periods",
+        "allotropy"
+      ],
+      "curriculum_alignment": "both",
+      "source_references": [
+        {
+          "source_id": "src-rsc-sulfur-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "explanation_id": "sulfur-ssc-electron-configuration",
+      "title_bn": "সালফারের পারমাণবিক গঠন ও পর্যায় সারণিতে অবস্থান"
+    }
+  ],
+  "notes": [
+    "All profile content remains in draft and requires scientific review before publication.",
+    "RSC fact-box density, melting-point and boiling-point values are recorded with explicit limitations because the displayed entries do not specify all relevant measurement conditions.",
+    "Sulfur allotropes can have different physical properties; the listed values must not be generalized to every allotrope.",
+    "The density value is converted from 2.07 g/cm³ to 2070 kg/m³.",
+    "CIAAW records four naturally occurring stable sulfur isotopes and documents the historical roots of the element's name.",
+    "The history claim requires careful review to distinguish ancient knowledge from the later scientific recognition of sulfur as an element.",
+    "Bengali terminology and curriculum alignment require review against the relevant NCTB textbook."
+  ]
+}

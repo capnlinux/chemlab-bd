@@ -1,0 +1,396 @@
+{
+  "profile_id": "element-022-profile",
+  "element_id": "element-022",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "titanium-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-titanium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "At 20 °C."
+    },
+    {
+      "property_id": "titanium-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Hard, shiny and strong metal",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-titanium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "Metallic elemental form, as described by RSC."
+    },
+    {
+      "property_id": "titanium-density",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "4506",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-titanium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC fact-box value; measurement temperature and pressure are not specified there.",
+      "unit": "kg/m3",
+      "notes": "Converted from 4.506 g/cm³ to 4506 kg/m³."
+    },
+    {
+      "property_id": "titanium-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "1943",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-titanium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated in the displayed fact box.",
+      "unit": "K"
+    },
+    {
+      "property_id": "titanium-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "3560",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-titanium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated in the displayed fact box. Do not label this as a confirmed normal boiling point.",
+      "unit": "K"
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "titanium-common-oxidation-states",
+      "title_en": "Common oxidation states",
+      "title_bn": "সাধারণ জারণ অবস্থা",
+      "content_en": "Titanium commonly exhibits the +4 and +3 oxidation states in its compounds. The oxidation state depends on the chemical compound.",
+      "content_bn": "টাইটানিয়াম তার যৌগে সাধারণত +৪ ও +৩ জারণ অবস্থা প্রদর্শন করে। কোন জারণ অবস্থা দেখা যাবে তা যৌগের রাসায়নিক গঠনের ওপর নির্ভর করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-titanium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "titanium-corrosion-resistance",
+      "title_en": "Corrosion resistance",
+      "title_bn": "ক্ষয় প্রতিরোধ ক্ষমতা",
+      "content_en": "Titanium has good corrosion resistance because a thin protective oxide layer forms on its surface. This layer helps limit further reaction with the surrounding environment.",
+      "content_bn": "টাইটানিয়ামের পৃষ্ঠে একটি পাতলা সুরক্ষামূলক অক্সাইড স্তর তৈরি হয় বলে এটি ক্ষয় প্রতিরোধ করতে পারে। এই স্তর পরিবেশের সঙ্গে পরবর্তী বিক্রিয়া সীমিত করতে সাহায্য করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-titanium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "titanium-dioxide-compound",
+      "title_en": "Titanium dioxide",
+      "title_bn": "টাইটানিয়াম ডাই-অক্সাইড",
+      "content_en": "Titanium forms titanium dioxide (TiO₂), an important compound used as a bright white pigment. Titanium metal and titanium dioxide are different materials with different properties and applications.",
+      "content_bn": "টাইটানিয়াম টাইটানিয়াম ডাই-অক্সাইড (TiO₂) গঠন করে, যা উজ্জ্বল সাদা রঞ্জক হিসেবে ব্যবহৃত একটি গুরুত্বপূর্ণ যৌগ। ধাতব টাইটানিয়াম ও টাইটানিয়াম ডাই-অক্সাইড আলাদা পদার্থ; এদের ধর্ম ও ব্যবহারও আলাদা।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-titanium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-titanium-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "titanium-application-alloys",
+      "application_category": "industrial",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "titanium-use-alloys-aerospace",
+        "title_en": "Titanium alloys",
+        "title_bn": "টাইটানিয়াম সংকর ধাতু",
+        "content_en": "Titanium is used in alloys with metals such as aluminium, molybdenum and iron. Their combination of strength and relatively low density makes some titanium alloys useful in aerospace and other specialised engineering applications.",
+        "content_bn": "অ্যালুমিনিয়াম, মলিবডেনাম ও লোহার মতো ধাতুর সঙ্গে টাইটানিয়াম মিশিয়ে সংকর ধাতু তৈরি করা হয়। শক্তি ও তুলনামূলক কম ঘনত্বের সমন্বয়ের কারণে কিছু টাইটানিয়াম সংকর ধাতু বিমান ও মহাকাশ প্রযুক্তি এবং বিশেষ প্রকৌশল কাজে ব্যবহৃত হয়।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-titanium-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-titanium-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "titanium-application-medical",
+      "application_category": "technological",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "titanium-use-medical-implants",
+        "title_en": "Medical implants",
+        "title_bn": "চিকিৎসায় ইমপ্ল্যান্ট",
+        "content_en": "Titanium is used in certain medical implants, including joint replacements and dental implants. Its compatibility with bone is an important reason for these applications.",
+        "content_bn": "জয়েন্ট প্রতিস্থাপন ও দাঁতের ইমপ্ল্যান্টসহ কিছু চিকিৎসা-সংক্রান্ত ইমপ্ল্যান্টে টাইটানিয়াম ব্যবহৃত হয়। হাড়ের সঙ্গে এর সামঞ্জস্য এই ব্যবহারের একটি গুরুত্বপূর্ণ কারণ।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-titanium-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-titanium-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "titanium-application-dioxide-pigment",
+      "application_category": "industrial",
+      "material_scope": "compound",
+      "claim": {
+        "claim_id": "titanium-use-dioxide-pigment",
+        "title_en": "Titanium dioxide pigment",
+        "title_bn": "টাইটানিয়াম ডাই-অক্সাইড রঞ্জক",
+        "content_en": "Titanium dioxide (TiO₂), not titanium metal, is widely used as a bright white pigment in paints, plastics and paper. It is a major commercial use of titanium-containing mineral resources.",
+        "content_bn": "টাইটানিয়াম ধাতু নয়, টাইটানিয়াম ডাই-অক্সাইড (TiO₂) রং, প্লাস্টিক ও কাগজে উজ্জ্বল সাদা রঞ্জক হিসেবে ব্যাপকভাবে ব্যবহৃত হয়। টাইটানিয়ামযুক্ত খনিজ সম্পদের এটি একটি প্রধান বাণিজ্যিক ব্যবহার।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-titanium-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-titanium-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "titanium-discovery-history",
+      "title_en": "Discovery and naming",
+      "title_bn": "আবিষ্কার ও নামকরণ",
+      "content_en": "William Gregor identified titanium in a mineral in Cornwall, England, in 1791. In 1795, Martin Heinrich Klaproth independently investigated a titanium-containing mineral and gave the element the name titanium. The production of pure titanium metal came much later: RSC records 1910 as the year it was achieved by M. A. Hunter.",
+      "content_bn": "ইংল্যান্ডের কর্নওয়ালে ১৭৯১ সালে উইলিয়াম গ্রেগর একটি খনিজে টাইটানিয়ামের উপস্থিতি শনাক্ত করেন। ১৭৯৫ সালে মার্টিন হাইনরিখ ক্লাপরথ স্বাধীনভাবে টাইটানিয়ামযুক্ত একটি খনিজ পরীক্ষা করেন এবং মৌলটির নাম দেন টাইটানিয়াম। বিশুদ্ধ টাইটানিয়াম ধাতু উৎপাদন হয় অনেক পরে; RSC-এর তথ্য অনুযায়ী ১৯১০ সালে এম. এ. হান্টার তা অর্জন করেন।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-titanium-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-ciaaw-titanium-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "titanium-name-origin",
+      "title_en": "Name from Greek mythology",
+      "title_bn": "গ্রিক পুরাণ থেকে নাম",
+      "content_en": "The name titanium was chosen by Martin Heinrich Klaproth and derives from the Titans of Greek mythology.",
+      "content_bn": "মার্টিন হাইনরিখ ক্লাপরথ টাইটানিয়াম নামটি নির্বাচন করেন। নামটি গ্রিক পুরাণের টাইটানদের থেকে এসেছে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-titanium-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-ciaaw-titanium-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "titanium-biological-role",
+      "title_en": "Known biological role",
+      "title_bn": "জৈবিক ভূমিকা",
+      "content_en": "RSC reports no known biological role for titanium. This statement concerns the element's biological role and should not be interpreted as a general safety assessment of every titanium-containing material or form.",
+      "content_bn": "RSC-এর তথ্য অনুযায়ী জীবদেহে টাইটানিয়ামের কোনো পরিচিত জৈবিক ভূমিকা নেই। এই বক্তব্যটি মৌলটির জৈবিক ভূমিকা সম্পর্কে; টাইটানিয়ামযুক্ত সব ধরনের পদার্থের নিরাপত্তা সম্পর্কে সাধারণ সিদ্ধান্ত হিসেবে এটি ব্যাখ্যা করা উচিত নয়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-titanium-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "titanium-natural-occurrence",
+      "title_en": "Occurrence in minerals",
+      "title_bn": "খনিজে প্রাকৃতিক উপস্থিতি",
+      "content_en": "Titanium occurs naturally in minerals including ilmenite and rutile, and is widely distributed in rocks and sediments. Titanium mineral concentrates are important raw materials for producing titanium dioxide pigment and other titanium products.",
+      "content_bn": "ইলমেনাইট ও রুটাইলসহ বিভিন্ন খনিজে টাইটানিয়াম প্রাকৃতিকভাবে পাওয়া যায় এবং শিলা ও পলিতে বিস্তৃতভাবে উপস্থিত থাকে। টাইটানিয়ামযুক্ত খনিজ ঘনীভূত পদার্থ থেকে টাইটানিয়াম ডাই-অক্সাইড রঞ্জক ও অন্যান্য টাইটানিয়ামজাত পণ্য তৈরি করা হয়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-titanium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-titanium-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "titanium-natural-isotopes",
+      "title_en": "Five naturally occurring isotopes",
+      "title_bn": "প্রকৃতিতে পাঁচটি আইসোটোপ",
+      "content_en": "Titanium has five naturally occurring stable isotopes: titanium-46, titanium-47, titanium-48, titanium-49 and titanium-50. Titanium-48 is the most abundant, with an amount fraction of approximately 0.7372 (73.72%).",
+      "content_bn": "টাইটানিয়ামের প্রকৃতিতে পাওয়া পাঁচটি স্থিতিশীল আইসোটোপ হলো টাইটানিয়াম-৪৬, টাইটানিয়াম-৪৭, টাইটানিয়াম-৪৮, টাইটানিয়াম-৪৯ ও টাইটানিয়াম-৫০। এদের মধ্যে টাইটানিয়াম-৪৮ সবচেয়ে বেশি, যার প্রাকৃতিক পরিমাণ প্রায় ০.৭৩৭২ বা ৭৩.৭২ শতাংশ।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-titanium-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "titanium-standard-atomic-weight",
+      "title_en": "Standard atomic weight",
+      "title_bn": "প্রমাণ পারমাণবিক ভর",
+      "content_en": "The standard atomic weight of titanium is 47.867(1). The parenthetical notation indicates an uncertainty of 0.001.",
+      "content_bn": "টাইটানিয়ামের প্রমাণ পারমাণবিক ভর 47.867(1)। বন্ধনীর ভেতরের সংখ্যাটি 0.001 অনিশ্চয়তা নির্দেশ করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-titanium-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-ciaaw-standard-atomic-weights-2024",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "titanium-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "টাইটানিয়ামের পারমাণবিক গঠন ও ব্যবহার",
+      "content_bn": "টাইটানিয়ামের পারমাণবিক সংখ্যা ২২। তাই একটি নিরপেক্ষ টাইটানিয়াম পরমাণুতে ২২টি প্রোটন ও ২২টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস [Ar] 3d² 4s² এবং শক্তিস্তর বিন্যাস ২, ৮, ১০, ২। এটি পর্যায় সারণির ৪র্থ গ্রুপ ও ৪র্থ পর্যায়ের d-ব্লকের একটি অবস্থান্তর ধাতু। টাইটানিয়াম সাধারণত +৪ ও +৩ জারণ অবস্থা প্রদর্শন করে। শক্তি ও তুলনামূলক কম ঘনত্বের কারণে এর সংকর ধাতু বিমান ও মহাকাশ প্রযুক্তিতে ব্যবহৃত হয়। টাইটানিয়ামের একটি গুরুত্বপূর্ণ যৌগ হলো টাইটানিয়াম ডাই-অক্সাইড (TiO₂), যা সাদা রঞ্জক হিসেবে ব্যবহৃত হয়। মনে রাখতে হবে, টাইটানিয়াম ধাতু ও TiO₂ এক পদার্থ নয়।",
+      "content_en": "Titanium has atomic number 22, so a neutral titanium atom contains 22 protons and 22 electrons. Its electron configuration is [Ar] 3d² 4s² and its shell distribution is 2,8,10,2. It is a d-block transition metal in Group 4 and Period 4. Titanium commonly exhibits the +4 and +3 oxidation states. Its alloys are used in aerospace applications because of their strength and relatively low density. An important titanium compound is titanium dioxide (TiO₂), which is used as a white pigment. Titanium metal and TiO₂ are different materials.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "electron_shell",
+        "periodic_table_group",
+        "periodic_table_period",
+        "transition_metal",
+        "oxidation_state",
+        "chemical_compound",
+        "alloy"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-titanium-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-usgs-titanium-statistics",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-ciaaw-titanium-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "notes": [
+    "All profile content remains draft and requires scientific review.",
+    "RSC tabulates density as 4.506 g/cm³; the profile converts this to 4506 kg/m³.",
+    "RSC melting and boiling values are recorded without assuming an unstated pressure condition.",
+    "CIAAW reports the standard atomic weight as 47.867(1).",
+    "Titanium has five naturally occurring stable isotopes; titanium-48 has an abundance of approximately 73.72%.",
+    "Titanium metal and titanium dioxide are different materials and their applications must not be conflated.",
+    "The historical account distinguishes identification of titanium in a mineral, naming of the element, and later production of pure metal.",
+    "Bengali terminology and curriculum alignment require review against the relevant NCTB textbook."
+  ]
+}

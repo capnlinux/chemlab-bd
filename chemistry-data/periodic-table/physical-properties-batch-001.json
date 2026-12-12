@@ -1,0 +1,125 @@
+{
+  "records": [
+    {
+      "element_id": "element-002",
+      "physical_properties": [
+        {
+          "property_id": "helium-state-20c",
+          "property_name": "Physical state",
+          "value": "Gas",
+          "value_type": "qualitative",
+          "conditions": "At 20 °C and 1 atm.",
+          "source_references": [
+            {
+              "source_id": "src-rsc-helium-element",
+              "reference_role": "supporting_source"
+            }
+          ]
+        },
+        {
+          "property_id": "helium-appearance",
+          "property_name": "Appearance",
+          "value": "Colourless gas",
+          "value_type": "qualitative",
+          "conditions": "At ordinary room conditions.",
+          "source_references": [
+            {
+              "source_id": "src-rsc-helium-element",
+              "reference_role": "supporting_source"
+            }
+          ]
+        },
+        {
+          "property_id": "helium-density-20c",
+          "property_name": "Density",
+          "value": "0.1663",
+          "value_type": "quantitative",
+          "unit": "kg/m3",
+          "conditions": "Helium gas at 20 °C and 1 atm (101.325 kPa).",
+          "source_references": [
+            {
+              "source_id": "src-pdg-helium-gas-properties",
+              "reference_role": "supporting_source"
+            }
+          ],
+          "notes": "Converted from 1.663 × 10^-4 g/cm3."
+        },
+        {
+          "property_id": "helium-boiling-point-1atm",
+          "property_name": "Boiling point",
+          "value": "4.220",
+          "value_type": "quantitative",
+          "unit": "K",
+          "conditions": "Normal boiling point at 1 atm (101.325 kPa).",
+          "source_references": [
+            {
+              "source_id": "src-pdg-helium-gas-properties",
+              "reference_role": "supporting_source"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "element_id": "element-003",
+      "physical_properties": [
+        {
+          "property_id": "lithium-state-20c",
+          "property_name": "Physical state",
+          "value": "Solid",
+          "value_type": "qualitative",
+          "conditions": "At 20 °C and 1 atm.",
+          "source_references": [
+            {
+              "source_id": "src-rsc-lithium-element",
+              "reference_role": "supporting_source"
+            }
+          ]
+        },
+        {
+          "property_id": "lithium-appearance",
+          "property_name": "Appearance",
+          "value": "Silvery-white metal",
+          "value_type": "qualitative",
+          "conditions": "Freshly exposed metallic surface at ordinary room conditions.",
+          "source_references": [
+            {
+              "source_id": "src-rsc-lithium-element",
+              "reference_role": "supporting_source"
+            }
+          ]
+        },
+        {
+          "property_id": "lithium-melting-point-1atm",
+          "property_name": "Melting point",
+          "value": "453.61",
+          "value_type": "quantitative",
+          "unit": "K",
+          "conditions": "Normal melting point at 1 atm (101.325 kPa).",
+          "source_references": [
+            {
+              "source_id": "src-nist-alkali-metal-transition-temperatures",
+              "reference_role": "supporting_source"
+            }
+          ],
+          "notes": "NIST recommended value; expanded uncertainty 0.14 K."
+        },
+        {
+          "property_id": "lithium-boiling-point-1atm",
+          "property_name": "Boiling point",
+          "value": "1617.2",
+          "value_type": "quantitative",
+          "unit": "K",
+          "conditions": "Normal boiling point at 1 atm (101.325 kPa).",
+          "source_references": [
+            {
+              "source_id": "src-nist-alkali-metal-transition-temperatures",
+              "reference_role": "supporting_source"
+            }
+          ],
+          "notes": "NIST recommended value; expanded uncertainty 3.3 K."
+        }
+      ]
+    }
+  ]
+}

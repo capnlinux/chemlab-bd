@@ -1,0 +1,37 @@
+{
+  "question_id": "ch04-textbook-short-answer-sodium-alkali-metal",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "question_type": "short_answer",
+  "question_text": {
+    "en": "Why is sodium called an alkali metal? Explain.",
+    "bn": "সোডিয়ামকে ক্ষার ধাতু বলা হয় কেন? ব্যাখ্যা করো।"
+  },
+  "explanation": {
+    "en": "Sodium is in Group 1 and has one electron in its outermost shell. It readily forms Na⁺ ions. Its oxide and hydroxide are basic; sodium hydroxide is an alkali.",
+    "bn": "সোডিয়াম ১ নম্বর গ্রুপের মৌল এবং এর সর্ববহিঃস্থ স্তরে একটি ইলেকট্রন আছে। এটি সহজে Na⁺ আয়ন গঠন করে। এর অক্সাইড ও হাইড্রোক্সাইড ক্ষারীয়; সোডিয়াম হাইড্রোক্সাইড একটি ক্ষার।"
+  },
+  "difficulty": "easy",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 81
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 81
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "model_answer": {
+    "en": "Sodium is in Group 1 and has one electron in its outermost shell. It readily forms Na⁺ ions. Its oxide and hydroxide are basic; sodium hydroxide is an alkali.",
+    "bn": "সোডিয়াম ১ নম্বর গ্রুপের মৌল এবং এর সর্ববহিঃস্থ স্তরে একটি ইলেকট্রন আছে। এটি সহজে Na⁺ আয়ন গঠন করে। এর অক্সাইড ও হাইড্রোক্সাইড ক্ষারীয়; সোডিয়াম হাইড্রোক্সাইড একটি ক্ষার।"
+  },
+  "suggested_marks": 2
+}

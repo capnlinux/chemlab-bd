@@ -1,0 +1,79 @@
+{
+  "question_id": "ch02-practice-mcq-gas-diffusion-rate",
+  "topic_ids": [
+    "topic-states-of-matter-001",
+    "topic-states-of-matter-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 23
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 23
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "Which gas has the highest rate of diffusion at the same temperature and pressure?",
+    "bn": "একই তাপমাত্রা ও চাপে নিচের কোন গ্যাসটির ব্যাপনের হার সবচেয়ে বেশি?"
+  },
+  "explanation": {
+    "en": "Lighter gases diffuse faster; CH₄ (M = 16) has the lowest molecular mass.",
+    "bn": "হালকা গ্যাসের ব্যাপন হার বেশি; CH₄ (M = 16)-এর আণবিক ভর সবচেয়ে কম।"
+  },
+  "options": [
+    {
+      "option_id": "ch02-practice-mcq-gas-diffusion-rate-a",
+      "text": {
+        "en": "CO₂ (M = 44)",
+        "bn": "CO₂ (M = 44)"
+      },
+      "explanation": {
+        "en": "Heaviest gas here.",
+        "bn": "সবচেয়ে ভারী গ্যাস।"
+      }
+    },
+    {
+      "option_id": "ch02-practice-mcq-gas-diffusion-rate-b",
+      "text": {
+        "en": "NH₃ (M = 17)",
+        "bn": "NH₃ (M = 17)"
+      },
+      "explanation": {
+        "en": "Slightly heavier than CH₄.",
+        "bn": "CH₄ অপেক্ষা সামান্য ভারী।"
+      }
+    },
+    {
+      "option_id": "ch02-practice-mcq-gas-diffusion-rate-c",
+      "text": {
+        "en": "CH₄ (M = 16)",
+        "bn": "CH₄ (M = 16)"
+      },
+      "explanation": {
+        "en": "Correct. Lowest molecular mass.",
+        "bn": "সঠিক। আণবিক ভর সবচেয়ে কম।"
+      }
+    },
+    {
+      "option_id": "ch02-practice-mcq-gas-diffusion-rate-d",
+      "text": {
+        "en": "HCl (M = 36.5)",
+        "bn": "HCl (M = 36.5)"
+      },
+      "explanation": {
+        "en": "Heavier than CH₄.",
+        "bn": "CH₄ অপেক্ষা ভারী।"
+      }
+    }
+  ],
+  "correct_answer": "ch02-practice-mcq-gas-diffusion-rate-c"
+}

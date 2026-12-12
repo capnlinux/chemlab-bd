@@ -1,0 +1,54 @@
+{
+  "element_id": "element-093",
+  "atomic_number": 93,
+  "symbol": "Np",
+  "name_en": "Neptunium",
+  "name_bn": "নেপচুনিয়াম",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "element_category": "actinoid",
+  "standard_atomic_weight": {
+    "status": "not_assigned"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Rn] 5f4 6d1 7s2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    32,
+    22,
+    9,
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for standard atomic weight and assignment status."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-neptunium-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and representative mass number where applicable. Documents trace natural occurrence in uranium ores and the element's artificial discovery."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW assigns no standard atomic weight. Representative mass number [237] is recorded separately.",
+    "Scientific record requires review before publication."
+  ],
+  "representative_mass_number": 237,
+  "natural_occurrence_status": "trace"
+}

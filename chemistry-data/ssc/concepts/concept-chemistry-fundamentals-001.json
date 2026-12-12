@@ -1,0 +1,17 @@
+{
+  "concept_id": "concept-chemistry-fundamentals-001",
+  "title_en": "Chemistry",
+  "title_bn": "রসায়ন",
+  "description_en": "The scientific study of matter, including its composition, structure, properties, behaviour and transformations.",
+  "description_bn": "পদার্থের উপাদানগত গঠন, কাঠামো, ধর্ম, আচরণ এবং রূপান্তর সম্পর্কে বৈজ্ঞানিক অধ্যয়ন।",
+  "source_references": [
+    {
+      "source_id": "src-doe-fundamentals-handbook-chemistry-vol1-1993",
+      "reference_role": "supporting_source",
+      "printed_page": 1,
+      "notes": "Supports the scientific description of chemistry."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

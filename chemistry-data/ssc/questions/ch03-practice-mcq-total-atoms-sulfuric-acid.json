@@ -1,0 +1,79 @@
+{
+  "question_id": "ch03-practice-mcq-total-atoms-sulfuric-acid",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-003",
+    "topic-chemistry-fundamentals-003-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "How many atoms are present in one molecule of H2SO4?",
+    "bn": "H2SO4-এর একটি অণুতে মোট কয়টি পরমাণু রয়েছে?"
+  },
+  "explanation": {
+    "en": "H2SO4 contains 2 hydrogen atoms, 1 sulfur atom and 4 oxygen atoms: 2 + 1 + 4 = 7.",
+    "bn": "H2SO4-এ ২টি হাইড্রোজেন, ১টি সালফার ও ৪টি অক্সিজেন পরমাণু রয়েছে। মোট ২ + ১ + ৪ = ৭টি।"
+  },
+  "difficulty": "easy",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 39
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 39
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "options": [
+    {
+      "option_id": "ch03-practice-mcq-total-atoms-sulfuric-acid-option-a",
+      "text": {
+        "en": "5",
+        "bn": "৫"
+      },
+      "explanation": {
+        "en": "This omits two atoms.",
+        "bn": "এতে দুটি পরমাণু বাদ পড়েছে।"
+      }
+    },
+    {
+      "option_id": "ch03-practice-mcq-total-atoms-sulfuric-acid-option-b",
+      "text": {
+        "en": "6",
+        "bn": "৬"
+      },
+      "explanation": {
+        "en": "The total is not six.",
+        "bn": "মোট পরমাণু ছয়টি নয়।"
+      }
+    },
+    {
+      "option_id": "ch03-practice-mcq-total-atoms-sulfuric-acid-option-c",
+      "text": {
+        "en": "7",
+        "bn": "৭"
+      },
+      "explanation": {
+        "en": "Correct: 2 + 1 + 4 = 7.",
+        "bn": "সঠিক: ২ + ১ + ৪ = ৭।"
+      }
+    },
+    {
+      "option_id": "ch03-practice-mcq-total-atoms-sulfuric-acid-option-d",
+      "text": {
+        "en": "8",
+        "bn": "৮"
+      },
+      "explanation": {
+        "en": "This counts one extra atom.",
+        "bn": "এতে একটি অতিরিক্ত পরমাণু গণনা করা হয়েছে।"
+      }
+    }
+  ],
+  "correct_answer": "ch03-practice-mcq-total-atoms-sulfuric-acid-option-c"
+}

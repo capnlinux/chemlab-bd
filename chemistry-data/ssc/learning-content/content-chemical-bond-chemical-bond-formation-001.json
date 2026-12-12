@@ -1,0 +1,135 @@
+{
+  "content_id": "content-chemical-bond-chemical-bond-formation-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Chemical Bonds and the Causes of Their Formation",
+  "title_bn": "রাসায়নিক বন্ধন ও রাসায়নিক বন্ধন গঠনের কারণ",
+  "content_en": {
+    "definition": "A chemical bond is an attractive force that holds atoms together in a molecule or compound.",
+    "explanation": [
+      "Two hydrogen atoms can bond to form a hydrogen molecule (H₂). A hydrogen atom and a chlorine atom can bond to form a hydrogen chloride molecule (HCl).",
+      "In both examples, an attractive interaction holds the atoms together. This interaction is described as a chemical bond.",
+      "The textbook explains bond formation using the tendency of atoms to attain a more stable outer-shell electron arrangement, often by donating, accepting or sharing electrons.",
+      "The tendency to attain a noble-gas-like arrangement is a useful introductory explanation. In a more complete chemical account, bond formation depends on whether the bonded arrangement is energetically more favourable than the separated atoms.",
+      "The types of bonding and their detailed properties are developed in the following sections of the chapter."
+    ],
+    "examples": [
+      {
+        "example": "Hydrogen molecule (H₂)",
+        "explanation": "Two hydrogen atoms are held together by an attractive interaction and form a molecule."
+      },
+      {
+        "example": "Hydrogen chloride (HCl)",
+        "explanation": "A hydrogen atom and a chlorine atom are held together in a molecule by a chemical bond."
+      }
+    ],
+    "summary": "A chemical bond is the attractive interaction that holds atoms together. H₂ and HCl are the textbook examples. Stable electron arrangements help explain bonding, while energy provides the deeper explanation.",
+    "sections": [
+      {
+        "id": "chemical-bond-formation",
+        "title": "Chemical Bonds and the Causes of Their Formation",
+        "paragraphs": [
+          "Two hydrogen atoms can bond to form a hydrogen molecule (H₂). A hydrogen atom and a chlorine atom can bond to form a hydrogen chloride molecule (HCl).",
+          "In both examples, an attractive interaction holds the atoms together. This interaction is described as a chemical bond.",
+          "The textbook explains bond formation using the tendency of atoms to attain a more stable outer-shell electron arrangement, often by donating, accepting or sharing electrons.",
+          "The tendency to attain a noble-gas-like arrangement is a useful introductory explanation. In a more complete chemical account, bond formation depends on whether the bonded arrangement is energetically more favourable than the separated atoms.",
+          "The types of bonding and their detailed properties are developed in the following sections of the chapter."
+        ],
+        "tables": [],
+        "examples": [
+          {
+            "example": "Hydrogen molecule (H₂)",
+            "explanation": "Two hydrogen atoms are held together by an attractive interaction and form a molecule."
+          },
+          {
+            "example": "Hydrogen chloride (HCl)",
+            "explanation": "A hydrogen atom and a chlorine atom are held together in a molecule by a chemical bond."
+          }
+        ],
+        "bullet_points": [
+          "Chemical bond: The attractive force that binds two atoms together in a molecule (such as H–H in H₂ or H–Cl in HCl).",
+          "Driving cause: Except for Group-18 inert gases, atoms lack a completely filled duet or octet in their outermost shell and are therefore unstable.",
+          "Mechanism: When two atoms of the same or different elements approach each other, they donate, accept, or share outermost electrons to achieve the stable electronic configuration of the nearest inert gas."
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "Define a chemical bond.",
+      "Identify the atoms joined in H₂ and HCl.",
+      "Explain the textbook's electron-arrangement model of bond formation.",
+      "Relate bond formation to a more favourable energetic arrangement."
+    ]
+  },
+  "content_bn": {
+    "definition": "যে আকর্ষণ বল পরমাণুগুলোকে অণু বা যৌগে একসঙ্গে আবদ্ধ রাখে, তাকে রাসায়নিক বন্ধন বলে।",
+    "explanation": [
+      "দুটি হাইড্রোজেন পরমাণু পরস্পরের সঙ্গে যুক্ত হয়ে হাইড্রোজেন অণু (H₂) গঠন করতে পারে। একইভাবে একটি হাইড্রোজেন পরমাণু ও একটি ক্লোরিন পরমাণু যুক্ত হয়ে হাইড্রোজেন ক্লোরাইড (HCl) অণু গঠন করতে পারে।",
+      "উভয় উদাহরণেই একটি আকর্ষণ বল পরমাণুগুলোকে একসঙ্গে আবদ্ধ রাখে। এই আকর্ষণকে রাসায়নিক বন্ধন বলা হয়।",
+      "পাঠ্যবইয়ে ব্যাখ্যা করা হয়েছে যে পরমাণু ইলেকট্রন বর্জন, গ্রহণ বা ভাগাভাগির মাধ্যমে বহিঃস্থ শক্তিস্তরে তুলনামূলক স্থিতিশীল ইলেকট্রন বিন্যাস অর্জনের প্রবণতা দেখায়।",
+      "নিষ্ক্রিয় গ্যাসের মতো বিন্যাস অর্জনের প্রবণতা রাসায়নিক বন্ধন বোঝানোর একটি কার্যকর প্রাথমিক ব্যাখ্যা। আরও পূর্ণাঙ্গ ব্যাখ্যায়, পৃথক পরমাণুর তুলনায় যুক্ত অবস্থার শক্তি বেশি অনুকূল কি না, তার ওপর বন্ধন গঠন নির্ভর করে।",
+      "এই অধ্যায়ের পরবর্তী অংশে বিভিন্ন ধরনের রাসায়নিক বন্ধন ও তাদের বৈশিষ্ট্য বিস্তারিতভাবে আলোচনা করা হয়েছে।"
+    ],
+    "examples": [
+      {
+        "example": "হাইড্রোজেন অণু (H₂)",
+        "explanation": "দুটি হাইড্রোজেন পরমাণু একটি আকর্ষণ বলের মাধ্যমে একসঙ্গে যুক্ত হয়ে অণু গঠন করে।"
+      },
+      {
+        "example": "হাইড্রোজেন ক্লোরাইড (HCl)",
+        "explanation": "একটি হাইড্রোজেন পরমাণু ও একটি ক্লোরিন পরমাণু রাসায়নিক বন্ধনের মাধ্যমে অণুতে আবদ্ধ থাকে।"
+      }
+    ],
+    "summary": "রাসায়নিক বন্ধন হলো পরমাণুগুলোকে একসঙ্গে আবদ্ধ রাখার আকর্ষণ। H₂ ও HCl পাঠ্যবইয়ের উদাহরণ। স্থিতিশীল ইলেকট্রন বিন্যাস বন্ধন বোঝাতে সাহায্য করে, আর শক্তির অনুকূলতা এর গভীরতর ব্যাখ্যা দেয়।",
+    "sections": [
+      {
+        "id": "chemical-bond-formation",
+        "title": "রাসায়নিক বন্ধন ও রাসায়নিক বন্ধন গঠনের কারণ",
+        "paragraphs": [
+          "দুটি হাইড্রোজেন পরমাণু পরস্পরের সঙ্গে যুক্ত হয়ে হাইড্রোজেন অণু (H₂) গঠন করতে পারে। একইভাবে একটি হাইড্রোজেন পরমাণু ও একটি ক্লোরিন পরমাণু যুক্ত হয়ে হাইড্রোজেন ক্লোরাইড (HCl) অণু গঠন করতে পারে।",
+          "উভয় উদাহরণেই একটি আকর্ষণ বল পরমাণুগুলোকে একসঙ্গে আবদ্ধ রাখে। এই আকর্ষণকে রাসায়নিক বন্ধন বলা হয়।",
+          "পাঠ্যবইয়ে ব্যাখ্যা করা হয়েছে যে পরমাণু ইলেকট্রন বর্জন, গ্রহণ বা ভাগাভাগির মাধ্যমে বহিঃস্থ শক্তিস্তরে তুলনামূলক স্থিতিশীল ইলেকট্রন বিন্যাস অর্জনের প্রবণতা দেখায়।",
+          "নিষ্ক্রিয় গ্যাসের মতো বিন্যাস অর্জনের প্রবণতা রাসায়নিক বন্ধন বোঝানোর একটি কার্যকর প্রাথমিক ব্যাখ্যা। আরও পূর্ণাঙ্গ ব্যাখ্যায়, পৃথক পরমাণুর তুলনায় যুক্ত অবস্থার শক্তি বেশি অনুকূল কি না, তার ওপর বন্ধন গঠন নির্ভর করে।",
+          "এই অধ্যায়ের পরবর্তী অংশে বিভিন্ন ধরনের রাসায়নিক বন্ধন ও তাদের বৈশিষ্ট্য বিস্তারিতভাবে আলোচনা করা হয়েছে।"
+        ],
+        "tables": [],
+        "examples": [
+          {
+            "example": "হাইড্রোজেন অণু (H₂)",
+            "explanation": "দুটি হাইড্রোজেন পরমাণু একটি আকর্ষণ বলের মাধ্যমে একসঙ্গে যুক্ত হয়ে অণু গঠন করে।"
+          },
+          {
+            "example": "হাইড্রোজেন ক্লোরাইড (HCl)",
+            "explanation": "একটি হাইড্রোজেন পরমাণু ও একটি ক্লোরিন পরমাণু রাসায়নিক বন্ধনের মাধ্যমে অণুতে আবদ্ধ থাকে।"
+          }
+        ],
+        "bullet_points": [
+          "রাসায়নিক বন্ধন: অণুতে যে আকর্ষণ শক্তির মাধ্যমে পরমাণুসমূহ একে অপরের সাথে যুক্ত থাকে তাকে রাসায়নিক বন্ধন বলে (যেমন— H₂ অণুতে H–H এবং HCl অণুতে H–Cl আকর্ষণ বল)।",
+          "বন্ধন গঠনের মূল কারণ: ১৮ নং গ্রুপের নিষ্ক্রিয় গ্যাস ছাড়া অন্যান্য মৌলের সর্বশেষ শক্তিস্তরে স্থিতিশীল দ্বিত্ব বা অষ্টক পূর্ণ না থাকায় তারা অস্থিতিশীল থাকে।",
+          "পদ্ধতি: একই বা ভিন্ন মৌলের দুটি পরমাণু কাছাকাছি এলে সর্বশেষ শক্তিস্তরের ইলেকট্রন গ্রহণ, বর্জন বা ভাগাভাগির মাধ্যমে নিকটবর্তী নিষ্ক্রিয় গ্যাসের স্থিতিশীল ইলেকট্রন বিন্যাস অর্জন করে।"
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "রাসায়নিক বন্ধনের সংজ্ঞা দিতে পারা।",
+      "H₂ ও HCl অণুতে যুক্ত পরমাণুগুলো শনাক্ত করতে পারা।",
+      "বন্ধন গঠনে ইলেকট্রন বিন্যাসের পাঠ্যবইয়ের মডেল ব্যাখ্যা করতে পারা।",
+      "বন্ধন গঠনের সঙ্গে অধিক অনুকূল শক্তিগত বিন্যাসের সম্পর্ক বুঝতে পারা।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": "92",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 5, Section chemical-bond-formation. Original supplementary explanation; textbook used for coverage and verification."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": "92",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, অধ্যায় ৫, Section chemical-bond-formation. Original supplementary explanation; textbook used for coverage and verification."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

@@ -1,0 +1,139 @@
+.canonical-experiment {
+  display: grid;
+  gap: 20px;
+  padding: 10px 0 40px;
+  color: #263c32;
+}
+
+.canonical-experiment-header,
+.canonical-model,
+.canonical-content-section,
+.canonical-safety {
+  padding: 24px;
+  border: 1px solid #e3ebe5;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.canonical-experiment-header h1 {
+  margin: 10px 0;
+  font-size: clamp(23px, 4vw, 32px);
+}
+
+.canonical-experiment-header p,
+.canonical-model p,
+.canonical-content-section li,
+.canonical-safety li {
+  color: #596b60;
+  line-height: 1.75;
+}
+
+.canonical-draft-status {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #fff4dc;
+  color: #805b16;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.canonical-model {
+  text-align: center;
+  background: #f7faf8;
+}
+
+.canonical-model-disclaimer {
+  font-size: 13px;
+}
+
+.canonical-indicator {
+  display: grid;
+  place-items: center;
+  width: 150px;
+  height: 150px;
+  margin: 24px auto;
+  border: 3px solid #8da69a;
+  border-radius: 50%;
+  background: #eaf5f1;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.canonical-indicator-cloudy {
+  background: radial-gradient(circle, #c5c9c3, #e2e4df);
+}
+
+.canonical-indicator-clear {
+  background: #e8f7f3;
+}
+
+.canonical-equation {
+  padding: 12px;
+  border-radius: 8px;
+  background: #edf3ef;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.canonical-stage-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.canonical-stage-controls button {
+  padding: 9px 14px;
+  border: 1px solid #24764f;
+  border-radius: 7px;
+  background: #fff;
+  color: #24764f;
+  font: inherit;
+  cursor: pointer;
+}
+
+.canonical-stage-controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.canonical-content-section h2,
+.canonical-safety h2,
+.canonical-model h2 {
+  margin: 0 0 12px;
+  font-size: 19px;
+}
+
+.canonical-content-section ul,
+.canonical-safety ul {
+  padding-left: 22px;
+  margin-bottom: 0;
+}
+
+.canonical-content-section li,
+.canonical-safety li {
+  margin: 8px 0;
+}
+
+.canonical-safety {
+  border-color: #e6c78e;
+  background: #fffaf0;
+}
+
+@media (max-width: 600px) {
+  .canonical-experiment-header,
+  .canonical-model,
+  .canonical-content-section,
+  .canonical-safety {
+    padding: 18px;
+  }
+
+  .canonical-indicator {
+    width: 125px;
+    height: 125px;
+  }
+}

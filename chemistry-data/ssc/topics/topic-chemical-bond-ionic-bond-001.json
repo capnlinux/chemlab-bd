@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-chemical-bond-ionic-bond-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-005",
+  "concept_id": "concept-chemical-bond-ionic-bond-001",
+  "title_en": "Ionic Bond or Electrovalent Bond",
+  "title_bn": "আয়নিক বন্ধন বা তড়িৎযোজী বন্ধন",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Define ionic or electrovalent bonding.",
+    "Explain ionic bond formation using electron transfer and electrostatic attraction.",
+    "Interpret the textbook examples of sodium chloride and magnesium oxide."
+  ],
+  "prerequisites": [],
+  "content_status": "indexed",
+  "learning_content_ids": [
+    "content-chemical-bond-ionic-bond-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 5, section 10 of 13."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

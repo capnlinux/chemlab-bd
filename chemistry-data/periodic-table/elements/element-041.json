@@ -1,0 +1,51 @@
+{
+  "element_id": "element-041",
+  "atomic_number": 41,
+  "symbol": "Nb",
+  "name_en": "Niobium",
+  "name_bn": "নাইওবিয়াম",
+  "group": 5,
+  "period": 5,
+  "block": "d",
+  "element_category": "transition_metal",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "92.90637"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Kr] 4d4 5s1"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    12,
+    1
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for standard atomic weight and its uncertainty or assignment status."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-niobium-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 92.90637(1), uncertainty ±0.00001.",
+    "Scientific record requires review before publication."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "element_id": "element-009",
+  "atomic_number": 9,
+  "symbol": "F",
+  "name_en": "Fluorine",
+  "name_bn": "ফ্লোরিন",
+  "group": 17,
+  "period": 2,
+  "block": "p",
+  "element_category": "halogen",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "18.998403162"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[He] 2s2 2p5"
+  },
+  "shell_distribution": [
+    2,
+    7
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-fluorine-element",
+      "reference_role": "supporting_source",
+      "notes": "Documents fluorine in minerals including fluorite and cryolite and its wide distribution in Earth's crust."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 18.998403162(5), with parenthetical uncertainty ±0.000000005. The core schema stores the nominal value; uncertainty is retained in this note.",
+    "Scientific record requires review before publication."
+  ],
+  "natural_occurrence_status": "established"
+}

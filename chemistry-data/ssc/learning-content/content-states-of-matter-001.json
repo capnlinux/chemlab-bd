@@ -1,0 +1,969 @@
+{
+  "content_id": "content-states-of-matter-001",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "title_en": "States of Matter",
+  "title_bn": "পদার্থের অবস্থা",
+  "content_en": {
+    "definition": "Matter is anything that has mass and occupies space. Its common physical states are solid, liquid and gas.",
+    "explanation": [
+      "The physical state of matter depends on particle arrangement, particle motion and intermolecular attraction.",
+      "Heat can cause changes of state. Diffusion, effusion, melting, boiling, distillation and sublimation describe different particle processes or physical changes."
+    ],
+    "learning_objectives": [
+      "Describe the physical properties of solids, liquids and gases using particle theory.",
+      "Explain the kinetic theory of particles and the role of intermolecular attraction.",
+      "Define diffusion and compare its rate in solids, liquids and gases.",
+      "Explain how temperature and particle mass affect diffusion.",
+      "Distinguish diffusion from effusion and identify examples of effusion.",
+      "Explain how burning wax demonstrates three physical states of matter.",
+      "Define melting, melting point, boiling and boiling point.",
+      "Interpret heating and cooling curves and identify phase-change plateaus.",
+      "Explain vaporization, condensation, distillation and sublimation.",
+      "Describe the scientific purpose and observations of the chapter's seven experiments."
+    ],
+    "examples": [
+      {
+        "example": "Perfume spreading through a room",
+        "explanation": "Perfume particles spread through air from a region of higher concentration to regions of lower concentration. This is diffusion."
+      },
+      {
+        "example": "Ice melting at approximately 0°C",
+        "explanation": "At normal atmospheric pressure, pure ice changes from solid to liquid near 0°C."
+      },
+      {
+        "example": "Water boiling at approximately 100°C",
+        "explanation": "At 1 atm pressure, pure water boils near 100°C. The boiling point changes when pressure changes."
+      }
+    ],
+    "sections": [
+      {
+        "id": "states-of-matter",
+        "title": "2.1 States of Matter",
+        "paragraphs": [
+          "Matter is anything that has mass and occupies space. At ordinary room temperature, matter commonly exists as a solid, liquid or gas. A substance may change from one state to another when its temperature or pressure changes.",
+          "Examples at room temperature include sugar, edible salt and marble as solids; water, oil and kerosene as liquids; and nitrogen, oxygen and carbon dioxide as gases."
+        ],
+        "bullet_points": [
+          "A solid has a definite shape and a definite volume.",
+          "A liquid has a definite volume but takes the shape of its container.",
+          "A gas has neither a definite shape nor a definite volume; it spreads to occupy its container."
+        ],
+        "tables": [
+          {
+            "id": "table-2-01-states-comparison",
+            "title": "Comparison of Solid, Liquid, and Gaseous States (Section 2.1)",
+            "columns": [
+              "Property",
+              "Solid",
+              "Liquid",
+              "Gas"
+            ],
+            "rows": [
+              [
+                "Mass, Shape & Volume",
+                "Fixed mass, shape, and volume",
+                "Fixed mass & volume; takes container shape",
+                "Fixed mass; no fixed shape or volume"
+              ],
+              [
+                "Intermolecular Attraction",
+                "Strongest (particles tightly packed)",
+                "Moderate (farther apart than solids)",
+                "Very weak (particles far apart)"
+              ],
+              [
+                "Particle Motion",
+                "Vibrate in fixed positions only",
+                "Move/slide within liquid volume",
+                "Move freely and rapidly in all directions"
+              ],
+              [
+                "Compressibility & Heating",
+                "Incompressible; negligible thermal expansion",
+                "Virtually incompressible; expands more than solids",
+                "Highly compressible; large volume expansion on heating"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kinetic-theory",
+        "title": "2.2 Kinetic Theory of Particles",
+        "paragraphs": [
+          "Matter consists of tiny particles. These particles attract one another and are also in motion. The kinetic theory of particles explains the properties and physical states of matter through particle motion and intermolecular attraction.",
+          "In solids, particles are closely packed and mainly vibrate about fixed positions. In liquids, particles are less tightly packed and can move past one another. In gases, particles are much farther apart and move freely. Heating generally increases particle motion."
+        ],
+        "bullet_points": [
+          "Intermolecular attraction is strongest in the solid state and weakest in the gaseous state.",
+          "Solids are difficult to compress because their particles are closely packed.",
+          "Liquids flow and take the shape of their containers.",
+          "Gases are readily compressed because there are relatively large spaces between their particles."
+        ]
+      },
+      {
+        "id": "diffusion",
+        "title": "2.3 Diffusion",
+        "paragraphs": [
+          "Diffusion is the spontaneous spreading of particles from a region of higher concentration to a region of lower concentration. It occurs in solids, liquids and gases.",
+          "The rate of diffusion depends on the medium, temperature and particle mass. In general, diffusion is faster in gases than in liquids, and faster in liquids than in solids. At the same temperature, lighter gas particles generally diffuse faster than heavier ones.",
+          "Heating increases particle motion and therefore increases the rate of diffusion. The movement of perfume through a room is a familiar example of diffusion."
+        ],
+        "bullet_points": [
+          "Potassium permanganate spreading through water demonstrates diffusion from a solid into a liquid.",
+          "A coloured liquid spreading through water demonstrates liquid-in-liquid diffusion.",
+          "Ammonia and hydrogen chloride gases diffuse through air and form a white ammonium chloride deposit where they meet."
+        ],
+        "examples": [
+          {
+            "example": "Ammonia and hydrogen chloride diffusion",
+            "explanation": "Ammonia has a lower relative molecular mass (17) than hydrogen chloride (36.5), so ammonia diffuses faster. The white ammonium chloride band forms closer to the hydrogen chloride end."
+          }
+        ],
+        "tables": [
+          {
+            "id": "table-2-02-diffusion-experiments",
+            "title": "Textbook Diffusion Experiments & Molecular Mass Comparison (Section 2.3)",
+            "columns": [
+              "Experiment / Gas",
+              "Medium & Setup",
+              "Observation & Scientific Explanation"
+            ],
+            "rows": [
+              [
+                "Experiment 1: KMnO₄ in water (Fig 2.02)",
+                "Solid pink KMnO₄ grains in cold vs. hot water",
+                "Spreads uniformly into pink solution; hot water diffuses faster due to higher kinetic energy"
+              ],
+              [
+                "Experiment 2: Liquid blue in water (Fig 2.03)",
+                "Liquid blue drops added to pure water",
+                "Diffuses much faster than solid KMnO₄ at the same temperature (liquid-in-liquid > solid-in-liquid)"
+              ],
+              [
+                "Experiment 3: HCl & NH₄OH gases (Fig 2.04)",
+                "Cotton soaked in HCl and NH₄OH at opposite ends of a glass tube",
+                "White NH₄Cl smoke forms in <1 min nearer the HCl end because NH₃ (M=17) diffuses faster than HCl (M=36.5)"
+              ],
+              [
+                "Gas Molecular Mass Order",
+                "H₂ (2), He (4), N₂ (28), O₂ (32), CO₂ (44)",
+                "Rate of diffusion: H₂ > He > N₂ > O₂ > CO₂; diffusion in gases is 50–100× faster than in liquids"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "effusion",
+        "title": "2.4 Effusion",
+        "paragraphs": [
+          "Effusion is the gradual escape of gas particles, one by one, through a very small opening. It differs from diffusion: diffusion describes the spreading and mixing of particles, whereas effusion describes their escape through a tiny opening.",
+          "A slow leak of gas through a microscopic opening is an example of effusion. Lighter gases generally effuse faster than heavier gases under comparable conditions."
+        ],
+        "bullet_points": [
+          "Practical Use 1 — Leak detection in gas cylinders and pipelines: Applying soapy water to an LPG cylinder valve or gas line produces small soap bubbles where gas slowly effuses through microscopic pinholes.",
+          "Practical Use 2 — Determining molar mass of an unknown gas: Comparing the effusion rates of two gases reveals their relative molar masses because lighter gas molecules escape faster than heavier ones."
+        ]
+      },
+      {
+        "id": "candle-wax",
+        "title": "2.5 Burning of a Candle and the Three States of Wax",
+        "paragraphs": [
+          "Wax is a mixture of hydrocarbons, which are organic compounds made from hydrogen and carbon. A burning candle illustrates solid, liquid and gaseous wax in different regions.",
+          "Heat from the flame melts solid wax near the wick. The liquid wax moves towards the hot region and vaporizes. Wax vapour reacts with oxygen in the air, producing carbon dioxide, water vapour, light and heat. Some melted wax farther from the hottest region can cool and become solid again."
+        ],
+        "bullet_points": [
+          "Solid wax is present in the cooler body of the candle.",
+          "Liquid wax is present near the heated region.",
+          "Wax vapour is present near the flame and participates in combustion."
+        ]
+      },
+      {
+        "id": "melting-boiling",
+        "title": "2.6 Melting and Boiling",
+        "paragraphs": [
+          "Melting is the change of a solid into a liquid when heat is supplied. At a specified pressure, the temperature at which a pure solid melts is its melting point. Pure ice melts at approximately 0°C at normal atmospheric pressure.",
+          "Boiling is the change of a liquid into gas throughout the liquid when it reaches its boiling point. At normal atmospheric pressure (1 atm), pure water boils at approximately 100°C.",
+          "A pure substance has characteristic melting and boiling points at a specified pressure. Mixtures may melt or boil over a range of temperatures. Wax, which is a mixture, generally melts over a temperature range rather than at one sharp temperature.",
+          "During a phase change, supplied or removed energy changes the physical state. The temperature remains approximately constant while the phase change is taking place at a fixed pressure."
+        ],
+        "bullet_points": [
+          "Melting: solid → liquid; heat is absorbed.",
+          "Freezing or solidification: liquid → solid; heat is removed.",
+          "Boiling: liquid → gas; heat is absorbed.",
+          "Condensation: gas → liquid; heat is removed."
+        ],
+        "examples": [
+          {
+            "example": "Urea and wax",
+            "explanation": "The textbook reports a melting point of about 133°C for urea. Wax melts over a range of temperatures because it is a mixture, not a single pure substance."
+          }
+        ],
+        "tables": [
+          {
+            "id": "table-2-03-purity-melting-boiling",
+            "title": "Determining Purity via Melting Point & Boiling Point (Experiments 4 & 5)",
+            "columns": [
+              "Substance & Experiment",
+              "Observed Temperature (1 atm)",
+              "Purity Conclusion"
+            ],
+            "rows": [
+              [
+                "Pure Urea (Experiment 4, Fig 2.06)",
+                "Melts sharply at 133°C",
+                "Fixed sharp melting point confirms pure solid"
+              ],
+              [
+                "Wax mixture (Experiment 4, Fig 2.07)",
+                "Melts over a temperature range",
+                "Melting over a range indicates an impure/mixed substance"
+              ],
+              [
+                "Sulfur sample check",
+                "Pure sulfur melts at 115°C",
+                "Melting below 115°C or over a range indicates adulteration"
+              ],
+              [
+                "Pure Water vs. Water + Alcohol (Exp 5, Fig 2.08)",
+                "Pure water boils at 100°C; adulterated water boils at a different temperature",
+                "Impure liquids have higher/altered boiling points without a fixed value"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "heating-cooling-curves",
+        "title": "Heating and Cooling Curves",
+        "paragraphs": [
+          "A heating curve shows how the temperature of a substance changes as heat is supplied. A cooling curve shows how its temperature changes as heat is removed.",
+          "For water at approximately 1 atm, the heating curve includes a plateau near 0°C while ice melts and another near 100°C while water boils. During these plateaus, two phases coexist and the temperature remains approximately constant.",
+          "On cooling, water vapour condenses near 100°C and liquid water freezes near 0°C. The cooling curve therefore shows the corresponding phase changes in reverse order."
+        ],
+        "bullet_points": [
+          "Sloping sections show a temperature change within one physical state.",
+          "Horizontal plateaus show a phase change at approximately constant temperature.",
+          "The textbook heating illustration begins with ice at about −40°C; its cooling illustration follows water vapour from about 140°C down to −40°C."
+        ]
+      },
+      {
+        "id": "distillation-sublimation",
+        "title": "2.7 Distillation and Sublimation",
+        "paragraphs": [
+          "Vaporization is the change of a liquid into vapour. Condensation is the change of vapour into liquid. Distillation combines vaporization and condensation: a liquid is converted into vapour by heating, and the vapour is then cooled to collect the liquid again.",
+          "Distillation can be used to obtain a liquid separately from dissolved substances or other components with different boiling behaviour. For example, distillation is a method used to obtain purified water from water containing dissolved salts.",
+          "Sublimation is the direct change of a solid into vapour without passing through the liquid state. Deposition is the reverse change, from vapour directly to solid, on cooling.",
+          "The textbook identifies substances such as ammonium chloride, camphor, naphthalene, dry ice, iodine and aluminium chloride as examples of substances that can sublime under suitable conditions. Sublimation can help separate a sublimable substance from a non-sublimable material."
+        ],
+        "bullet_points": [
+          "Distillation formula: Distillation = Vaporization + Condensation.",
+          "Six textbook sublimated substances: Ammonium chloride (NH₄Cl), Camphor (C₁₀H₁₆O), Naphthalene (C₁₀H₈), Solid carbon dioxide / dry ice (CO₂), Iodine (I₂), and Aluminium chloride (AlCl₃).",
+          "Experiment 7 (Figure 2.12): Heating solid AlCl₃ in a beaker covered with an ice-cooled glass lid turns solid AlCl₃ directly into vapor, which condenses as solid AlCl₃ beneath the cold lid.",
+          "Separation applications: NH₄Cl or I₂ mixed with table salt (NaCl) can be separated by sublimation, whereas sand and glucose cannot be separated because neither sublimes."
+        ],
+        "examples": [
+          {
+            "example": "Aluminium chloride",
+            "explanation": "In the textbook experiment, aluminium chloride is heated in a covered vessel. Vapour rises and deposits as solid aluminium chloride on the cooler cover. This is a conceptual description, not a home experiment."
+          },
+          {
+            "example": "Separating ammonium chloride from common salt",
+            "explanation": "Ammonium chloride can sublime while sodium chloride does not under the same conditions. This difference can be used as a separation principle in a properly equipped laboratory."
+          }
+        ]
+      }
+    ],
+    "key_terms": [
+      {
+        "term": "Matter",
+        "meaning": "Anything that has mass and occupies space is called matter. Air, water and stones are examples of matter."
+      },
+      {
+        "term": "Solid",
+        "meaning": "A solid has a definite shape and volume. Its particles are closely packed and vibrate around fixed positions."
+      },
+      {
+        "term": "Liquid",
+        "meaning": "A liquid has a definite volume but no definite shape. Its particles can move past one another, allowing it to take the shape of its container."
+      },
+      {
+        "term": "Gas",
+        "meaning": "A gas has neither a definite shape nor a definite volume. Its particles move freely and spread to fill the available space."
+      },
+      {
+        "term": "Kinetic Theory of Particles",
+        "meaning": "This theory explains that matter consists of tiny particles that are continuously moving. Their motion and kinetic energy help explain the properties of solids, liquids and gases."
+      },
+      {
+        "term": "Intermolecular Attraction",
+        "meaning": "It is the attractive force between neighbouring molecules. It helps hold molecules together, especially in liquids and solids."
+      },
+      {
+        "term": "Diffusion",
+        "meaning": "Diffusion is the net movement of particles from a region of higher concentration to a region of lower concentration. It causes particles to spread and mix."
+      },
+      {
+        "term": "Effusion",
+        "meaning": "Effusion is the escape of gas particles through a very tiny opening. It commonly occurs when gas moves from a container into a region of lower pressure."
+      },
+      {
+        "term": "Melting Point",
+        "meaning": "The melting point is the temperature at which a solid changes into a liquid at a specified pressure. Pure ice melts at 0°C under normal atmospheric pressure."
+      },
+      {
+        "term": "Boiling Point",
+        "meaning": "The boiling point is the temperature at which a liquid boils throughout its volume. Pure water boils at 100°C under normal atmospheric pressure."
+      },
+      {
+        "term": "Distillation",
+        "meaning": "Distillation is a method of separating substances using differences in boiling points. A liquid is vaporised and then condensed to collect it separately."
+      },
+      {
+        "term": "Sublimation",
+        "meaning": "Sublimation is the direct change of a solid into a gas without passing through the liquid state. Iodine and dry ice are familiar examples."
+      },
+      {
+        "term": "Precipitation",
+        "meaning": "Precipitation is the formation of an insoluble solid when certain substances react in a solution. The solid formed is called a precipitate."
+      }
+    ],
+    "summary": "Matter commonly exists as solids, liquids and gases. Particle arrangement, motion and intermolecular attraction explain their properties. Diffusion is spreading from higher to lower concentration, while effusion is gas escaping through a tiny opening. Heating and cooling can change physical state. Melting, boiling, condensation, distillation and sublimation are important physical processes. At a fixed pressure, pure substances have characteristic melting and boiling points.",
+    "practice": {
+      "mcqs": [
+        {
+          "id": "ch2-q001",
+          "question": "Which state of matter has a definite volume but no definite shape?",
+          "options": [
+            "Solid",
+            "Liquid",
+            "Gas",
+            "All three"
+          ],
+          "correct_option": 1,
+          "explanation": "A liquid has a definite volume but takes the shape of its container."
+        },
+        {
+          "id": "ch2-q002",
+          "question": "In which direction does diffusion occur?",
+          "options": [
+            "Low to high concentration",
+            "Only upward",
+            "High to low concentration",
+            "Only downward"
+          ],
+          "correct_option": 2,
+          "explanation": "Diffusion produces a net movement of particles from a region of higher concentration to a region of lower concentration."
+        },
+        {
+          "id": "ch2-q003",
+          "question": "What generally happens to the rate of diffusion when temperature increases?",
+          "options": [
+            "It increases",
+            "It becomes zero",
+            "It always decreases",
+            "It remains unchanged"
+          ],
+          "correct_option": 0,
+          "explanation": "At a higher temperature, particles generally have greater average kinetic energy and move faster."
+        },
+        {
+          "id": "ch2-q004",
+          "question": "Effusion is the movement of gas particles through:",
+          "options": [
+            "A wide open container",
+            "A liquid surface",
+            "A solid wall",
+            "A tiny opening"
+          ],
+          "correct_option": 3,
+          "explanation": "Effusion is the escape of gas particles through a very small opening."
+        },
+        {
+          "id": "ch2-q005",
+          "question": "In the ammonia and hydrogen chloride diffusion demonstration, where does the white ammonium chloride band form closer to?",
+          "options": [
+            "The middle of the tube",
+            "The hydrogen chloride end",
+            "The ammonia end",
+            "It forms equally near both ends"
+          ],
+          "correct_option": 1,
+          "explanation": "Ammonia has a lower molar mass and diffuses faster than hydrogen chloride, so the gases meet closer to the hydrogen chloride end."
+        },
+        {
+          "id": "ch2-q006",
+          "question": "Which statement best describes the melting behaviour of many impure solid mixtures?",
+          "options": [
+            "They always melt at exactly 100°C",
+            "They have no melting behaviour",
+            "They often melt over a range of temperatures",
+            "They always melt at 0°C"
+          ],
+          "correct_option": 2,
+          "explanation": "Many impure solids do not have one sharp melting point and instead melt over a temperature range."
+        },
+        {
+          "id": "ch2-q007",
+          "question": "At what temperature does pure water boil at standard atmospheric pressure?",
+          "options": [
+            "0°C",
+            "50°C",
+            "100°C",
+            "150°C"
+          ],
+          "correct_option": 2,
+          "explanation": "Pure water boils at approximately 100°C at standard atmospheric pressure (1 atm)."
+        },
+        {
+          "id": "ch2-q008",
+          "question": "What does a horizontal plateau on a heating curve usually indicate?",
+          "options": [
+            "A change of state",
+            "A sudden loss of all particles",
+            "A decrease in pressure only",
+            "The end of particle motion"
+          ],
+          "correct_option": 0,
+          "explanation": "During a phase change, supplied heat is used to change the state rather than increase the temperature."
+        },
+        {
+          "id": "ch2-q009",
+          "question": "Distillation separates substances mainly by using differences in their:",
+          "options": [
+            "Colour",
+            "Boiling points",
+            "Shape",
+            "Magnetic properties"
+          ],
+          "correct_option": 1,
+          "explanation": "Distillation uses differences in boiling points: a component vaporizes and is then condensed."
+        },
+        {
+          "id": "ch2-q010",
+          "question": "Which substance is commonly used as an example of sublimation?",
+          "options": [
+            "Sodium chloride",
+            "Sand",
+            "Glucose",
+            "Iodine"
+          ],
+          "correct_option": 3,
+          "explanation": "Iodine can change directly from solid to vapour under suitable conditions."
+        }
+      ],
+      "short_answer": [
+        {
+          "id": "ch2-sa001",
+          "question": "Differentiate between diffusion and effusion.",
+          "model_answer": "Diffusion is the net spreading of particles from higher to lower concentration. Effusion is the escape of gas particles through a tiny opening."
+        },
+        {
+          "id": "ch2-sa002",
+          "question": "Why does the kinetic energy of gas particles decrease during condensation?",
+          "model_answer": "During cooling, gas particles lose average kinetic energy and move more slowly. This allows attractive forces to bring them closer together as the gas changes into a liquid."
+        },
+        {
+          "id": "ch2-sa003",
+          "question": "Why may wax melt over a range of temperatures rather than at one fixed temperature?",
+          "model_answer": "Wax is generally a mixture of different substances. Its components may melt at different temperatures, so it softens and melts over a range."
+        },
+        {
+          "id": "ch2-sa004",
+          "question": "Explain the basic principle of distillation.",
+          "model_answer": "Distillation separates substances using differences in boiling points. A component is vaporized and the vapour is cooled to collect it as a liquid."
+        }
+      ]
+    }
+  },
+  "content_bn": {
+    "definition": "যে বস্তুর ভর আছে এবং যা স্থান দখল করে তাকে পদার্থ বলে। পদার্থের সাধারণ ভৌত অবস্থা হলো কঠিন, তরল ও গ্যাস।",
+    "explanation": [
+      "কণার বিন্যাস, কণার গতি এবং আন্তঃআণবিক আকর্ষণের ওপর পদার্থের ভৌত অবস্থা নির্ভর করে।",
+      "তাপের কারণে পদার্থের অবস্থান্তর ঘটতে পারে। ব্যাপন, নিঃসরণ, গলন, স্ফুটন, পাতন ও ঊর্ধ্বপাতন বিভিন্ন কণা-প্রক্রিয়া বা ভৌত পরিবর্তন নির্দেশ করে।"
+    ],
+    "learning_objectives": [
+      "কণাতত্ত্বের সাহায্যে কঠিন, তরল ও গ্যাসীয় পদার্থের ভৌত ধর্ম বর্ণনা করা।",
+      "কণার গতিতত্ত্ব এবং আন্তঃআণবিক আকর্ষণের ভূমিকা ব্যাখ্যা করা।",
+      "ব্যাপন সংজ্ঞায়িত করা এবং কঠিন, তরল ও গ্যাসে ব্যাপন হারের তুলনা করা।",
+      "ব্যাপন হারের ওপর তাপমাত্রা ও কণার ভরের প্রভাব ব্যাখ্যা করা।",
+      "ব্যাপন ও নিঃসরণের পার্থক্য এবং নিঃসরণের উদাহরণ শনাক্ত করা।",
+      "জ্বলন্ত মোমের মাধ্যমে পদার্থের তিনটি ভৌত অবস্থা কীভাবে দেখা যায় তা ব্যাখ্যা করা।",
+      "গলন, গলনাঙ্ক, স্ফুটন ও স্ফুটনাঙ্ক সংজ্ঞায়িত করা।",
+      "উত্তাপন ও শীতলীকরণ লেখচিত্র ব্যাখ্যা করে অবস্থান্তরের সমতল অংশ শনাক্ত করা।",
+      "বাষ্পীভবন, ঘনীভবন, পাতন ও ঊর্ধ্বপাতন ব্যাখ্যা করা।",
+      "অধ্যায়ের সাতটি পরীক্ষণের বৈজ্ঞানিক উদ্দেশ্য ও পর্যবেক্ষণ বর্ণনা করা।"
+    ],
+    "examples": [
+      {
+        "example": "ঘরের মধ্যে সুগন্ধি ছড়িয়ে পড়া",
+        "explanation": "সুগন্ধির কণা বাতাসে বেশি ঘনত্বের স্থান থেকে কম ঘনত্বের স্থানে ছড়িয়ে পড়ে। এটি ব্যাপন।"
+      },
+      {
+        "example": "প্রায় ০°C তাপমাত্রায় বরফ গলা",
+        "explanation": "স্বাভাবিক বায়ুমণ্ডলীয় চাপে বিশুদ্ধ বরফ প্রায় ০°C তাপমাত্রায় কঠিন থেকে তরলে পরিণত হয়।"
+      },
+      {
+        "example": "প্রায় ১০০°C তাপমাত্রায় পানির স্ফুটন",
+        "explanation": "১ atm চাপে বিশুদ্ধ পানি প্রায় ১০০°C তাপমাত্রায় স্ফুটিত হয়। চাপ পরিবর্তিত হলে স্ফুটনাঙ্কও পরিবর্তিত হয়।"
+      }
+    ],
+    "sections": [
+      {
+        "id": "states-of-matter",
+        "title": "২.১ পদার্থের অবস্থা",
+        "paragraphs": [
+          "যে বস্তুর নির্দিষ্ট ভর আছে এবং যা স্থান দখল করে, তাকে পদার্থ বলে। সাধারণ কক্ষ তাপমাত্রায় পদার্থ সাধারণত কঠিন, তরল অথবা গ্যাসীয় অবস্থায় থাকে। তাপমাত্রা বা চাপ পরিবর্তিত হলে একই পদার্থের অবস্থা পরিবর্তিত হতে পারে।",
+          "কক্ষ তাপমাত্রায় চিনি, খাবার লবণ ও মার্বেল কঠিন পদার্থের উদাহরণ; পানি, তেল ও কেরোসিন তরলের উদাহরণ; নাইট্রোজেন, অক্সিজেন ও কার্বন ডাই-অক্সাইড গ্যাসের উদাহরণ।"
+        ],
+        "bullet_points": [
+          "কঠিন পদার্থের নির্দিষ্ট আকার ও নির্দিষ্ট আয়তন আছে।",
+          "তরল পদার্থের নির্দিষ্ট আয়তন আছে, কিন্তু নির্দিষ্ট আকার নেই; পাত্রের আকার ধারণ করে।",
+          "গ্যাসের নির্দিষ্ট আকার বা আয়তন নেই; পাত্রের সম্পূর্ণ স্থান দখল করে।"
+        ],
+        "tables": [
+          {
+            "id": "table-2-01-states-comparison",
+            "title": "কঠিন, তরল ও গ্যাসীয় পদার্থের বৈশিষ্ট্যের তুলনা (২.১)",
+            "columns": [
+              "বৈশিষ্ট্য",
+              "কঠিন পদার্থ",
+              "তরল পদার্থ",
+              "গ্যাসীয় পদার্থ"
+            ],
+            "rows": [
+              [
+                "ভর, আকার ও আয়তন",
+                "নির্দিষ্ট ভর, আকার ও আয়তন আছে",
+                "নির্দিষ্ট ভর ও আয়তন আছে; পাত্রের আকার ধারণ করে",
+                "নির্দিষ্ট ভর আছে; নির্দিষ্ট আকার বা আয়তন নেই"
+              ],
+              [
+                "আন্তঃকণা আকর্ষণ বল",
+                "সবচেয়ে বেশি (কণাগুলো খুব কাছাকাছি)",
+                "কঠিনের চেয়ে কম",
+                "অত্যন্ত কম (কণাগুলো অনেক দূরে দূরে থাকে)"
+              ],
+              [
+                "কণার গতিশীলতা",
+                "নিজস্ব অবস্থানে থেকে কম্পন সৃষ্টি করে",
+                "তরলের ভেতরে চলাচল করতে পারে",
+                "মুক্তভাবে ও বিক্ষিপ্তভাবে ছোটাছুটি করে"
+              ],
+              [
+                "চাপ ও তাপের প্রভাব",
+                "চাপে সংকুচিত হয় না; তাপে আয়তন খুব সামান্য বাড়ে",
+                "চাপে আয়তন কমে না; তাপে কঠিনের চেয়ে বেশি বাড়ে",
+                "সামান্য চাপেই সংকুচিত হয়; তাপে আয়তন অনেক বাড়ে"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kinetic-theory",
+        "title": "২.২ কণার গতিতত্ত্ব",
+        "paragraphs": [
+          "প্রতিটি পদার্থ অতি ক্ষুদ্র কণা দিয়ে গঠিত। কণাগুলোর মধ্যে পারস্পরিক আকর্ষণ বল থাকে এবং কণাগুলো গতিশীল। কণার গতি ও আন্তঃআণবিক আকর্ষণের সাহায্যে পদার্থের ধর্ম ও ভৌত অবস্থা ব্যাখ্যা করার ধারণাকে কণার গতিতত্ত্ব বলা হয়।",
+          "কঠিন পদার্থে কণাগুলো ঘনভাবে সজ্জিত থাকে এবং সাধারণত নির্দিষ্ট অবস্থানের চারপাশে কম্পন করে। তরলে কণাগুলো তুলনামূলকভাবে কম ঘনভাবে থাকে এবং একে অপরের পাশ দিয়ে চলতে পারে। গ্যাসে কণাগুলোর মধ্যবর্তী দূরত্ব অনেক বেশি এবং তারা স্বাধীনভাবে চলাচল করে। সাধারণভাবে তাপ দিলে কণার গতি বৃদ্ধি পায়।"
+        ],
+        "bullet_points": [
+          "কঠিন অবস্থায় আন্তঃআণবিক আকর্ষণ সবচেয়ে বেশি এবং গ্যাসীয় অবস্থায় সবচেয়ে কম।",
+          "কঠিন পদার্থের কণাগুলো কাছাকাছি থাকায় সহজে সংকুচিত হয় না।",
+          "তরল প্রবাহিত হয় এবং পাত্রের আকার ধারণ করে।",
+          "গ্যাসের কণার মধ্যে তুলনামূলকভাবে বেশি ফাঁকা স্থান থাকায় গ্যাস সহজে সংকুচিত করা যায়।"
+        ]
+      },
+      {
+        "id": "diffusion",
+        "title": "২.৩ ব্যাপন",
+        "paragraphs": [
+          "কোনো পদার্থের কণা স্বতঃস্ফূর্তভাবে বেশি ঘনত্বের স্থান থেকে কম ঘনত্বের স্থানে ছড়িয়ে পড়ার প্রক্রিয়াকে ব্যাপন বলে। কঠিন, তরল ও গ্যাস—তিন অবস্থাতেই ব্যাপন ঘটতে পারে।",
+          "ব্যাপনের হার মাধ্যম, তাপমাত্রা ও কণার ভরের ওপর নির্ভর করে। সাধারণভাবে গ্যাসে ব্যাপন তরলের তুলনায় দ্রুত এবং তরলে ব্যাপন কঠিনের তুলনায় দ্রুত ঘটে। একই তাপমাত্রায় কম ভরের গ্যাসীয় কণা সাধারণত বেশি ভরের কণার তুলনায় দ্রুত ব্যাপিত হয়।",
+          "তাপমাত্রা বাড়লে কণার গতি বৃদ্ধি পায় এবং ব্যাপন দ্রুত হয়। ঘরের এক পাশে সুগন্ধির বোতল খোলা থাকলে কিছু সময় পরে অন্য পাশে গন্ধ পাওয়া ব্যাপন প্রক্রিয়ার পরিচিত উদাহরণ।"
+        ],
+        "bullet_points": [
+          "পানিতে পটাশিয়াম পারম্যাঙ্গানেট ছড়িয়ে পড়া কঠিন থেকে তরলে ব্যাপনের উদাহরণ।",
+          "পানিতে নীল তরল ছড়িয়ে পড়া তরলে-তরলে ব্যাপনের উদাহরণ।",
+          "অ্যামোনিয়া ও হাইড্রোজেন ক্লোরাইড গ্যাস বায়ুর মধ্যে ব্যাপিত হয়ে মিলিত স্থানে সাদা অ্যামোনিয়াম ক্লোরাইড তৈরি করে।"
+        ],
+        "examples": [
+          {
+            "example": "অ্যামোনিয়া ও হাইড্রোজেন ক্লোরাইডের ব্যাপন",
+            "explanation": "অ্যামোনিয়ার আপেক্ষিক আণবিক ভর ১৭ এবং হাইড্রোজেন ক্লোরাইডের ৩৬.৫। তাই অ্যামোনিয়া দ্রুত ব্যাপিত হয়। সাদা অ্যামোনিয়াম ক্লোরাইডের বলয় হাইড্রোজেন ক্লোরাইড প্রান্তের কাছাকাছি তৈরি হয়।"
+          }
+        ],
+        "tables": [
+          {
+            "id": "table-2-02-diffusion-experiments",
+            "title": "পাঠ্যবইয়ের ব্যাপন পরীক্ষাসমূহ ও আণবিক ভরের প্রভাব (২.৩)",
+            "columns": [
+              "পরীক্ষা / গ্যাস",
+              "মাধ্যম ও ব্যবস্থা",
+              "পর্যবেক্ষণ ও বৈজ্ঞানিক ব্যাখ্যা"
+            ],
+            "rows": [
+              [
+                "পরীক্ষা ১: পানিতে KMnO₄ (চিত্র ২.০২)",
+                "ঠান্ডা ও গরম পানিতে কঠিন গোলাপি KMnO₄ দানা",
+                "স্বতঃস্ফূর্তভাবে ছড়িয়ে গোলাপি দ্রবণ তৈরি করে; তাপ দিলে গতিশক্তি বাড়ায় দ্রুত ব্যাপিত হয়"
+              ],
+              [
+                "পরীক্ষা ২: পানিতে তরল নীল (চিত্র ২.০৩)",
+                "বিশুদ্ধ পানিতে কয়েক ফোঁটা তরল নীল",
+                "একই তাপমাত্রায় কঠিন KMnO₄-এর চেয়ে অনেক কম সময়ে ব্যাপিত হয় (তরলে তরলের ব্যাপন হার বেশি)"
+              ],
+              [
+                "পরীক্ষা ৩: দুটি গ্যাসের ব্যাপন (চিত্র ২.০৪)",
+                "কাচনলের দুই প্রান্তে HCl ও NH₄OH সিক্ত তুলা",
+                "১ মিনিটের কম সময়ে HCl প্রান্তের কাছে NH₄Cl-এর সাদা ধোঁয়া সৃষ্টি হয়, কারণ NH₃ (ভর 17) HCl (ভর 36.5) অপেক্ষা দ্রুত ছড়ায়"
+              ],
+              [
+                "গ্যাসের আণবিক ভরের ক্রম",
+                "H₂ (2), He (4), N₂ (28), O₂ (32), CO₂ (44)",
+                "ব্যাপন হারের ক্রম: H₂ > He > N₂ > O₂ > CO₂; তরলের চেয়ে গ্যাসীয় মাধ্যমে ব্যাপন হার ৫০–১০০ গুণ বেশি"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "effusion",
+        "title": "২.৪ নিঃসরণ",
+        "paragraphs": [
+          "অতি ক্ষুদ্র ছিদ্র দিয়ে গ্যাসের কণাগুলো একে একে ধীরে ধীরে বেরিয়ে যাওয়ার প্রক্রিয়াকে নিঃসরণ বলে। ব্যাপন ও নিঃসরণ এক নয়: ব্যাপন হলো কণার ছড়িয়ে পড়া, আর নিঃসরণ হলো অতি ক্ষুদ্র ছিদ্র দিয়ে গ্যাসের বেরিয়ে যাওয়া।",
+          "অতি ক্ষুদ্র ছিদ্র দিয়ে গ্যাস ধীরে বেরিয়ে যাওয়া নিঃসরণের উদাহরণ। একই ধরনের অবস্থায় কম ভরের গ্যাস সাধারণত বেশি ভরের গ্যাসের তুলনায় দ্রুত নিঃসৃত হয়।"
+        ],
+        "bullet_points": [
+          "ব্যবহারিক প্রয়োগ ১ — গ্যাস সিলিন্ডার ও পাইপলাইনে লিক শনাক্তকরণ: এলপিজি সিলিন্ডারের ভালভ বা পাইপলাইনে সাবান পানি দিলে ক্ষুদ্র ছিদ্র দিয়ে নিঃসরণ ঘটলে ছোট ছোট বুদবুদ দেখা যায়।",
+          "ব্যবহারিক প্রয়োগ ২ — অজানা গ্যাসের মোলার ভর নির্ণয়: দুটি গ্যাসের নিঃসরণ হার তুলনা করে মোলার ভর নির্ণয় করা যায়, কারণ হালকা গ্যাস দ্রুত এবং ভারী গ্যাস ধীরে নির্গত হয়।"
+        ]
+      },
+      {
+        "id": "candle-wax",
+        "title": "২.৫ মোমবাতির দহন ও মোমের তিন অবস্থা",
+        "paragraphs": [
+          "মোম বিভিন্ন হাইড্রোকার্বনের মিশ্রণ। হাইড্রোজেন ও কার্বন দিয়ে গঠিত জৈব যৌগকে হাইড্রোকার্বন বলে। জ্বলন্ত মোমবাতির বিভিন্ন অংশে মোমের কঠিন, তরল ও গ্যাসীয় অবস্থা দেখা যায়।",
+          "শিখার তাপে সলতের কাছের কঠিন মোম গলে তরল হয়। তরল মোম উত্তপ্ত অঞ্চলে পৌঁছে বাষ্পে পরিণত হয়। মোমের বাষ্প বায়ুর অক্সিজেনের সঙ্গে বিক্রিয়া করে কার্বন ডাই-অক্সাইড, জলীয় বাষ্প, আলো ও তাপ উৎপন্ন করে। উত্তপ্ত অঞ্চল থেকে দূরের কিছু তরল মোম ঠান্ডা হয়ে আবার কঠিন হতে পারে।"
+        ],
+        "bullet_points": [
+          "মোমবাতির অপেক্ষাকৃত ঠান্ডা অংশে কঠিন মোম থাকে।",
+          "উত্তপ্ত অঞ্চলের কাছে তরল মোম থাকে।",
+          "শিখার কাছে মোমের বাষ্প থাকে এবং তা দহনে অংশ নেয়।"
+        ]
+      },
+      {
+        "id": "melting-boiling",
+        "title": "২.৬ গলন ও স্ফুটন",
+        "paragraphs": [
+          "তাপ প্রয়োগের ফলে কঠিন পদার্থ তরলে পরিণত হওয়ার প্রক্রিয়াকে গলন বলে। নির্দিষ্ট চাপে যে তাপমাত্রায় বিশুদ্ধ কঠিন পদার্থ তরলে পরিণত হয়, তাকে ওই পদার্থের গলনাঙ্ক বলে। স্বাভাবিক বায়ুমণ্ডলীয় চাপে বিশুদ্ধ বরফ প্রায় ০°C তাপমাত্রায় গলে।",
+          "তাপের প্রভাবে তরল পদার্থের সর্বত্র বাষ্প বা গ্যাস তৈরি হওয়ার প্রক্রিয়াকে স্ফুটন বলে। স্বাভাবিক বায়ুমণ্ডলীয় চাপ (১ atm)-এ বিশুদ্ধ পানি প্রায় ১০০°C তাপমাত্রায় স্ফুটিত হয়।",
+          "নির্দিষ্ট চাপে বিশুদ্ধ পদার্থের বৈশিষ্ট্যপূর্ণ গলনাঙ্ক ও স্ফুটনাঙ্ক থাকে। মিশ্রণ একটিমাত্র নির্দিষ্ট তাপমাত্রার পরিবর্তে তাপমাত্রার একটি পরিসরে গলতে বা স্ফুটিত হতে পারে। মোম মিশ্রণ হওয়ায় সাধারণত একটি নির্দিষ্ট তাপমাত্রায় না গলে তাপমাত্রার একটি পরিসরে গলে।",
+          "অবস্থান্তরের সময় সরবরাহ করা বা অপসারিত শক্তি পদার্থের অবস্থা পরিবর্তনে ব্যবহৃত হয়। নির্দিষ্ট চাপে অবস্থান্তর চলাকালে তাপমাত্রা প্রায় স্থির থাকে।"
+        ],
+        "bullet_points": [
+          "গলন: কঠিন → তরল; তাপ শোষিত হয়।",
+          "হিমায়ন বা কঠিনীভবন: তরল → কঠিন; তাপ অপসারিত হয়।",
+          "স্ফুটন: তরল → গ্যাস; তাপ শোষিত হয়।",
+          "ঘনীভবন: গ্যাস → তরল; তাপ অপসারিত হয়।"
+        ],
+        "examples": [
+          {
+            "example": "ইউরিয়া ও মোম",
+            "explanation": "পাঠ্যবইয়ে ইউরিয়ার গলনাঙ্ক প্রায় ১৩৩°C বলা হয়েছে। মোম একটি মিশ্রণ হওয়ায় এটি একটি নির্দিষ্ট তাপমাত্রার পরিবর্তে তাপমাত্রার পরিসরে গলে।"
+          }
+        ],
+        "tables": [
+          {
+            "id": "table-2-03-purity-melting-boiling",
+            "title": "গলনাঙ্ক ও স্ফুটনাঙ্কের মাধ্যমে পদার্থের বিশুদ্ধতা নির্ণয় (পরীক্ষা ৪ ও ৫)",
+            "columns": [
+              "পদার্থ ও পরীক্ষা",
+              "পর্যবেক্ষিত তাপমাত্রা (1 atm)",
+              "বিশুদ্ধতা সংক্রান্ত সিদ্ধান্ত"
+            ],
+            "rows": [
+              [
+                "বিশুদ্ধ ইউরিয়া (পরীক্ষা ৪, চিত্র ২.০৬)",
+                "নির্দিষ্ট 133°C তাপমাত্রায় সম্পূর্ণ গলে যায়",
+                "নির্দিষ্ট গলনাঙ্ক বিশুদ্ধ কঠিন পদার্থের পরিচয় দেয়"
+              ],
+              [
+                "মোম (মিশ্র পদার্থ, চিত্র ২.০৭)",
+                "তাপমাত্রার একটি পরিসরে (range) গলে",
+                "নির্দিষ্ট তাপমাত্রায় না গলে পরিসরে গললে পদার্থটি অবিশুদ্ধ"
+              ],
+              [
+                "সালফারের বিশুদ্ধতা যাচাই",
+                "বিশুদ্ধ সালফারের গলনাঙ্ক 115°C",
+                "115°C-এর কম তাপমাত্রায় বা পরিসরে গললে সালফার ভেজালযুক্ত"
+              ],
+              [
+                "বিশুদ্ধ পানি বনাম অ্যালকোহলমিশ্রিত পানি (পরীক্ষা ৫, চিত্র ২.০৮)",
+                "বিশুদ্ধ পানি 100°C-এ ফোটে; ভেজাল থাকলে ভিন্ন তাপমাত্রায় ফোটে",
+                "অবিশুদ্ধ তরলের স্ফুটনাঙ্ক বিশুদ্ধ তরলের চেয়ে বেশি বা পরিবর্তিত হয়"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "heating-cooling-curves",
+        "title": "উত্তাপন ও শীতলীকরণ লেখচিত্র",
+        "paragraphs": [
+          "তাপ সরবরাহ করার সময় কোনো পদার্থের তাপমাত্রার পরিবর্তন যে লেখচিত্রে দেখানো হয় তাকে উত্তাপন লেখচিত্র বলে। তাপ অপসারণের সময় তাপমাত্রার পরিবর্তন শীতলীকরণ লেখচিত্রে দেখানো হয়।",
+          "প্রায় ১ atm চাপে পানির উত্তাপন লেখচিত্রে বরফ গলার সময় ০°C-এর কাছাকাছি এবং পানি স্ফুটনের সময় ১০০°C-এর কাছাকাছি সমতল অংশ থাকে। এই সমতল অংশে দুটি ভৌত অবস্থা একসঙ্গে থাকে এবং তাপমাত্রা প্রায় স্থির থাকে।",
+          "শীতলীকরণের সময় জলীয় বাষ্প প্রায় ১০০°C-এ ঘনীভূত হয় এবং তরল পানি প্রায় ০°C-এ জমে বরফ হয়। তাই শীতলীকরণ লেখচিত্রে অবস্থান্তরগুলো বিপরীত ক্রমে ঘটে।"
+        ],
+        "bullet_points": [
+          "ঢালু অংশে একই ভৌত অবস্থায় পদার্থের তাপমাত্রা পরিবর্তিত হয়।",
+          "সমতল অংশে প্রায় স্থির তাপমাত্রায় অবস্থান্তর ঘটে।",
+          "পাঠ্যবইয়ের উত্তাপন লেখচিত্রে বরফের প্রাথমিক তাপমাত্রা প্রায় −৪০°C; শীতলীকরণ লেখচিত্রে জলীয় বাষ্প প্রায় ১৪০°C থেকে −৪০°C পর্যন্ত শীতল হয়।"
+        ]
+      },
+      {
+        "id": "distillation-sublimation",
+        "title": "২.৭ পাতন ও ঊর্ধ্বপাতন",
+        "paragraphs": [
+          "তরল পদার্থ বাষ্পে পরিণত হওয়াকে বাষ্পীভবন এবং বাষ্প ঠান্ডা হয়ে তরলে পরিণত হওয়াকে ঘনীভবন বলে। পাতন হলো বাষ্পীভবন ও ঘনীভবনের সমন্বিত প্রক্রিয়া: তাপ দিয়ে তরলকে বাষ্পে পরিণত করা হয় এবং পরে বাষ্প ঠান্ডা করে আবার তরল সংগ্রহ করা হয়।",
+          "দ্রবীভূত পদার্থ বা ভিন্ন স্ফুটন আচরণবিশিষ্ট উপাদান থেকে তরলকে পৃথক করতে পাতন ব্যবহার করা যায়। যেমন, দ্রবীভূত লবণযুক্ত পানি থেকে বিশুদ্ধ পানি পাওয়ার একটি পদ্ধতি হলো পাতন।",
+          "কোনো কঠিন পদার্থ তরল অবস্থায় না গিয়ে সরাসরি বাষ্পে পরিণত হলে তাকে ঊর্ধ্বপাতন বলে। বাষ্প ঠান্ডা হয়ে সরাসরি কঠিনে পরিণত হওয়ার বিপরীত প্রক্রিয়াকে অধঃক্ষেপণ বা deposition বলা হয়।",
+          "পাঠ্যবইয়ে নিশাদল বা অ্যামোনিয়াম ক্লোরাইড, কর্পূর, ন্যাপথালিন, কঠিন কার্বন ডাই-অক্সাইড, আয়োডিন ও অ্যালুমিনিয়াম ক্লোরাইডকে উপযুক্ত অবস্থায় ঊর্ধ্বপাতনশীল পদার্থের উদাহরণ হিসেবে উল্লেখ করা হয়েছে। মিশ্রণ থেকে ঊর্ধ্বপাতনশীল পদার্থ পৃথক করতেও এই ধর্ম কাজে লাগে।"
+        ],
+        "bullet_points": [
+          "পাতন সূত্র: পাতন = বাষ্পীভবন + ঘনীভবন (Distillation = Vaporization + Condensation)।",
+          "পাঠ্যবইয়ের ৬টি উদ্বায়ী পদার্থ: নিশাদল (NH₄Cl), কর্পূর (C₁₀H₁₆O), ন্যাপথালিন (C₁₀H₈), কঠিন কার্বন ডাই-অক্সাইড (CO₂), আয়োডিন (I₂) এবং অ্যালুমিনিয়াম ক্লোরাইড (AlCl₃)।",
+          "পরীক্ষা ৭ (চিত্র ২.১২): বিকারে কঠিন AlCl₃ নিয়ে বরফ রাখা কাচের ঢাকনা দিয়ে ঢেকে তাপ দিলে AlCl₃ সরাসরি বাষ্পে পরিণত হয় এবং ঠান্ডা ঢাকনার নিচে কঠিন AlCl₃ রূপে জমা হয়।",
+          "ঊর্ধ্বপাতনের প্রয়োগ: খাদ্য লবণের (NaCl) সাথে মিশ্রিত NH₄Cl বা I₂-কে ঊর্ধ্বপাতনে পৃথক করা যায়; কিন্তু বালি ও গ্লুকোজের মিশ্রণে কোনো উদ্বায়ী পদার্থ না থাকায় পৃথক করা যায় না।"
+        ],
+        "examples": [
+          {
+            "example": "অ্যালুমিনিয়াম ক্লোরাইড",
+            "explanation": "পাঠ্যবইয়ের পরীক্ষণে অ্যালুমিনিয়াম ক্লোরাইড উত্তপ্ত হলে বাষ্প তৈরি হয় এবং ঠান্ডা ঢাকনায় জমে কঠিন অ্যালুমিনিয়াম ক্লোরাইড তৈরি করে। এটি কেবল ধারণাগত বর্ণনা, বাড়িতে করার পরীক্ষা নয়।"
+          },
+          {
+            "example": "খাবার লবণ থেকে অ্যামোনিয়াম ক্লোরাইড পৃথক করা",
+            "explanation": "একই অবস্থায় অ্যামোনিয়াম ক্লোরাইড ঊর্ধ্বপাতিত হতে পারে, কিন্তু সোডিয়াম ক্লোরাইড হয় না। উপযুক্ত পরীক্ষাগারে এই পার্থক্যকে পৃথকীকরণের নীতি হিসেবে ব্যবহার করা যায়।"
+          }
+        ]
+      }
+    ],
+    "key_terms": [
+      {
+        "term": "পদার্থ",
+        "meaning": "যার ভর আছে এবং যা স্থান দখল করে, তাকে পদার্থ বলে। বায়ু, পানি ও পাথর পদার্থের উদাহরণ।"
+      },
+      {
+        "term": "কঠিন",
+        "meaning": "কঠিন পদার্থের নির্দিষ্ট আকার ও আয়তন থাকে। এর কণাগুলো কাছাকাছি সজ্জিত থাকে এবং নির্দিষ্ট অবস্থানের চারপাশে কম্পন করে।"
+      },
+      {
+        "term": "তরল",
+        "meaning": "তরলের নির্দিষ্ট আয়তন আছে, কিন্তু নির্দিষ্ট আকার নেই। এর কণাগুলো একে অপরের পাশ দিয়ে চলতে পারে বলে এটি পাত্রের আকার ধারণ করে।"
+      },
+      {
+        "term": "গ্যাস",
+        "meaning": "গ্যাসের নির্দিষ্ট আকার বা আয়তন নেই। এর কণাগুলো স্বাধীনভাবে চলাচল করে এবং উপলব্ধ স্থান জুড়ে ছড়িয়ে পড়ে।"
+      },
+      {
+        "term": "কণার গতিতত্ত্ব",
+        "meaning": "এই তত্ত্ব অনুযায়ী পদার্থ অতি ক্ষুদ্র কণা দিয়ে গঠিত, যেগুলো সব সময় গতিশীল থাকে। কণার গতি ও গতিশক্তি কঠিন, তরল ও গ্যাসের বৈশিষ্ট্য ব্যাখ্যা করতে সাহায্য করে।"
+      },
+      {
+        "term": "আন্তঃআণবিক আকর্ষণ",
+        "meaning": "এটি কাছাকাছি থাকা অণুগুলোর মধ্যে আকর্ষণ বল। বিশেষ করে তরল ও কঠিন পদার্থে অণুগুলোকে কাছাকাছি ধরে রাখতে এই বল সাহায্য করে।"
+      },
+      {
+        "term": "ব্যাপন",
+        "meaning": "ব্যাপন হলো অধিক ঘনত্বের স্থান থেকে কম ঘনত্বের স্থানে কণার সামগ্রিক ছড়িয়ে পড়া। এর ফলে কণাগুলো পরস্পরের সঙ্গে মিশে যায়।"
+      },
+      {
+        "term": "নিঃসরণ",
+        "meaning": "নিঃসরণ হলো গ্যাসের কণার অতি ক্ষুদ্র ছিদ্র দিয়ে বেরিয়ে যাওয়া। সাধারণত পাত্রের ভেতরের গ্যাস নিম্নচাপের স্থানে বেরিয়ে গেলে এটি ঘটে।"
+      },
+      {
+        "term": "গলনাঙ্ক",
+        "meaning": "নির্দিষ্ট চাপে যে তাপমাত্রায় কোনো কঠিন পদার্থ তরলে পরিণত হয়, তাকে গলনাঙ্ক বলে। স্বাভাবিক বায়ুচাপে বিশুদ্ধ বরফ ০°C তাপমাত্রায় গলে।"
+      },
+      {
+        "term": "স্ফুটনাঙ্ক",
+        "meaning": "যে তাপমাত্রায় কোনো তরল পদার্থের সর্বত্র বাষ্প তৈরি হতে থাকে, তাকে স্ফুটনাঙ্ক বলে। স্বাভাবিক বায়ুচাপে বিশুদ্ধ পানি ১০০°C তাপমাত্রায় ফোটে।"
+      },
+      {
+        "term": "পাতন",
+        "meaning": "পাতন হলো স্ফুটনাঙ্কের পার্থক্য কাজে লাগিয়ে পদার্থ পৃথক করার পদ্ধতি। এতে তরলকে বাষ্পে পরিণত করে পরে ঠান্ডা করে আবার তরল হিসেবে সংগ্রহ করা হয়।"
+      },
+      {
+        "term": "ঊর্ধ্বপাতন",
+        "meaning": "ঊর্ধ্বপাতন হলো তরল অবস্থার মধ্য দিয়ে না গিয়ে কঠিন পদার্থের সরাসরি গ্যাসে পরিণত হওয়া। আয়োডিন ও শুষ্ক বরফ এর পরিচিত উদাহরণ।"
+      },
+      {
+        "term": "অধঃক্ষেপণ",
+        "meaning": "দ্রবণে নির্দিষ্ট কিছু পদার্থের বিক্রিয়ার ফলে অদ্রবণীয় কঠিন পদার্থ তৈরি হওয়াকে অধঃক্ষেপণ বলে। উৎপন্ন কঠিন পদার্থকে অধঃক্ষেপ বলে।"
+      }
+    ],
+    "summary": "পদার্থ সাধারণত কঠিন, তরল ও গ্যাসীয় অবস্থায় থাকে। কণার বিন্যাস, গতি ও আন্তঃআণবিক আকর্ষণ এসব অবস্থার ধর্ম ব্যাখ্যা করে। ব্যাপন হলো বেশি ঘনত্ব থেকে কম ঘনত্বে কণার ছড়িয়ে পড়া, আর নিঃসরণ হলো অতি ক্ষুদ্র ছিদ্র দিয়ে গ্যাসের বেরিয়ে যাওয়া। তাপ প্রদান বা অপসারণে পদার্থের অবস্থান্তর ঘটে। গলন, স্ফুটন, ঘনীভবন, পাতন ও ঊর্ধ্বপাতন গুরুত্বপূর্ণ ভৌত প্রক্রিয়া। নির্দিষ্ট চাপে বিশুদ্ধ পদার্থের বৈশিষ্ট্যপূর্ণ গলনাঙ্ক ও স্ফুটনাঙ্ক থাকে।",
+    "practice": {
+      "mcqs": [
+        {
+          "id": "ch2-q001",
+          "question": "পদার্থের কোন অবস্থার নির্দিষ্ট আয়তন আছে কিন্তু নির্দিষ্ট আকার নেই?",
+          "options": [
+            "কঠিন",
+            "তরল",
+            "গ্যাসীয়",
+            "তিনটিই"
+          ],
+          "correct_option": 1,
+          "explanation": "তরলের নির্দিষ্ট আয়তন থাকে, কিন্তু এটি পাত্রের আকার ধারণ করে।"
+        },
+        {
+          "id": "ch2-q002",
+          "question": "ব্যাপন কোন দিকে ঘটে?",
+          "options": [
+            "কম ঘনত্ব থেকে বেশি ঘনত্বে",
+            "শুধু ওপরের দিকে",
+            "বেশি ঘনত্ব থেকে কম ঘনত্বে",
+            "শুধু নিচের দিকে"
+          ],
+          "correct_option": 2,
+          "explanation": "ব্যাপনে কণার সামগ্রিক চলাচল বেশি ঘনত্বের অঞ্চল থেকে কম ঘনত্বের অঞ্চলের দিকে ঘটে।"
+        },
+        {
+          "id": "ch2-q003",
+          "question": "তাপমাত্রা বাড়লে সাধারণত ব্যাপন হার কীভাবে পরিবর্তিত হয়?",
+          "options": [
+            "বেড়ে যায়",
+            "শূন্য হয়ে যায়",
+            "সব সময় কমে যায়",
+            "অপরিবর্তিত থাকে"
+          ],
+          "correct_option": 0,
+          "explanation": "উচ্চ তাপমাত্রায় কণার গড় গতিশক্তি সাধারণত বেশি থাকে এবং তারা দ্রুত চলাচল করে।"
+        },
+        {
+          "id": "ch2-q004",
+          "question": "গ্যাসের কণার অতি ক্ষুদ্র ছিদ্র দিয়ে বেরিয়ে যাওয়ার প্রক্রিয়াকে কী বলে?",
+          "options": [
+            "একটি বড় খোলা পাত্র",
+            "তরলের পৃষ্ঠ",
+            "একটি কঠিন দেয়াল",
+            "একটি অতি ক্ষুদ্র ছিদ্র"
+          ],
+          "correct_option": 3,
+          "explanation": "অতি ক্ষুদ্র ছিদ্র দিয়ে গ্যাসের কণার বেরিয়ে যাওয়াকে নিঃসরণ বলে।"
+        },
+        {
+          "id": "ch2-q005",
+          "question": "অ্যামোনিয়া ও হাইড্রোজেন ক্লোরাইডের ব্যাপন পরীক্ষায় সাদা অ্যামোনিয়াম ক্লোরাইডের বলয় কোন প্রান্তের কাছে তৈরি হয়?",
+          "options": [
+            "নলের মাঝখানে",
+            "হাইড্রোজেন ক্লোরাইড প্রান্তের কাছে",
+            "অ্যামোনিয়া প্রান্তের কাছে",
+            "দুই প্রান্ত থেকে সমান দূরত্বে"
+          ],
+          "correct_option": 1,
+          "explanation": "অ্যামোনিয়ার মোলার ভর কম এবং এটি হাইড্রোজেন ক্লোরাইডের তুলনায় দ্রুত ব্যাপন করে। তাই গ্যাস দুটি হাইড্রোজেন ক্লোরাইড প্রান্তের কাছাকাছি মিলিত হয়।"
+        },
+        {
+          "id": "ch2-q006",
+          "question": "অনেক অপদ্রব্যমিশ্রিত কঠিন পদার্থের গলন সম্পর্কে কোন বক্তব্যটি সঠিক?",
+          "options": [
+            "এগুলো সব সময় ঠিক ১০০°সে তাপমাত্রায় গলে",
+            "এগুলোর কোনো গলন ঘটে না",
+            "এগুলো প্রায়ই একটি তাপমাত্রার পরিসরে গলে",
+            "এগুলো সব সময় ০°সে তাপমাত্রায় গলে"
+          ],
+          "correct_option": 2,
+          "explanation": "অনেক অপদ্রব্যমিশ্রিত কঠিন পদার্থের একটি নির্দিষ্ট গলনাঙ্ক থাকে না; বরং তারা একটি তাপমাত্রার পরিসরে গলে।"
+        },
+        {
+          "id": "ch2-q007",
+          "question": "প্রমাণ বায়ুমণ্ডলীয় চাপে বিশুদ্ধ পানি কত তাপমাত্রায় স্ফুটিত হয়?",
+          "options": [
+            "০°সে",
+            "৫০°সে",
+            "১০০°সে",
+            "১৫০°সে"
+          ],
+          "correct_option": 2,
+          "explanation": "প্রমাণ বায়ুমণ্ডলীয় চাপে (১ atm) বিশুদ্ধ পানি প্রায় ১০০°সে তাপমাত্রায় স্ফুটিত হয়।"
+        },
+        {
+          "id": "ch2-q008",
+          "question": "উত্তাপন লেখচিত্রে অনুভূমিক সমতল অংশ সাধারণত কী নির্দেশ করে?",
+          "options": [
+            "অবস্থার পরিবর্তন",
+            "সব কণার হঠাৎ অদৃশ্য হয়ে যাওয়া",
+            "শুধু চাপের হ্রাস",
+            "কণার চলাচল বন্ধ হয়ে যাওয়া"
+          ],
+          "correct_option": 0,
+          "explanation": "অবস্থার পরিবর্তনের সময় সরবরাহ করা তাপ তাপমাত্রা বাড়ানোর পরিবর্তে পদার্থের অবস্থা পরিবর্তনে ব্যবহৃত হয়।"
+        },
+        {
+          "id": "ch2-q009",
+          "question": "পাতন প্রক্রিয়ায় পদার্থ পৃথক করা হয় প্রধানত তাদের কোন ধর্মের পার্থক্যের ভিত্তিতে?",
+          "options": [
+            "বর্ণ",
+            "স্ফুটনাঙ্ক",
+            "আকার",
+            "চৌম্বক ধর্ম"
+          ],
+          "correct_option": 1,
+          "explanation": "পাতনে স্ফুটনাঙ্কের পার্থক্য কাজে লাগানো হয়: একটি উপাদান বাষ্পে পরিণত হয় এবং পরে ঘনীভূত করা হয়।"
+        },
+        {
+          "id": "ch2-q010",
+          "question": "ঊর্ধ্বপাতনের উদাহরণ হিসেবে সাধারণত কোন পদার্থটির নাম উল্লেখ করা হয়?",
+          "options": [
+            "সোডিয়াম ক্লোরাইড",
+            "বালি",
+            "গ্লুকোজ",
+            "আয়োডিন"
+          ],
+          "correct_option": 3,
+          "explanation": "উপযুক্ত অবস্থায় আয়োডিন কঠিন অবস্থা থেকে সরাসরি বাষ্পে পরিণত হতে পারে।"
+        }
+      ],
+      "short_answer": [
+        {
+          "id": "ch2-sa001",
+          "question": "ব্যাপন ও নিঃসরণের মধ্যে পার্থক্য লেখো।",
+          "model_answer": "ব্যাপন হলো কণার বেশি ঘনত্বের অঞ্চল থেকে কম ঘনত্বের অঞ্চলে ছড়িয়ে পড়া। নিঃসরণ হলো অতি ক্ষুদ্র ছিদ্র দিয়ে গ্যাসের কণার বেরিয়ে যাওয়া।"
+        },
+        {
+          "id": "ch2-sa002",
+          "question": "ঘনীভবনের সময় গ্যাসের কণার গতিশক্তি কেন কমে যায়?",
+          "model_answer": "শীতল হওয়ার সময় গ্যাসের কণার গড় গতিশক্তি কমে এবং কণাগুলো ধীরে চলে। ফলে আকর্ষণ বলের প্রভাবে তারা কাছাকাছি আসে এবং গ্যাস তরলে পরিণত হয়।"
+        },
+        {
+          "id": "ch2-sa003",
+          "question": "মোম কেন একটি নির্দিষ্ট তাপমাত্রার পরিবর্তে তাপমাত্রার একটি পরিসরে গলতে পারে?",
+          "model_answer": "মোম সাধারণত বিভিন্ন পদার্থের মিশ্রণ। এর উপাদানগুলো ভিন্ন ভিন্ন তাপমাত্রায় গলতে পারে, তাই মোম একটি তাপমাত্রার পরিসরে নরম হয়ে গলে।"
+        },
+        {
+          "id": "ch2-sa004",
+          "question": "পাতন প্রক্রিয়ার মূলনীতি ব্যাখ্যা করো।",
+          "model_answer": "পাতনে স্ফুটনাঙ্কের পার্থক্যের সাহায্যে পদার্থ পৃথক করা হয়। একটি উপাদানকে বাষ্পে পরিণত করা হয় এবং সেই বাষ্প ঠান্ডা করে তরল হিসেবে সংগ্রহ করা হয়।"
+        }
+      ]
+    }
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 2, printed pages 17–34. Original explanatory wording; textbook used for curriculum coverage and fact verification."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 2, printed pages 17–34. Original Bengali explanations aligned with the textbook."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

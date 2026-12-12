@@ -1,0 +1,79 @@
+{
+  "question_id": "ch06-practice-mcq-limiting-excess-h2-cl2",
+  "topic_ids": [
+    "topic-mole-stoichiometry-and-limiting-reactant-001",
+    "topic-mole-stoichiometry-and-limiting-reactant-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "difficulty": "challenging",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 140
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 140
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "When 5 g H₂ is passed into 75 g Cl₂, what remains in excess after reaction?",
+    "bn": "5 গ্রাম H₂ গ্যাসকে 75 গ্রাম Cl₂ গ্যাসের মধ্যে চালনা করলে বিক্রিয়া শেষে কী অবশিষ্ট থাকে?"
+  },
+  "explanation": {
+    "en": "75 g Cl₂ (1.056 mol) reacts with 1.056 mol H₂ (2.11 g); excess H₂ = (5 − 2.11)/2 = 1.44 mol H₂.",
+    "bn": "75 g Cl₂ (1.056 mol) বিক্রিয়া করে 1.056 mol H₂ (2.11 g)-এর সাথে; অবশিষ্ট H₂ = 1.44 মোল।"
+  },
+  "options": [
+    {
+      "option_id": "ch06-practice-mcq-limiting-excess-h2-cl2-a",
+      "text": {
+        "en": "1.44 mol H₂",
+        "bn": "1.44 মোল H₂"
+      },
+      "explanation": {
+        "en": "75 g Cl₂ (1.056 mol) reacts with 1.056 mol H₂ (2.11 g); excess H₂ = (5 − 2.11)/2 = 1.44 mol H₂.",
+        "bn": "75 g Cl₂ (1.056 mol) বিক্রিয়া করে 1.056 mol H₂ (2.11 g)-এর সাথে; অবশিষ্ট H₂ = 1.44 মোল।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-limiting-excess-h2-cl2-b",
+      "text": {
+        "en": "1.44 mol Cl₂",
+        "bn": "1.44 মোল Cl₂"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-limiting-excess-h2-cl2-c",
+      "text": {
+        "en": "2.89 mol H₂",
+        "bn": "2.89 মোল H₂"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-limiting-excess-h2-cl2-d",
+      "text": {
+        "en": "2.89 mol Cl₂",
+        "bn": "2.89 মোল Cl₂"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    }
+  ],
+  "correct_answer": "ch06-practice-mcq-limiting-excess-h2-cl2-a"
+}

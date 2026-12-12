@@ -1,0 +1,57 @@
+{
+  "title_en": "Radioactive Isotopes and Their Uses",
+  "title_bn": "তেজস্ক্রিয় আইসোটোপ ও এর ব্যবহার",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Identify important medical applications of selected radioisotopes.",
+    "Explain the agricultural use of P-32 as a tracer.",
+    "Distinguish tracer studies, mutation breeding and the sterile insect technique.",
+    "Describe the basic energy conversion process in a nuclear power plant.",
+    "Identify the location and design capacity of Rooppur Nuclear Power Plant.",
+    "Explain the benefits and potential risks of ionizing radiation."
+  ],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-radioactive-isotopes-uses-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 3, Section 3.10."
+    },
+    {
+      "source_id": "src-iaea-applications-research-reactors-2014",
+      "reference_role": "supporting_source",
+      "notes": "Medical applications of radioisotopes."
+    },
+    {
+      "source_id": "src-iaea-isotope-radiation-agriculture-2001",
+      "reference_role": "supporting_source",
+      "notes": "Phosphorus-32 tracer and agricultural applications."
+    },
+    {
+      "source_id": "src-fao-iaea-nuclear-techniques-agriculture",
+      "reference_role": "supporting_source",
+      "notes": "Crop improvement and insect pest control."
+    },
+    {
+      "source_id": "src-iaea-bangladesh-nuclear-safety-report-2022",
+      "reference_role": "supporting_source",
+      "notes": "Rooppur Nuclear Power Plant and electricity generation."
+    },
+    {
+      "source_id": "src-who-ionizing-radiation-health-effects-2023",
+      "reference_role": "supporting_source",
+      "notes": "Health effects and radiation protection context."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "concept_id": "concept-radioactive-isotopes-uses-001",
+  "topic_id": "topic-chemistry-fundamentals-007",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-003",
+  "prerequisites": [
+    "topic-chemistry-fundamentals-006"
+  ]
+}

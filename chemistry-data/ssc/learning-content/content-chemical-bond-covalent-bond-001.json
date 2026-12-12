@@ -1,0 +1,245 @@
+{
+  "content_id": "content-chemical-bond-covalent-bond-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Covalent Bond",
+  "title_bn": "সমযোজী বন্ধন",
+  "content_en": {
+    "definition": "A covalent bond is a chemical bond formed when two atoms share one or more pairs of electrons.",
+    "explanation": [
+      "Some atoms form bonds by sharing electron pairs instead of transferring electrons completely.",
+      "A shared pair of electrons is attracted by the nuclei of both bonded atoms. This attraction holds the atoms together.",
+      "A single covalent bond involves one shared pair of electrons. Double and triple covalent bonds involve two and three shared pairs respectively.",
+      "In H₂, two hydrogen atoms share one pair of electrons. In Cl₂, two chlorine atoms share one pair.",
+      "In HCl, hydrogen and chlorine share one pair unequally because chlorine attracts the shared electrons more strongly. The bond is therefore polar covalent.",
+      "In oxygen (O₂), the two oxygen atoms share two pairs of electrons, forming a double covalent bond represented as O=O.",
+      "In water (H₂O), the oxygen atom shares one pair of electrons with each of two hydrogen atoms. The molecule contains two single O–H covalent bonds."
+    ],
+    "examples": [
+      {
+        "example": "H· + ·H → H:H",
+        "explanation": "Two hydrogen atoms share one pair of electrons, forming a single covalent bond in H₂."
+      },
+      {
+        "example": "Cl· + ·Cl → Cl:Cl",
+        "explanation": "Each chlorine atom contributes one electron to a shared pair in Cl₂."
+      },
+      {
+        "example": "H—Cl",
+        "explanation": "Hydrogen and chlorine share one electron pair. The sharing is unequal, so the bond is polar covalent."
+      },
+      {
+        "example": "O=O",
+        "explanation": "Two oxygen atoms share two pairs of electrons, forming a double covalent bond in O₂."
+      },
+      {
+        "example": "H–O–H",
+        "explanation": "In H₂O, oxygen forms two single covalent bonds by sharing one electron pair with each hydrogen atom."
+      }
+    ],
+    "summary": "Covalent bonding forms when atoms share electron pairs. The number of shared pairs determines whether the bond is single, double or triple.",
+    "sections": [
+      {
+        "id": "covalent-bond",
+        "title": "Covalent Bond",
+        "paragraphs": [
+          "Atoms can form chemical bonds by sharing electron pairs.",
+          "The shared electrons are attracted by both nuclei and hold the bonded atoms together.",
+          "One shared pair forms a single bond; two shared pairs form a double bond; three shared pairs form a triple bond.",
+          "Two hydrogen atoms share one pair in H₂, while two chlorine atoms share one pair in Cl₂.",
+          "In HCl, the shared electron pair is attracted more strongly by chlorine. This makes the bond polar covalent.",
+          "In O₂, two oxygen atoms share two pairs of electrons and form a double covalent bond.",
+          "In H₂O, one oxygen atom forms two single covalent bonds, one with each hydrogen atom."
+        ],
+        "tables": [
+          {
+            "id": "table-5-11-covalent-molecules-states",
+            "title": "Textbook Covalent Bond Examples, Physical States & Intermolecular Forces (Section 5.11)",
+            "columns": [
+              "Category / Molecule",
+              "Bonding Details & Figures",
+              "Physical State (STP) & Force"
+            ],
+            "rows": [
+              [
+                "Hydrogen (H₂, Fig 5.08)",
+                "1 shared electron pair (H–H single bond); duet achieved",
+                "Gas; negligible Van der Waals attraction"
+              ],
+              [
+                "Oxygen (O₂, Fig 5.09)",
+                "2 shared electron pairs / 4 electrons (O=O double bond)",
+                "Gas; negligible Van der Waals attraction"
+              ],
+              [
+                "Water (H₂O, Fig 5.10)",
+                "2 O–H single bonds; O retains 2 unshared lone pairs (4 electrons)",
+                "Liquid; weak Van der Waals force between molecules"
+              ],
+              [
+                "Elemental & Compound Molecules",
+                "Cl₂, N₂, F₂, Br₂, I₂, P₄, S₈; CH₄, CO₂, HCl, NH₃, C₂H₅OH, C₁₀H₈",
+                "Gases (CO₂, NH₃), Liquids (H₂O, C₂H₅OH), Solids (C₁₀H₈, S₈, I₂)"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "H—H",
+            "explanation": "One shared electron pair forms a single covalent bond."
+          },
+          {
+            "example": "O=O",
+            "explanation": "Two shared electron pairs form a double covalent bond."
+          },
+          {
+            "example": "N≡N",
+            "explanation": "Three shared electron pairs form a triple covalent bond."
+          },
+          {
+            "example": "H–O–H",
+            "explanation": "In H₂O, oxygen forms two single covalent bonds by sharing one electron pair with each hydrogen atom."
+          }
+        ],
+        "bullet_points": [
+          "Dot and cross notation: Covalent bonds are represented by a dash (–) for each shared pair of electrons, and electrons are shown as dots (•) or crosses (×).",
+          "Why Oxygen forms both ionic and covalent bonds while Sodium forms only ionic bonds: Oxygen (2, 6) can gain 2 electrons from a metal (forming O²⁻ in MgO) or share 2 electrons with non-metals (forming H₂O, O₂). Sodium (2, 8, 1) only donates 1 valence electron to form Na⁺ and never shares electrons.",
+          "Van der Waals attraction force: The weak intermolecular attraction acting between closely spaced covalent molecules; because it is weak, covalent substances have low melting and boiling points."
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "Define a covalent bond in terms of shared electron pairs.",
+      "Distinguish single, double and triple covalent bonds.",
+      "Explain covalent bond formation using H₂, Cl₂ and HCl examples."
+    ]
+  },
+  "content_bn": {
+    "definition": "দুই বা ততোধিক পরমাণু এক বা একাধিক জোড়া ইলেকট্রন ভাগাভাগি করে যে রাসায়নিক বন্ধন গঠন করে, তাকে সমযোজী বন্ধন বলে।",
+    "explanation": [
+      "কিছু পরমাণু সম্পূর্ণ ইলেকট্রন স্থানান্তরের পরিবর্তে ইলেকট্রনের জোড়া ভাগাভাগি করে বন্ধন গঠন করে।",
+      "ভাগাভাগি করা ইলেকট্রন জোড়ার প্রতি বন্ধনে যুক্ত উভয় পরমাণুর নিউক্লিয়াস আকর্ষণ বল প্রয়োগ করে। এই আকর্ষণ পরমাণুগুলোকে একত্রে ধরে রাখে।",
+      "এক জোড়া ইলেকট্রন ভাগাভাগি হলে একক সমযোজী বন্ধন গঠিত হয়। দুই ও তিন জোড়া ভাগাভাগি হলে যথাক্রমে দ্বিবন্ধন ও ত্রিবন্ধন গঠিত হয়।",
+      "H₂ অণুতে দুটি হাইড্রোজেন পরমাণু এক জোড়া ইলেকট্রন ভাগাভাগি করে। Cl₂ অণুতেও দুটি ক্লোরিন পরমাণু এক জোড়া ইলেকট্রন ভাগাভাগি করে।",
+      "HCl অণুতে হাইড্রোজেন ও ক্লোরিন এক জোড়া ইলেকট্রন ভাগাভাগি করে, তবে ক্লোরিন ইলেকট্রন জোড়াটিকে বেশি আকর্ষণ করে। তাই বন্ধনটি পোলার সমযোজী।",
+      "অক্সিজেন (O₂) অণুতে দুটি অক্সিজেন পরমাণু দুই জোড়া ইলেকট্রন ভাগাভাগি করে। ফলে O=O দ্বিবন্ধন গঠিত হয়।",
+      "পানি (H₂O) অণুতে অক্সিজেন পরমাণু দুটি হাইড্রোজেন পরমাণুর প্রত্যেকটির সঙ্গে এক জোড়া করে ইলেকট্রন ভাগাভাগি করে। ফলে দুটি একক O–H সমযোজী বন্ধন গঠিত হয়।"
+    ],
+    "examples": [
+      {
+        "example": "H· + ·H → H:H",
+        "explanation": "দুটি হাইড্রোজেন পরমাণু এক জোড়া ইলেকট্রন ভাগাভাগি করে H₂ অণুতে একক সমযোজী বন্ধন গঠন করে।"
+      },
+      {
+        "example": "Cl· + ·Cl → Cl:Cl",
+        "explanation": "Cl₂ অণুতে প্রতিটি ক্লোরিন পরমাণু একটি করে ইলেকট্রন দিয়ে একটি যৌথ ইলেকট্রন জোড়া তৈরি করে।"
+      },
+      {
+        "example": "H—Cl",
+        "explanation": "হাইড্রোজেন ও ক্লোরিন একটি ইলেকট্রন জোড়া ভাগাভাগি করে। ভাগাভাগি অসম হওয়ায় বন্ধনটি পোলার সমযোজী।"
+      },
+      {
+        "example": "O=O",
+        "explanation": "O₂ অণুতে দুটি অক্সিজেন পরমাণু দুই জোড়া ইলেকট্রন ভাগাভাগি করে দ্বিবন্ধন গঠন করে।"
+      },
+      {
+        "example": "H–O–H",
+        "explanation": "H₂O অণুতে অক্সিজেন প্রতিটি হাইড্রোজেনের সঙ্গে এক জোড়া ইলেকট্রন ভাগাভাগি করে দুটি একক সমযোজী বন্ধন গঠন করে।"
+      }
+    ],
+    "summary": "পরমাণুগুলো ইলেকট্রনের জোড়া ভাগাভাগি করলে সমযোজী বন্ধন গঠিত হয়। ভাগাভাগি করা ইলেকট্রন জোড়ার সংখ্যার ভিত্তিতে একক, দ্বিবন্ধন ও ত্রিবন্ধন নির্ধারিত হয়।",
+    "sections": [
+      {
+        "id": "covalent-bond",
+        "title": "সমযোজী বন্ধন",
+        "paragraphs": [
+          "পরমাণুগুলো ইলেকট্রনের জোড়া ভাগাভাগি করে রাসায়নিক বন্ধন গঠন করতে পারে।",
+          "ভাগাভাগি করা ইলেকট্রন উভয় নিউক্লিয়াস দ্বারা আকৃষ্ট হয় এবং পরমাণুগুলোকে একত্রে ধরে রাখে।",
+          "এক জোড়া ভাগাভাগি করা ইলেকট্রন একক বন্ধন, দুই জোড়া দ্বিবন্ধন এবং তিন জোড়া ত্রিবন্ধন গঠন করে।",
+          "H₂ অণুতে দুটি হাইড্রোজেন এবং Cl₂ অণুতে দুটি ক্লোরিন পরমাণু এক জোড়া ইলেকট্রন ভাগাভাগি করে।",
+          "HCl অণুতে ক্লোরিন ভাগাভাগি করা ইলেকট্রন জোড়াকে বেশি আকর্ষণ করে। তাই বন্ধনটি পোলার সমযোজী।",
+          "O₂ অণুতে দুটি অক্সিজেন পরমাণু দুই জোড়া ইলেকট্রন ভাগাভাগি করে দ্বিবন্ধন গঠন করে।",
+          "H₂O অণুতে একটি অক্সিজেন পরমাণু দুটি হাইড্রোজেন পরমাণুর সঙ্গে দুটি একক সমযোজী বন্ধন গঠন করে।"
+        ],
+        "tables": [
+          {
+            "id": "table-5-11-covalent-molecules-states",
+            "title": "পাঠ্যবইয়ের সমযোজী বন্ধন, ভৌত অবস্থা ও আন্তঃআণবিক আকর্ষণ বল (৫.১১)",
+            "columns": [
+              "অণু / শ্রেণি",
+              "বন্ধন গঠন ও চিত্র",
+              "ভৌত অবস্থা ও আকর্ষণ বল"
+            ],
+            "rows": [
+              [
+                "হাইড্রোজেন (H₂, চিত্র ৫.০৮)",
+                "১ জোড়া ইলেকট্রন শেয়ার (H–H একক বন্ধন); দ্বিত্ব পূরণ",
+                "গ্যাসীয়; ভ্যান্ডারওয়ালস আকর্ষণ বল নেই বললেই চলে"
+              ],
+              [
+                "অক্সিজেন (O₂, চিত্র ৫.০৯)",
+                "২ জোড়া বা ৪টি ইলেকট্রন শেয়ার (O=O দ্বি-বন্ধন)",
+                "গ্যাসীয়; ভ্যান্ডারওয়ালস আকর্ষণ বল অত্যন্ত নগণ্য"
+              ],
+              [
+                "পানি (H₂O, চিত্র ৫.১০)",
+                "২টি O–H একক বন্ধন; O-তে ২ জোড়া (৪টি) মুক্তজোড় ইলেকট্রন থাকে",
+                "তরল; দুর্বল ভ্যান্ডারওয়ালস আকর্ষণ বল বিদ্যমান"
+              ],
+              [
+                "মৌলিক ও যৌগিক অণু",
+                "Cl₂, N₂, F₂, Br₂, I₂, P₄, S₈; CH₄, CO₂, HCl, NH₃, C₂H₅OH, C₁₀H₈",
+                "গ্যাস (CO₂, NH₃), তরল (H₂O, C₂H₅OH), কঠিন (C₁₀H₈, S₈, I₂)"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "example": "H—H",
+            "explanation": "এক জোড়া ইলেকট্রন ভাগাভাগি করে একক সমযোজী বন্ধন গঠিত হয়।"
+          },
+          {
+            "example": "O=O",
+            "explanation": "দুই জোড়া ইলেকট্রন ভাগাভাগি করে দ্বিবন্ধন গঠিত হয়।"
+          },
+          {
+            "example": "N≡N",
+            "explanation": "তিন জোড়া ইলেকট্রন ভাগাভাগি করে ত্রিবন্ধন গঠিত হয়।"
+          },
+          {
+            "example": "H–O–H",
+            "explanation": "H₂O অণুতে অক্সিজেন প্রতিটি হাইড্রোজেনের সঙ্গে এক জোড়া ইলেকট্রন ভাগাভাগি করে দুটি একক সমযোজী বন্ধন গঠন করে।"
+          }
+        ],
+        "bullet_points": [
+          "ডট ও ক্রস প্রতীক: প্রতিটি সমযোজী বন্ধনকে একটি রেখা (–) এবং ইলেকট্রনসমূহকে ডট (•) বা ক্রস (×) চিহ্ন দ্বারা প্রকাশ করা হয়।",
+          "O উভয় বন্ধন গঠন করলেও Na শুধু আয়নিক বন্ধন গঠন করে কেন: অক্সিজেন (2, 6) ২টি ইলেকট্রন গ্রহণ করে আয়নিক (MgO) এবং ২টি ইলেকট্রন শেয়ার করে সমযোজী (H₂O) উভয় যৌগ গঠন করে; কিন্তু সোডিয়াম (2, 8, 1) সর্বদা ১টি ইলেকট্রন ত্যাগ করে শুধু আয়নিক যৌগ গঠন করে।",
+          "ভ্যান্ডারওয়ালস আকর্ষণ বল: দুটি সমযোজী অণু খুব কাছাকাছি এলে তাদের মধ্যে যে দুর্বল আকর্ষণ বল কাজ করে তাকে ভ্যান্ডারওয়ালস আকর্ষণ বল বলে।"
+        ]
+      }
+    ],
+    "learning_objectives": [
+      "ভাগাভাগি করা ইলেকট্রন জোড়ার সাহায্যে সমযোজী বন্ধনের সংজ্ঞা দিতে পারা।",
+      "একক, দ্বিবন্ধন ও ত্রিবন্ধনের পার্থক্য বুঝতে পারা।",
+      "H₂, Cl₂ ও HCl-এর উদাহরণ দিয়ে সমযোজী বন্ধন গঠন ব্যাখ্যা করতে পারা।"
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": "97-100",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 5, Section covalent-bond. Original supplementary explanation; textbook used for coverage and verification."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": "97-100",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, অধ্যায় ৫, Section covalent-bond. Original supplementary explanation; textbook used for coverage and verification."
+    }
+  ],
+  "verification_status": "image_verification_pending",
+  "publication_status": "draft"
+}

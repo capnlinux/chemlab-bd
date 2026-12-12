@@ -1,0 +1,102 @@
+{
+  "curriculum_id": "nctb-ssc-chemistry-2017-2018",
+  "level": "SSC",
+  "subject": "Chemistry",
+  "class_range": "9-10",
+  "edition": "B Version",
+  "edition_year": "2017-2018",
+  "language": "Bengali",
+  "country": "Bangladesh",
+  "chapters": [
+    {
+      "number": 2,
+      "title": "States of Matter",
+      "textbook_page": 17,
+      "status": "indexed",
+      "experiments": []
+    },
+    {
+      "number": 3,
+      "title": "Structure of Matter",
+      "textbook_page": 35,
+      "status": "indexed",
+      "experiments": []
+    },
+    {
+      "number": 4,
+      "title": "Periodic Table",
+      "textbook_page": 59,
+      "status": "indexed",
+      "experiments": []
+    },
+    {
+      "number": 5,
+      "title": "Chemical Bonding",
+      "textbook_page": 82,
+      "status": "indexed",
+      "experiments": []
+    },
+    {
+      "number": 6,
+      "title": "Concept of Mole and Chemical Calculations",
+      "textbook_page": 109,
+      "status": "indexed",
+      "experiments": []
+    },
+    {
+      "number": 7,
+      "title": "Chemical Reactions",
+      "textbook_page": 142,
+      "status": "learning_content_in_development",
+      "experiments": [
+        {
+          "id": "SSC-001",
+          "status": "needs_scientific_review"
+        },
+        {
+          "id": "SSC-002",
+          "status": "simulation_prototype"
+        },
+        {
+          "id": "SSC-003",
+          "status": "needs_scientific_review"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Chemistry and Energy",
+      "textbook_page": 168,
+      "status": "indexed",
+      "experiments": []
+    },
+    {
+      "number": 9,
+      "title": "Acid-Base Equilibrium",
+      "textbook_page": 206,
+      "status": "indexed",
+      "experiments": []
+    },
+    {
+      "number": 10,
+      "title": "Mineral Resources: Metals and Non-metals",
+      "textbook_page": 233,
+      "status": "indexed",
+      "experiments": []
+    },
+    {
+      "number": 11,
+      "title": "Mineral Resources: Fossils",
+      "textbook_page": 262,
+      "status": "indexed",
+      "experiments": []
+    },
+    {
+      "number": 12,
+      "title": "Chemistry in Our Lives",
+      "textbook_page": 288,
+      "status": "indexed",
+      "experiments": []
+    }
+  ]
+}

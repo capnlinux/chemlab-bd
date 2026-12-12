@@ -1,0 +1,368 @@
+{
+  "profile_id": "element-010-profile",
+  "element_id": "element-010",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "neon-state-20c",
+      "property_name": "Physical state",
+      "value": "Gas",
+      "value_type": "qualitative",
+      "conditions": "At 20 °C and approximately 1 atm.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-neon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "catalogue_property_id": "physical-state"
+    },
+    {
+      "property_id": "neon-appearance",
+      "property_name": "Appearance",
+      "value": "Colourless, odourless gas",
+      "value_type": "qualitative",
+      "conditions": "At ordinary room conditions.",
+      "source_references": [
+        {
+          "source_id": "src-rsc-neon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "catalogue_property_id": "appearance"
+    },
+    {
+      "property_id": "neon-density-20c",
+      "property_name": "Density",
+      "value": "0.8385",
+      "value_type": "quantitative",
+      "unit": "kg/m3",
+      "conditions": "Neon gas at 20 °C and 1 atm (101.325 kPa).",
+      "source_references": [
+        {
+          "source_id": "src-pdg-neon-gas-properties",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "notes": "Converted from 8.385 × 10^-4 g/cm3.",
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "catalogue_property_id": "density"
+    },
+    {
+      "property_id": "neon-boiling-point-1atm",
+      "property_name": "Boiling point",
+      "value": "27.1",
+      "value_type": "quantitative",
+      "unit": "K",
+      "conditions": "Normal boiling point at 1 atm (101.325 kPa).",
+      "source_references": [
+        {
+          "source_id": "src-nist-neon-phase-data",
+          "reference_role": "supporting_source",
+          "notes": "NIST cryogen safety reference reports 27.1 K at sea level pressure, 101.325 kPa."
+        },
+        {
+          "source_id": "src-rsc-neon-element",
+          "reference_role": "scientific_clarification",
+          "notes": "RSC reports 27.104 K."
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "catalogue_property_id": "boiling-point"
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "neon-chemical-inertness",
+      "title_en": "Very low chemical reactivity",
+      "content_en": "Neon is a noble gas with a complete outer electron shell (2s² 2p⁶). It is extremely unreactive under ordinary conditions, and no stable ordinary chemical compounds of neon are established for general chemistry.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-neon-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-pubchem-neon-element",
+          "reference_role": "scientific_clarification",
+          "notes": "PubChem describes neon as highly inert and notes that proposed neon-containing compounds remain unusual and uncertain."
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "অত্যন্ত কম রাসায়নিক সক্রিয়তা",
+      "content_bn": "নিয়ন একটি নিষ্ক্রিয় গ্যাস, যার বাইরের ইলেকট্রন স্তর পূর্ণ (2s² 2p⁶)। সাধারণ অবস্থায় এটি অত্যন্ত কম সক্রিয় এবং সাধারণ রসায়নে নিয়নের কোনো স্থিতিশীল প্রচলিত রাসায়নিক যৌগ প্রতিষ্ঠিত নয়।"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "neon-application-advertising-signs",
+      "application_category": "everyday",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "neon-use-advertising-signs",
+        "title_en": "Illuminated advertising signs",
+        "content_en": "Neon gas is used in electrical discharge tubes for illuminated signs. When an electric discharge passes through neon at low pressure, it produces a characteristic reddish-orange glow.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-neon-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-pubchem-neon-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "আলোকিত বিজ্ঞাপনচিহ্ন",
+        "content_bn": "আলোকিত সাইনবোর্ড তৈরির জন্য বৈদ্যুতিক ডিসচার্জ টিউবে নিয়ন গ্যাস ব্যবহৃত হয়। নিম্নচাপে নিয়ন গ্যাসের মধ্য দিয়ে বৈদ্যুতিক ডিসচার্জ প্রবাহিত হলে এটি বৈশিষ্ট্যপূর্ণ লালচে-কমলা আলো দেয়।"
+      },
+      "notes": "The familiar term 'neon sign' is also used for signs containing other gases. Colours other than the characteristic neon glow do not necessarily come from pure neon."
+    },
+    {
+      "application_id": "neon-application-lasers",
+      "application_category": "scientific",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "neon-use-helium-neon-lasers",
+        "title_en": "Helium-neon lasers",
+        "content_en": "Neon is used with helium in helium-neon gas lasers, which produce a coherent beam of light and have applications in optical instruments and laboratory demonstrations.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-pubchem-neon-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "হিলিয়াম-নিয়ন লেজার",
+        "content_bn": "হিলিয়াম-নিয়ন গ্যাস লেজারে হিলিয়ামের সঙ্গে নিয়ন ব্যবহৃত হয়। এসব লেজার সুসংবদ্ধ আলোকরশ্মি উৎপন্ন করে এবং আলোকীয় যন্ত্র ও পরীক্ষাগার প্রদর্শনীতে ব্যবহৃত হয়।"
+      },
+      "notes": "This application uses a helium-neon gas mixture, not neon alone."
+    },
+    {
+      "application_id": "neon-application-high-voltage-indicators",
+      "application_category": "industrial",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "neon-use-voltage-indicators",
+        "title_en": "High-voltage indicators",
+        "content_en": "Neon discharge lamps are used in certain electrical indicators and switching equipment because the gas emits visible light when electrically excited.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-neon-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-pubchem-neon-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "উচ্চ ভোল্টেজ নির্দেশক",
+        "content_bn": "কিছু বৈদ্যুতিক নির্দেশক ও সুইচিং যন্ত্রে নিয়ন ডিসচার্জ বাতি ব্যবহৃত হয়। বৈদ্যুতিকভাবে উত্তেজিত হলে নিয়ন গ্যাস দৃশ্যমান আলো নির্গত করে।"
+      }
+    },
+    {
+      "application_id": "neon-application-cryogenic-refrigerant",
+      "application_category": "scientific",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "neon-use-cryogenic-refrigerant",
+        "title_en": "Cryogenic refrigeration",
+        "content_en": "Liquid neon is used as a cryogenic refrigerant in specialised cooling applications because it has a very low boiling point.",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-neon-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-pubchem-neon-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft",
+        "title_bn": "অতিনিম্ন তাপমাত্রায় শীতলকারী",
+        "content_bn": "অত্যন্ত নিম্ন স্ফুটনাঙ্কের কারণে বিশেষায়িত শীতলীকরণ ব্যবস্থায় তরল নিয়ন অতিনিম্ন তাপমাত্রার শীতলকারী মাধ্যম হিসেবে ব্যবহৃত হয়।"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "neon-discovery-ramsay-travers-1898",
+      "title_en": "Identification of neon in 1898",
+      "content_en": "Scottish chemist William Ramsay and English chemist Morris William Travers identified neon in 1898 while studying liquefied air at University College London. They separated a previously unknown gas and recognised it through its distinctive bright emission spectrum.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-neon-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-pubchem-neon-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "১৮৯৮ সালে নিয়ন শনাক্তকরণ",
+      "content_bn": "স্কটিশ রসায়নবিদ উইলিয়াম র‍্যামজি এবং ইংরেজ রসায়নবিদ মরিস উইলিয়াম ট্র্যাভার্স ১৮৯৮ সালে ইউনিভার্সিটি কলেজ লন্ডনে তরলীকৃত বায়ু নিয়ে গবেষণার সময় নিয়ন শনাক্ত করেন। তাঁরা একটি অজানা গ্যাস পৃথক করেন এবং এর স্বতন্ত্র উজ্জ্বল নির্গমন বর্ণালি দেখে গ্যাসটিকে শনাক্ত করেন।"
+    },
+    {
+      "claim_id": "neon-lamp-georges-claude-1910",
+      "title_en": "Development of neon lighting",
+      "content_en": "French engineer and inventor Georges Claude developed practical neon lighting and publicly demonstrated a neon lamp in Paris in 1910. This was a later technological application of neon, not the discovery of the element itself.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-neon-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "নিয়ন আলোর ব্যবহারিক বিকাশ",
+      "content_bn": "ফরাসি প্রকৌশলী ও উদ্ভাবক জর্জ ক্লদ ব্যবহারিক নিয়ন আলোর ব্যবস্থা তৈরি করেন এবং ১৯১০ সালে প্যারিসে একটি নিয়ন বাতি প্রকাশ্যে প্রদর্শন করেন। এটি মৌলটি আবিষ্কারের ঘটনা নয়; বরং নিয়নের পরবর্তী প্রযুক্তিগত ব্যবহার।"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "neon-name-origin-greek",
+      "title_en": "Origin of the name Neon",
+      "content_en": "The name neon comes from the Greek word neos, meaning 'new'. The name was chosen after the element was identified in 1898.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-neon-element",
+          "reference_role": "historical_reference"
+        },
+        {
+          "source_id": "src-pubchem-neon-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "নিয়ন নামের উৎপত্তি",
+      "content_bn": "নিয়ন নামটি গ্রিক neos শব্দ থেকে এসেছে, যার অর্থ 'নতুন'। ১৮৯৮ সালে মৌলটি শনাক্ত হওয়ার পর এই নাম নির্বাচন করা হয়।"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "neon-no-known-biological-role",
+      "title_en": "Biological role",
+      "content_en": "Neon has no known essential biological role in living organisms.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-neon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "জীবদেহে ভূমিকা",
+      "content_bn": "জীবিত প্রাণীর জন্য নিয়নের কোনো অপরিহার্য জৈবিক ভূমিকা এখন পর্যন্ত জানা যায়নি।"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "neon-atmospheric-abundance",
+      "title_en": "Neon in Earth's atmosphere",
+      "content_en": "Neon occurs naturally in Earth's atmosphere at a very low concentration of approximately 18 parts per million by volume. Although scarce in the atmosphere, neon is much more abundant in the universe.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-neon-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-pubchem-neon-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "পৃথিবীর বায়ুমণ্ডলে নিয়ন",
+      "content_bn": "পৃথিবীর বায়ুমণ্ডলে নিয়ন খুব অল্প পরিমাণে থাকে; আয়তন অনুযায়ী এর ঘনত্ব প্রায় প্রতি দশ লক্ষ অংশে ১৮ অংশ। বায়ুমণ্ডলে বিরল হলেও মহাবিশ্বে নিয়ন তুলনামূলকভাবে অনেক বেশি পাওয়া যায়।"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "neon-fact-discharge-glow",
+      "title_en": "The characteristic glow of neon",
+      "content_en": "Pure neon in an electrical discharge tube produces a characteristic reddish-orange light. Many signs called neon signs use other gases or gas mixtures to produce different colours.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-neon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "নিয়নের বৈশিষ্ট্যপূর্ণ আলো",
+      "content_bn": "বিশুদ্ধ নিয়ন বৈদ্যুতিক ডিসচার্জ টিউবে বৈশিষ্ট্যপূর্ণ লালচে-কমলা আলো দেয়। বিভিন্ন রঙের আলো তৈরির জন্য নিয়ন সাইন নামে পরিচিত অনেক সাইনবোর্ডে অন্য গ্যাস বা গ্যাসের মিশ্রণও ব্যবহৃত হয়।"
+    },
+    {
+      "claim_id": "neon-fact-fifth-abundant-universe",
+      "title_en": "Neon's cosmic abundance",
+      "content_en": "Neon is among the most abundant elements in the universe, even though it is present only in trace amounts in Earth's atmosphere.",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-neon-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "title_bn": "মহাবিশ্বে নিয়নের প্রাচুর্য",
+      "content_bn": "মহাবিশ্বে নিয়ন অন্যতম প্রাচুর্যপূর্ণ মৌল। তবে পৃথিবীর বায়ুমণ্ডলে এটি কেবল অতি সামান্য পরিমাণে উপস্থিত থাকে।"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "neon-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "নিয়নের ইলেকট্রন বিন্যাস ও ব্যবহার",
+      "content_bn": "নিয়নের পারমাণবিক সংখ্যা ১০। তাই একটি নিরপেক্ষ নিয়ন পরমাণুতে ১০টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস ১s² ২s² ২p⁶ এবং শক্তিস্তরভিত্তিক ইলেকট্রন বিন্যাস ২, ৮। বহিঃস্থ শক্তিস্তরে ৮টি ইলেকট্রন থাকায় নিয়ন সাধারণ অবস্থায় অত্যন্ত কম রাসায়নিক সক্রিয়তা প্রদর্শন করে। এটি পর্যায় সারণির ১৮তম গ্রুপের একটি নিষ্ক্রিয় গ্যাস। বৈদ্যুতিক ডিসচার্জ টিউবে নিয়ন গ্যাস লালচে-কমলা আলো নির্গত করে।",
+      "content_en": "Neon has atomic number 10 and the electron configuration 1s² 2s² 2p⁶. Its shell distribution is 2,8, so its outer shell is complete. This helps explain why neon is extremely unreactive under ordinary conditions. Neon belongs to Group 18 and produces a characteristic reddish-orange glow in an electrical discharge tube.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic number",
+        "electron configuration",
+        "electron shell",
+        "valence electrons",
+        "noble gas",
+        "chemical reactivity"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-neon-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-pubchem-neon-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ]
+}

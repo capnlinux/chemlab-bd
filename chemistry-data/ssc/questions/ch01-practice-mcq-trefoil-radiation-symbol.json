@@ -1,0 +1,79 @@
+{
+  "question_id": "ch01-practice-mcq-trefoil-radiation-symbol",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-001",
+    "topic-chemistry-fundamentals-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "difficulty": "easy",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 12
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 12
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "Which hazard symbol warns of harmful ionizing radiation from radioactive substances?",
+    "bn": "কোন সাংকেতিক চিহ্নটি তেজস্ক্রিয় পদার্থের ক্ষতিকর বিকিরণ সম্পর্কে সতর্ক করে?"
+  },
+  "explanation": {
+    "en": "The international trefoil symbol warns of radioactive materials.",
+    "bn": "আন্তর্জাতিক ট্রেফয়েল চিহ্ন তেজস্ক্রিয় পদার্থ নির্দেশ করে।"
+  },
+  "options": [
+    {
+      "option_id": "ch01-practice-mcq-trefoil-radiation-symbol-a",
+      "text": {
+        "en": "Flame over circle",
+        "bn": "বৃত্তের ওপর আগুন"
+      },
+      "explanation": {
+        "en": "Oxidizing agent.",
+        "bn": "জারক পদার্থ।"
+      }
+    },
+    {
+      "option_id": "ch01-practice-mcq-trefoil-radiation-symbol-b",
+      "text": {
+        "en": "Trefoil (three-bladed fan)",
+        "bn": "ট্রেফয়েল (তিন-পাখাবিশিষ্ট চিহ্ন)"
+      },
+      "explanation": {
+        "en": "Correct. Radioactive hazard.",
+        "bn": "সঠিক। তেজস্ক্রিয় ঝুঁকি।"
+      }
+    },
+    {
+      "option_id": "ch01-practice-mcq-trefoil-radiation-symbol-c",
+      "text": {
+        "en": "Exploding bomb",
+        "bn": "বিস্ফোরিত বোমা"
+      },
+      "explanation": {
+        "en": "Explosive hazard.",
+        "bn": "বিস্ফোরক পদার্থ।"
+      }
+    },
+    {
+      "option_id": "ch01-practice-mcq-trefoil-radiation-symbol-d",
+      "text": {
+        "en": "Dead fish and tree",
+        "bn": "মরা মাছ ও গাছ"
+      },
+      "explanation": {
+        "en": "Environmental hazard.",
+        "bn": "পরিবেশের জন্য ক্ষতিকর।"
+      }
+    }
+  ],
+  "correct_answer": "ch01-practice-mcq-trefoil-radiation-symbol-b"
+}

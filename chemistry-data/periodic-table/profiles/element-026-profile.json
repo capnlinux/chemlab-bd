@@ -1,0 +1,392 @@
+{
+  "profile_id": "element-026-profile",
+  "element_id": "element-026",
+  "verification_status": "not_reviewed",
+  "publication_status": "draft",
+  "physical_properties": [
+    {
+      "property_id": "iron-state-20c",
+      "catalogue_property_id": "physical-state",
+      "property_name": "Physical state",
+      "value": "Solid",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-iron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "At 20 °C."
+    },
+    {
+      "property_id": "iron-appearance",
+      "catalogue_property_id": "appearance",
+      "property_name": "Appearance",
+      "value": "Lustrous, silvery-grey metal",
+      "value_type": "qualitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-iron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "Elemental metallic iron."
+    },
+    {
+      "property_id": "iron-density",
+      "catalogue_property_id": "density",
+      "property_name": "Density",
+      "value": "7870",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-iron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; measurement temperature and pressure are not specified in the fact box.",
+      "unit": "kg/m3",
+      "notes": "Converted from 7.87 g/cm³."
+    },
+    {
+      "property_id": "iron-melting-point",
+      "catalogue_property_id": "melting-point",
+      "property_name": "Melting point",
+      "value": "1811",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-iron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated.",
+      "unit": "K"
+    },
+    {
+      "property_id": "iron-boiling-point",
+      "catalogue_property_id": "boiling-point",
+      "property_name": "Boiling point",
+      "value": "3134",
+      "value_type": "quantitative",
+      "source_references": [
+        {
+          "source_id": "src-rsc-iron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft",
+      "conditions": "RSC tabulated value; pressure is not explicitly stated.",
+      "unit": "K"
+    }
+  ],
+  "chemical_properties": [
+    {
+      "claim_id": "iron-common-oxidation-states",
+      "title_en": "Common oxidation states",
+      "title_bn": "সাধারণ জারণ অবস্থা",
+      "content_en": "Iron commonly forms compounds in the +2 and +3 oxidation states. Oxidation state is a formal description of an atom's charge in a compound.",
+      "content_bn": "লোহা সাধারণত +২ ও +৩ জারণ অবস্থায় যৌগ গঠন করে। জারণ অবস্থা কোনো যৌগে একটি পরমাণুর আনুষ্ঠানিক আধান বোঝায়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-iron-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "iron-corrosion-rusting",
+      "title_en": "Corrosion and rusting",
+      "title_bn": "ক্ষয় ও মরিচা",
+      "content_en": "Iron can corrode in moist air. Rusting is a form of corrosion that produces hydrated iron-containing compounds. It is a chemical change, not simply a change in appearance.",
+      "content_bn": "আর্দ্র বাতাসে লোহার ক্ষয় হতে পারে। মরিচা পড়া এক ধরনের ক্ষয়, যার ফলে জলযুক্ত লৌহ-সমৃদ্ধ যৌগ তৈরি হয়। এটি রাসায়নিক পরিবর্তন, শুধু বাহ্যিক চেহারার পরিবর্তন নয়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-iron-element",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "iron-alloy-distinction",
+      "title_en": "Iron in alloys",
+      "title_bn": "সংকর ধাতুতে লোহা",
+      "content_en": "Iron is the main component of many steels, but steel is not a pure element. It is an alloy whose properties depend on its composition and structure.",
+      "content_bn": "অনেক ধরনের ইস্পাতের প্রধান উপাদান লোহা, কিন্তু ইস্পাত কোনো বিশুদ্ধ মৌল নয়। এটি একটি সংকর ধাতু, যার বৈশিষ্ট্য এর গঠন ও উপাদানের ওপর নির্ভর করে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-iron-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-iron-ore-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "iron-application-steel",
+      "application_category": "industrial",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "iron-use-steel",
+        "title_en": "Steel and construction",
+        "title_bn": "ইস্পাত ও নির্মাণ",
+        "content_en": "Iron is the principal metallic component of most steels. Steel is widely used in buildings, bridges, vehicles and machinery. Its properties depend on its composition and manufacture.",
+        "content_bn": "অধিকাংশ ইস্পাতের প্রধান ধাতব উপাদান লোহা। ভবন, সেতু, যানবাহন ও যন্ত্রপাতিতে ইস্পাত ব্যাপকভাবে ব্যবহৃত হয়। এর বৈশিষ্ট্য উপাদান ও উৎপাদনপদ্ধতির ওপর নির্ভর করে।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-iron-element",
+            "reference_role": "supporting_source"
+          },
+          {
+            "source_id": "src-usgs-iron-ore-statistics",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "iron-application-cast-iron",
+      "application_category": "industrial",
+      "material_scope": "alloy_or_mixture",
+      "claim": {
+        "claim_id": "iron-use-cast-iron",
+        "title_en": "Cast iron products",
+        "title_bn": "ঢালাই লোহার পণ্য",
+        "content_en": "Cast iron is an iron-based alloy containing a relatively high proportion of carbon. Different types are used in products such as pipes and machine components. Cast iron is not pure elemental iron.",
+        "content_bn": "ঢালাই লোহা হলো লোহাভিত্তিক একটি সংকর ধাতু, যাতে তুলনামূলকভাবে বেশি পরিমাণ কার্বন থাকে। এর বিভিন্ন ধরন পাইপ ও যন্ত্রাংশের মতো পণ্য তৈরিতে ব্যবহৃত হয়। ঢালাই লোহা বিশুদ্ধ মৌলিক লোহা নয়।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-iron-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "application_id": "iron-application-magnets",
+      "application_category": "technological",
+      "material_scope": "elemental_form",
+      "claim": {
+        "claim_id": "iron-use-magnetic-materials",
+        "title_en": "Magnetic materials",
+        "title_bn": "চৌম্বক পদার্থ",
+        "content_en": "Iron is ferromagnetic at ordinary room temperature. This property makes it important in magnetic and electrical technologies.",
+        "content_bn": "সাধারণ কক্ষ তাপমাত্রায় লোহা একটি ফেরোম্যাগনেটিক পদার্থ। এই ধর্মের কারণে চৌম্বক ও বৈদ্যুতিক প্রযুক্তিতে লোহা গুরুত্বপূর্ণ।",
+        "curriculum_alignment": "supplementary",
+        "source_references": [
+          {
+            "source_id": "src-rsc-iron-element",
+            "reference_role": "supporting_source"
+          }
+        ],
+        "verification_status": "source_identified",
+        "publication_status": "draft"
+      }
+    }
+  ],
+  "discovery_history": [
+    {
+      "claim_id": "iron-history-ancient-use",
+      "title_en": "Known since ancient times",
+      "title_bn": "প্রাচীনকাল থেকে পরিচিত",
+      "content_en": "Iron has been known and used since ancient times. It predates modern chemistry, so no single discoverer or precise discovery date is known.",
+      "content_bn": "প্রাচীনকাল থেকেই মানুষ লোহা সম্পর্কে জানত এবং এটি ব্যবহার করত। আধুনিক রসায়নের আগেই এর ব্যবহার শুরু হওয়ায় কোনো একক আবিষ্কারক বা নির্দিষ্ট আবিষ্কারের তারিখ জানা নেই।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-iron-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "name_origin": [
+    {
+      "claim_id": "iron-name-origin",
+      "title_en": "Name and chemical symbol",
+      "title_bn": "নাম ও রাসায়নিক প্রতীক",
+      "content_en": "The English name iron comes from an old Germanic word of uncertain origin. Its chemical symbol Fe comes from the Latin name ferrum.",
+      "content_bn": "ইংরেজি নাম Iron এসেছে প্রাচীন জার্মানিক একটি শব্দ থেকে, যার সুনির্দিষ্ট উৎস নিশ্চিত নয়। এর রাসায়নিক প্রতীক Fe এসেছে লাতিন নাম ferrum থেকে।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-iron-element",
+          "reference_role": "historical_reference"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "biological_relevance": [
+    {
+      "claim_id": "iron-biological-haemoglobin",
+      "title_en": "Iron in haemoglobin",
+      "title_bn": "হিমোগ্লোবিনে লোহা",
+      "content_en": "Iron is an essential element in human biology. It is part of haemoglobin, a protein in red blood cells that helps transport oxygen around the body. This is educational information, not medical advice.",
+      "content_bn": "মানবদেহের স্বাভাবিক জৈবিক কার্যক্রমে লোহা একটি অপরিহার্য মৌল। এটি লোহিত রক্তকণিকার হিমোগ্লোবিন নামক প্রোটিনের অংশ, যা দেহে অক্সিজেন পরিবহনে সাহায্য করে। এটি শিক্ষামূলক তথ্য, চিকিৎসা-সংক্রান্ত পরামর্শ নয়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-nih-iron-biological-role",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "environmental_relevance": [
+    {
+      "claim_id": "iron-natural-occurrence",
+      "title_en": "Occurrence in minerals and ores",
+      "title_bn": "খনিজ ও আকরিকে প্রাকৃতিক উপস্থিতি",
+      "content_en": "Iron occurs naturally in minerals and iron ores, including hematite and magnetite. Iron ore is an important natural resource and a major raw material for steel production.",
+      "content_bn": "হেমাটাইট ও ম্যাগনেটাইটসহ বিভিন্ন খনিজ ও লৌহ আকরিকে প্রাকৃতিকভাবে লোহা পাওয়া যায়। লৌহ আকরিক একটি গুরুত্বপূর্ণ প্রাকৃতিক সম্পদ এবং ইস্পাত উৎপাদনের প্রধান কাঁচামালগুলোর একটি।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-rsc-iron-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-usgs-iron-ore-statistics",
+          "reference_role": "supporting_source"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "interesting_facts": [
+    {
+      "claim_id": "iron-isotopes",
+      "title_en": "Four stable natural isotopes",
+      "title_bn": "চারটি স্থিতিশীল প্রাকৃতিক আইসোটোপ",
+      "content_en": "Naturally occurring iron has four stable isotopes: iron-54, iron-56, iron-57 and iron-58. Iron-56 is the most abundant, at approximately 91.754% of the representative natural isotopic composition.",
+      "content_bn": "প্রাকৃতিক লোহার চারটি স্থিতিশীল আইসোটোপ রয়েছে: লোহা-৫৪, লোহা-৫৬, লোহা-৫৭ ও লোহা-৫৮। এদের মধ্যে লোহা-৫৬ সবচেয়ে বেশি; প্রতিনিধিত্বমূলক প্রাকৃতিক আইসোটোপিক গঠনে এর পরিমাণ প্রায় ৯১.৭৫৪ শতাংশ।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-iron-element",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    },
+    {
+      "claim_id": "iron-standard-atomic-weight",
+      "title_en": "Standard atomic weight",
+      "title_bn": "প্রমাণ পারমাণবিক ভর",
+      "content_en": "The standard atomic weight of iron is 55.845(2). The parenthetical digits indicate an uncertainty of 0.002. This is a standard atomic weight, not the mass number of one isotope.",
+      "content_bn": "লোহার প্রমাণ পারমাণবিক ভর 55.845(2)। বন্ধনীর ভেতরের অঙ্কটি 0.002 অনিশ্চয়তা নির্দেশ করে। এটি প্রমাণ পারমাণবিক ভর, কোনো একটি আইসোটোপের ভরসংখ্যা নয়।",
+      "curriculum_alignment": "supplementary",
+      "source_references": [
+        {
+          "source_id": "src-ciaaw-iron-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-ciaaw-standard-atomic-weights-2024",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "learning_explanations": [
+    {
+      "explanation_id": "iron-explanation-ssc",
+      "learning_level": "ssc",
+      "title_bn": "লোহার পারমাণবিক গঠন, ধর্ম ও ব্যবহার",
+      "content_bn": "লোহার প্রতীক Fe এবং পারমাণবিক সংখ্যা ২৬। তাই একটি নিরপেক্ষ লোহা পরমাণুতে ২৬টি প্রোটন ও ২৬টি ইলেকট্রন থাকে। এর ইলেকট্রন বিন্যাস [Ar] 3d⁶ 4s² এবং শক্তিস্তর বিন্যাস ২, ৮, ১৪, ২। লোহা পর্যায় সারণির ৮ম গ্রুপ ও ৪র্থ পর্যায়ের d-ব্লকের একটি অবস্থান্তর ধাতু। লোহা সাধারণত +২ ও +৩ জারণ অবস্থায় যৌগ গঠন করে। আর্দ্র বাতাসে লোহার ক্ষয় হয়ে মরিচা পড়তে পারে। ইস্পাত ও ঢালাই লোহা তৈরিতে লোহা গুরুত্বপূর্ণ। হিমোগ্লোবিনেও লোহা থাকে, যা অক্সিজেন পরিবহনে সাহায্য করে।",
+      "content_en": "Iron has symbol Fe and atomic number 26. A neutral iron atom has 26 protons and 26 electrons. Its electron configuration is [Ar] 3d⁶ 4s² and shell distribution is 2, 8, 14, 2. It is a d-block transition metal in Group 8 and Period 4. Iron commonly forms +2 and +3 compounds, can rust in moist air, and is an important component of steel and cast iron. Iron is also part of haemoglobin, which helps transport oxygen.",
+      "curriculum_alignment": "supplementary",
+      "key_concepts": [
+        "atomic_number",
+        "electron_configuration",
+        "electron_shell",
+        "periodic_table_group",
+        "periodic_table_period",
+        "transition_metal",
+        "oxidation_state",
+        "chemical_compound",
+        "corrosion",
+        "alloy",
+        "isotope"
+      ],
+      "source_references": [
+        {
+          "source_id": "src-rsc-iron-element",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nist-atomic-electron-configurations",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-ciaaw-iron-element",
+          "reference_role": "scientific_clarification"
+        },
+        {
+          "source_id": "src-usgs-iron-ore-statistics",
+          "reference_role": "supporting_source"
+        },
+        {
+          "source_id": "src-nih-iron-biological-role",
+          "reference_role": "scientific_clarification"
+        }
+      ],
+      "verification_status": "source_identified",
+      "publication_status": "draft"
+    }
+  ],
+  "notes": [
+    "All profile content remains draft and requires scientific review.",
+    "CIAAW reports the standard atomic weight as 55.845(2).",
+    "RSC tabulates density as 7.87 g/cm³; the profile converts this to 7870 kg/m3.",
+    "RSC melting and boiling values are recorded without assuming an unstated pressure condition.",
+    "Iron commonly exhibits +2 and +3 oxidation states; these are not its only possible oxidation states.",
+    "Iron has been used since ancient times; no single discoverer or precise discovery date is assigned.",
+    "Iron-56 is the most abundant naturally occurring stable isotope.",
+    "Elemental iron, iron-containing alloys and iron compounds are distinct material scopes.",
+    "The biological role statement is educational and is not dietary or medical advice.",
+    "Bengali terminology and curriculum alignment require review against the relevant NCTB textbook."
+  ]
+}

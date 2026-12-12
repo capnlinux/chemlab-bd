@@ -1,0 +1,851 @@
+
+.chapter-two-experiments {
+  margin-top: 42px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border-color, #dce5e9);
+}
+
+.chapter-two-experiments-heading {
+  margin-bottom: 24px;
+}
+
+.chapter-two-experiments-heading h2 {
+  margin: 6px 0 10px;
+}
+
+.chapter-two-experiments-heading > p:last-child {
+  line-height: 1.7;
+}
+
+.chapter-two-experiment-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.chapter-two-experiment-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-color, #dce5e9);
+  border-radius: 14px;
+  background: var(--card-background, #fff);
+}
+
+.chapter-two-experiment-card-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 18px 8px;
+}
+
+.chapter-two-experiment-number {
+  display: grid;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e5f1eb;
+  color: #216744;
+  font-weight: 700;
+}
+
+.chapter-two-experiment-card-heading h3 {
+  margin: 3px 0 0;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.chapter-two-experiment-card figure {
+  margin: 0;
+  padding: 8px 12px 14px;
+  background: #f6fafb;
+}
+
+.chapter-experiment-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 150px;
+}
+
+.chapter-two-experiment-card figcaption {
+  padding: 4px 6px 0;
+  color: #536675;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.chapter-two-experiment-details {
+  padding: 16px 18px 20px;
+}
+
+.chapter-two-experiment-details h4 {
+  margin: 12px 0 5px;
+  color: var(--heading-color, #243b32);
+  font-size: 0.94rem;
+}
+
+.chapter-two-experiment-details h4:first-child {
+  margin-top: 0;
+}
+
+.chapter-two-experiment-details p {
+  margin: 0;
+  line-height: 1.7;
+}
+
+.chapter-two-experiment-equation {
+  margin-top: 14px !important;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f0f5f7;
+  font-weight: 700;
+  text-align: center;
+}
+
+.chapter-two-experiment-safety {
+  margin-top: 22px;
+  padding: 16px 18px;
+  border-left: 4px solid #c18b36;
+  border-radius: 8px;
+  background: #fff8e9;
+  color: #493b20;
+}
+
+.chapter-two-experiment-safety p {
+  margin: 6px 0 0;
+  line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+  .chapter-two-experiment-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.chapter-topic-list-heading {
+  margin: 32px 0 18px;
+}
+
+.chapter-topic-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.chapter-topic-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  width: 100%;
+  padding: 18px;
+  text-align: left;
+  border: 1px solid var(--border-color, #dce5e9);
+  border-radius: 12px;
+  background: var(--card-background, #fff);
+  cursor: pointer;
+}
+
+.chapter-topic-card:hover {
+  border-color: var(--accent-color, #39835d);
+}
+
+.chapter-topic-card-number {
+  display: grid;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e5f1eb;
+  color: #216744;
+  font-weight: 700;
+}
+
+.chapter-topic-card-content {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.chapter-topic-card-content > span:not(.chapter-topic-card-action) {
+  color: var(--text-secondary, #536675);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.chapter-topic-card-action {
+  color: var(--accent-color, #216744);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.chapter-topic-back {
+  margin: 12px 0 20px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-color, #dce5e9);
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.chapter-topic-progress {
+  margin: 12px 0 24px;
+  color: var(--text-secondary, #536675);
+  font-size: 0.9rem;
+}
+
+.chapter-topic-progress-track {
+  height: 6px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--border-color, #dce5e9);
+}
+
+.chapter-topic-progress-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent-color, #39835d);
+  transition: width 180ms ease;
+}
+
+.chapter-topic-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color, #dce5e9);
+}
+
+.chapter-topic-navigation button {
+  padding: 11px 16px;
+  border: 1px solid var(--border-color, #dce5e9);
+  border-radius: 8px;
+  background: var(--card-background, #fff);
+  cursor: pointer;
+}
+
+.chapter-topic-navigation button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.chapter-reference-details {
+  margin-top: 18px;
+  padding: 16px;
+  border: 1px solid var(--border-color, #dce5e9);
+  border-radius: 10px;
+}
+
+.chapter-reference-details summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .chapter-topic-card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Chapter 2 interactive diffusion model */
+.diffusion-simulation {
+  margin: 24px 0 32px;
+  padding: 22px;
+  border: 1px solid #d7e7ed;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #f5fbfd, #ffffff);
+}
+
+.diffusion-simulation-heading h3 {
+  margin: 5px 0 8px;
+  color: #203d50;
+  font-size: 21px;
+}
+
+.diffusion-simulation-heading p {
+  color: #526b7a;
+  line-height: 1.6;
+}
+
+.diffusion-beaker-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.diffusion-beaker-card {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #dce9ef;
+  border-radius: 12px;
+  background: #fff;
+  text-align: center;
+}
+
+.diffusion-beaker-card h4 {
+  margin: 0;
+  color: #263f50;
+  font-size: 16px;
+}
+
+.diffusion-temperature {
+  margin: 5px 0;
+  color: #71828d;
+  font-size: 13px;
+}
+
+.diffusion-beaker-svg {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  margin: 8px auto;
+}
+
+.diffusion-progress-track {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #e6eef2;
+}
+
+.diffusion-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: #2585a8;
+  transition: width 100ms linear;
+}
+
+.diffusion-progress-label {
+  margin: 7px 0 0;
+  color: #526b7a;
+  font-size: 12px;
+}
+
+.diffusion-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin: 18px 0;
+}
+
+.diffusion-controls button {
+  min-width: 110px;
+  padding: 10px 18px;
+  border: 1px solid #176b91;
+  border-radius: 8px;
+  background: #176b91;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.diffusion-controls button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.diffusion-controls .diffusion-reset-button {
+  border-color: #b9cbd3;
+  background: #fff;
+  color: #294858;
+}
+
+.diffusion-observation {
+  margin: 14px 0 6px;
+  padding: 12px;
+  border-left: 4px solid #2585a8;
+  border-radius: 5px;
+  background: #eaf5f9;
+  color: #294858;
+  line-height: 1.6;
+}
+
+.diffusion-disclaimer {
+  margin: 10px 0 0;
+  color: #687b85;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.chapter-two-other-heading {
+  margin: 30px 0 16px;
+  color: #263f50;
+}
+
+@media (max-width: 600px) {
+  .diffusion-simulation {
+    padding: 14px;
+  }
+
+  .diffusion-beaker-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.gas-diffusion-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.gas-diffusion-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+}
+
+.gas-particle {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+
+.ammonia-particle {
+  background: #279b70;
+}
+
+.hcl-particle {
+  background: #7865bd;
+}
+
+.gas-diffusion-card {
+  max-width: 480px;
+  margin-inline: auto;
+}
+
+.gas-diffusion-svg {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.gas-diffusion-equation {
+  margin: 1rem 0;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+/* Reusable experiment detail */
+.experiment-detail {
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  border: 1px solid var(--border-color, #d8e0e7);
+  border-radius: 14px;
+  background: var(--card-background, #fff);
+}
+
+.experiment-detail-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.experiment-detail-heading h3 {
+  margin: 0.25rem 0 0;
+}
+
+.experiment-draft-badge {
+  flex-shrink: 0;
+  padding: 0.35rem 0.65rem;
+  border-radius: 20px;
+  background: #fff1cf;
+  color: #765000;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.experiment-purpose,
+.experiment-detail-simulation {
+  margin: 1rem 0;
+  padding: 1rem;
+  border-radius: 10px;
+  background: var(--surface-secondary, #f5f8fa);
+}
+
+.experiment-purpose h4,
+.experiment-detail-simulation > h4 {
+  margin: 0 0 0.5rem;
+}
+
+.experiment-purpose p {
+  margin-bottom: 0;
+  line-height: 1.7;
+}
+
+.experiment-detail-sections {
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.experiment-detail-section {
+  border: 1px solid var(--border-color, #d8e0e7);
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.experiment-detail-section summary {
+  padding: 0.9rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  background: var(--surface-secondary, #f5f8fa);
+}
+
+.experiment-detail-section summary:hover {
+  background: var(--surface-hover, #edf2f6);
+}
+
+.experiment-detail-section-content {
+  padding: 0.9rem 1.1rem;
+  line-height: 1.7;
+}
+
+.experiment-detail-section-content ul,
+.experiment-detail-section-content ol {
+  margin: 0;
+  padding-left: 1.4rem;
+}
+
+.experiment-detail-section-content li + li {
+  margin-top: 0.55rem;
+}
+
+.experiment-apparatus-list,
+.experiment-observation-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.experiment-apparatus-list article,
+.experiment-observation-comparison article {
+  padding: 0.85rem;
+  border-radius: 8px;
+  background: var(--surface-secondary, #f5f8fa);
+}
+
+.experiment-apparatus-list h5,
+.experiment-observation-comparison h5 {
+  margin: 0 0 0.4rem;
+}
+
+.experiment-apparatus-list p,
+.experiment-observation-comparison p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .experiment-detail {
+    padding: 0.85rem;
+  }
+
+  .experiment-detail-heading {
+    flex-direction: column;
+  }
+
+  .experiment-apparatus-list,
+  .experiment-observation-comparison {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Element Explorer links and side drawer */
+.lesson-element-link {
+  border: 0;
+  padding: 2px 4px;
+  background: transparent;
+  color: var(--color-primary, #1769aa);
+  font: inherit;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.lesson-element-link:hover {
+  text-decoration-style: solid;
+}
+
+.lesson-element-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.lesson-element-explorer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: flex-end;
+  background: rgb(0 0 0 / 45%);
+}
+
+.lesson-element-explorer-drawer {
+  width: min(470px, 94vw);
+  height: 100%;
+  overflow-y: auto;
+  background: var(--surface, #fff);
+  box-shadow: -8px 0 28px rgb(0 0 0 / 18%);
+}
+
+.lesson-element-explorer-drawer .element-details {
+  position: static;
+  top: auto;
+  max-height: none;
+  height: auto;
+  overflow: visible;
+  border-radius: 0;
+}
+
+@media (max-width: 600px) {
+  .lesson-element-explorer-drawer {
+    width: 100%;
+  }
+}
+
+/* Element Explorer: reliable drawer scrolling */
+.lesson-element-explorer-drawer {
+  min-height: 0;
+  height: 100dvh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-gutter: stable;
+}
+
+.lesson-element-explorer-drawer .element-details {
+  min-height: 100%;
+  box-sizing: border-box;
+  padding: 26px;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* Improve readability throughout the element profile */
+.lesson-element-explorer-drawer .element-details h2 {
+  font-size: 1.65rem;
+  line-height: 1.35;
+}
+
+.lesson-element-explorer-drawer .element-details h3 {
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+
+.lesson-element-explorer-drawer .element-details h4 {
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.lesson-element-explorer-drawer .element-details p,
+.lesson-element-explorer-drawer .element-details li {
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.lesson-element-explorer-drawer .element-details small {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .lesson-element-explorer-drawer .element-details {
+    padding: 20px;
+    font-size: 16px;
+  }
+}
+
+
+/* Three-column workspace for an opened chapter topic */
+.chapter-lesson-workspace-toolbar {
+  display: flex;
+  justify-content: flex-start;
+  margin: 0 0 14px;
+}
+
+.chapter-topic-sidebar-toggle {
+  padding: 8px 12px;
+  border: 1px solid #cbded0;
+  border-radius: 8px;
+  background: #f4faf5;
+  color: #24563b;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.chapter-topic-sidebar-toggle:hover {
+  background: #e8f4eb;
+}
+
+.chapter-lesson-workspace {
+  display: grid;
+  grid-template-columns: minmax(185px, 225px) minmax(0, 1fr) minmax(205px, 255px);
+  align-items: start;
+  gap: 18px;
+  min-width: 0;
+}
+
+.chapter-lesson-workspace--sidebar-hidden {
+  grid-template-columns: minmax(0, 1fr) minmax(205px, 255px);
+}
+
+.chapter-lesson-topic-sidebar,
+.chapter-lesson-context {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #dce9df;
+  border-radius: 11px;
+  background: #f8fcf9;
+}
+
+.chapter-lesson-topic-sidebar h2,
+.chapter-lesson-context h2 {
+  margin: 0 0 13px;
+  color: #24563b;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.chapter-lesson-topic-sidebar nav {
+  display: grid;
+  gap: 6px;
+}
+
+.chapter-lesson-topic-link {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+  padding: 9px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: #40564a;
+  text-align: left;
+  font: inherit;
+  font-size: 12px;
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.chapter-lesson-topic-link > span {
+  flex: 0 0 21px;
+  display: inline-grid;
+  place-items: center;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background: #e6f0e8;
+  color: #315d41;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.chapter-lesson-topic-link:hover {
+  background: #edf6ef;
+}
+
+.chapter-lesson-topic-link.is-active {
+  border-color: #b8d5c0;
+  background: #eaf5ed;
+  color: #174b30;
+  font-weight: 700;
+}
+
+.chapter-lesson-main {
+  min-width: 0;
+}
+
+.chapter-lesson-main .chapter-topic-progress {
+  margin: 0 0 16px;
+}
+
+.chapter-lesson-main .chapter-lesson-topic {
+  min-width: 0;
+}
+
+.chapter-lesson-context-example {
+  padding: 11px 0;
+  border-top: 1px solid #e0ebe3;
+}
+
+.chapter-lesson-context-example:first-of-type {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.chapter-lesson-context-example h3 {
+  margin: 0 0 6px;
+  color: #315b40;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.chapter-lesson-context-example p,
+.chapter-lesson-context-empty {
+  margin: 0;
+  color: #52665a;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+@media (max-width: 1100px) {
+  .chapter-lesson-workspace {
+    grid-template-columns: minmax(175px, 210px) minmax(0, 1fr);
+  }
+
+  .chapter-lesson-context {
+    grid-column: 2;
+  }
+
+  .chapter-lesson-workspace--sidebar-hidden {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .chapter-lesson-workspace--sidebar-hidden .chapter-lesson-context {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 700px) {
+  .chapter-lesson-workspace,
+  .chapter-lesson-workspace--sidebar-hidden {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .chapter-lesson-context {
+    grid-column: 1;
+  }
+
+  .chapter-lesson-topic-sidebar,
+  .chapter-lesson-context {
+    padding: 13px;
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "source_id": "src-pdg-neon-gas-properties",
+  "source_title": "Atomic and Nuclear Properties of Neon Gas",
+  "source_reference_type": "scientific_reference",
+  "publisher": "Particle Data Group, Lawrence Berkeley National Laboratory",
+  "url": "https://pdg.lbl.gov/2020/AtomicNuclearProperties/HTML/neon_gas_Ne.html",
+  "access_date": "2026-11-26",
+  "notes": "Reports neon gas density at 20 °C and 1 atm as 8.385 × 10^-4 g/cm3. This is converted to 0.8385 kg/m3 for the profile."
+}

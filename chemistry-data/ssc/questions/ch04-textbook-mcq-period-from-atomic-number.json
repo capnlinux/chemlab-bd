@@ -1,0 +1,79 @@
+{
+  "question_id": "ch04-textbook-mcq-period-from-atomic-number",
+  "topic_ids": [
+    "topic-periodic-table-001",
+    "topic-periodic-table-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "question_text": {
+    "en": "In a group fragment, K has atomic number 19, X has atomic number 37 and Y has atomic number 55. Which period does X belong to?",
+    "bn": "উদ্দীপকে K-এর পারমাণবিক সংখ্যা ১৯, X-এর ৩৭ এবং Y-এর ৫৫। ‘X’ মৌলটি পর্যায় সারণির কোন পর্যায়ের?"
+  },
+  "explanation": {
+    "en": "Atomic number 37 is rubidium. Its outermost occupied principal energy level is n = 5, so it belongs to Period 5.",
+    "bn": "পারমাণবিক সংখ্যা ৩৭ বিশিষ্ট মৌলটি রুবিডিয়াম। এর সর্ববহিঃস্থ অধিকৃত প্রধান শক্তিস্তর n = ৫, তাই এটি ৫ম পর্যায়ে অবস্থিত।"
+  },
+  "difficulty": "medium",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 80
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 80
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "options": [
+    {
+      "option_id": "ch04-mcq3-a",
+      "text": {
+        "en": "3rd period",
+        "bn": "৩য়"
+      },
+      "explanation": {
+        "en": "Period 3 contains neither atomic number 37 nor rubidium.",
+        "bn": "৩য় পর্যায়ে পারমাণবিক সংখ্যা ৩৭-এর মৌল নেই।"
+      }
+    },
+    {
+      "option_id": "ch04-mcq3-b",
+      "text": {
+        "en": "4th period",
+        "bn": "৪র্থ"
+      },
+      "explanation": {
+        "en": "The 4th period ends at krypton, atomic number 36.",
+        "bn": "৪র্থ পর্যায় ক্রিপটন (পারমাণবিক সংখ্যা ৩৬) দিয়ে শেষ হয়।"
+      }
+    },
+    {
+      "option_id": "ch04-mcq3-c",
+      "text": {
+        "en": "5th period",
+        "bn": "৫ম"
+      },
+      "explanation": {
+        "en": "Correct: rubidium is in Period 5.",
+        "bn": "সঠিক: রুবিডিয়াম ৫ম পর্যায়ে অবস্থিত।"
+      }
+    },
+    {
+      "option_id": "ch04-mcq3-d",
+      "text": {
+        "en": "6th period",
+        "bn": "৬ষ্ঠ"
+      },
+      "explanation": {
+        "en": "The 6th period begins after xenon, atomic number 54.",
+        "bn": "৬ষ্ঠ পর্যায় জেনন (পারমাণবিক সংখ্যা ৫৪)-এর পর শুরু হয়।"
+      }
+    }
+  ],
+  "correct_answer": "ch04-mcq3-c"
+}

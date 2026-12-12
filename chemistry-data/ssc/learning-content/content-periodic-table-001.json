@@ -1,0 +1,1509 @@
+{
+  "content_id": "content-periodic-table-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Periodic Table",
+  "title_bn": "পর্যায় সারণি",
+  "content_en": {
+    "definition": "The periodic table arranges chemical elements by increasing atomic number and displays repeating patterns in their properties.",
+    "explanation": [
+      "The periodic table organises elements into periods and groups. Their positions are related to electronic configurations and recurring chemical and physical properties.",
+      "The history of the periodic table includes early classifications, Döbereiner's triads, Newlands' Law of Octaves, Mendeleev's arrangement and Moseley's atomic-number basis.",
+      "Electronic configuration helps explain an element's period, group and similarities with other elements. Periodic properties show general trends across periods and down groups.",
+      "Elements in the same group often show related chemical behaviour. The table also helps compare elements and predict properties."
+    ],
+    "examples": [
+      {
+        "example": "Sodium (Na)",
+        "explanation": "Its shell distribution is 2, 8, 1. It is in Period 3 and Group 1."
+      },
+      {
+        "example": "Chlorine (Cl)",
+        "explanation": "Its shell distribution is 2, 8, 7. It is in Period 3 and Group 17."
+      },
+      {
+        "example": "Helium (He)",
+        "explanation": "Its configuration is 1s². It is placed in Group 18 because of its chemical properties."
+      }
+    ],
+    "summary": "The periodic table arranges elements by atomic number into seven periods and eighteen groups. Electronic configuration explains much of this arrangement, while periodic trends and group similarities help students understand and compare elements.",
+    "learning_objectives": [
+      "Describe the historical development of the periodic table.",
+      "Explain the arrangement of periods and groups in the modern periodic table.",
+      "Determine an element's period and group from its electronic configuration.",
+      "Relate electronic configuration to the organisation of the periodic table.",
+      "Explain the special positions of hydrogen and helium.",
+      "Describe periodic properties and their general trends.",
+      "Identify the special names of important element groups.",
+      "Explain the advantages of the periodic table.",
+      "Relate similarities in chemical properties to the outer electronic configurations of elements in the same group."
+    ],
+    "sections": [
+      {
+        "id": "history-of-periodic-table",
+        "title": "4.1 History and Development of the Periodic Table",
+        "paragraphs": [
+          "The periodic table developed gradually as scientists searched for ways to classify elements and explain similarities in their properties. The following timeline highlights important milestones in this development.",
+          "1789 — Antoine Lavoisier published an early classification of known elements in his work Traité Élémentaire de Chimie. He grouped substances into categories that included metals and non-metals. This was an important early step, although some substances in his list were later found not to be elements.",
+          "1829 — Johann Wolfgang Döbereiner identified groups of three elements with similar chemical properties. These groups became known as triads. In some triads, the atomic mass of the middle element was approximately the average of the other two. However, the triad pattern could not classify all known elements.",
+          "1865 — John Newlands proposed the Law of Octaves. He arranged elements in increasing order of atomic mass and observed that similar properties appeared at intervals of eight elements among the elements he studied. The pattern did not work consistently for heavier elements.",
+          "1869 — Dmitri Mendeleev published a periodic table in which elements were arranged mainly by increasing atomic mass and similarities in chemical properties. He left gaps for elements that had not yet been discovered and predicted several of their properties. The later discovery of elements matching some of these predictions supported his approach.",
+          "1913 — Henry Moseley demonstrated the importance of atomic number in ordering elements. This provided the basis for the modern periodic table, in which elements are arranged by increasing atomic number rather than simply by atomic mass. The modern periodic law states that the properties of elements are periodic functions of their atomic numbers."
+        ],
+        "bullet_points": [
+          "1789 — Lavoisier: an early classification of known substances, including metals and non-metals.",
+          "1829 — Döbereiner: groups of three similar elements called triads.",
+          "1865 — Newlands: the Law of Octaves, based on repeating properties in an increasing atomic-mass arrangement.",
+          "1869 — Mendeleev: a table based mainly on atomic mass and chemical properties, with gaps and predictions for undiscovered elements.",
+          "1913 — Moseley: atomic number established as the correct basis for the modern periodic table."
+        ]
+      },
+      {
+        "id": "structure-and-characteristics-of-periodic-table",
+        "title": "4.2 Structure and Characteristics of the Periodic Table",
+        "paragraphs": [
+          "The modern periodic table arranges elements in order of increasing atomic number. Its horizontal rows are called periods, and its vertical columns are called groups. There are seven periods and eighteen groups.",
+          "An element's period is related to the highest occupied principal energy level in its ground-state electron configuration. For example, sodium has electrons in three occupied shells, so it is in Period 3. Calcium has electrons in four occupied shells, so it is in Period 4.",
+          "Elements in the same group often have similar chemical properties because their outermost electron configurations are related. For example, Group 1 elements other than hydrogen generally have one outermost s electron. Group 17 elements have seven outer-shell electrons. These similarities help explain patterns in their chemical behaviour.",
+          "The table is also divided into blocks according to the type of subshell being filled by the differentiating electron. The s-block is on the left, the p-block is on the right, the d-block is in the middle, and the f-block is commonly displayed in two separate rows below the main table.",
+          "The seven periods contain 2, 8, 8, 18, 18, 32 and 32 elements, respectively. The lanthanide and actinide series are displayed separately to make the table more compact. They belong to Periods 6 and 7, respectively, and are part of the f-block."
+        ],
+        "tables": [
+          {
+            "id": "periodic-table-basic-structure",
+            "title": "Basic structure of the modern periodic table",
+            "columns": [
+              "Feature",
+              "Meaning",
+              "Number"
+            ],
+            "rows": [
+              [
+                "Period",
+                "Horizontal row",
+                "7"
+              ],
+              [
+                "Group",
+                "Vertical column",
+                "18"
+              ],
+              [
+                "Lanthanide series",
+                "First f-block series",
+                "14 elements commonly shown after lanthanum"
+              ],
+              [
+                "Actinide series",
+                "Second f-block series",
+                "14 elements commonly shown after actinium"
+              ]
+            ]
+          }
+        ],
+        "bullet_points": [
+          "Period: a horizontal row. The period number generally indicates the highest occupied principal energy level.",
+          "Group: a vertical column. Elements in the same group often have related outer-shell electron configurations and similar chemical properties.",
+          "Blocks: s-, p-, d- and f-blocks identify the type of subshell being filled.",
+          "The lanthanides belong to Period 6, and the actinides belong to Period 7. Both series are commonly displayed below the main table.",
+          "The period lengths are 2, 8, 8, 18, 18, 32 and 32 elements."
+        ]
+      },
+      {
+        "id": "position-from-electronic-configuration",
+        "title": "4.3 Determining an Element's Position from Electronic Configuration",
+        "paragraphs": [
+          "An element's position in the periodic table can be determined from its atomic number and ground-state electronic configuration. For a neutral atom, the atomic number equals the number of electrons.",
+          "First, distribute the electrons among shells or write the subshell configuration. In shell notation, the maximum capacities of the first four shells are 2, 8, 18 and 32 electrons. For introductory configurations of the first twenty elements, the familiar distribution pattern is filled in the order 2, 8, 8, 2.",
+          "For subshell notation, electrons are placed in increasing energy order using the Aufbau principle. The introductory filling sequence is 1s, 2s, 2p, 3s, 3p, 4s and 3d. The maximum capacities are s = 2, p = 6 and d = 10 electrons.",
+          "To identify the period, find the highest principal energy level n that contains electrons. For representative s- and p-block elements, the group can be found from the outer-shell electrons: s-block group number equals the number of ns electrons; p-block modern group number equals 10 plus the total number of ns and np electrons.",
+          "For d-block elements, the modern group number is generally the sum of the (n−1)d and ns electrons. This rule must be applied to the actual ground-state configuration. Chromium and copper are familiar exceptions to the simplest expected filling pattern. Helium is also a special case: its configuration is 1s², but it is placed in Group 18 because its outer shell is complete.",
+          "The examples below show how to move from atomic number to electron configuration and then determine period and group. The table of the first thirty elements remains available for further practice."
+        ],
+        "tables": [
+          {
+            "id": "configuration-and-position-examples",
+            "title": "Electronic configurations and positions of the first 30 elements",
+            "columns": [
+              "Atomic number",
+              "Element",
+              "Subshell electronic configuration",
+              "Period",
+              "Modern group",
+              "Group identification or note"
+            ],
+            "rows": [
+              [
+                1,
+                "H",
+                "1s¹",
+                1,
+                1,
+                "s-block: 1 outer electron"
+              ],
+              [
+                2,
+                "He",
+                "1s²",
+                1,
+                18,
+                "Special case: noble gas"
+              ],
+              [
+                3,
+                "Li",
+                "",
+                2,
+                "",
+                "Student exercise: complete"
+              ],
+              [
+                4,
+                "Be",
+                "",
+                2,
+                "",
+                "Student exercise: complete"
+              ],
+              [
+                5,
+                "B",
+                "1s² 2s² 2p¹",
+                2,
+                13,
+                "p-block: 10 + 3"
+              ],
+              [
+                6,
+                "C",
+                "",
+                2,
+                "",
+                "Student exercise: complete"
+              ],
+              [
+                7,
+                "N",
+                "1s² 2s² 2p³",
+                2,
+                15,
+                "p-block: 10 + 5"
+              ],
+              [
+                8,
+                "O",
+                "1s² 2s² 2p⁴",
+                2,
+                16,
+                "p-block: 10 + 6"
+              ],
+              [
+                9,
+                "F",
+                "1s² 2s² 2p⁵",
+                2,
+                17,
+                "p-block: 10 + 7"
+              ],
+              [
+                10,
+                "Ne",
+                "1s² 2s² 2p⁶",
+                2,
+                18,
+                "p-block: 10 + 8"
+              ],
+              [
+                11,
+                "Na",
+                "",
+                3,
+                "",
+                "Student exercise: complete"
+              ],
+              [
+                12,
+                "Mg",
+                "1s² 2s² 2p⁶ 3s²",
+                3,
+                2,
+                "s-block: 2 outer electrons"
+              ],
+              [
+                13,
+                "Al",
+                "",
+                3,
+                "",
+                "Student exercise: complete"
+              ],
+              [
+                14,
+                "Si",
+                "1s² 2s² 2p⁶ 3s² 3p²",
+                3,
+                14,
+                "p-block: 10 + 4"
+              ],
+              [
+                15,
+                "P",
+                "1s² 2s² 2p⁶ 3s² 3p³",
+                3,
+                15,
+                "p-block: 10 + 5"
+              ],
+              [
+                16,
+                "S",
+                "",
+                3,
+                "",
+                "Student exercise: complete"
+              ],
+              [
+                17,
+                "Cl",
+                "1s² 2s² 2p⁶ 3s² 3p⁵",
+                3,
+                17,
+                "p-block: 10 + 7"
+              ],
+              [
+                18,
+                "Ar",
+                "1s² 2s² 2p⁶ 3s² 3p⁶",
+                3,
+                18,
+                "p-block: 10 + 8"
+              ],
+              [
+                19,
+                "K",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+                4,
+                1,
+                "s-block: 1 outer electron"
+              ],
+              [
+                20,
+                "Ca",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²",
+                4,
+                2,
+                "s-block: 2 outer electrons"
+              ],
+              [
+                21,
+                "Sc",
+                "",
+                4,
+                "",
+                "Student exercise: complete"
+              ],
+              [
+                22,
+                "Ti",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d² 4s²",
+                4,
+                4,
+                "d-block: 2 + 2"
+              ],
+              [
+                23,
+                "V",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d³ 4s²",
+                4,
+                5,
+                "d-block: 3 + 2"
+              ],
+              [
+                24,
+                "Cr",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹",
+                4,
+                6,
+                "d-block: 5 + 1"
+              ],
+              [
+                25,
+                "Mn",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s²",
+                4,
+                7,
+                "d-block: 5 + 2"
+              ],
+              [
+                26,
+                "Fe",
+                "",
+                4,
+                "",
+                "Student exercise: complete"
+              ],
+              [
+                27,
+                "Co",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁷ 4s²",
+                4,
+                9,
+                "d-block: 7 + 2"
+              ],
+              [
+                28,
+                "Ni",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸ 4s²",
+                4,
+                10,
+                "d-block: 8 + 2"
+              ],
+              [
+                29,
+                "Cu",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹",
+                4,
+                11,
+                "d-block: 10 + 1"
+              ],
+              [
+                30,
+                "Zn",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s²",
+                4,
+                12,
+                "d-block: 10 + 2"
+              ]
+            ]
+          }
+        ],
+        "bullet_points": [
+          "Step 1 — Find the atomic number. For a neutral atom, this is also the total number of electrons.",
+          "Step 2 — Write the electron configuration by filling shells or subshells in the appropriate order.",
+          "Step 3 — Find the highest occupied principal energy level. This gives the period.",
+          "Step 4 — Identify the block and use its group rule: s-block uses ns electrons; p-block uses 10 + ns + np electrons; d-block generally uses (n−1)d + ns electrons.",
+          "Step 5 — Check for special cases, including helium and exceptional ground-state configurations such as chromium and copper."
+        ],
+        "examples": [
+          {
+            "example": "Worked example 1: Sodium (Na), atomic number 11",
+            "explanation": "Step 1: A neutral sodium atom has 11 electrons. Step 2: Shell distribution = 2, 8, 1; subshell configuration = 1s² 2s² 2p⁶ 3s¹. Step 3: The highest occupied principal energy level is n = 3, so sodium is in Period 3. Step 4: Sodium is an s-block element with one 3s electron, so it is in Group 1."
+          },
+          {
+            "example": "Worked example 2: Chlorine (Cl), atomic number 17",
+            "explanation": "Step 1: A neutral chlorine atom has 17 electrons. Step 2: Shell distribution = 2, 8, 7; subshell configuration = 1s² 2s² 2p⁶ 3s² 3p⁵. Step 3: The highest occupied principal energy level is n = 3, so chlorine is in Period 3. Step 4: It is a p-block element. Its outer shell has 3s² + 3p⁵ = 7 electrons; 10 + 7 = 17, so chlorine is in Group 17."
+          },
+          {
+            "example": "Worked example 3: Calcium (Ca), atomic number 20",
+            "explanation": "Step 1: A neutral calcium atom has 20 electrons. Step 2: Shell distribution = 2, 8, 8, 2; subshell configuration = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s². Step 3: The highest occupied principal energy level is n = 4, so calcium is in Period 4. Step 4: It is an s-block element with two 4s electrons, so it is in Group 2."
+          },
+          {
+            "example": "Worked example 4: Iron (Fe), atomic number 26",
+            "explanation": "Step 1: A neutral iron atom has 26 electrons. Step 2: Its ground-state configuration is [Ar] 3d⁶ 4s², or 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s². Step 3: The highest occupied principal energy level is n = 4, so iron is in Period 4. Step 4: Iron is a d-block element; 3d⁶ + 4s² = 8, so it is in modern Group 8."
+          }
+        ]
+      },
+      {
+        "id": "electronic-configuration-periodic-table",
+        "title": "4.4 Electronic Configuration as the Basis of the Periodic Table",
+        "paragraphs": [
+          "The position of an element in the periodic table is related to its electronic configuration. The period is associated with the highest occupied principal energy level.",
+          "For s-block and p-block elements, the outer-shell electron arrangement is closely related to the group. For d-block elements, the d and outer s electrons are considered.",
+          "Elements in the same group often have similar outer electronic configurations. This helps explain similarities in their chemical behaviour.",
+          "Because Group 1 elements generally have one outer-shell electron, they commonly form +1 ions by losing one electron. Group 2 elements generally have two outer-shell electrons and commonly form +2 ions. These are general patterns, not the only possible outcomes in every reaction."
+        ],
+        "tables": [
+          {
+            "id": "group-one-and-two-configurations",
+            "title": "Electronic configurations of selected Group 1 and Group 2 elements",
+            "columns": [
+              "Group or comparison",
+              "Element",
+              "Electronic configuration",
+              "Comment"
+            ],
+            "rows": [
+              [
+                "1",
+                "H",
+                "1s¹",
+                "Hydrogen is not an alkali metal."
+              ],
+              [
+                "1",
+                "Li",
+                "1s² 2s¹",
+                "One electron in the outermost shell."
+              ],
+              [
+                "1",
+                "Na",
+                "1s² 2s² 2p⁶ 3s¹",
+                "One electron in the outermost shell."
+              ],
+              [
+                "1",
+                "K",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+                "One electron in the outermost shell."
+              ],
+              [
+                "2",
+                "Be",
+                "1s² 2s²",
+                "Two electrons in the outermost shell."
+              ],
+              [
+                "2",
+                "Mg",
+                "1s² 2s² 2p⁶ 3s²",
+                "Two electrons in the outermost shell."
+              ],
+              [
+                "2",
+                "Ca",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²",
+                "Two electrons in the outermost shell."
+              ],
+              [
+                "Comparison example from the textbook",
+                "He",
+                "1s²",
+                "Helium has a filled first shell and belongs to Group 18, not Group 2."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "special-positions-and-exceptions",
+        "title": "4.5 Special Cases in the Periodic Table",
+        "paragraphs": [
+          "Hydrogen has one electron and can show similarities with elements in more than one group. Its position requires special consideration.",
+          "Helium has two electrons and a filled first energy level. Although its configuration is 1s², its chemical behaviour is similar to the noble gases, so it is placed in Group 18.",
+          "The lanthanide and actinide series are displayed separately below the main table to keep the periodic table compact.",
+          "An element's position cannot always be determined from its electron count alone. Hydrogen and helium require special consideration because their chemical properties and occupied-shell structures must also be taken into account."
+        ],
+        "bullet_points": [
+          "Hydrogen has one electron and is often compared with Group 1, but it is a nonmetal with distinct chemical properties. Its position is therefore special.",
+          "Helium has the electron configuration 1s². Its first shell is complete, and its chemical behaviour is characteristic of a noble gas. It is therefore placed in Group 18.",
+          "The lanthanides and actinides are usually displayed in separate rows below the main table to keep the periodic table compact. They belong to Periods 6 and 7, respectively."
+        ]
+      },
+      {
+        "id": "periodic-properties-and-trends",
+        "title": "4.6 Periodic Properties of Elements",
+        "paragraphs": [
+          "Periodic properties are properties that show repeating patterns when elements are arranged by increasing atomic number. The textbook discusses metallic and non-metallic character, atomic radius, ionization energy, electron affinity and electronegativity.",
+          "Across a period from left to right, atomic radius generally decreases because the effective attraction between the nucleus and electrons increases.",
+          "Down a group, atomic radius generally increases because additional occupied electron shells are added.",
+          "First ionization energy generally increases across a period and decreases down a group. These are broad trends; individual elements can show exceptions.",
+          "Electronegativity generally increases across a period and decreases down a group. Electron-affinity patterns are more complex and should not be treated as a perfectly regular trend.",
+          "A metalloid has some properties of metals and some properties of non-metals. Silicon is a common example. Metalloids are often found near the zigzag boundary separating metals and non-metals in the periodic table.",
+          "Atomic radius is a measure of atomic size. Because an electron cloud has no sharp outer boundary, atomic radius is defined using measurable distances between nuclei in specified bonding or structural situations.",
+          "First ionization energy is the energy required to remove the most loosely held electron from an isolated gaseous atom.",
+          "Electron affinity describes the energy change when an isolated gaseous atom gains an electron. Its numerical sign depends on the convention used; comparisons should state whether energy release or enthalpy change is being discussed.",
+          "Electronegativity is the relative ability of an atom in a chemical bond to attract the shared electrons towards itself. It is a relative scale rather than a directly measured energy."
+        ],
+        "tables": [
+          {
+            "id": "periodic-property-trends",
+            "title": "General trends in selected periodic properties",
+            "columns": [
+              "Property",
+              "Across a period (left to right)",
+              "Down a group (top to bottom)",
+              "Important qualification"
+            ],
+            "rows": [
+              [
+                "Atomic radius",
+                "Generally decreases",
+                "Generally increases",
+                "Depends on the definition of radius and bonding environment."
+              ],
+              [
+                "First ionization energy",
+                "Generally increases",
+                "Generally decreases",
+                "Subshell structure and electron pairing cause exceptions."
+              ],
+              [
+                "Electron affinity",
+                "Electron gain becomes more favourable across some parts of a period",
+                "No simple universal trend",
+                "Sign conventions differ; significant exceptions occur."
+              ],
+              [
+                "Electronegativity",
+                "Generally increases",
+                "Generally decreases",
+                "A relative bonding property; values are generally not assigned to noble gases on introductory scales."
+              ],
+              [
+                "Metallic character",
+                "Generally decreases",
+                "Generally increases",
+                "A broad trend, not an exact numerical rule."
+              ],
+              [
+                "Non-metallic character",
+                "Generally increases",
+                "Generally decreases",
+                "A broad trend; exceptions may occur."
+              ]
+            ]
+          }
+        ],
+        "bullet_points": [
+          "Across a period, as electrons are added to the same principal shell, the effective nuclear attraction generally increases.",
+          "Down a group, additional electron shells increase shielding and generally increase atomic size.",
+          "Periodic trends describe general patterns; they are not exception-free rules.",
+          "When making a comparison, specify the property and the elements being compared."
+        ]
+      },
+      {
+        "id": "special-names-of-element-groups",
+        "title": "4.7 Special Names of Elements in Different Groups",
+        "paragraphs": [
+          "Some groups and blocks of the periodic table have special names based on their properties or position.",
+          "Group 1 elements, except hydrogen, are called alkali metals. Group 2 elements are called alkaline earth metals.",
+          "Group 17 elements are called halogens, while Group 18 elements are called noble gases or inert gases in introductory descriptions.",
+          "The d-block elements are commonly called transition elements. The term coinage metals is used for a particular set of metals discussed in the textbook.",
+          "The English textbook misspells the name Roentgenium in its list of coinage metals. The correct name is Roentgenium (Rg, atomic number 111). Its inclusion in a historical classification does not mean that it is commonly used to make coins."
+        ],
+        "tables": [
+          {
+            "id": "special-periodic-table-group-names",
+            "title": "Common names of important element families",
+            "columns": [
+              "Name",
+              "Position or meaning",
+              "Examples"
+            ],
+            "rows": [
+              [
+                "Alkali metals",
+                "Group 1, excluding hydrogen",
+                "Li, Na, K"
+              ],
+              [
+                "Alkaline earth metals",
+                "Group 2",
+                "Be, Mg, Ca"
+              ],
+              [
+                "Coinage metals",
+                "Historical term for metals traditionally used in coinage",
+                "Cu, Ag, Au; Roentgenium (Rg) appears in some textbook lists"
+              ],
+              [
+                "Halogens",
+                "Group 17",
+                "F, Cl, Br, I"
+              ],
+              [
+                "Noble gases",
+                "Group 18",
+                "He, Ne, Ar"
+              ],
+              [
+                "Transition elements",
+                "Elements whose atoms or common ions have partially filled d subshells",
+                "Fe, Cr, Ni; Zn is a d-block element but is excluded under the strict definition"
+              ],
+              [
+                "Lanthanides",
+                "First f-block series",
+                "Ce, Nd"
+              ],
+              [
+                "Actinides",
+                "Second f-block series",
+                "Th, U"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "advantages-of-periodic-table",
+        "title": "4.8 Advantages of the Periodic Table",
+        "paragraphs": [
+          "The periodic table organises a large amount of information about elements in a systematic form.",
+          "It helps students compare elements, recognise repeating patterns and relate an element's position to its electronic configuration and properties.",
+          "The periodic arrangement has also helped scientists identify gaps, predict properties and guide the search for new elements.",
+          "The periodic table provides a framework for organising and comparing information. It supports predictions, but predictions about a particular element must be checked against experimental evidence."
+        ],
+        "bullet_points": [
+          "It organises a large number of elements systematically.",
+          "It makes it easier to compare the properties of elements in the same group or period.",
+          "It helps explain and predict broad patterns in electron configurations and chemical behaviour.",
+          "It helped scientists predict the existence and possible properties of elements before they were discovered."
+        ]
+      },
+      {
+        "id": "similar-chemical-properties-within-groups",
+        "title": "4.9 Similar Chemical Properties of Elements in the Same Group",
+        "paragraphs": [
+          "Elements in the same group often have similar chemical properties because their outermost electron arrangements are related. The textbook demonstrates this similarity through reactions of Group 17 and Group 2 elements.",
+          "Group 17 elements—fluorine, chlorine, bromine and iodine—react with hydrogen to form hydrogen halides. The textbook gives these reactions: H₂(g) + F₂(g) → 2HF(g); H₂(g) + Cl₂(g) → 2HCl(g); H₂(g) + Br₂(g) → 2HBr(g); H₂(g) + I₂(g) → 2HI(g).",
+          "When these hydrogen halide gases dissolve in water, they form aqueous hydrohalic acids: HF(aq), HCl(aq), HBr(aq) and HI(aq), respectively.",
+          "These acids react with carbonate salts to produce a salt, water and carbon dioxide. The textbook illustrates this with calcium carbonate: CaCO₃ + 2HF(aq) → CaF₂ + H₂O + CO₂; CaCO₃ + 2HCl(aq) → CaCl₂ + H₂O + CO₂.",
+          "The textbook also compares magnesium and calcium in Group 2. Their carbonates react with dilute hydrochloric acid in similar ways: MgCO₃ + 2HCl → MgCl₂ + H₂O + CO₂; CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂.",
+          "The carbon dioxide demonstration illustrates gas production and identification. The textbook describes the gas as colourless and notes that it extinguishes a flame. Limewater first becomes cloudy because calcium carbonate forms; with excess carbon dioxide, soluble calcium hydrogencarbonate forms and the cloudiness disappears.",
+          "ChemLab will represent this experiment only as a supervised-laboratory simulation. Apparatus and observations may be illustrated, but the simulation must not provide an unsupervised experimental procedure."
+        ],
+        "bullet_points": [
+          "Similar outer-shell configurations help explain similarities in the chemistry of elements within a group.",
+          "Group 17 reactivity generally decreases down the group.",
+          "The carbon dioxide experiment is represented as a supervised-laboratory simulation with a safety notice."
+        ],
+        "examples": [
+          {
+            "example": "Calcium carbonate and hydrochloric acid",
+            "explanation": "The reaction produces calcium chloride, water and carbon dioxide: CaCO3 + 2HCl → CaCl2 + H2O + CO2."
+          }
+        ]
+      }
+    ],
+    "key_terms": [
+      {
+        "term": "Periodic law",
+        "meaning": "When elements are arranged in increasing order of atomic number, their physical and chemical properties recur periodically."
+      },
+      {
+        "term": "Periodic table",
+        "meaning": "A systematic arrangement of chemical elements in order of increasing atomic number, organised into periods and groups."
+      },
+      {
+        "term": "Period",
+        "meaning": "A horizontal row in the periodic table. The period number generally indicates the highest occupied principal energy level in the ground-state electron configuration."
+      },
+      {
+        "term": "Group",
+        "meaning": "A vertical column in the periodic table. Elements in a group often have similar outer-shell electron configurations and related chemical properties."
+      },
+      {
+        "term": "Atomic number",
+        "meaning": "The number of protons in the nucleus of an atom. It determines the identity of the element."
+      },
+      {
+        "term": "Electronic configuration",
+        "meaning": "The distribution of electrons among the shells, subshells and orbitals of an atom."
+      },
+      {
+        "term": "Valence electrons",
+        "meaning": "Electrons in the outermost occupied shell that commonly take part in chemical bonding."
+      },
+      {
+        "term": "Atomic radius",
+        "meaning": "A measure of atomic size. Because an atom has no sharp outer boundary, its radius is defined using specified experimental conventions."
+      },
+      {
+        "term": "First ionization energy",
+        "meaning": "The minimum energy required to remove the most weakly held electron from an isolated gaseous atom in its ground state."
+      },
+      {
+        "term": "Electron affinity",
+        "meaning": "The energy change when an electron is added to an isolated gaseous atom. Its sign and numerical value depend on the convention used."
+      },
+      {
+        "term": "Electronegativity",
+        "meaning": "A relative measure of an atom's ability to attract shared electrons in a chemical bond."
+      },
+      {
+        "term": "Metallic character",
+        "meaning": "The tendency of an element to show metallic behaviour, commonly associated with electron loss and metal-like physical properties."
+      },
+      {
+        "term": "Alkali metals",
+        "meaning": "The Group 1 metals, excluding hydrogen. They commonly have one outer-shell electron."
+      },
+      {
+        "term": "Alkaline earth metals",
+        "meaning": "The Group 2 elements. Their atoms commonly have two outer-shell electrons."
+      },
+      {
+        "term": "Halogens",
+        "meaning": "The Group 17 elements, which commonly form salts with metals."
+      },
+      {
+        "term": "Noble gases",
+        "meaning": "The Group 18 elements, which have very low chemical reactivity under ordinary conditions."
+      },
+      {
+        "term": "Transition elements",
+        "meaning": "Elements whose atoms or common ions have partially filled d subshells; this definition is more precise than simply calling every d-block element a transition element."
+      },
+      {
+        "term": "Lanthanides",
+        "meaning": "The elements commonly associated with the first f-block series, usually displayed separately below the main body of the periodic table."
+      },
+      {
+        "term": "Actinides",
+        "meaning": "The elements commonly associated with the second f-block series, usually displayed separately below the main body of the periodic table."
+      },
+      {
+        "term": "Coinage metals",
+        "meaning": "A traditional name for metals historically used to make coins, especially copper, silver and gold."
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "পর্যায় সারণিতে মৌলগুলোকে ক্রমবর্ধমান পারমাণবিক সংখ্যা অনুসারে সাজানো হয় এবং তাদের ধর্মের পুনরাবৃত্ত প্রবণতা দেখানো হয়।",
+    "explanation": [
+      "পর্যায় সারণিতে মৌলগুলো পর্যায় ও গ্রুপে সাজানো থাকে। মৌলের অবস্থানের সঙ্গে ইলেকট্রন বিন্যাস এবং পুনরাবৃত্ত ভৌত ও রাসায়নিক ধর্মের সম্পর্ক রয়েছে।",
+      "পর্যায় সারণির ইতিহাসে প্রাথমিক শ্রেণিবিন্যাস, ডোবেরাইনারের ট্রায়াড, নিউল্যান্ডসের অষ্টক সূত্র, মেন্ডেলিফের বিন্যাস এবং মোজলির পারমাণবিক সংখ্যাভিত্তিক বিন্যাস গুরুত্বপূর্ণ।",
+      "ইলেকট্রন বিন্যাস থেকে মৌলের পর্যায়, গ্রুপ এবং অন্য মৌলের সঙ্গে ধর্মের সাদৃশ্য ব্যাখ্যা করা যায়। পর্যায়বৃত্ত ধর্মে পর্যায় ও গ্রুপ বরাবর সাধারণ প্রবণতা দেখা যায়।",
+      "একই গ্রুপের মৌলগুলোর রাসায়নিক আচরণে প্রায়ই সাদৃশ্য থাকে। মৌলগুলোর তুলনা ও ধর্মের পূর্বাভাস দিতেও পর্যায় সারণি সাহায্য করে।"
+    ],
+    "examples": [
+      {
+        "example": "সোডিয়াম (Na)",
+        "explanation": "এর শেল বিন্যাস 2, 8, 1। এটি ৩য় পর্যায় ও ১ নম্বর গ্রুপে অবস্থিত।"
+      },
+      {
+        "example": "ক্লোরিন (Cl)",
+        "explanation": "এর শেল বিন্যাস 2, 8, 7। এটি ৩য় পর্যায় ও ১৭ নম্বর গ্রুপে অবস্থিত।"
+      },
+      {
+        "example": "হিলিয়াম (He)",
+        "explanation": "এর ইলেকট্রন বিন্যাস 1s²। রাসায়নিক ধর্মের কারণে একে ১৮ নম্বর গ্রুপে রাখা হয়েছে।"
+      }
+    ],
+    "summary": "আধুনিক পর্যায় সারণিতে মৌলগুলোকে পারমাণবিক সংখ্যা বৃদ্ধির ক্রমে সাতটি পর্যায় ও আঠারোটি গ্রুপে সাজানো হয়েছে। ইলেকট্রন বিন্যাস এই বিন্যাস ব্যাখ্যা করে এবং পর্যায়বৃত্ত ধর্ম ও গ্রুপের সাদৃশ্য মৌলগুলো বুঝতে সাহায্য করে।",
+    "learning_objectives": [
+      "পর্যায় সারণির ঐতিহাসিক বিকাশ বর্ণনা করতে পারা।",
+      "আধুনিক পর্যায় সারণির পর্যায় ও গ্রুপের বিন্যাস ব্যাখ্যা করতে পারা।",
+      "ইলেকট্রন বিন্যাস থেকে কোনো মৌলের পর্যায় ও গ্রুপ নির্ণয় করতে পারা।",
+      "ইলেকট্রন বিন্যাসের সঙ্গে পর্যায় সারণির সংগঠনের সম্পর্ক ব্যাখ্যা করতে পারা।",
+      "হাইড্রোজেন ও হিলিয়ামের বিশেষ অবস্থান ব্যাখ্যা করতে পারা।",
+      "পর্যায়বৃত্ত ধর্ম ও সেগুলোর সাধারণ প্রবণতা বর্ণনা করতে পারা।",
+      "বিভিন্ন গুরুত্বপূর্ণ মৌল-গ্রুপের বিশেষ নাম শনাক্ত করতে পারা।",
+      "পর্যায় সারণির সুবিধাগুলো ব্যাখ্যা করতে পারা।",
+      "একই গ্রুপের মৌলগুলোর বহিঃস্থ ইলেকট্রন বিন্যাসের সঙ্গে রাসায়নিক ধর্মের সাদৃশ্যের সম্পর্ক ব্যাখ্যা করতে পারা।"
+    ],
+    "sections": [
+      {
+        "id": "history-of-periodic-table",
+        "title": "৪.১ পর্যায় সারণির ইতিহাস ও বিকাশ",
+        "paragraphs": [
+          "বিভিন্ন বিজ্ঞানী মৌলগুলোর শ্রেণিবিন্যাস এবং ধর্মের পুনরাবৃত্তি ব্যাখ্যা করার চেষ্টা করেছেন। তাঁদের ধারাবাহিক প্রচেষ্টার মধ্য দিয়েই পর্যায় সারণির বিকাশ ঘটেছে। নিচের সময়রেখায় কয়েকটি গুরুত্বপূর্ণ ধাপ তুলে ধরা হলো।",
+          "১৭৮৯ — অঁতোয়ান ল্যাভয়সিয়ে তাঁর Traité Élémentaire de Chimie গ্রন্থে পরিচিত পদার্থের একটি প্রাথমিক শ্রেণিবিন্যাস প্রকাশ করেন। তিনি ধাতু ও অধাতুসহ কয়েকটি শ্রেণিতে পদার্থগুলোকে ভাগ করেছিলেন। এটি ছিল গুরুত্বপূর্ণ প্রাথমিক পদক্ষেপ, যদিও তাঁর তালিকার কিছু পদার্থ পরে মৌল নয় বলে প্রমাণিত হয়।",
+          "১৮২৯ — ইয়োহান ভোলফগাং ডোবেরাইনার সাদৃশ্যপূর্ণ রাসায়নিক ধর্মবিশিষ্ট কয়েকটি মৌলকে তিনটির দলে সাজান। এ দলগুলোকে ত্রয়ী বা ট্রায়াড বলা হয়। কিছু ত্রয়ীতে মাঝের মৌলের পারমাণবিক ভর অন্য দুই মৌলের পারমাণবিক ভরের গড়ের কাছাকাছি ছিল। তবে এই পদ্ধতিতে সব পরিচিত মৌলকে সাজানো সম্ভব হয়নি।",
+          "১৮৬৫ — জন নিউল্যান্ডস অষ্টক সূত্র প্রস্তাব করেন। তিনি পারমাণবিক ভর বৃদ্ধির ক্রমে মৌল সাজিয়ে পর্যবেক্ষণ করেন যে তাঁর আলোচিত মৌলগুলোর মধ্যে প্রতি আটটি মৌল পরপর ধর্মের পুনরাবৃত্তি দেখা যায়। ভারী মৌলগুলোর ক্ষেত্রে এই ধারা ধারাবাহিকভাবে কাজ করেনি।",
+          "১৮৬৯ — দিমিত্রি মেন্ডেলিফ প্রধানত পারমাণবিক ভর বৃদ্ধি ও রাসায়নিক ধর্মের সাদৃশ্যের ভিত্তিতে মৌল সাজিয়ে পর্যায় সারণি প্রকাশ করেন। তখনো আবিষ্কৃত হয়নি এমন মৌলের জন্য তিনি ফাঁকা স্থান রেখেছিলেন এবং কয়েকটির ধর্ম পূর্বানুমান করেছিলেন। পরে আবিষ্কৃত কিছু মৌলের ধর্ম তাঁর পূর্বাভাসের সঙ্গে মিলে যায়, যা তাঁর পদ্ধতির গুরুত্ব প্রতিষ্ঠা করে।",
+          "১৯১৩ — হেনরি মোসলে মৌল সাজানোর ক্ষেত্রে পারমাণবিক সংখ্যার গুরুত্ব প্রতিষ্ঠা করেন। এর ভিত্তিতেই আধুনিক পর্যায় সারণিতে মৌলগুলোকে পারমাণবিক সংখ্যা বৃদ্ধির ক্রমে সাজানো হয়, শুধু পারমাণবিক ভরের ক্রমে নয়। আধুনিক পর্যায় সূত্র অনুযায়ী, মৌলগুলোর ভৌত ও রাসায়নিক ধর্ম তাদের পারমাণবিক সংখ্যার পর্যায়বৃত্ত অপেক্ষক।"
+        ],
+        "bullet_points": [
+          "১৭৮৯ — ল্যাভয়সিয়ে: ধাতু ও অধাতুসহ পরিচিত পদার্থের প্রাথমিক শ্রেণিবিন্যাস।",
+          "১৮২৯ — ডোবেরাইনার: সাদৃশ্যপূর্ণ ধর্মের তিনটি মৌলের দল, যাকে ত্রয়ী বলা হয়।",
+          "১৮৬৫ — নিউল্যান্ডস: পারমাণবিক ভরের ক্রমে সাজানো মৌলের ধর্মের পুনরাবৃত্তির ভিত্তিতে অষ্টক সূত্র।",
+          "১৮৬৯ — মেন্ডেলিফ: প্রধানত পারমাণবিক ভর ও রাসায়নিক ধর্মের ভিত্তিতে সারণি; অনাবিষ্কৃত মৌলের জন্য ফাঁকা স্থান ও ধর্মের পূর্বাভাস।",
+          "১৯১৩ — মোসলে: আধুনিক পর্যায় সারণিতে মৌল সাজানোর সঠিক ভিত্তি হিসেবে পারমাণবিক সংখ্যার প্রতিষ্ঠা।"
+        ]
+      },
+      {
+        "id": "structure-and-characteristics-of-periodic-table",
+        "title": "৪.২ পর্যায় সারণির গঠন ও বৈশিষ্ট্য",
+        "paragraphs": [
+          "আধুনিক পর্যায় সারণিতে মৌলগুলোকে পারমাণবিক সংখ্যা বৃদ্ধির ক্রমে সাজানো হয়। এর অনুভূমিক সারিকে পর্যায় এবং উল্লম্ব স্তম্ভকে গ্রুপ বলে। আধুনিক পর্যায় সারণিতে সাতটি পর্যায় ও আঠারোটি গ্রুপ রয়েছে।",
+          "মৌলের ভূমিস্তরের ইলেকট্রন বিন্যাসে সর্বোচ্চ যে প্রধান শক্তিস্তরে ইলেকট্রন থাকে, তার সঙ্গে পর্যায়ের সম্পর্ক রয়েছে। যেমন, সোডিয়ামের তিনটি অধিকৃত ইলেকট্রন স্তর আছে, তাই এটি তৃতীয় পর্যায়ে। ক্যালসিয়ামের চারটি অধিকৃত স্তর আছে, তাই এটি চতুর্থ পর্যায়ে অবস্থিত।",
+          "একই গ্রুপের মৌলগুলোর বহিঃস্থ ইলেকট্রন বিন্যাসে সাদৃশ্য থাকায় তাদের রাসায়নিক ধর্মেও প্রায়ই সাদৃশ্য দেখা যায়। যেমন, হাইড্রোজেন বাদে গ্রুপ ১-এর মৌলগুলোর বহিঃস্থ s উপশেলে সাধারণত একটি ইলেকট্রন থাকে। গ্রুপ ১৭-এর মৌলগুলোর বহিঃস্থ স্তরে সাতটি ইলেকট্রন থাকে। এ ধরনের সাদৃশ্য তাদের রাসায়নিক আচরণের মিল বুঝতে সাহায্য করে।",
+          "ইলেকট্রন যে ধরনের উপশেলে প্রবেশ করে, তার ভিত্তিতে পর্যায় সারণিকে s-, p-, d- ও f-ব্লকে ভাগ করা হয়। s-ব্লক বাম দিকে, p-ব্লক ডান দিকে, d-ব্লক মাঝখানে এবং f-ব্লক সাধারণত মূল সারণির নিচে দুটি পৃথক সারিতে দেখানো হয়।",
+          "সাতটি পর্যায়ে যথাক্রমে ২, ৮, ৮, ১৮, ১৮, ৩২ ও ৩২টি মৌল রয়েছে। সারণিকে সংক্ষিপ্ত রাখার জন্য ল্যান্থানাইড ও অ্যাক্টিনাইড শ্রেণিকে নিচে পৃথকভাবে দেখানো হয়। ল্যান্থানাইড ষষ্ঠ এবং অ্যাক্টিনাইড সপ্তম পর্যায়ের অংশ; উভয়ই f-ব্লকের অন্তর্ভুক্ত।"
+        ],
+        "tables": [
+          {
+            "id": "periodic-table-basic-structure",
+            "title": "আধুনিক পর্যায় সারণির মৌলিক গঠন",
+            "columns": [
+              "বৈশিষ্ট্য",
+              "অর্থ",
+              "সংখ্যা"
+            ],
+            "rows": [
+              [
+                "পর্যায়",
+                "অনুভূমিক সারি",
+                "৭"
+              ],
+              [
+                "গ্রুপ",
+                "উল্লম্ব স্তম্ভ",
+                "১৮"
+              ],
+              [
+                "ল্যান্থানাইড শ্রেণি",
+                "প্রথম f-ব্লক শ্রেণি",
+                "ল্যান্থানামের পর সাধারণত ১৪টি মৌল দেখানো হয়"
+              ],
+              [
+                "অ্যাক্টিনাইড শ্রেণি",
+                "দ্বিতীয় f-ব্লক শ্রেণি",
+                "অ্যাক্টিনিয়ামের পর সাধারণত ১৪টি মৌল দেখানো হয়"
+              ]
+            ]
+          }
+        ],
+        "bullet_points": [
+          "পর্যায়: অনুভূমিক সারি। পর্যায় নম্বর সাধারণত সর্বোচ্চ অধিকৃত প্রধান শক্তিস্তর নির্দেশ করে।",
+          "গ্রুপ: উল্লম্ব স্তম্ভ। একই গ্রুপের মৌলগুলোর বহিঃস্থ ইলেকট্রন বিন্যাসে সাদৃশ্য থাকায় তাদের রাসায়নিক ধর্মেও প্রায়ই মিল থাকে।",
+          "ব্লক: s-, p-, d- ও f-ব্লক ইলেকট্রন যে ধরনের উপশেলে প্রবেশ করছে তা নির্দেশ করে।",
+          "ল্যান্থানাইড ষষ্ঠ পর্যায়ের এবং অ্যাক্টিনাইড সপ্তম পর্যায়ের অংশ। সারণিকে সংক্ষিপ্ত রাখার জন্য এ দুটি শ্রেণি সাধারণত নিচে দেখানো হয়।",
+          "সাতটি পর্যায়ে মৌলের সংখ্যা যথাক্রমে ২, ৮, ৮, ১৮, ১৮, ৩২ ও ৩২।"
+        ]
+      },
+      {
+        "id": "position-from-electronic-configuration",
+        "title": "৪.৩ ইলেকট্রন বিন্যাস থেকে মৌলের অবস্থান নির্ণয়",
+        "paragraphs": [
+          "কোনো মৌলের পারমাণবিক সংখ্যা ও ভূমিস্তরের ইলেকট্রন বিন্যাস থেকে পর্যায় সারণিতে তার অবস্থান নির্ণয় করা যায়। নিরপেক্ষ পরমাণুর ক্ষেত্রে পারমাণবিক সংখ্যা ও মোট ইলেকট্রন সংখ্যা সমান।",
+          "প্রথমে ইলেকট্রনগুলোকে বিভিন্ন শক্তিস্তর বা খোলে বণ্টন করতে হয়, অথবা উপশেলভিত্তিক বিন্যাস লিখতে হয়। প্রথম চারটি খোলের সর্বোচ্চ ধারণক্ষমতা যথাক্রমে ২, ৮, ১৮ ও ৩২টি ইলেকট্রন। প্রথম বিশটি মৌলের প্রাথমিক খোলভিত্তিক বিন্যাসে পরিচিত ২, ৮, ৮, ২ ধারা ব্যবহার করা হয়।",
+          "উপশেলভিত্তিক বিন্যাসে ইলেকট্রন সাধারণত ক্রমবর্ধমান শক্তির উপশেলে প্রবেশ করে। প্রাথমিক পর্যায়ে ব্যবহৃত পূরণের ক্রম হলো 1s, 2s, 2p, 3s, 3p, 4s ও 3d। s, p ও d উপশেলের সর্বোচ্চ ধারণক্ষমতা যথাক্রমে ২, ৬ ও ১০টি ইলেকট্রন।",
+          "পর্যায় নির্ণয়ের জন্য যে প্রধান শক্তিস্তরে সর্বোচ্চ মানের n-এ ইলেকট্রন রয়েছে, সেটি খুঁজে বের করতে হয়। প্রধান গ্রুপের s- ও p-ব্লকের মৌলের ক্ষেত্রে বহিঃস্থ ইলেকট্রন থেকে গ্রুপ নির্ণয় করা যায়: s-ব্লকে ns ইলেকট্রনের সংখ্যা গ্রুপ নম্বর; p-ব্লকে ns ও np ইলেকট্রনের মোট সংখ্যার সঙ্গে ১০ যোগ করলে আধুনিক গ্রুপ নম্বর পাওয়া যায়।",
+          "d-ব্লকের মৌলের ক্ষেত্রে সাধারণত (n−1)d ও ns উপশেলের ইলেকট্রন সংখ্যা যোগ করলে আধুনিক গ্রুপ নম্বর পাওয়া যায়। এ নিয়ম প্রয়োগের সময় প্রকৃত ভূমিস্তরের বিন্যাস ব্যবহার করতে হয়। ক্রোমিয়াম ও কপারের বিন্যাস সাধারণ প্রত্যাশিত পূরণক্রমের ব্যতিক্রম। হিলিয়ামও বিশেষ মৌল: এর বিন্যাস 1s² হলেও বহিঃস্থ স্তর পূর্ণ থাকায় এটি গ্রুপ ১৮-তে অবস্থিত।",
+          "নিচের উদাহরণগুলোতে পারমাণবিক সংখ্যা থেকে ইলেকট্রন বিন্যাস এবং সেখান থেকে পর্যায় ও গ্রুপ নির্ণয়ের ধাপ দেখানো হয়েছে। প্রথম ত্রিশটি মৌলের সারণিটি অতিরিক্ত অনুশীলনের জন্য রাখা হয়েছে।"
+        ],
+        "tables": [
+          {
+            "id": "configuration-and-position-examples",
+            "title": "প্রথম ৩০টি মৌলের ইলেকট্রন বিন্যাস ও পর্যায় সারণিতে অবস্থান",
+            "columns": [
+              "পারমাণবিক সংখ্যা",
+              "মৌল",
+              "উপশেলভিত্তিক ইলেকট্রন বিন্যাস",
+              "পর্যায়",
+              "আধুনিক গ্রুপ",
+              "গ্রুপ নির্ণয়ের ভিত্তি বা মন্তব্য"
+            ],
+            "rows": [
+              [
+                1,
+                "H",
+                "1s¹",
+                1,
+                1,
+                "s-ব্লক: বহিঃস্থ স্তরে 1টি ইলেকট্রন"
+              ],
+              [
+                2,
+                "He",
+                "1s²",
+                1,
+                18,
+                "বিশেষ অবস্থান: নিষ্ক্রিয় গ্যাস"
+              ],
+              [
+                3,
+                "Li",
+                "",
+                2,
+                "",
+                "শিক্ষার্থীর অনুশীলন: পূরণ করো"
+              ],
+              [
+                4,
+                "Be",
+                "",
+                2,
+                "",
+                "শিক্ষার্থীর অনুশীলন: পূরণ করো"
+              ],
+              [
+                5,
+                "B",
+                "1s² 2s² 2p¹",
+                2,
+                13,
+                "p-ব্লক: 10+3"
+              ],
+              [
+                6,
+                "C",
+                "",
+                2,
+                "",
+                "শিক্ষার্থীর অনুশীলন: পূরণ করো"
+              ],
+              [
+                7,
+                "N",
+                "1s² 2s² 2p³",
+                2,
+                15,
+                "p-ব্লক: 10+5"
+              ],
+              [
+                8,
+                "O",
+                "1s² 2s² 2p⁴",
+                2,
+                16,
+                "p-ব্লক: 10+6"
+              ],
+              [
+                9,
+                "F",
+                "1s² 2s² 2p⁵",
+                2,
+                17,
+                "p-ব্লক: 10+7"
+              ],
+              [
+                10,
+                "Ne",
+                "1s² 2s² 2p⁶",
+                2,
+                18,
+                "p-ব্লক: 10+8"
+              ],
+              [
+                11,
+                "Na",
+                "",
+                3,
+                "",
+                "শিক্ষার্থীর অনুশীলন: পূরণ করো"
+              ],
+              [
+                12,
+                "Mg",
+                "1s² 2s² 2p⁶ 3s²",
+                3,
+                2,
+                "s-ব্লক: বহিঃস্থ স্তরে 2টি ইলেকট্রন"
+              ],
+              [
+                13,
+                "Al",
+                "",
+                3,
+                "",
+                "শিক্ষার্থীর অনুশীলন: পূরণ করো"
+              ],
+              [
+                14,
+                "Si",
+                "1s² 2s² 2p⁶ 3s² 3p²",
+                3,
+                14,
+                "p-ব্লক: 10+4"
+              ],
+              [
+                15,
+                "P",
+                "1s² 2s² 2p⁶ 3s² 3p³",
+                3,
+                15,
+                "p-ব্লক: 10+5"
+              ],
+              [
+                16,
+                "S",
+                "",
+                3,
+                "",
+                "শিক্ষার্থীর অনুশীলন: পূরণ করো"
+              ],
+              [
+                17,
+                "Cl",
+                "1s² 2s² 2p⁶ 3s² 3p⁵",
+                3,
+                17,
+                "p-ব্লক: 10+7"
+              ],
+              [
+                18,
+                "Ar",
+                "1s² 2s² 2p⁶ 3s² 3p⁶",
+                3,
+                18,
+                "p-ব্লক: 10+8"
+              ],
+              [
+                19,
+                "K",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+                4,
+                1,
+                "s-ব্লক: বহিঃস্থ স্তরে 1টি ইলেকট্রন"
+              ],
+              [
+                20,
+                "Ca",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²",
+                4,
+                2,
+                "s-ব্লক: বহিঃস্থ স্তরে 2টি ইলেকট্রন"
+              ],
+              [
+                21,
+                "Sc",
+                "",
+                4,
+                "",
+                "শিক্ষার্থীর অনুশীলন: পূরণ করো"
+              ],
+              [
+                22,
+                "Ti",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d² 4s²",
+                4,
+                4,
+                "d-ব্লক: 2+2"
+              ],
+              [
+                23,
+                "V",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d³ 4s²",
+                4,
+                5,
+                "d-ব্লক: 3+2"
+              ],
+              [
+                24,
+                "Cr",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹",
+                4,
+                6,
+                "d-ব্লক: 5+1"
+              ],
+              [
+                25,
+                "Mn",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s²",
+                4,
+                7,
+                "d-ব্লক: 5+2"
+              ],
+              [
+                26,
+                "Fe",
+                "",
+                4,
+                "",
+                "শিক্ষার্থীর অনুশীলন: পূরণ করো"
+              ],
+              [
+                27,
+                "Co",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁷ 4s²",
+                4,
+                9,
+                "d-ব্লক: 7+2"
+              ],
+              [
+                28,
+                "Ni",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸ 4s²",
+                4,
+                10,
+                "d-ব্লক: 8+2"
+              ],
+              [
+                29,
+                "Cu",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹",
+                4,
+                11,
+                "d-ব্লক: 10+1"
+              ],
+              [
+                30,
+                "Zn",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s²",
+                4,
+                12,
+                "d-ব্লক: 10+2"
+              ]
+            ]
+          }
+        ],
+        "bullet_points": [
+          "ধাপ ১ — পারমাণবিক সংখ্যা নির্ণয় করো। নিরপেক্ষ পরমাণুর ক্ষেত্রে এটিই মোট ইলেকট্রন সংখ্যা।",
+          "ধাপ ২ — উপযুক্ত ক্রমে ইলেকট্রন সাজিয়ে খোলভিত্তিক বা উপশেলভিত্তিক বিন্যাস লেখো।",
+          "ধাপ ৩ — সর্বোচ্চ অধিকৃত প্রধান শক্তিস্তর নির্ণয় করো। এটি পর্যায় নির্দেশ করে।",
+          "ধাপ ৪ — মৌলটি কোন ব্লকের তা নির্ণয় করে গ্রুপের নিয়ম প্রয়োগ করো: s-ব্লকে ns; p-ব্লকে ১০ + ns + np; d-ব্লকে সাধারণত (n−1)d + ns ইলেকট্রন।",
+          "ধাপ ৫ — হিলিয়াম এবং ক্রোমিয়াম ও কপারের মতো ব্যতিক্রমী বিন্যাস যাচাই করো।"
+        ],
+        "examples": [
+          {
+            "example": "সমাধানসহ উদাহরণ ১: সোডিয়াম (Na), পারমাণবিক সংখ্যা ১১",
+            "explanation": "ধাপ ১: নিরপেক্ষ সোডিয়াম পরমাণুতে ১১টি ইলেকট্রন আছে। ধাপ ২: খোলভিত্তিক বিন্যাস ২, ৮, ১; উপশেলভিত্তিক বিন্যাস 1s² 2s² 2p⁶ 3s¹। ধাপ ৩: সর্বোচ্চ অধিকৃত প্রধান শক্তিস্তর n = ৩, তাই সোডিয়াম তৃতীয় পর্যায়ে। ধাপ ৪: এটি s-ব্লকের মৌল এবং 3s উপশেলে একটি ইলেকট্রন আছে, তাই এটি গ্রুপ ১-এ অবস্থিত।"
+          },
+          {
+            "example": "সমাধানসহ উদাহরণ ২: ক্লোরিন (Cl), পারমাণবিক সংখ্যা ১৭",
+            "explanation": "ধাপ ১: নিরপেক্ষ ক্লোরিন পরমাণুতে ১৭টি ইলেকট্রন আছে। ধাপ ২: খোলভিত্তিক বিন্যাস ২, ৮, ৭; উপশেলভিত্তিক বিন্যাস 1s² 2s² 2p⁶ 3s² 3p⁵। ধাপ ৩: সর্বোচ্চ অধিকৃত প্রধান শক্তিস্তর n = ৩, তাই ক্লোরিন তৃতীয় পর্যায়ে। ধাপ ৪: এটি p-ব্লকের মৌল। বহিঃস্থ স্তরে 3s² + 3p⁵ = ৭টি ইলেকট্রন; ১০ + ৭ = ১৭, তাই ক্লোরিন গ্রুপ ১৭-তে অবস্থিত।"
+          },
+          {
+            "example": "সমাধানসহ উদাহরণ ৩: ক্যালসিয়াম (Ca), পারমাণবিক সংখ্যা ২০",
+            "explanation": "ধাপ ১: নিরপেক্ষ ক্যালসিয়াম পরমাণুতে ২০টি ইলেকট্রন আছে। ধাপ ২: খোলভিত্তিক বিন্যাস ২, ৮, ৮, ২; উপশেলভিত্তিক বিন্যাস 1s² 2s² 2p⁶ 3s² 3p⁶ 4s²। ধাপ ৩: সর্বোচ্চ অধিকৃত প্রধান শক্তিস্তর n = ৪, তাই ক্যালসিয়াম চতুর্থ পর্যায়ে। ধাপ ৪: এটি s-ব্লকের মৌল এবং 4s উপশেলে দুটি ইলেকট্রন আছে, তাই এটি গ্রুপ ২-তে অবস্থিত।"
+          },
+          {
+            "example": "সমাধানসহ উদাহরণ ৪: লোহা (Fe), পারমাণবিক সংখ্যা ২৬",
+            "explanation": "ধাপ ১: নিরপেক্ষ লোহা পরমাণুতে ২৬টি ইলেকট্রন আছে। ধাপ ২: এর ভূমিস্তরের বিন্যাস [Ar] 3d⁶ 4s², অথবা 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s²। ধাপ ৩: সর্বোচ্চ অধিকৃত প্রধান শক্তিস্তর n = ৪, তাই লোহা চতুর্থ পর্যায়ে। ধাপ ৪: এটি d-ব্লকের মৌল; 3d⁶ + 4s² = ৮, তাই আধুনিক পর্যায় সারণিতে এটি গ্রুপ ৮-এ অবস্থিত।"
+          }
+        ]
+      },
+      {
+        "id": "electronic-configuration-periodic-table",
+        "title": "৪.৪ পর্যায় সারণির ভিত্তি হিসেবে ইলেকট্রন বিন্যাস",
+        "paragraphs": [
+          "পর্যায় সারণিতে মৌলের অবস্থানের সঙ্গে তার ইলেকট্রন বিন্যাসের সম্পর্ক রয়েছে। সর্বোচ্চ অধিকৃত প্রধান শক্তিস্তর পর্যায় নির্ধারণে সাহায্য করে।",
+          "s-ব্লক ও p-ব্লকের মৌলের ক্ষেত্রে বহিঃস্থ স্তরের ইলেকট্রন বিন্যাস গ্রুপের সঙ্গে সম্পর্কিত। d-ব্লকের মৌলের ক্ষেত্রে d ও বহিঃস্থ s ইলেকট্রন বিবেচনা করা হয়।",
+          "একই গ্রুপের মৌলগুলোর বহিঃস্থ ইলেকট্রন বিন্যাসে সাদৃশ্য থাকায় তাদের রাসায়নিক আচরণেও প্রায়ই মিল দেখা যায়। যেমন, ১ নম্বর গ্রুপের মৌল সাধারণত একটি ইলেকট্রন ত্যাগ করে +1 আয়ন এবং ২ নম্বর গ্রুপের মৌল সাধারণত দুটি ইলেকট্রন ত্যাগ করে +2 আয়ন গঠন করে। এগুলো সাধারণ প্রবণতা; প্রতিটি বিক্রিয়ার একমাত্র সম্ভাব্য পথ নয়।"
+        ],
+        "tables": [
+          {
+            "id": "group-one-and-two-configurations",
+            "title": "১ ও ২ নম্বর গ্রুপের বহিঃস্থ ইলেকট্রন বিন্যাস ও উদাহরণ",
+            "columns": [
+              "গ্রুপ বা তুলনা",
+              "মৌল",
+              "ইলেকট্রন বিন্যাস",
+              "মন্তব্য"
+            ],
+            "rows": [
+              [
+                "১",
+                "H",
+                "1s¹",
+                "হাইড্রোজেন ক্ষার ধাতু নয়।"
+              ],
+              [
+                "১",
+                "Li",
+                "1s² 2s¹",
+                "বহিঃস্থ শেলে একটি ইলেকট্রন।"
+              ],
+              [
+                "১",
+                "Na",
+                "1s² 2s² 2p⁶ 3s¹",
+                "বহিঃস্থ শেলে একটি ইলেকট্রন।"
+              ],
+              [
+                "১",
+                "K",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+                "বহিঃস্থ শেলে একটি ইলেকট্রন।"
+              ],
+              [
+                "২",
+                "Be",
+                "1s² 2s²",
+                "বহিঃস্থ শেলে দুটি ইলেকট্রন।"
+              ],
+              [
+                "২",
+                "Mg",
+                "1s² 2s² 2p⁶ 3s²",
+                "বহিঃস্থ শেলে দুটি ইলেকট্রন।"
+              ],
+              [
+                "২",
+                "Ca",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²",
+                "বহিঃস্থ শেলে দুটি ইলেকট্রন।"
+              ],
+              [
+                "পাঠ্যবইয়ের তুলনামূলক উদাহরণ",
+                "He",
+                "1s²",
+                "হিলিয়ামের প্রথম শেল পূর্ণ; এটি ২ নম্বর নয়, ১৮ নম্বর গ্রুপের মৌল।"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "special-positions-and-exceptions",
+        "title": "৪.৫ পর্যায় সারণির বিশেষ অবস্থান ও ব্যতিক্রম",
+        "paragraphs": [
+          "হাইড্রোজেনের একটি ইলেকট্রন রয়েছে এবং এর ধর্ম একাধিক গ্রুপের মৌলের সঙ্গে কিছুটা সাদৃশ্য দেখাতে পারে। তাই পর্যায় সারণিতে এর অবস্থান বিশেষভাবে বিবেচনা করা হয়।",
+          "হিলিয়ামের ইলেকট্রন বিন্যাস 1s² এবং প্রথম শক্তিস্তর পূর্ণ। রাসায়নিক ধর্ম নিষ্ক্রিয় গ্যাসের মতো হওয়ায় একে ১৮ নম্বর গ্রুপে রাখা হয়েছে।",
+          "পর্যায় সারণিকে সংক্ষিপ্ত রাখার জন্য ল্যান্থানাইড ও অ্যাক্টিনাইড শ্রেণিকে নিচে পৃথক সারিতে দেখানো হয়।",
+          "শুধু ইলেকট্রনের সংখ্যা দিয়ে কোনো মৌলের অবস্থান নির্ধারণ করা যায় না। বিশেষ করে হাইড্রোজেন ও হিলিয়ামের ক্ষেত্রে রাসায়নিক ধর্ম এবং অধিকৃত শেলের গঠনও বিবেচনা করতে হয়।"
+        ],
+        "bullet_points": [
+          "হাইড্রোজেনের একটি ইলেকট্রন থাকায় একে ১ নম্বর গ্রুপের সঙ্গে তুলনা করা যায়; কিন্তু এটি অধাতু এবং এর রাসায়নিক ধর্ম স্বতন্ত্র। তাই এর অবস্থান বিশেষ।",
+          "হিলিয়ামের ইলেকট্রন বিন্যাস 1s² হলেও এর প্রথম শেল পূর্ণ এবং রাসায়নিক আচরণ নিষ্ক্রিয় গ্যাসের মতো। তাই একে ১৮ নম্বর গ্রুপে রাখা হয়েছে।",
+          "পর্যায় সারণিকে সংক্ষিপ্ত রাখার জন্য ল্যান্থানাইড ও অ্যাক্টিনাইডকে সাধারণত মূল সারণির নিচে আলাদা সারিতে দেখানো হয়; এরা যথাক্রমে ৬ষ্ঠ ও ৭ম পর্যায়ের অন্তর্ভুক্ত।"
+        ]
+      },
+      {
+        "id": "periodic-properties-and-trends",
+        "title": "৪.৬ মৌলের পর্যায়বৃত্ত ধর্ম",
+        "paragraphs": [
+          "পারমাণবিক সংখ্যা বৃদ্ধির সঙ্গে মৌলগুলোর কিছু ধর্ম নির্দিষ্ট বিরতিতে পুনরাবৃত্ত হয়। পাঠ্যবইয়ে ধাতব ও অধাতব ধর্ম, পারমাণবিক ব্যাসার্ধ, আয়নীকরণ শক্তি, ইলেকট্রন আসক্তি এবং তড়িৎঋণাত্মকতা আলোচনা করা হয়েছে।",
+          "একটি পর্যায়ে বাম থেকে ডানে গেলে কার্যকর নিউক্লীয় আকর্ষণ বৃদ্ধির কারণে পারমাণবিক ব্যাসার্ধ সাধারণত কমে।",
+          "একটি গ্রুপে ওপর থেকে নিচে গেলে নতুন শক্তিস্তর যুক্ত হওয়ায় পারমাণবিক ব্যাসার্ধ সাধারণত বাড়ে।",
+          "পারমাণবিক ব্যাসার্ধ হলো পরমাণুর আকারের একটি পরিমাপ। ইলেকট্রন মেঘের নির্দিষ্ট ধারালো সীমানা নেই বলে এটি কোনো দৃশ্যমান প্রান্ত থেকে সরাসরি মাপা যায় না। ভিন্ন পরিস্থিতিতে নিউক্লিয়াসগুলোর মধ্যবর্তী পরিমাপযোগ্য দূরত্বের ভিত্তিতে সমযোজী ব্যাসার্ধ ও ধাতব ব্যাসার্ধের মতো সংজ্ঞা ব্যবহার করা হয়।",
+          "প্রথম আয়নীকরণ শক্তি হলো বিচ্ছিন্ন গ্যাসীয় পরমাণু থেকে সবচেয়ে দুর্বলভাবে আবদ্ধ একটি ইলেকট্রন অপসারণের জন্য প্রয়োজনীয় শক্তি। একটি পর্যায়ে বাম থেকে ডানে কার্যকর নিউক্লীয় আকর্ষণ সাধারণত বাড়ে বলে এ শক্তি সাধারণত বাড়ে; একটি গ্রুপে ওপর থেকে নিচে বহিঃস্থ ইলেকট্রন নিউক্লিয়াস থেকে দূরে যায় এবং আড়ালকারী প্রভাব বাড়ে বলে এ শক্তি সাধারণত কমে। কিছু মৌলে ব্যতিক্রম দেখা যায়।",
+          "ইলেকট্রন আসক্তি হলো বিচ্ছিন্ন গ্যাসীয় পরমাণু একটি ইলেকট্রন গ্রহণ করলে শক্তির যে পরিবর্তন ঘটে। কোনো বই শক্তি নির্গমন হিসেবে, আবার কোনো বই এনথালপি পরিবর্তনের চিহ্নসহ মান প্রকাশ করতে পারে। তাই তুলনার সময় ব্যবহৃত চিহ্নরীতি স্পষ্ট করা উচিত। এর পর্যায়বৃত্ত প্রবণতা পারমাণবিক ব্যাসার্ধ বা তড়িৎঋণাত্মকতার তুলনায় কম নিয়মিত।",
+          "তড়িৎঋণাত্মকতা সাধারণত পর্যায়ে বাম থেকে ডানে বাড়ে এবং গ্রুপে ওপর থেকে নিচে কমে।",
+          "উপধাতুর মধ্যে ধাতু ও অধাতু—উভয়ের কিছু বৈশিষ্ট্য দেখা যায়। সিলিকন একটি পরিচিত উপধাতু। পর্যায় সারণিতে ধাতু ও অধাতুর মধ্যবর্তী আঁকাবাঁকা সীমার কাছাকাছি সাধারণত উপধাতুগুলো অবস্থান করে।",
+          "তড়িৎঋণাত্মকতা হলো রাসায়নিক বন্ধনে কোনো পরমাণুর শেয়ারকৃত ইলেকট্রন নিজের দিকে আকর্ষণ করার আপেক্ষিক ক্ষমতা। এটি সরাসরি পরিমাপযোগ্য শক্তি নয়, বরং একটি আপেক্ষিক স্কেল।"
+        ],
+        "tables": [
+          {
+            "id": "periodic-property-trends",
+            "title": "কয়েকটি পর্যায়বৃত্ত ধর্মের সাধারণ প্রবণতা",
+            "columns": [
+              "ধর্ম",
+              "একটি পর্যায়ে (বাম থেকে ডানে)",
+              "একটি গ্রুপে (ওপর থেকে নিচে)",
+              "গুরুত্বপূর্ণ শর্ত"
+            ],
+            "rows": [
+              [
+                "পারমাণবিক ব্যাসার্ধ",
+                "সাধারণত কমে",
+                "সাধারণত বাড়ে",
+                "ব্যাসার্ধের সংজ্ঞা ও বন্ধনের পরিবেশের ওপর নির্ভর করে।"
+              ],
+              [
+                "প্রথম আয়নীকরণ শক্তি",
+                "সাধারণত বাড়ে",
+                "সাধারণত কমে",
+                "উপশেলের গঠন ও ইলেকট্রন জোড় বাঁধার কারণে ব্যতিক্রম দেখা যায়।"
+              ],
+              [
+                "ইলেকট্রন আসক্তি",
+                "পর্যায়ের কিছু অংশে সাধারণত ইলেকট্রন গ্রহণ অধিক অনুকূল হয়",
+                "একটি সরল ও সর্বজনীন প্রবণতা নেই",
+                "চিহ্নরীতি অনুসারে মান ও চিহ্ন প্রকাশ করা হয়; উল্লেখযোগ্য ব্যতিক্রম আছে।"
+              ],
+              [
+                "তড়িৎঋণাত্মকতা",
+                "সাধারণত বাড়ে",
+                "সাধারণত কমে",
+                "এটি বন্ধনের আপেক্ষিক ধর্ম; প্রাথমিক স্কেলে নিষ্ক্রিয় গ্যাসের জন্য সাধারণত মান দেওয়া হয় না।"
+              ],
+              [
+                "ধাতব ধর্ম",
+                "সাধারণত কমে",
+                "সাধারণত বাড়ে",
+                "এটি সামগ্রিক প্রবণতা, নির্ভুল সংখ্যাগত নিয়ম নয়।"
+              ],
+              [
+                "অধাতব ধর্ম",
+                "সাধারণত বাড়ে",
+                "সাধারণত কমে",
+                "এটি সামগ্রিক প্রবণতা, ব্যতিক্রম থাকতে পারে।"
+              ]
+            ]
+          }
+        ],
+        "bullet_points": [
+          "একটি পর্যায়ে একই প্রধান শেলে ইলেকট্রন যুক্ত হওয়ার সময় কার্যকর নিউক্লীয় আকর্ষণ সাধারণত বাড়ে।",
+          "একটি গ্রুপে নিচের দিকে নতুন শেল যুক্ত হওয়ায় আড়ালকারী প্রভাব বাড়ে এবং সাধারণত পরমাণুর আকারও বাড়ে।",
+          "পর্যায়বৃত্ত প্রবণতা সামগ্রিক ধরন বোঝায়; এগুলো ব্যতিক্রমহীন নিয়ম নয়।",
+          "তুলনা করার সময় কোন ধর্ম এবং কোন মৌলগুলোর তুলনা করা হচ্ছে তা নির্দিষ্ট করতে হয়।"
+        ]
+      },
+      {
+        "id": "special-names-of-element-groups",
+        "title": "৪.৭ বিভিন্ন গ্রুপের মৌলের বিশেষ নাম",
+        "paragraphs": [
+          "পর্যায় সারণির বিভিন্ন গ্রুপ ও ব্লকের মৌলগুলোর কিছু বিশেষ নাম রয়েছে।",
+          "হাইড্রোজেন বাদে ১ নম্বর গ্রুপের মৌলগুলোকে ক্ষার ধাতু এবং ২ নম্বর গ্রুপের মৌলগুলোকে মৃৎক্ষার ধাতু বলা হয়।",
+          "১৭ নম্বর গ্রুপের মৌলগুলোকে হ্যালোজেন এবং ১৮ নম্বর গ্রুপের মৌলগুলোকে নিষ্ক্রিয় গ্যাস বলা হয়।",
+          "d-ব্লকের মৌলগুলোকে সাধারণভাবে অবস্থান্তর মৌল বলা হয়। পাঠ্যবইয়ে মুদ্রা ধাতুর নামেও একটি নির্দিষ্ট ধাতু-গোষ্ঠী আলোচনা করা হয়েছে।",
+          "ইংরেজি পাঠ্যবইয়ের মুদ্রা ধাতুর তালিকায় Roentgenium নামটি ভুলভাবে লেখা হয়েছে। সঠিক নাম Roentgenium (Rg, পারমাণবিক সংখ্যা ১১১)। ঐতিহ্যগত তালিকায় এর নাম থাকা মানে এই নয় যে এটি সাধারণভাবে মুদ্রা তৈরিতে ব্যবহৃত ধাতু।"
+        ],
+        "tables": [
+          {
+            "id": "special-periodic-table-group-names",
+            "title": "গুরুত্বপূর্ণ মৌল-পরিবারের প্রচলিত নাম",
+            "columns": [
+              "নাম",
+              "অবস্থান বা অর্থ",
+              "উদাহরণ"
+            ],
+            "rows": [
+              [
+                "ক্ষার ধাতু",
+                "১ নম্বর গ্রুপ, হাইড্রোজেন বাদে",
+                "Li, Na, K"
+              ],
+              [
+                "মৃৎক্ষার ধাতু",
+                "২ নম্বর গ্রুপ",
+                "Be, Mg, Ca"
+              ],
+              [
+                "মুদ্রা ধাতু",
+                "ঐতিহাসিকভাবে মুদ্রা তৈরিতে ব্যবহৃত ধাতুর প্রচলিত নাম",
+                "Cu, Ag, Au; পাঠ্যবইয়ের কিছু তালিকায় রন্টজেনিয়াম (Rg)-ও রয়েছে"
+              ],
+              [
+                "হ্যালোজেন",
+                "১৭ নম্বর গ্রুপ",
+                "F, Cl, Br, I"
+              ],
+              [
+                "নিষ্ক্রিয় গ্যাস",
+                "১৮ নম্বর গ্রুপ",
+                "He, Ne, Ar"
+              ],
+              [
+                "অবস্থান্তর মৌল",
+                "যেসব মৌলের পরমাণু বা প্রচলিত আয়নে আংশিক পূর্ণ d উপশেল থাকে",
+                "Fe, Cr, Ni; Zn d-ব্লকের মৌল হলেও প্রচলিত কঠোর সংজ্ঞায় অবস্থান্তর মৌল নয়"
+              ],
+              [
+                "ল্যান্থানাইড",
+                "প্রথম f-ব্লক শ্রেণি",
+                "Ce, Nd"
+              ],
+              [
+                "অ্যাক্টিনাইড",
+                "দ্বিতীয় f-ব্লক শ্রেণি",
+                "Th, U"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "advantages-of-periodic-table",
+        "title": "৪.৮ পর্যায় সারণির সুবিধা",
+        "paragraphs": [
+          "পর্যায় সারণি মৌলগুলোর বিপুল তথ্যকে সুশৃঙ্খলভাবে উপস্থাপন করে।",
+          "এটি মৌলগুলোর ধর্ম তুলনা, পর্যায়বৃত্ত প্রবণতা শনাক্ত এবং ইলেকট্রন বিন্যাসের সঙ্গে ধর্মের সম্পর্ক বুঝতে সাহায্য করে।",
+          "পর্যায় সারণির বিন্যাস অনাবিষ্কৃত মৌলের জন্য ফাঁকা স্থান ও তাদের ধর্মের পূর্বাভাস দিতে বিজ্ঞানীদের সহায়তা করেছে।",
+          "পর্যায় সারণি তথ্য সাজানো ও তুলনা করার একটি কাঠামো। এটি পূর্বানুমানে সাহায্য করে, তবে কোনো নির্দিষ্ট মৌল সম্পর্কে পূর্বানুমান পরীক্ষামূলক প্রমাণের সঙ্গে মিলিয়ে দেখা উচিত।"
+        ],
+        "bullet_points": [
+          "এটি বিপুলসংখ্যক মৌলকে সুশৃঙ্খলভাবে সাজায়।",
+          "একই গ্রুপ বা পর্যায়ের মৌলগুলোর ধর্ম তুলনা করা সহজ করে।",
+          "ইলেকট্রন বিন্যাস ও রাসায়নিক আচরণের সামগ্রিক প্রবণতা ব্যাখ্যা ও পূর্বানুমানে সাহায্য করে।",
+          "মৌল আবিষ্কারের আগেই কিছু ফাঁকা স্থান ও সম্ভাব্য ধর্ম সম্পর্কে বিজ্ঞানীদের পূর্বানুমান করতে সহায়তা করেছে।"
+        ]
+      },
+      {
+        "id": "similar-chemical-properties-within-groups",
+        "title": "৪.৯ একই গ্রুপের মৌলের রাসায়নিক ধর্মের সাদৃশ্য",
+        "paragraphs": [
+          "একই গ্রুপের মৌলগুলোর বহিঃস্থ ইলেকট্রন বিন্যাসে সাদৃশ্য থাকায় তাদের রাসায়নিক ধর্মেও প্রায়ই সাদৃশ্য দেখা যায়। পাঠ্যবইয়ে ১৭ ও ২ নম্বর গ্রুপের মৌলগুলোর বিক্রিয়ার মাধ্যমে এই সাদৃশ্য দেখানো হয়েছে।",
+          "১৭ নম্বর গ্রুপের ফ্লোরিন, ক্লোরিন, ব্রোমিন ও আয়োডিন হাইড্রোজেনের সঙ্গে বিক্রিয়া করে হাইড্রোজেন হ্যালাইড তৈরি করে। পাঠ্যবইয়ে দেওয়া বিক্রিয়াগুলো হলো: H₂(g) + F₂(g) → 2HF(g); H₂(g) + Cl₂(g) → 2HCl(g); H₂(g) + Br₂(g) → 2HBr(g); H₂(g) + I₂(g) → 2HI(g)।",
+          "উৎপন্ন হাইড্রোজেন হ্যালাইড গ্যাসগুলো পানিতে দ্রবীভূত হলে যথাক্রমে HF(aq), HCl(aq), HBr(aq) ও HI(aq) জলীয় দ্রবণ তৈরি হয়।",
+          "এই অ্যাসিডগুলো কার্বনেট লবণের সঙ্গে বিক্রিয়া করে লবণ, পানি ও কার্বন ডাই-অক্সাইড উৎপন্ন করে। পাঠ্যবইয়ে ক্যালসিয়াম কার্বনেটের উদাহরণ দেওয়া হয়েছে: CaCO₃ + 2HF(aq) → CaF₂ + H₂O + CO₂; CaCO₃ + 2HCl(aq) → CaCl₂ + H₂O + CO₂।",
+          "পাঠ্যবইয়ে ২ নম্বর গ্রুপের ম্যাগনেসিয়াম ও ক্যালসিয়ামের বিক্রিয়ার সাদৃশ্যও তুলনা করা হয়েছে। এদের কার্বনেট লঘু হাইড্রোক্লোরিক অ্যাসিডের সঙ্গে একই ধরনের বিক্রিয়া করে: MgCO₃ + 2HCl → MgCl₂ + H₂O + CO₂; CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂।",
+          "কার্বন ডাই-অক্সাইডের প্রদর্শনীতে গ্যাস উৎপাদন ও শনাক্তকরণ দেখানো হয়। পাঠ্যবই অনুযায়ী গ্যাসটি বর্ণহীন এবং শিখা নির্বাপিত করতে পারে। চুনপানির সঙ্গে বিক্রিয়ায় প্রথমে ক্যালসিয়াম কার্বনেট তৈরি হওয়ায় চুনপানি ঘোলা হয়। অতিরিক্ত কার্বন ডাই-অক্সাইড প্রবেশ করালে দ্রবণীয় ক্যালসিয়াম হাইড্রোজেনকার্বনেট তৈরি হয় এবং ঘোলাভাব দূর হয়।",
+          "ChemLab-এ এই পরীক্ষাটি কেবল তত্ত্বাবধানে পরিচালিত পরীক্ষাগারের ভার্চুয়াল সিমুলেশন হিসেবে দেখানো হবে। যন্ত্রপাতি ও পর্যবেক্ষণ চিত্রের মাধ্যমে বোঝানো যেতে পারে, তবে তত্ত্বাবধান ছাড়া পরীক্ষা করার কোনো পদ্ধতি দেওয়া হবে না।"
+        ],
+        "bullet_points": [
+          "বহিঃস্থ ইলেকট্রন বিন্যাসের সাদৃশ্য একই গ্রুপের মৌলগুলোর রাসায়নিক ধর্মের মিল ব্যাখ্যা করতে সাহায্য করে।",
+          "১৭ নম্বর গ্রুপে ওপর থেকে নিচে সাধারণত মৌলগুলোর রাসায়নিক সক্রিয়তা কমে।",
+          "কার্বন ডাই-অক্সাইডের প্রদর্শনীটি নিরাপত্তা বার্তাসহ তত্ত্বাবধানে পরিচালিত পরীক্ষাগারের ভার্চুয়াল সিমুলেশন হিসেবে উপস্থাপন করা হবে।"
+        ],
+        "examples": [
+          {
+            "example": "ক্যালসিয়াম কার্বনেট ও হাইড্রোক্লোরিক অ্যাসিড",
+            "explanation": "বিক্রিয়ায় ক্যালসিয়াম ক্লোরাইড, পানি ও কার্বন ডাই-অক্সাইড উৎপন্ন হয়: CaCO3 + 2HCl → CaCl2 + H2O + CO2।"
+          }
+        ]
+      }
+    ],
+    "key_terms": [
+      {
+        "term": "পর্যায়বৃত্ত সূত্র",
+        "meaning": "মৌলগুলোকে পারমাণবিক সংখ্যার ক্রমবর্ধমান অনুযায়ী সাজালে তাদের ভৌত ও রাসায়নিক ধর্ম নির্দিষ্ট ব্যবধানে পুনরাবৃত্ত হয়।"
+      },
+      {
+        "term": "পর্যায় সারণি",
+        "meaning": "পারমাণবিক সংখ্যার ক্রমবর্ধমান অনুযায়ী সাজানো মৌলগুলোর সুশৃঙ্খল সারণি, যেখানে মৌলগুলো পর্যায় ও গ্রুপে বিন্যস্ত থাকে।"
+      },
+      {
+        "term": "পর্যায়",
+        "meaning": "পর্যায় সারণির অনুভূমিক সারি। সাধারণভাবে মৌলের ভূমিস্তরের ইলেকট্রন বিন্যাসে সর্বোচ্চ অধিকৃত প্রধান শক্তিস্তর পর্যায় সংখ্যা নির্দেশ করে।"
+      },
+      {
+        "term": "গ্রুপ",
+        "meaning": "পর্যায় সারণির উল্লম্ব স্তম্ভ। একই গ্রুপের মৌলগুলোর বহিঃস্থ ইলেকট্রন বিন্যাসে সাদৃশ্য থাকায় তাদের রাসায়নিক ধর্মেও প্রায়ই মিল দেখা যায়।"
+      },
+      {
+        "term": "পারমাণবিক সংখ্যা",
+        "meaning": "কোনো পরমাণুর নিউক্লিয়াসে প্রোটনের সংখ্যা। এই সংখ্যা মৌলটির পরিচয় নির্ধারণ করে।"
+      },
+      {
+        "term": "ইলেকট্রন বিন্যাস",
+        "meaning": "পরমাণুর শেল, উপশেল ও অরবিটালে ইলেকট্রনগুলোর বণ্টন।"
+      },
+      {
+        "term": "যোজ্যতা ইলেকট্রন",
+        "meaning": "পরমাণুর সর্ববহিঃস্থ অধিকৃত শেলের ইলেকট্রন, যা সাধারণত রাসায়নিক বন্ধন গঠনে অংশ নেয়।"
+      },
+      {
+        "term": "পারমাণবিক ব্যাসার্ধ",
+        "meaning": "পরমাণুর আকারের একটি পরিমাপ। পরমাণুর নির্দিষ্ট তীক্ষ্ণ সীমানা নেই বলে নির্দিষ্ট পরীক্ষামূলক সংজ্ঞা অনুসারে এর ব্যাসার্ধ নির্ধারণ করা হয়।"
+      },
+      {
+        "term": "প্রথম আয়নীকরণ শক্তি",
+        "meaning": "ভূমিস্তরের একটি বিচ্ছিন্ন গ্যাসীয় পরমাণু থেকে সবচেয়ে দুর্বলভাবে আবদ্ধ ইলেকট্রন অপসারণের জন্য প্রয়োজনীয় সর্বনিম্ন শক্তি।"
+      },
+      {
+        "term": "ইলেকট্রন আসক্তি",
+        "meaning": "একটি বিচ্ছিন্ন গ্যাসীয় পরমাণুর সঙ্গে একটি ইলেকট্রন যুক্ত হলে যে শক্তির পরিবর্তন ঘটে। ব্যবহৃত চিহ্নরীতি অনুসারে এর চিহ্ন ও সংখ্যামান প্রকাশ করা হয়।"
+      },
+      {
+        "term": "তড়িৎঋণাত্মকতা",
+        "meaning": "রাসায়নিক বন্ধনে যৌথ ইলেকট্রনকে নিজের দিকে আকর্ষণ করার কোনো পরমাণুর আপেক্ষিক ক্ষমতার পরিমাপ।"
+      },
+      {
+        "term": "ধাতব ধর্ম",
+        "meaning": "কোনো মৌলের ধাতব আচরণ প্রদর্শনের প্রবণতা; এর সঙ্গে সাধারণত ইলেকট্রন ত্যাগের প্রবণতা ও ধাতব ভৌত ধর্ম সম্পর্কিত।"
+      },
+      {
+        "term": "ক্ষার ধাতু",
+        "meaning": "হাইড্রোজেন বাদে ১ নম্বর গ্রুপের ধাতুগুলো। এদের পরমাণুর বহিঃস্থ শেলে সাধারণত একটি ইলেকট্রন থাকে।"
+      },
+      {
+        "term": "মৃৎক্ষার ধাতু",
+        "meaning": "২ নম্বর গ্রুপের মৌলগুলো। এদের পরমাণুর বহিঃস্থ শেলে সাধারণত দুটি ইলেকট্রন থাকে।"
+      },
+      {
+        "term": "হ্যালোজেন",
+        "meaning": "১৭ নম্বর গ্রুপের মৌলগুলো, যারা সাধারণত ধাতুর সঙ্গে লবণ গঠন করে।"
+      },
+      {
+        "term": "নিষ্ক্রিয় গ্যাস",
+        "meaning": "১৮ নম্বর গ্রুপের মৌলগুলো, যাদের সাধারণ অবস্থায় রাসায়নিক সক্রিয়তা খুব কম।"
+      },
+      {
+        "term": "অবস্থান্তর মৌল",
+        "meaning": "যেসব মৌলের পরমাণু বা প্রচলিত আয়নে আংশিক পূর্ণ d উপশেল থাকে। শুধু d-ব্লকে অবস্থান করলেই প্রতিটি মৌলকে কঠোর সংজ্ঞায় অবস্থান্তর মৌল বলা যায় না।"
+      },
+      {
+        "term": "ল্যান্থানাইড",
+        "meaning": "প্রথম f-ব্লক শ্রেণির সঙ্গে সম্পর্কিত মৌলগুলো, যাদের সাধারণত পর্যায় সারণির মূল অংশের নিচে আলাদাভাবে দেখানো হয়।"
+      },
+      {
+        "term": "অ্যাক্টিনাইড",
+        "meaning": "দ্বিতীয় f-ব্লক শ্রেণির সঙ্গে সম্পর্কিত মৌলগুলো, যাদের সাধারণত পর্যায় সারণির মূল অংশের নিচে আলাদাভাবে দেখানো হয়।"
+      },
+      {
+        "term": "মুদ্রা ধাতু",
+        "meaning": "ঐতিহাসিকভাবে মুদ্রা তৈরিতে ব্যবহৃত ধাতুর প্রচলিত নাম; বিশেষ করে তামা, রুপা ও সোনা।"
+      }
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 4, printed pages 59–81. Curriculum coverage source; explanatory text is original."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 4, printed pages 59–81. Curriculum coverage source; original Bengali explanations aligned with the chapter."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

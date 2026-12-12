@@ -1,0 +1,50 @@
+{
+  "element_id": "element-018",
+  "atomic_number": 18,
+  "symbol": "Ar",
+  "name_en": "Argon",
+  "name_bn": "আর্গন",
+  "group": 18,
+  "period": 3,
+  "block": "p",
+  "element_category": "noble_gas",
+  "standard_atomic_weight": {
+    "status": "interval",
+    "lower": "39.792",
+    "upper": "39.963"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Ne] 3s2 3p6"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    8
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the current standard atomic weight and its uncertainty or interval."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for the neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-argon-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and classification."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW standard atomic-weight interval [39.792, 39.963]. Do not replace with an abridged or rounded value.",
+    "Scientific record requires review before publication."
+  ]
+}

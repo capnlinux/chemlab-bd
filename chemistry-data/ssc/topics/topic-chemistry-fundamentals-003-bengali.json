@@ -1,0 +1,31 @@
+{
+  "topic_id": "topic-chemistry-fundamentals-003-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-003",
+  "title_en": "Elements, Compounds and Mixtures",
+  "title_bn": "মৌল, যৌগ ও মিশ্রণ",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Explain what makes a substance an element.",
+    "Distinguish elements from compounds using their composition.",
+    "Explain why compounds have definite chemical compositions.",
+    "Distinguish compounds from mixtures.",
+    "Classify familiar substances as elements, compounds or mixtures."
+  ],
+  "prerequisites": [
+    "topic-chemistry-fundamentals-002-bengali"
+  ],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-elements-compounds-mixtures-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-openstax-chemistry-2e-2019",
+      "reference_role": "supporting_source",
+      "notes": "Supplementary topic developing the distinctions introduced in the classification of matter lesson."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "concept_id": "concept-elements-compounds-mixtures-001"
+}

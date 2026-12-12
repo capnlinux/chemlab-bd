@@ -1,0 +1,46 @@
+{
+  "topic_id": "topic-periodic-table-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-004",
+  "title_en": "Periodic Table",
+  "title_bn": "পর্যায় সারণি",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Describe the historical development of the periodic table.",
+    "Explain the arrangement of periods and groups in the modern periodic table.",
+    "Determine an element's period and group from its electronic configuration.",
+    "Relate electronic configuration to the organisation of the periodic table.",
+    "Explain the special positions of hydrogen and helium.",
+    "Describe periodic properties and their general trends.",
+    "Identify the special names of important element groups.",
+    "Explain the advantages of the periodic table.",
+    "Relate similarities in chemical properties to the outer electronic configurations of elements in the same group."
+  ],
+  "prerequisites": [
+    "topic-chemistry-fundamentals-005"
+  ],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-periodic-table-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 4, printed pages 59–81."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "concept_id": "concept-periodic-table-001",
+  "experiment_ids": [
+    "experiment-periodic-table-carbon-dioxide-001"
+  ],
+  "question_ids": [
+    "ch04-practice-mcq-moseley-atomic-number",
+    "ch04-practice-mcq-mendeleev-predictions",
+    "ch04-practice-mcq-group-two-family",
+    "ch04-practice-mcq-group-seventeen-family",
+    "ch04-practice-short-answer-similar-group-properties",
+    "ch04-practice-short-answer-periodic-radius-trend"
+  ]
+}

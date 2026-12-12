@@ -1,0 +1,37 @@
+{
+  "question_id": "ch03-practice-numerical-reverse-isotope-abundance",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-006",
+    "topic-chemistry-fundamentals-006-bengali"
+  ],
+  "question_type": "numerical",
+  "question_text": {
+    "en": "An element has two isotopes with mass numbers 10 and 11. Its relative atomic mass is 10.8. Assuming only these two isotopes, calculate the percentage abundance of each isotope.",
+    "bn": "একটি মৌলের ১০ ও ১১ ভরসংখ্যাবিশিষ্ট দুটি আইসোটোপ রয়েছে। এর আপেক্ষিক পারমাণবিক ভর ১০.৮। শুধু এই দুটি আইসোটোপ উপস্থিত ধরে প্রতিটির শতকরা প্রাচুর্য নির্ণয় করো।"
+  },
+  "explanation": {
+    "en": "The two abundances must add to 100%. Substituting the unknown percentage into the weighted-average equation gives 20% and 80%.",
+    "bn": "দুটি আইসোটোপের প্রাচুর্যের যোগফল ১০০% হতে হবে। অজানা শতকরা হারকে ওজনযুক্ত গড়ের সমীকরণে বসালে ২০% ও ৮০% পাওয়া যায়।"
+  },
+  "difficulty": "challenging",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 53
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 53
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "model_answer": {
+    "en": "Let the abundance of mass-10 isotope be x%. Then [(10x) + 11(100 − x)] ÷ 100 = 10.8. Therefore, 1100 − x = 1080, so x = 20. The mass-10 isotope is 20% and the mass-11 isotope is 80%.",
+    "bn": "ধরি, ১০ ভরসংখ্যার আইসোটোপের প্রাচুর্য x%। তাহলে [(১০x) + ১১(১০০ − x)] ÷ ১০০ = ১০.৮। সুতরাং ১১০০ − x = ১০৮০, তাই x = ২০। ১০ ভরসংখ্যার আইসোটোপের প্রাচুর্য ২০% এবং ১১ ভরসংখ্যার আইসোটোপের প্রাচুর্য ৮০%।"
+  },
+  "suggested_marks": 4
+}

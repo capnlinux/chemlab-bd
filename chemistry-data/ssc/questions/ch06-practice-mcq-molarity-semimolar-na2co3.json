@@ -1,0 +1,79 @@
+{
+  "question_id": "ch06-practice-mcq-molarity-semimolar-na2co3",
+  "topic_ids": [
+    "topic-mole-molar-solution-and-molarity-001",
+    "topic-mole-molar-solution-and-molarity-001-bengali"
+  ],
+  "question_type": "MCQ",
+  "difficulty": "easy",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 119
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 119
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "How much Na₂CO₃ (M = 106) is needed to prepare 200 mL of a semimolar (0.5 M) solution?",
+    "bn": "200 মিলিলিটার সেমিমোলার (0.5 M) Na₂CO₃ দ্রবণ তৈরি করতে কত গ্রাম Na₂CO₃ প্রয়োজন?"
+  },
+  "explanation": {
+    "en": "w = SVM / 1000 = (0.5 × 200 × 106) / 1000 = 10.6 g.",
+    "bn": "w = SVM / 1000 = (0.5 × 200 × 106) / 1000 = 10.6 g।"
+  },
+  "options": [
+    {
+      "option_id": "ch06-practice-mcq-molarity-semimolar-na2co3-a",
+      "text": {
+        "en": "5.3 g",
+        "bn": "5.3 g"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-molarity-semimolar-na2co3-b",
+      "text": {
+        "en": "10.6 g",
+        "bn": "10.6 g"
+      },
+      "explanation": {
+        "en": "w = SVM / 1000 = (0.5 × 200 × 106) / 1000 = 10.6 g.",
+        "bn": "w = SVM / 1000 = (0.5 × 200 × 106) / 1000 = 10.6 g।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-molarity-semimolar-na2co3-c",
+      "text": {
+        "en": "21.2 g",
+        "bn": "21.2 g"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    },
+    {
+      "option_id": "ch06-practice-mcq-molarity-semimolar-na2co3-d",
+      "text": {
+        "en": "2.65 g",
+        "bn": "2.65 g"
+      },
+      "explanation": {
+        "en": "Incorrect option.",
+        "bn": "সঠিক নয়।"
+      }
+    }
+  ],
+  "correct_answer": "ch06-practice-mcq-molarity-semimolar-na2co3-b"
+}

@@ -1,0 +1,73 @@
+{
+  "content_id": "content-mole-mole-and-molecular-formula-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "Mole and Molecular Formula",
+  "title_bn": "মোল এবং আণবিক সংকেত",
+  "content_en": {
+    "definition": "Expressing the molecular mass obtained from a molecular formula in grams defines 1 gram molecular mass (1 mole) of that compound.",
+    "explanation": [
+      "From the molecular formula H₂O (molecular mass = 18), we know: (1) Name is water; (2) Formula of 1 molecule and 1 mole is H₂O.",
+      "(3) 1 molecule contains 2 H atoms and 1 O atom; 1 mole contains 2 mol H atoms (2 g) and 1 mol O atoms (16 g), totaling 18 g.",
+      "(4) 1 mol H₂O contains 1.20 × 10²⁴ H atoms, 6.023 × 10²³ O atoms, and 6.023 × 10²³ H₂O molecules."
+    ],
+    "examples": [
+      {
+        "example": "1 mol H₂O breakdown",
+        "explanation": "18 g total = 2 g H (1.20 × 10²⁴ atoms) + 16 g O (6.023 × 10²³ atoms)."
+      }
+    ],
+    "summary": "A molecular formula links atomic counts with molar ratios and gram masses.",
+    "sections": [
+      {
+        "id": "mole-and-molecular-formula",
+        "title": "Mole and Molecular Formula",
+        "paragraphs": [
+          "From the molecular formula H₂O (molecular mass = 18), we know: (1) Name is water; (2) Formula of 1 molecule and 1 mole is H₂O.",
+          "(3) 1 molecule contains 2 H atoms and 1 O atom; 1 mole contains 2 mol H atoms (2 g) and 1 mol O atoms (16 g), totaling 18 g.",
+          "(4) 1 mol H₂O contains 1.20 × 10²⁴ H atoms, 6.023 × 10²³ O atoms, and 6.023 × 10²³ H₂O molecules."
+        ]
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "কোনো পদার্থের আণবিক সংকেত থেকে প্রাপ্ত আণবিক ভরকে গ্রামে প্রকাশ করলে তাকে ১ গ্রাম আণবিক ভর বা ১ মোল বলে।",
+    "explanation": [
+      "H₂O (আণবিক ভর = 18) আণবিক সংকেত থেকে জানা যায়: (১) নাম পানি; (২) ১ অণু ও ১ মোল পানির সংকেত H₂O।",
+      "(৩) ১ অণুতে ২টি H ও ১টি O পরমাণু আছে; ১ মোল H₂O অণুতে ২ মোল H পরমাণু (2 g) ও ১ মোল O পরমাণু (16 g) মিলে মোট 18 g।",
+      "(৪) ১ মোল H₂O অণুতে H পরমাণু 1.20 × 10²⁴ টি, O পরমাণু 6.023 × 10²³ টি এবং H₂O অণু 6.023 × 10²³ টি।"
+    ],
+    "examples": [
+      {
+        "example": "১ মোল H₂O-এর বিশ্লেষণ",
+        "explanation": "মোট 18 g = 2 g H + 16 g O।"
+      }
+    ],
+    "summary": "আণবিক সংকেত থেকে অণু-পরমাণুর সংখ্যা, মোল অনুপাত ও গ্রাম ভরের হিসাব পাওয়া যায়।",
+    "sections": [
+      {
+        "id": "mole-and-molecular-formula",
+        "title": "মোল এবং আণবিক সংকেত",
+        "paragraphs": [
+          "H₂O (আণবিক ভর = 18) আণবিক সংকেত থেকে জানা যায়: (১) নাম পানি; (২) ১ অণু ও ১ মোল পানির সংকেত H₂O।",
+          "(৩) ১ অণুতে ২টি H ও ১টি O পরমাণু আছে; ১ মোল H₂O অণুতে ২ মোল H পরমাণু (2 g) ও ১ মোল O পরমাণু (16 g) মিলে মোট 18 g।",
+          "(৪) ১ মোল H₂O অণুতে H পরমাণু 1.20 × 10²⁴ টি, O পরমাণু 6.023 × 10²³ টি এবং H₂O অণু 6.023 × 10²³ টি।"
+        ]
+      }
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 111–115."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 111–115."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

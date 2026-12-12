@@ -1,0 +1,53 @@
+{
+  "element_id": "element-082",
+  "atomic_number": 82,
+  "symbol": "Pb",
+  "name_en": "Lead",
+  "name_bn": "সীসা",
+  "group": 14,
+  "period": 6,
+  "block": "p",
+  "element_category": "post_transition_metal",
+  "standard_atomic_weight": {
+    "status": "interval",
+    "lower": "206.14",
+    "upper": "207.94"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Xe] 4f14 5d10 6s2 6p2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    4
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for standard atomic weight."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-lead-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW standard atomic weight is an interval: [206.14, 207.94].",
+    "Scientific record requires review before publication."
+  ]
+}

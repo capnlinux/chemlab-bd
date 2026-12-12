@@ -1,0 +1,37 @@
+{
+  "question_id": "ch02-practice-short-answer-constant-melting-temperature",
+  "topic_ids": [
+    "topic-states-of-matter-001",
+    "topic-states-of-matter-001-bengali"
+  ],
+  "question_type": "short_answer",
+  "difficulty": "medium",
+  "question_origin": "original_practice",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 28
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 28
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "question_text": {
+    "en": "Why does temperature stay constant at 0°C while ice is melting even when heated continuously?",
+    "bn": "বরফে তাপ দেওয়া সত্ত্বেও গলনের সময় তাপমাত্রা 0°C-এ স্থির থাকে কেন?"
+  },
+  "explanation": {
+    "en": "Supplied heat acts as latent heat of fusion to break intermolecular bonds.",
+    "bn": "প্রদত্ত তাপ গলনের সুপ্ততাপ হিসেবে আন্তঃআণবিক আকর্ষণ বল ভাঙতে ব্যয় হয়।"
+  },
+  "model_answer": {
+    "en": "During melting at 0°C, supplied heat energy is used completely as latent heat of fusion to overcome intermolecular attractions in solid ice rather than increasing kinetic energy, keeping the temperature constant.",
+    "bn": "0°C-এ গলনের সময় প্রদত্ত তাপ গতিশক্তি না বাড়িয়ে গলনের সুপ্ততাপ হিসেবে বরফের আন্তঃআণবিক আকর্ষণ বল ভাঙতে ব্যয় হয়; তাই তাপমাত্রা স্থির থাকে।"
+  },
+  "suggested_marks": 2
+}

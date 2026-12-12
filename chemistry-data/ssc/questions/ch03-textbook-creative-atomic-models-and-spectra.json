@@ -1,0 +1,97 @@
+{
+  "question_id": "ch03-textbook-creative-atomic-models-and-spectra",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-005",
+    "topic-chemistry-fundamentals-005-bengali"
+  ],
+  "question_type": "creative",
+  "question_text": {
+    "en": "Answer the questions based on the two scenarios in the stem.",
+    "bn": "উদ্দীপকের দুটি দৃশ্যকল্পের আলোকে প্রশ্নগুলোর উত্তর দাও।"
+  },
+  "explanation": {
+    "en": "The stem assesses atomic number, electrical neutrality, the limitation of Rutherford's model, Bohr's energy levels and atomic spectra.",
+    "bn": "উদ্দীপকটি পারমাণবিক সংখ্যা, তড়িৎ নিরপেক্ষতা, রাদারফোর্ড মডেলের সীমাবদ্ধতা, বোরের শক্তিস্তর ও পারমাণবিক বর্ণালি যাচাই করে।"
+  },
+  "difficulty": "medium",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 58,
+      "notes": "The original diagrams are described in text; the source diagrams are not embedded in this question record."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 58,
+      "notes": "The original diagrams are described in text; the source diagrams are not embedded in this question record."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "related_topic_ids": [
+    "topic-chemistry-fundamentals-004",
+    "topic-chemistry-fundamentals-004-bengali"
+  ],
+  "scenario": {
+    "en": "Two diagrams are described. Scenario 1 shows an electron spiralling towards the nucleus. Scenario 2 shows an electron transition between the n = 1 and n = 3 energy levels, accompanied by radiation with energy change ΔE = hν.",
+    "bn": "দুটি চিত্রের বর্ণনা দেওয়া হলো। দৃশ্যকল্প ১-এ একটি ইলেকট্রনকে নিউক্লিয়াসের দিকে সর্পিল পথে অগ্রসর হতে দেখা যায়। দৃশ্যকল্প ২-এ n = ১ ও n = ৩ শক্তিস্তরের মধ্যে ইলেকট্রনের স্থানান্তর এবং ΔE = hν শক্তির বিকিরণ দেখানো হয়েছে।"
+  },
+  "subquestions": [
+    {
+      "label": "a",
+      "question_text": {
+        "en": "What is the atomic number?",
+        "bn": "পারমাণবিক সংখ্যা কাকে বলে?"
+      },
+      "model_answer": {
+        "en": "The atomic number is the number of protons in the nucleus of an atom.",
+        "bn": "কোনো পরমাণুর নিউক্লিয়াসে প্রোটনের সংখ্যাই পারমাণবিক সংখ্যা।"
+      },
+      "suggested_marks": 1
+    },
+    {
+      "label": "b",
+      "question_text": {
+        "en": "Why is an atom electrically neutral? Explain.",
+        "bn": "পরমাণু চার্জ নিরপেক্ষ কেন? ব্যাখ্যা করো।"
+      },
+      "model_answer": {
+        "en": "A neutral atom has equal numbers of positively charged protons and negatively charged electrons, so their charges balance.",
+        "bn": "একটি নিরপেক্ষ পরমাণুতে ধনাত্মক প্রোটন ও ঋণাত্মক ইলেকট্রনের সংখ্যা সমান থাকে। ফলে তাদের মোট চার্জ পরস্পরকে প্রশমিত করে।"
+      },
+      "suggested_marks": 2
+    },
+    {
+      "label": "c",
+      "question_text": {
+        "en": "Which atomic model's limitation is shown in Scenario 1? Explain.",
+        "bn": "দৃশ্যকল্প ১ পরমাণুর কোন মডেলের সীমাবদ্ধতা নির্দেশ করে? ব্যাখ্যা করো।"
+      },
+      "model_answer": {
+        "en": "It illustrates a limitation of Rutherford's model. According to classical electromagnetic theory, an accelerating charged electron should radiate energy and spiral towards the nucleus; the model could not explain atomic stability.",
+        "bn": "এটি রাদারফোর্ডের পরমাণু মডেলের একটি সীমাবদ্ধতা নির্দেশ করে। ধ্রুপদি তড়িৎচুম্বকীয় তত্ত্ব অনুযায়ী ত্বরণপ্রাপ্ত চার্জযুক্ত ইলেকট্রনের শক্তি বিকিরণ করে নিউক্লিয়াসের দিকে সর্পিল পথে এগিয়ে যাওয়ার কথা; এই মডেল পরমাণুর স্থায়িত্ব ব্যাখ্যা করতে পারেনি।"
+      },
+      "suggested_marks": 3
+    },
+    {
+      "label": "d",
+      "question_text": {
+        "en": "Which scenario can explain atomic spectra? Analyse.",
+        "bn": "কোন দৃশ্যকল্পের সাহায্যে পারমাণবিক বর্ণালি ব্যাখ্যা করা যায়? বিশ্লেষণ করো।"
+      },
+      "model_answer": {
+        "en": "Scenario 2 represents Bohr's quantized energy levels. An electron absorbs or emits a photon when it moves between allowed energy levels. The photon energy equals the energy difference, ΔE = hν; discrete transitions produce discrete spectral lines.",
+        "bn": "দৃশ্যকল্প ২ বোরের নির্দিষ্ট শক্তিস্তরের ধারণা প্রকাশ করে। ইলেকট্রন অনুমোদিত শক্তিস্তরের মধ্যে স্থানান্তরিত হলে ফোটন শোষণ বা নিঃসরণ করে। ফোটনের শক্তি দুই স্তরের শক্তির পার্থক্যের সমান, ΔE = hν। নির্দিষ্ট শক্তি পরিবর্তনের কারণে বর্ণালিতে বিচ্ছিন্ন রেখা দেখা যায়।"
+      },
+      "suggested_marks": 4
+    }
+  ],
+  "model_answer": {
+    "en": "Use the four subquestion model answers as the marking guide.",
+    "bn": "চারটি উপপ্রশ্নের আদর্শ উত্তরকে মূল্যায়নের নির্দেশিকা হিসেবে ব্যবহার করো।"
+  },
+  "suggested_marks": 10
+}

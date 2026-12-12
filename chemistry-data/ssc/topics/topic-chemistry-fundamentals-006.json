@@ -1,0 +1,39 @@
+{
+  "title_en": "Isotopes and Atomic Mass",
+  "title_bn": "আইসোটোপ ও পারমাণবিক ভর",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Define atomic number and mass number and distinguish between them.",
+    "Calculate neutron number from mass number and atomic number.",
+    "Define isotopes and identify isotopes using nuclide notation.",
+    "Compare isotopes of an element by their proton and neutron numbers.",
+    "Explain why isotopes generally have similar chemical properties but may differ in physical and nuclear properties.",
+    "Distinguish stable isotopes from radioactive isotopes.",
+    "Explain isotopic mass, natural abundance and average atomic mass.",
+    "Calculate average atomic mass using isotopic masses and fractional abundances."
+  ],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-isotopes-atomic-mass-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 3: Structure of Matter."
+    },
+    {
+      "source_id": "src-openstax-chemistry-2e-isotopes-atomic-mass-2019",
+      "reference_role": "supporting_source",
+      "notes": "OpenStax Chemistry 2e, Section 2.3. Supports isotope notation, atomic and mass numbers, isotopic mass, natural abundance and average atomic mass."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "concept_id": "concept-isotopes-atomic-mass-001",
+  "topic_id": "topic-chemistry-fundamentals-006",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-003",
+  "prerequisites": [
+    "topic-chemistry-fundamentals-005"
+  ]
+}

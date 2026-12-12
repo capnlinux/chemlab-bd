@@ -1,0 +1,35 @@
+{
+  "topic_id": "topic-mole-percentage-yield-and-practicals-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-006",
+  "concept_id": "concept-mole-percentage-yield-and-practicals-001",
+  "title_en": "Percentage Yield and Laboratory Practicals",
+  "title_bn": "উৎপাদের শতকরা পরিমাণ ও ব্যবহারিক পরীক্ষণ",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "Percentage yield compares actual yield to theoretical yield, alongside preparing 0.1 M Na₂CO₃ and finding water of crystallization in CuSO₄·5H₂O."
+  ],
+  "prerequisites": [],
+  "content_status": "complete",
+  "learning_content_ids": [
+    "content-mole-percentage-yield-and-practicals-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 109–141."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 109–141."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [
+    "experiment-mole-001",
+    "experiment-mole-002"
+  ],
+  "question_ids": []
+}

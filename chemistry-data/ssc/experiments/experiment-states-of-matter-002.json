@@ -1,0 +1,140 @@
+{
+  "experiment_id": "experiment-states-of-matter-002",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-002",
+  "sequence": 2,
+  "experiment_type": "diffusion",
+  "title_en": "Diffusion of a blue liquid in water",
+  "title_bn": "পানিতে নীল তরলের ব্যাপন",
+  "textbook_pages": {
+    "start": 22,
+    "end": 22
+  },
+  "content_en": {
+    "purpose": "To observe how a liquid spreads through another liquid and compare this with the diffusion of a solid in water.",
+    "scientific_principle": [
+      "Diffusion is the spontaneous spreading of particles from a region of higher concentration to a region of lower concentration.",
+      "In this demonstration, particles from a blue liquid spread through water and gradually distribute throughout the beaker.",
+      "The textbook compares this process with solid potassium permanganate diffusing in water. Under the described conditions, the liquid spreads in less time.",
+      "The textbook also notes that increasing temperature increases the rate of diffusion."
+    ],
+    "apparatus": [
+      {
+        "name": "Beaker",
+        "purpose": "Represents the container holding the water."
+      },
+      {
+        "name": "Pure water",
+        "purpose": "Acts as the liquid medium through which the blue liquid spreads."
+      },
+      {
+        "name": "Blue liquid",
+        "purpose": "Provides the visible colour used to observe diffusion. The textbook does not identify its chemical composition."
+      }
+    ],
+    "method": [
+      "The textbook describes pure water in a beaker at room temperature.",
+      "A small amount of an unspecified blue liquid is represented as entering the water.",
+      "Observe how the blue colour spreads from its initial concentrated region through the water.",
+      "Compare this observation with the earlier demonstration of solid potassium permanganate diffusing in water."
+    ],
+    "observation": {
+      "description": "Within a short time, the blue colour spreads through the water and becomes distributed throughout the beaker.",
+      "comparison": [
+        {
+          "condition": "Blue liquid spreading through water",
+          "result": "The blue colour spreads through the water in a relatively short time."
+        },
+        {
+          "condition": "Solid potassium permanganate spreading through water",
+          "result": "The textbook describes this process as taking longer under the compared conditions."
+        }
+      ]
+    },
+    "scientific_explanation": [
+      "Particles from the blue liquid move through the water, causing the colour to spread.",
+      "The textbook uses the comparison with potassium permanganate to illustrate that the observed diffusion time can differ between a liquid spreading through a liquid and a solid spreading through a liquid.",
+      "The textbook states that heat increases the rate of diffusion. This experiment's virtual model does not measure or calculate that rate.",
+      "The animation is qualitative; its speed is not a measured experimental time."
+    ],
+    "conclusion": "The blue liquid spreads through water by diffusion. The textbook describes this diffusion as taking less time than the diffusion of solid potassium permanganate in water under the compared conditions.",
+    "safety": [
+      "This is a virtual educational demonstration, not an instruction for a home experiment.",
+      "The textbook does not identify the chemical composition of the blue liquid; the simulation therefore does not assign it an invented chemical identity.",
+      "The simulation does not specify chemical quantities, concentrations or laboratory handling procedures."
+    ]
+  },
+  "content_bn": {
+    "purpose": "একটি তরল কীভাবে অন্য একটি তরলের মধ্যে ছড়িয়ে পড়ে তা পর্যবেক্ষণ করা এবং পানিতে কঠিন পদার্থের ব্যাপনের সঙ্গে তুলনা করা।",
+    "scientific_principle": [
+      "কোনো পদার্থের কণা বেশি ঘনত্বের স্থান থেকে কম ঘনত্বের স্থানে স্বতঃস্ফূর্তভাবে ছড়িয়ে পড়ার প্রক্রিয়াকে ব্যাপন বলে।",
+      "এই প্রদর্শনীতে নীল তরলের কণাগুলো পানির মধ্যে ছড়িয়ে পড়ে এবং ধীরে ধীরে বীকারের পানিতে বিস্তৃত হয়।",
+      "পাঠ্যবইয়ে এই প্রক্রিয়ার সঙ্গে পানিতে কঠিন পটাশিয়াম পারম্যাঙ্গানেটের ব্যাপনের তুলনা করা হয়েছে। বর্ণিত অবস্থায় নীল তরলটি কম সময়ে ছড়িয়ে পড়ে।",
+      "পাঠ্যবইয়ে আরও বলা হয়েছে, তাপমাত্রা বৃদ্ধি পেলে ব্যাপনের হার বৃদ্ধি পায়।"
+    ],
+    "apparatus": [
+      {
+        "name": "বীকার",
+        "purpose": "পানি রাখার পাত্র হিসেবে ব্যবহৃত হয়।"
+      },
+      {
+        "name": "বিশুদ্ধ পানি",
+        "purpose": "যে তরল মাধ্যমে নীল তরলটি ছড়িয়ে পড়ে।"
+      },
+      {
+        "name": "নীল তরল",
+        "purpose": "ব্যাপন পর্যবেক্ষণের জন্য দৃশ্যমান রং প্রদান করে। পাঠ্যবইয়ে এর রাসায়নিক গঠন উল্লেখ করা হয়নি।"
+      }
+    ],
+    "method": [
+      "পাঠ্যবইয়ে কক্ষ তাপমাত্রায় একটি বীকারে বিশুদ্ধ পানি রাখার কথা বলা হয়েছে।",
+      "পানিতে অল্প পরিমাণ নীল তরল প্রবেশ করছে—ভার্চুয়াল মডেলে তা দেখানো হয়।",
+      "নীল রং প্রথমে যেখানে ঘনীভূত থাকে, সেখান থেকে কীভাবে পানির মধ্যে ছড়িয়ে পড়ে তা পর্যবেক্ষণ করো।",
+      "এই পর্যবেক্ষণের সঙ্গে পানিতে কঠিন পটাশিয়াম পারম্যাঙ্গানেটের ব্যাপনের তুলনা করো।"
+    ],
+    "observation": {
+      "description": "অল্প সময়ের মধ্যে নীল রং পানির মধ্যে ছড়িয়ে পড়ে এবং বীকারের পানিতে বিস্তৃত হয়।",
+      "comparison": [
+        {
+          "condition": "পানিতে নীল তরলের ব্যাপন",
+          "result": "নীল রং তুলনামূলকভাবে অল্প সময়ে পানির মধ্যে ছড়িয়ে পড়ে।"
+        },
+        {
+          "condition": "পানিতে কঠিন পটাশিয়াম পারম্যাঙ্গানেটের ব্যাপন",
+          "result": "পাঠ্যবইয়ের বর্ণনা অনুযায়ী, তুলনামূলক অবস্থায় এই প্রক্রিয়ায় বেশি সময় লাগে।"
+        }
+      ]
+    },
+    "scientific_explanation": [
+      "নীল তরলের কণাগুলো পানির মধ্যে চলাচল করে বলে নীল রং ছড়িয়ে পড়ে।",
+      "পটাশিয়াম পারম্যাঙ্গানেটের সঙ্গে তুলনা করে পাঠ্যবই দেখিয়েছে যে তরলের মাধ্যমে তরলের ব্যাপন এবং তরলের মাধ্যমে কঠিন পদার্থের ব্যাপনে পর্যবেক্ষিত সময় ভিন্ন হতে পারে।",
+      "পাঠ্যবইয়ে বলা হয়েছে, তাপ প্রয়োগ করলে ব্যাপনের হার বৃদ্ধি পায়। এই ভার্চুয়াল মডেলে ব্যাপনের হার পরিমাপ বা গণনা করা হয় না।",
+      "অ্যানিমেশনের গতি ধারণাগত; এটি বাস্তব পরীক্ষায় পরিমাপ করা সময় নয়।"
+    ],
+    "conclusion": "নীল তরল পানির মধ্যে ছড়িয়ে পড়ার মাধ্যমে ব্যাপন ঘটে। তুলনামূলক অবস্থায় পানিতে কঠিন পটাশিয়াম পারম্যাঙ্গানেটের ব্যাপনের চেয়ে নীল তরলের ব্যাপনে কম সময় লাগে বলে পাঠ্যবইয়ে উল্লেখ করা হয়েছে।",
+    "safety": [
+      "এটি শিক্ষামূলক ভার্চুয়াল প্রদর্শনী; বাড়িতে পরীক্ষা করার নির্দেশনা নয়।",
+      "পাঠ্যবইয়ে নীল তরলের রাসায়নিক গঠন উল্লেখ করা হয়নি। তাই সিমুলেশনে এর কোনো অনুমাননির্ভর রাসায়নিক পরিচয় দেওয়া হয়নি।",
+      "সিমুলেশনে রাসায়নিকের পরিমাণ, ঘনত্ব বা পরীক্ষাগারে ব্যবহারের পদ্ধতি দেখানো হয় না।"
+    ]
+  },
+  "simulation": {
+    "simulation_id": "blue-liquid-diffusion",
+    "component": "BlueLiquidSimulation",
+    "mode": "qualitative",
+    "status": "existing"
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, English Version, Chapter 2, printed page 22. Used for experiment coverage and fact verification."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 2, printed page 22. Used for experiment coverage and fact verification."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

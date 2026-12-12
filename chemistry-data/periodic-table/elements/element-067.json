@@ -1,0 +1,53 @@
+{
+  "element_id": "element-067",
+  "atomic_number": 67,
+  "symbol": "Ho",
+  "name_en": "Holmium",
+  "name_bn": "হলমিয়াম",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "element_category": "lanthanoid",
+  "standard_atomic_weight": {
+    "status": "single_value",
+    "value": "164.930329"
+  },
+  "electron_configuration": {
+    "state": "ground_state_neutral_atom",
+    "notation": "noble_gas_shorthand",
+    "value": "[Xe] 4f11 6s2"
+  },
+  "shell_distribution": [
+    2,
+    8,
+    18,
+    29,
+    8,
+    2
+  ],
+  "source_references": [
+    {
+      "source_id": "src-ciaaw-standard-atomic-weights-2024",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for standard atomic weight and its uncertainty."
+    },
+    {
+      "source_id": "src-nist-atomic-electron-configurations",
+      "reference_role": "scientific_clarification",
+      "notes": "Source for neutral ground-state electron configuration."
+    },
+    {
+      "source_id": "src-rsc-holmium-element",
+      "reference_role": "supporting_source",
+      "notes": "Source for element identity, periodic-table position and element information."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "notes": [
+    "Bengali name is provisional and requires verification against the relevant NCTB textbook.",
+    "CIAAW reports 164.930329, uncertainty ±0.000005.",
+    "RSC identifies this element's group as Lanthanides rather than assigning a numerical group; group is therefore null in this record.",
+    "Scientific record requires review before publication."
+  ]
+}

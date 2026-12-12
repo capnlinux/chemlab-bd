@@ -1,0 +1,20 @@
+{
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-002",
+  "curriculum_id": "nctb-ssc-chemistry-2026-bengali",
+  "chapter_number": 2,
+  "title_en": "States of Matter",
+  "title_bn": "পদার্থের অবস্থা",
+  "textbook_page_start": 17,
+  "textbook_page_end": 34,
+  "content_status": "in_development",
+  "topic_ids": [
+    "topic-states-of-matter-001-bengali"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "Chapter title and printed page range."
+    }
+  ]
+}
