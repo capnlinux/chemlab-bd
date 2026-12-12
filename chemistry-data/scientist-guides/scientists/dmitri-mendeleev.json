@@ -1,0 +1,114 @@
+{
+  "scientist_id": "dmitri-mendeleev",
+  "name_en": "Dmitri Ivanovich Mendeleev",
+  "name_bn": "দিমিত্রি ইভানোভিচ মেন্ডেলিভ",
+  "introduction_en": "The Russian chemist best known for developing a periodic system that organized known elements and helped predict elements not yet discovered.",
+  "introduction_bn": "পরিচিত মৌলগুলোকে পর্যায়ক্রমিকভাবে সাজানো এবং তখনো আবিষ্কৃত না হওয়া মৌলের বৈশিষ্ট্য সম্পর্কে পূর্বাভাস দেওয়ার জন্য পরিচিত রুশ রসায়নবিদ।",
+  "birth": {
+    "year": 1834,
+    "date": null,
+    "precision": "year",
+    "is_approximate": false,
+    "range_start_year": null,
+    "range_end_year": null,
+    "notes_en": "",
+    "notes_bn": ""
+  },
+  "death": {
+    "year": 1907,
+    "date": null,
+    "precision": "year",
+    "is_approximate": false,
+    "range_start_year": null,
+    "range_end_year": null,
+    "notes_en": "",
+    "notes_bn": ""
+  },
+  "biography": {
+    "early_life": {
+      "en": "Mendeleev was born in 1834 in Tobolsk, Siberia, in the Russian Empire. He was one of many children in his family.",
+      "bn": "মেন্ডেলিভ ১৮৩৪ সালে রুশ সাম্রাজ্যের সাইবেরিয়ার তোবলস্কে জন্মগ্রহণ করেন। তিনি পরিবারের অনেক সন্তানের একজন ছিলেন।"
+    },
+    "education_and_career": {
+      "en": "He studied science in Saint Petersburg and pursued a career in teaching and chemistry. His work as a teacher and author of chemistry texts informed his efforts to organize chemical knowledge.",
+      "bn": "তিনি সেন্ট পিটার্সবার্গে বিজ্ঞান অধ্যয়ন করেন এবং শিক্ষকতা ও রসায়নচর্চায় কর্মজীবন গড়ে তোলেন। শিক্ষকতা এবং রসায়নের পাঠ্যবই রচনার অভিজ্ঞতা রাসায়নিক জ্ঞানকে সুশৃঙ্খল করার কাজে তাঁকে সহায়তা করে।"
+    },
+    "historical_context": {
+      "en": "During the nineteenth century, chemists had identified many elements but lacked a widely accepted system that clearly organized their relationships and recurring properties.",
+      "bn": "উনবিংশ শতকে রসায়নবিদেরা বহু মৌল শনাক্ত করেছিলেন, কিন্তু মৌলগুলোর পারস্পরিক সম্পর্ক ও পুনরাবৃত্ত ধর্ম স্পষ্টভাবে সাজানোর জন্য সর্বজনস্বীকৃত পদ্ধতি তখনো গড়ে ওঠেনি।"
+    },
+    "scientific_work": {
+      "en": "In 1869 Mendeleev presented a periodic system that arranged elements largely by atomic weight and grouped elements with similar properties. He left gaps and used the pattern to predict properties of elements not yet known.",
+      "bn": "১৮৬৯ সালে মেন্ডেলিভ একটি পর্যায়ক্রমিক ব্যবস্থা উপস্থাপন করেন, যেখানে মৌলগুলোকে প্রধানত পারমাণবিক ভর অনুসারে সাজানো হয় এবং অনুরূপ ধর্মের মৌলগুলোকে একই গোষ্ঠীতে রাখা হয়। তিনি কিছু স্থান খালি রাখেন এবং সেই বিন্যাস ব্যবহার করে তখনো অজানা মৌলের ধর্ম সম্পর্কে পূর্বাভাস দেন।"
+    },
+    "later_life_and_legacy": {
+      "en": "The later discovery of elements whose properties matched several of his predictions strengthened the value of the periodic system. The modern periodic table is based on atomic number, not simply Mendeleev's original arrangement by atomic weight.",
+      "bn": "পরবর্তী সময়ে তাঁর কয়েকটি পূর্বাভাসের সঙ্গে মিলে যায় এমন মৌল আবিষ্কৃত হওয়ায় পর্যায়ক্রমিক ব্যবস্থার গুরুত্ব বৃদ্ধি পায়। আধুনিক পর্যায় সারণি পারমাণবিক সংখ্যার ভিত্তিতে সাজানো; এটি শুধু পারমাণবিক ভরের ভিত্তিতে করা মেন্ডেলিভের প্রাথমিক বিন্যাস নয়।"
+    }
+  },
+  "contributions": [
+    {
+      "contribution_id": "periodic-system",
+      "title_en": "Development of the periodic system",
+      "title_bn": "পর্যায়ক্রমিক ব্যবস্থার বিকাশ",
+      "description_en": "In 1869 Mendeleev published a periodic arrangement of elements that highlighted recurring chemical properties. He used gaps in the arrangement to predict properties of some undiscovered elements.",
+      "description_bn": "১৮৬৯ সালে মেন্ডেলিভ মৌলগুলোর একটি পর্যায়ক্রমিক বিন্যাস প্রকাশ করেন, যা রাসায়নিক ধর্মের পুনরাবৃত্তি তুলে ধরে। বিন্যাসে খালি স্থান রেখে তিনি কয়েকটি অনাবিষ্কৃত মৌলের ধর্ম সম্পর্কে পূর্বাভাস দেন।",
+      "date": {
+        "year": 1869,
+        "date": null,
+        "precision": "year",
+        "is_approximate": false,
+        "range_start_year": null,
+        "range_end_year": null,
+        "notes_en": "",
+        "notes_bn": ""
+      }
+    }
+  ],
+  "chemistry_significance": {
+    "en": "The periodic system helps chemists organize elements, compare their properties and recognize patterns. Mendeleev's work demonstrated the explanatory and predictive power of a scientific classification system.",
+    "bn": "পর্যায় সারণি রসায়নবিদদের মৌলগুলো সাজাতে, তাদের ধর্ম তুলনা করতে এবং নিয়মিত প্রবণতা শনাক্ত করতে সাহায্য করে। মেন্ডেলিভের কাজ বৈজ্ঞানিক শ্রেণিবিন্যাসের ব্যাখ্যামূলক ও পূর্বাভাস দেওয়ার ক্ষমতা দেখিয়েছে।"
+  },
+  "teaching_specialties": [
+    {
+      "specialty_id": "periodic-table",
+      "role": "primary",
+      "title_en": "Periodic Table",
+      "title_bn": "পর্যায় সারণি",
+      "description_en": "Explains the historical development of the periodic table, periodic patterns and the organization of elements.",
+      "description_bn": "পর্যায় সারণির ঐতিহাসিক বিকাশ, পর্যায়বৃত্ত ধর্ম এবং মৌলগুলোর বিন্যাস ব্যাখ্যা করে।",
+      "concept_ids": [
+        "concept-periodic-table-001"
+      ]
+    }
+  ],
+  "concept_ids": [
+    "concept-periodic-table-001"
+  ],
+  "interesting_facts": [
+    {
+      "fact_id": "predicted-elements",
+      "fact_en": "Mendeleev left gaps in his periodic system for elements he believed had not yet been discovered.",
+      "fact_bn": "মেন্ডেলিভ তাঁর পর্যায় সারণিতে এমন কিছু মৌলের জন্য খালি স্থান রেখেছিলেন, যেগুলো তখনো আবিষ্কৃত হয়নি বলে তিনি মনে করেছিলেন।"
+    },
+    {
+      "fact_id": "modern-order",
+      "fact_en": "The modern periodic table is ordered by atomic number, a principle established after Mendeleev's original system.",
+      "fact_bn": "আধুনিক পর্যায় সারণি পারমাণবিক সংখ্যার ভিত্তিতে সাজানো; এই নীতি মেন্ডেলিভের মূল ব্যবস্থার পরে প্রতিষ্ঠিত হয়।"
+    }
+  ],
+  "historical_accuracy_notes": {
+    "en": "Mendeleev made a highly influential periodic system, but he was not the only scientist who contributed to the development of periodic classification. His 1869 arrangement relied largely on atomic weights; the modern table is ordered by atomic number.",
+    "bn": "মেন্ডেলিভ অত্যন্ত প্রভাবশালী একটি পর্যায়ক্রমিক ব্যবস্থা তৈরি করেন, তবে পর্যায়ক্রমিক শ্রেণিবিন্যাসের বিকাশে তিনি একমাত্র অবদানকারী ছিলেন না। তাঁর ১৮৬৯ সালের বিন্যাস প্রধানত পারমাণবিক ভরের ওপর নির্ভরশীল ছিল; আধুনিক পর্যায় সারণি পারমাণবিক সংখ্যার ভিত্তিতে সাজানো।"
+  },
+  "source_references": [
+    {
+      "source_id": "src-rsc-mendeleev-periodic-table",
+      "reference_role": "historical_reference",
+      "notes": "Historical development of the periodic table and Mendeleev's 1869 system."
+    }
+  ],
+  "record_type": "scientist_guide",
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

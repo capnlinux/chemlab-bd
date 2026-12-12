@@ -1,0 +1,133 @@
+{
+  "scientist_id": "john-dalton",
+  "name_en": "John Dalton",
+  "name_bn": "জন ডাল্টন",
+  "introduction_en": "An English chemist and natural philosopher whose atomic theory helped establish a systematic explanation of matter and chemical combination.",
+  "introduction_bn": "একজন ইংরেজ রসায়নবিদ ও প্রাকৃতিক দার্শনিক, যাঁর পরমাণু তত্ত্ব পদার্থ ও রাসায়নিক সংযোজনের একটি সুশৃঙ্খল ব্যাখ্যা গড়ে তুলতে সাহায্য করে।",
+  "birth": {
+    "year": 1766,
+    "date": null,
+    "precision": "year",
+    "is_approximate": false,
+    "range_start_year": null,
+    "range_end_year": null,
+    "notes_en": "",
+    "notes_bn": ""
+  },
+  "death": {
+    "year": 1844,
+    "date": null,
+    "precision": "year",
+    "is_approximate": false,
+    "range_start_year": null,
+    "range_end_year": null,
+    "notes_en": "",
+    "notes_bn": ""
+  },
+  "biography": {
+    "early_life": {
+      "en": "John Dalton was born in 1766 in Eaglesfield, Cumberland, England, into a Quaker family. His early life was shaped by a modest community and a strong emphasis on learning.",
+      "bn": "জন ডাল্টন ১৭৬৬ সালে ইংল্যান্ডের কাম্বারল্যান্ডের ঈগলসফিল্ডে একটি কোয়েকার পরিবারে জন্মগ্রহণ করেন। তাঁর শৈশব একটি সাধারণ সমাজ ও শিক্ষার প্রতি গুরুত্বের মধ্যে অতিবাহিত হয়।"
+    },
+    "education_and_career": {
+      "en": "Dalton became a teacher while still young and later taught in Manchester. He developed a broad scientific interest, including meteorology and the properties of gases.",
+      "bn": "ডাল্টন অল্প বয়সেই শিক্ষকতা শুরু করেন এবং পরে ম্যানচেস্টারে পড়ান। আবহাওয়াবিজ্ঞান ও গ্যাসের ধর্মসহ বিভিন্ন বৈজ্ঞানিক বিষয়ে তাঁর আগ্রহ গড়ে ওঠে।"
+    },
+    "historical_context": {
+      "en": "At the beginning of the nineteenth century, chemists were seeking explanations for why substances combine in consistent mass proportions. Quantitative measurements were increasingly important to chemical research.",
+      "bn": "উনবিংশ শতকের শুরুতে রসায়নবিদেরা অনুসন্ধান করছিলেন কেন পদার্থ নির্দিষ্ট ভর-অনুপাতে যুক্ত হয়। রাসায়নিক গবেষণায় পরিমাণগত পরিমাপ ক্রমশ গুরুত্বপূর্ণ হয়ে উঠছিল।"
+    },
+    "scientific_work": {
+      "en": "Dalton developed an atomic theory in which matter consists of atoms and chemical compounds form through combinations of atoms in simple numerical ratios. He also investigated gases and formulated the law of partial pressures.",
+      "bn": "ডাল্টন এমন একটি পরমাণু তত্ত্ব গড়ে তোলেন, যেখানে পদার্থকে পরমাণু দিয়ে গঠিত বলা হয় এবং সরল সংখ্যাগত অনুপাতে পরমাণুর সংযোজনে রাসায়নিক যৌগ তৈরি হয়। তিনি গ্যাস নিয়েও গবেষণা করেন এবং আংশিক চাপের সূত্র প্রণয়ন করেন।"
+    },
+    "later_life_and_legacy": {
+      "en": "Dalton's atomic theory became a foundation for nineteenth-century chemistry. Some details of his original model were later revised as scientists discovered subatomic particles, isotopes and more accurate atomic structures.",
+      "bn": "ডাল্টনের পরমাণু তত্ত্ব উনবিংশ শতকের রসায়নের ভিত্তি গঠনে সহায়তা করে। পরে উপপরমাণুক কণা, আইসোটোপ ও পরমাণুর আরও নির্ভুল গঠন আবিষ্কৃত হওয়ায় তাঁর মূল মডেলের কিছু ধারণা সংশোধিত হয়।"
+    }
+  },
+  "contributions": [
+    {
+      "contribution_id": "atomic-theory",
+      "title_en": "Modern atomic theory",
+      "title_bn": "আধুনিক পরমাণু তত্ত্বের প্রাথমিক ভিত্তি",
+      "description_en": "Dalton developed an influential atomic theory to explain chemical combination and the fixed proportions in which elements form compounds. Some parts of the original theory, such as treating all atoms of an element as identical in mass, were later revised after the discovery of isotopes.",
+      "description_bn": "রাসায়নিক সংযোজন এবং যৌগে মৌলগুলোর নির্দিষ্ট ভর-অনুপাত ব্যাখ্যা করতে ডাল্টন প্রভাবশালী পরমাণু তত্ত্ব গড়ে তোলেন। একটি মৌলের সব পরমাণুর ভর একই—এমন মূল তত্ত্বের কিছু অংশ পরে আইসোটোপ আবিষ্কারের পর সংশোধিত হয়।",
+      "date": {
+        "year": 1803,
+        "date": null,
+        "precision": "year",
+        "is_approximate": false,
+        "range_start_year": null,
+        "range_end_year": null,
+        "notes_en": "1803 is commonly associated with the development and presentation of Dalton's atomic ideas; publication and development occurred over time.",
+        "notes_bn": "১৮০৩ সাল সাধারণত ডাল্টনের পরমাণু-ধারণার বিকাশ ও উপস্থাপনার সঙ্গে যুক্ত; তবে ধারণাগুলোর প্রকাশ ও বিকাশ সময়ের সঙ্গে ঘটেছে।"
+      }
+    },
+    {
+      "contribution_id": "law-partial-pressures",
+      "title_en": "Law of partial pressures",
+      "title_bn": "আংশিক চাপের সূত্র",
+      "description_en": "Dalton described how the total pressure of a mixture of non-reacting gases can be expressed as the sum of the partial pressures of its component gases.",
+      "description_bn": "ডাল্টন ব্যাখ্যা করেন যে বিক্রিয়াহীন গ্যাসের মিশ্রণের মোট চাপকে উপাদান গ্যাসগুলোর আংশিক চাপের যোগফল হিসেবে প্রকাশ করা যায়।",
+      "date": {
+        "year": 1801,
+        "date": null,
+        "precision": "year",
+        "is_approximate": false,
+        "range_start_year": null,
+        "range_end_year": null,
+        "notes_en": "",
+        "notes_bn": ""
+      }
+    }
+  ],
+  "chemistry_significance": {
+    "en": "Dalton's atomic theory connected measurable mass relationships in chemical reactions with an atomic explanation of matter. It helped make atomic ideas central to chemical reasoning, while later discoveries refined the model.",
+    "bn": "ডাল্টনের পরমাণু তত্ত্ব রাসায়নিক বিক্রিয়ায় পরিমাপযোগ্য ভর-সম্পর্ককে পদার্থের পরমাণুগত ব্যাখ্যার সঙ্গে যুক্ত করে। এটি রসায়নচিন্তায় পরমাণুর ধারণাকে কেন্দ্রীয় করে তোলে; পরবর্তী আবিষ্কারগুলো মডেলটিকে আরও উন্নত করেছে।"
+  },
+  "teaching_specialties": [
+    {
+      "specialty_id": "atoms-and-molecules",
+      "role": "primary",
+      "title_en": "Atoms and Molecules",
+      "title_bn": "পরমাণু ও অণু",
+      "description_en": "Explains the historical atomic theory, chemical combination and why Dalton's model was later revised.",
+      "description_bn": "ঐতিহাসিক পরমাণু তত্ত্ব, রাসায়নিক সংযোজন এবং কেন ডাল্টনের মডেল পরে সংশোধিত হয়েছিল তা ব্যাখ্যা করে।",
+      "concept_ids": [
+        "concept-atoms-molecules-ions-001",
+        "concept-atomic-structure-subatomic-particles-001"
+      ]
+    }
+  ],
+  "concept_ids": [
+    "concept-atoms-molecules-ions-001",
+    "concept-atomic-structure-subatomic-particles-001"
+  ],
+  "interesting_facts": [
+    {
+      "fact_id": "colour-vision",
+      "fact_en": "Dalton investigated colour vision, and colour blindness is sometimes called daltonism.",
+      "fact_bn": "ডাল্টন বর্ণদৃষ্টি নিয়ে গবেষণা করেছিলেন; বর্ণান্ধতাকে কখনো কখনো ডাল্টনিজম বলা হয়।"
+    },
+    {
+      "fact_id": "multiple-fields",
+      "fact_en": "His scientific work included meteorology as well as chemistry.",
+      "fact_bn": "রসায়নের পাশাপাশি আবহাওয়াবিজ্ঞানেও তাঁর বৈজ্ঞানিক কাজ ছিল।"
+    }
+  ],
+  "historical_accuracy_notes": {
+    "en": "Dalton's atomic theory was historically important but is not identical to modern atomic theory. Atoms of the same element can have different masses because of isotopes, and atoms contain subatomic particles. Do not teach the original postulates as universally correct today.",
+    "bn": "ডাল্টনের পরমাণু তত্ত্ব ঐতিহাসিকভাবে গুরুত্বপূর্ণ হলেও এটি আধুনিক পরমাণু তত্ত্বের সঙ্গে পুরোপুরি এক নয়। আইসোটোপের কারণে একই মৌলের পরমাণুর ভর ভিন্ন হতে পারে এবং পরমাণুতে উপপরমাণুক কণা রয়েছে। তাঁর মূল স্বীকার্যগুলোকে আজও সব ক্ষেত্রে অপরিবর্তিত সত্য হিসেবে শেখানো যাবে না।"
+  },
+  "source_references": [
+    {
+      "source_id": "src-royal-society-john-dalton",
+      "reference_role": "historical_reference",
+      "notes": "Biography, atomic theory and research on colour vision."
+    }
+  ],
+  "record_type": "scientist_guide",
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

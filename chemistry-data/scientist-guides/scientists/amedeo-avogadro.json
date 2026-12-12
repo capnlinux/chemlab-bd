@@ -1,0 +1,116 @@
+{
+  "scientist_id": "amedeo-avogadro",
+  "name_en": "Amedeo Avogadro",
+  "name_bn": "আমেদেও অ্যাভোগাড্রো",
+  "introduction_en": "An Italian scientist whose 1811 molecular hypothesis helped distinguish atoms from molecules and later became central to the understanding of gases and chemical amounts.",
+  "introduction_bn": "একজন ইতালীয় বিজ্ঞানী, যাঁর ১৮১১ সালের আণবিক অনুমান পরমাণু ও অণুর পার্থক্য বুঝতে সাহায্য করে এবং পরে গ্যাস ও পদার্থের পরিমাণ বোঝার ক্ষেত্রে গুরুত্বপূর্ণ হয়ে ওঠে।",
+  "birth": {
+    "year": 1776,
+    "date": null,
+    "precision": "year",
+    "is_approximate": false,
+    "range_start_year": null,
+    "range_end_year": null,
+    "notes_en": "",
+    "notes_bn": ""
+  },
+  "death": {
+    "year": 1856,
+    "date": null,
+    "precision": "year",
+    "is_approximate": false,
+    "range_start_year": null,
+    "range_end_year": null,
+    "notes_en": "",
+    "notes_bn": ""
+  },
+  "biography": {
+    "early_life": {
+      "en": "Amedeo Avogadro was born in Turin in 1776. He came from a family with a legal and public-service background.",
+      "bn": "আমেদেও অ্যাভোগাড্রো ১৭৭৬ সালে তুরিনে জন্মগ্রহণ করেন। তাঁর পরিবারে আইন ও সরকারি কাজের ঐতিহ্য ছিল।"
+    },
+    "education_and_career": {
+      "en": "He initially studied law and received legal qualifications before turning toward scientific study. He later taught physics and developed an interest in mathematical and physical explanations of matter.",
+      "bn": "তিনি প্রথমে আইন অধ্যয়ন করেন এবং আইন বিষয়ে যোগ্যতা অর্জনের পর বিজ্ঞানচর্চার দিকে মনোযোগ দেন। পরে তিনি পদার্থবিজ্ঞান পড়ান এবং পদার্থের গাণিতিক ও ভৌত ব্যাখ্যায় আগ্রহী হন।"
+    },
+    "historical_context": {
+      "en": "Early nineteenth-century scientists were debating the distinction between atoms and molecules and trying to understand the relationships among gas volumes, particles and chemical formulas.",
+      "bn": "উনবিংশ শতকের শুরুর দিকে বিজ্ঞানীরা পরমাণু ও অণুর পার্থক্য এবং গ্যাসের আয়তন, কণা ও রাসায়নিক সংকেতের পারস্পরিক সম্পর্ক নিয়ে আলোচনা করছিলেন।"
+    },
+    "scientific_work": {
+      "en": "In 1811 Avogadro proposed that equal volumes of gases, at the same temperature and pressure, contain equal numbers of molecules. His hypothesis helped distinguish molecules from atoms and interpret gas reactions.",
+      "bn": "১৮১১ সালে অ্যাভোগাড্রো প্রস্তাব করেন যে একই তাপমাত্রা ও চাপে সমান আয়তনের গ্যাসে সমান সংখ্যক অণু থাকে। তাঁর অনুমান অণু ও পরমাণুর পার্থক্য বুঝতে এবং গ্যাসের বিক্রিয়া ব্যাখ্যা করতে সহায়তা করে।"
+    },
+    "later_life_and_legacy": {
+      "en": "The importance of his hypothesis became widely recognized later, especially through the work of scientists who developed molecular theory and the framework for relating gas volumes to particle numbers.",
+      "bn": "তাঁর অনুমানের গুরুত্ব পরে ব্যাপকভাবে স্বীকৃতি পায়, বিশেষত যেসব বিজ্ঞানী আণবিক তত্ত্ব এবং গ্যাসের আয়তনের সঙ্গে কণার সংখ্যার সম্পর্কের কাঠামো বিকশিত করেন তাঁদের কাজের মাধ্যমে।"
+    }
+  },
+  "contributions": [
+    {
+      "contribution_id": "avogadro-hypothesis",
+      "title_en": "Avogadro's molecular hypothesis",
+      "title_bn": "অ্যাভোগাড্রোর আণবিক অনুমান",
+      "description_en": "In 1811 Avogadro proposed that equal volumes of gases at the same temperature and pressure contain equal numbers of molecules. The hypothesis helped clarify the distinction between atoms and molecules.",
+      "description_bn": "১৮১১ সালে অ্যাভোগাড্রো প্রস্তাব করেন যে একই তাপমাত্রা ও চাপে সমান আয়তনের গ্যাসে সমান সংখ্যক অণু থাকে। এই অনুমান পরমাণু ও অণুর পার্থক্য স্পষ্ট করতে সহায়তা করে।",
+      "date": {
+        "year": 1811,
+        "date": null,
+        "precision": "year",
+        "is_approximate": false,
+        "range_start_year": null,
+        "range_end_year": null,
+        "notes_en": "",
+        "notes_bn": ""
+      }
+    }
+  ],
+  "chemistry_significance": {
+    "en": "Avogadro's hypothesis is foundational to understanding gas behaviour and the relationship between gas volume and the number of particles. It also helped clarify molecular formulas and the distinction between atoms and molecules.",
+    "bn": "গ্যাসের আচরণ এবং গ্যাসের আয়তনের সঙ্গে কণার সংখ্যার সম্পর্ক বোঝার ক্ষেত্রে অ্যাভোগাড্রোর অনুমান মৌলিক। এটি আণবিক সংকেত এবং পরমাণু ও অণুর পার্থক্য স্পষ্ট করতেও সাহায্য করে।"
+  },
+  "teaching_specialties": [
+    {
+      "specialty_id": "molecules-and-gases",
+      "role": "primary",
+      "title_en": "Molecules and Gases",
+      "title_bn": "অণু ও গ্যাস",
+      "description_en": "Explains the molecular hypothesis, gas volume relationships and the distinction between atoms and molecules.",
+      "description_bn": "আণবিক অনুমান, গ্যাসের আয়তনের সম্পর্ক এবং পরমাণু ও অণুর পার্থক্য ব্যাখ্যা করে।",
+      "concept_ids": [
+        "concept-atoms-molecules-ions-001",
+        "concept-states-of-matter-001"
+      ]
+    }
+  ],
+  "concept_ids": [
+    "concept-atoms-molecules-ions-001",
+    "concept-states-of-matter-001"
+  ],
+  "interesting_facts": [
+    {
+      "fact_id": "law-recognition",
+      "fact_en": "Avogadro's 1811 hypothesis was not immediately accepted and became influential through later scientific developments.",
+      "fact_bn": "অ্যাভোগাড্রোর ১৮১১ সালের অনুমান সঙ্গে সঙ্গে গৃহীত হয়নি; পরবর্তী বৈজ্ঞানিক অগ্রগতির মাধ্যমে এটি প্রভাবশালী হয়ে ওঠে।"
+    },
+    {
+      "fact_id": "unit-name",
+      "fact_en": "The Avogadro constant is named in recognition of the historical importance of his molecular hypothesis.",
+      "fact_bn": "তাঁর আণবিক অনুমানের ঐতিহাসিক গুরুত্বের স্বীকৃতিস্বরূপ অ্যাভোগাড্রো ধ্রুবকের নামকরণ করা হয়েছে।"
+    }
+  ],
+  "historical_accuracy_notes": {
+    "en": "Avogadro proposed a molecular hypothesis in 1811; he did not personally determine the modern numerical value of the Avogadro constant. Avoid attributing the later mole concept and all subsequent molecular theory directly to him.",
+    "bn": "অ্যাভোগাড্রো ১৮১১ সালে একটি আণবিক অনুমান প্রস্তাব করেন; আধুনিক অ্যাভোগাড্রো ধ্রুবকের সংখ্যামান তিনি নিজে নির্ধারণ করেননি। পরবর্তী মোল ধারণা ও সব আণবিক তত্ত্বের কৃতিত্ব সরাসরি তাঁকে দেওয়া যাবে না।"
+  },
+  "source_references": [
+    {
+      "source_id": "src-shi-amedeo-avogadro",
+      "reference_role": "historical_reference",
+      "notes": "Biography and the 1811 hypothesis concerning equal gas volumes at equal temperature and pressure."
+    }
+  ],
+  "record_type": "scientist_guide",
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

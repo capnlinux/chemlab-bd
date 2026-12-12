@@ -18,7 +18,7 @@ class LearningContentValidatorTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.root = Path(self.temp.name)
-        names = ("concepts", "chapters", "topics", "content", "sources", "curricula")
+        names = ("concepts", "chapters", "topics", "content", "sources", "curricula", "questions")
         self.dirs = {name: self.root / name for name in names}
         for directory in self.dirs.values():
             directory.mkdir()
@@ -29,15 +29,22 @@ class LearningContentValidatorTests(unittest.TestCase):
         self.write("chapters", "chapter-test-001.json", self.chapter())
         self.write("curricula", "chapter-index.json", self.chapter_index())
         self.write("topics", "topic-test-001.json", self.topic())
+        bengali_topic = self.topic()
+        bengali_topic["topic_id"] = "topic-test-001-bengali"
+        bengali_topic["title_en"] = "What Is Chemistry?"
+        bengali_topic["title_bn"] = "রসায়ন কী?"
+        self.write("topics", "topic-test-001-bengali.json", bengali_topic)
+        self.write("questions", "question-test-001.json", self.question())
         self.write("content", "content-test-001.json", self.content())
 
         names_to_constants = {
             "concepts": "CONCEPT_DIR", "chapters": "CHAPTER_DIR",
             "topics": "TOPIC_DIR", "content": "CONTENT_DIR",
             "sources": "SOURCE_DIR", "curricula": "CURRICULUM_DIR",
+            "questions": "QUESTION_DIR",
         }
         self.patches = [
-            patch.object(validator, constant, self.dirs[name])
+            patch.object(validator, constant, self.dirs[name], create=(name == "questions"))
             for name, constant in names_to_constants.items()
         ]
         for item in self.patches:
@@ -128,6 +135,186 @@ class LearningContentValidatorTests(unittest.TestCase):
             "source_references": [self.reference()],
             "verification_status": "source_identified", "publication_status": "draft",
         }
+
+    def question(self):
+        bilingual = lambda en, bn: {"en": en, "bn": bn}
+
+        return {
+            "question_id": "question-test-001",
+            "topic_ids": ["topic-test-001", "topic-test-001-bengali"],
+            "question_type": "MCQ",
+            "question_text": bilingual(
+                "Which substance is water?",
+                "কোন পদার্থটি পানি?"
+            ),
+            "options": [
+                {
+                    "option_id": "option-a",
+                    "text": bilingual("Oxygen", "অক্সিজেন"),
+                    "explanation": bilingual("Not water.", "এটি পানি নয়।")
+                },
+                {
+                    "option_id": "option-b",
+                    "text": bilingual("H2O", "H2O"),
+                    "explanation": bilingual(
+                        "Water has the formula H2O.",
+                        "পানির রাসায়নিক সংকেত H2O।"
+                    )
+                },
+                {
+                    "option_id": "option-c",
+                    "text": bilingual("Carbon dioxide", "কার্বন ডাই-অক্সাইড"),
+                    "explanation": bilingual("Not water.", "এটি পানি নয়।")
+                },
+                {
+                    "option_id": "option-d",
+                    "text": bilingual("Nitrogen", "নাইট্রোজেন"),
+                    "explanation": bilingual("Not water.", "এটি পানি নয়।")
+                }
+            ],
+            "correct_answer": "option-b",
+            "explanation": bilingual(
+                "Water consists of hydrogen and oxygen.",
+                "পানি হাইড্রোজেন ও অক্সিজেন দিয়ে গঠিত।"
+            ),
+            "difficulty": "easy",
+            "question_origin": "original_practice",
+            "source_references": [self.reference()],
+            "verification_status": "source_identified",
+            "publication_status": "draft"
+        }
+
+    def test_valid_question_record(self):
+        result, output = self.validate()
+        self.assertEqual(result, 0, output)
+
+    def test_question_rejects_unknown_topic_reference(self):
+        record = self.question()
+        record["topic_ids"] = ["topic-missing", "topic-test-001-bengali"]
+        self.write("questions", "question-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("Unknown topic_id", output)
+
+    def test_question_rejects_incomplete_bilingual_question_text(self):
+        record = self.question()
+        record["question_text"] = {"en": "Which substance is water?"}
+        self.write("questions", "question-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("question_text.bn", output)
+
+    def test_question_rejects_unknown_correct_option(self):
+        record = self.question()
+        record["correct_answer"] = "option-missing"
+        self.write("questions", "question-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("correct_answer", output)
+
+    def test_mcq_requires_exactly_four_options(self):
+        record = self.question()
+        record["options"] = record["options"][:3]
+        self.write("questions", "question-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("exactly four options", output)
+
+    def test_mcq_rejects_duplicate_option_ids(self):
+        record = self.question()
+        record["options"][1]["option_id"] = "option-a"
+        self.write("questions", "question-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("Duplicate option_id", output)
+
+    def test_non_mcq_requires_bilingual_model_answer(self):
+        record = self.question()
+        record["question_type"] = "short_answer"
+        record.pop("options")
+        record.pop("correct_answer")
+        self.write("questions", "question-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("require model_answer", output)
+
+    def test_question_rejects_nonpositive_suggested_marks(self):
+        record = self.question()
+        record["suggested_marks"] = 0
+        self.write("questions", "question-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("suggested_marks must be a positive number", output)
+
+    def test_past_board_question_requires_exam_reference(self):
+        record = self.question()
+        record["question_origin"] = "past_board_exam"
+        self.write("questions", "question-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("require exam_reference", output)
+
+    def test_question_topics_must_share_concept(self):
+        record = self.question()
+        bengali_topic = self.topic()
+        bengali_topic["topic_id"] = "topic-test-001-bengali"
+        bengali_topic["concept_id"] = "concept-other-001"
+        self.write("topics", "topic-test-001-bengali.json", bengali_topic)
+        self.write("questions", "question-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("sharing the same concept_id", output)
+
+    def test_question_rejects_more_than_two_topic_ids(self):
+        record = self.question()
+        extra_topic = self.topic()
+        extra_topic["topic_id"] = "topic-test-003"
+        self.write("topics", "topic-test-003.json", extra_topic)
+        record["topic_ids"].append("topic-test-003")
+        self.write("questions", "question-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("exactly two language-specific", output)
+
+    def test_exam_question_number_rejects_negative_integer(self):
+        record = self.question()
+        record["question_origin"] = "past_board_exam"
+        record["exam_reference"] = {
+            "examination_year": 2024,
+            "education_board": "Dhaka",
+            "paper": "Chemistry",
+            "question_number": -1,
+        }
+        self.write("questions", "question-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("positive integer", output)
+
+    def test_exam_question_number_rejects_boolean(self):
+        record = self.question()
+        record["question_origin"] = "past_board_exam"
+        record["exam_reference"] = {
+            "examination_year": 2024,
+            "education_board": "Dhaka",
+            "paper": "Chemistry",
+            "question_number": True,
+        }
+        self.write("questions", "question-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("positive integer", output)
 
     def validate(self):
         output = StringIO()
@@ -280,6 +467,51 @@ class LearningContentValidatorTests(unittest.TestCase):
         result, output = self.validate()
         self.assertEqual(result, 1)
         self.assertIn("schema_version must be exactly '1.0'", output)
+
+
+    def test_topic_accepts_optional_relationship_arrays(self):
+        record = self.topic()
+        record.update({
+            "experiment_ids": [],
+            "question_ids": ["question-test-001"],
+            "assessment_ids": [],
+            "knowledge_connection_ids": [],
+        })
+        self.write("topics", "topic-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 0, output)
+
+    def test_topic_rejects_non_list_relationship_field(self):
+        record = self.topic()
+        record["question_ids"] = "question-test-001"
+        self.write("topics", "topic-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("question_ids must be a list", output)
+
+    def test_topic_rejects_invalid_relationship_ids(self):
+        record = self.topic()
+        record["experiment_ids"] = ["experiment-test-001", ""]
+        self.write("topics", "topic-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("experiment_ids[1] must be a non-empty string", output)
+
+
+    def test_topic_rejects_duplicate_relationship_ids(self):
+        record = self.topic()
+        record["question_ids"] = [
+            "question-test-001",
+            "question-test-001",
+        ]
+        self.write("topics", "topic-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("question_ids must not contain duplicate IDs", output)
 
 
 if __name__ == "__main__":

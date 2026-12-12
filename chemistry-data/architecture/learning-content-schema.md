@@ -96,41 +96,63 @@ A single Concept may be referenced by multiple Topics.
 - learning_objectives
 - prerequisites
 - content_status
+- learning_content_ids
 - source_references
 - verification_status
 - publication_status
 
-A Topic record may reference multiple learning-content,
-Question, Experiment, Assessment and Knowledge connection
-records by their identifiers. These records must not be
-duplicated inside the Topic.
+A Topic may also contain these optional relationship arrays:
+
+- experiment_ids
+- question_ids
+- assessment_ids
+- knowledge_connection_ids
+
+Each array contains identifiers of independent records.
+An identifier must refer to an existing record of the corresponding type.
+These optional arrays may be omitted when no related records exist.
+
+A bilingual independent record uses topic_ids to reference the
+corresponding language-specific Topic records. The referenced Topics
+must share the same concept_id. This allows one shared record to be
+used by students in both supported languages.
+
+Topic records must not duplicate the complete content of the
+independent records they reference.
 
 ### Learning content
-A topic may contain:
+
+Learning content contains instructional material presented as
+part of a Topic. Each learning-content item has its own identifier.
+
+Supported learning-content types:
 
 - theory
-- concept_explanations
-- equations
-- worked_examples
-- diagrams
-- animations
-- experiments
-- practice_questions (references to Question records)
-- assessments (references to Assessment records)
-- knowledge_connections (references to Knowledge connection records)
+- concept_explanation
+- equation
+- worked_example
+- diagram
+- animation
 
-Experiments, Questions, Assessments and Knowledge connections
-are independent records. A topic references them by identifier;
-it must not duplicate their complete content.
+Experiments, Questions, Assessments and Knowledge connections are
+independent record types. They are linked to Topics through their
+relationship identifier arrays; they are not learning-content items.
 
-Each learning-content item must have its own identifier and the following
-common metadata:
+Each learning-content item must have:
 
+- content_id
 - content_type
 - content_origin
+- title_en
+- title_bn
+- content_en
+- content_bn
 - source_references
 - verification_status
 - publication_status
+
+The content_en and content_bn fields contain the respective
+language versions of the instructional material.
 
 Supported content origins:
 
@@ -141,15 +163,15 @@ Supported content origins:
 Use these common fields for theory, explanations, equations,
 worked examples, diagrams and animations.
 
-Questions, Experiments and Assessments retain their independent
-records and their own metadata.
+Questions, Experiments, Assessments and Knowledge connections
+retain their independent records and their own metadata.
 
 ### Experiment
 - experiment_id
 - title_en
 - title_bn
 - topic_ids
-- reaction_data_reference
+- reaction_data_reference (optional)
 - objective
 - simulation_type
 - textbook_observations
@@ -157,25 +179,44 @@ records and their own metadata.
 - simulation_assumptions
 - explanation
 - scientific_notes
+- safety_notes
 - source_references
 - verification_status
 - publication_status
+
+The following fields must contain bilingual objects with en and bn
+values:
+
+- objective
+- textbook_observations
+- simulated_observations
+- simulation_assumptions
+- explanation
+- scientific_notes
+- safety_notes
+
+reaction_data_reference is optional. When provided, it must be a
+stable identifier for reaction data, not a machine-specific file path.
+
+topic_ids references the corresponding language-specific Topic
+records for the same concept.
 
 Textbook observations and simulated observations must remain
 separate. Simulated observations must never be presented as
 actual laboratory results.
 
-Experiments must be independent records, not embedded
-inside chapter metadata.
+Experiments must be independent records, not embedded inside
+chapter metadata or learning-content records.
 
 ### Question
 - question_id
 - topic_ids
 - question_type
 - question_text
-- options
-- correct_answer
+- options (required for MCQs; otherwise optional)
+- correct_answer (required for MCQs; otherwise optional)
 - explanation
+- model_answer (required for non-MCQs; otherwise optional)
 - suggested_marks
 - difficulty
 - question_origin
@@ -184,8 +225,29 @@ inside chapter metadata.
 - verification_status
 - publication_status
 
-For MCQs, each option must support its own explanation.
-The correct answer must be explicitly identified.
+question_text and explanation must be bilingual objects with
+en and bn values.
+
+For MCQs, options must be a list of four option objects.
+Each option object must contain:
+
+- option_id
+- text
+- explanation
+
+The text and explanation fields in each option must be bilingual
+objects with en and bn values. option_id must be unique within
+the Question record.
+
+For MCQs, correct_answer must identify the correct option using
+its option_id. The correct answer must be explicitly identified.
+
+For non-MCQ questions, model_answer must contain the bilingual
+model answer. correct_answer may be omitted when it is not
+applicable to the question type.
+
+suggested_marks is optional. When provided, it must be a
+positive number.
 
 For questions with question_origin = past_board_exam,
 exam_reference must identify:
@@ -194,6 +256,8 @@ exam_reference must identify:
 - education_board
 - paper
 - question_number, when available
+
+exam_reference is optional for other question origins.
 
 Do not label an original practice question as a past board question.
 
@@ -218,9 +282,14 @@ content_origin describes how the learning content was produced.
 These fields serve different purposes and must not be treated
 as interchangeable.
 
+A bilingual Question record references the corresponding
+language-specific Topic records through topic_ids. The question
+must not be duplicated into separate English and Bengali records.
+
 ### Assessment
 - assessment_id
-- title
+- title_en
+- title_bn
 - topic_ids
 - question_items
 - instructions
@@ -230,6 +299,9 @@ as interchangeable.
 - evaluation_rules
 - verification_status
 - publication_status
+
+instructions and evaluation_rules must be bilingual objects
+with en and bn values.
 
 Each question item must contain:
 
@@ -243,6 +315,9 @@ using question_id. It must not duplicate the question content.
 The same question may receive different assigned marks
 in different assessments.
 
+order must be unique within an assessment.
+assigned_marks must be a positive number.
+
 The total_marks value must equal the sum of assigned_marks
 when all question items are compulsory.
 
@@ -250,18 +325,29 @@ If students may select questions or sections, evaluation_rules
 must describe the selection rules and how the total marks
 are calculated.
 
-An assessment references reusable Question records.
+An assessment references reusable bilingual Question records.
 It must not duplicate the complete question content.
 
 ### Knowledge connection
 - connection_id
-- source_topic_id
-- target_topic_id
+- source_topic_ids
+- target_topic_ids
 - relationship
 - explanation
 - source_references
 - verification_status
 - publication_status
+
+source_topic_ids and target_topic_ids are arrays of
+language-specific Topic identifiers.
+
+The Topic records within each array must share the same concept_id.
+The source and target concepts must be different.
+
+explanation must be a bilingual object with en and bn values.
+
+A Knowledge connection is one shared bilingual record, not
+separate English and Bengali records.
 
 ## 3. Controlled vocabularies
 

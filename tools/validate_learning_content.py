@@ -15,6 +15,7 @@ CONCEPT_DIR = BASE / "ssc/concepts"
 CHAPTER_DIR = BASE / "ssc/chapters"
 TOPIC_DIR = BASE / "ssc/topics"
 CONTENT_DIR = BASE / "ssc/learning-content"
+QUESTION_DIR = BASE / "ssc/questions"
 SOURCE_DIR = BASE / "sources/records"
 CURRICULUM_DIR = BASE / "curricula"
 
@@ -49,6 +50,29 @@ TOPIC_TYPES = {
     "practical",
     "application",
     "revision",
+}
+
+QUESTION_TYPES = {
+    "MCQ",
+    "short_answer",
+    "descriptive",
+    "creative",
+    "numerical",
+    "equation_balancing",
+}
+
+QUESTION_ORIGINS = {
+    "textbook",
+    "past_board_exam",
+    "original_practice",
+    "supplementary",
+}
+
+DIFFICULTIES = {
+    "foundation",
+    "easy",
+    "medium",
+    "challenging",
 }
 
 CONTENT_TYPES = {
@@ -298,11 +322,17 @@ def validate_topics(records, concept_ids, chapter_ids, content_ids, source_ids):
         "content_status", "learning_content_ids", "source_references",
         "verification_status", "publication_status",
     }
+    optional = {
+        "experiment_ids",
+        "question_ids",
+        "assessment_ids",
+        "knowledge_connection_ids",
+    }
 
     for identifier, record in records.items():
         location = f"Topic {identifier}"
 
-        if not check_fields(location, record, required, set()):
+        if not check_fields(location, record, required, optional):
             continue
 
         concept_id = record.get("concept_id")
@@ -340,12 +370,347 @@ def validate_topics(records, concept_ids, chapter_ids, content_ids, source_ids):
                 if nonempty(content_id) and content_id not in content_ids:
                     error(location, f"Unknown learning_content_id: {content_id}")
 
+        for field in sorted(optional):
+            if field not in record:
+                continue
+
+            references = record[field]
+            check_list_of_strings(location, references, field, False)
+
+            if isinstance(references, list):
+                valid_ids = [item for item in references if nonempty(item)]
+                if len(valid_ids) != len(set(valid_ids)):
+                    error(location, f"{field} must not contain duplicate IDs.")
+
         check_statuses(location, record)
         check_references(
             location,
             record.get("source_references"),
             source_ids,
         )
+
+def validate_bilingual_text(location, value, field):
+    field_location = f"{location}.{field}"
+
+    if not isinstance(value, dict):
+        error(field_location, "must be a bilingual object.")
+        return
+
+    for language in ("en", "bn"):
+        if language not in value:
+            error(field_location, f"Missing required field: {field}.{language}")
+        elif not nonempty(value[language]):
+            error(field_location, f"{field}.{language} must be non-empty.")
+
+    unexpected = set(value) - {"en", "bn"}
+    for key in sorted(unexpected):
+        error(field_location, f"Unexpected language field: {key}")
+
+
+def validate_questions(records, topic_records, source_ids):
+    required = {
+        "question_id",
+        "topic_ids",
+        "question_type",
+        "question_text",
+        "explanation",
+        "difficulty",
+        "question_origin",
+        "source_references",
+        "verification_status",
+        "publication_status",
+    }
+    optional = {
+        "options",
+        "correct_answer",
+        "model_answer",
+        "suggested_marks",
+        "exam_reference",
+        "scenario",
+        "subquestions",
+        "related_topic_ids",
+    }
+
+    for identifier, record in records.items():
+        location = f"Question {identifier}"
+
+        if not check_fields(location, record, required, optional):
+            continue
+
+        topic_ids = record.get("topic_ids")
+        check_list_of_strings(location, topic_ids, "topic_ids")
+
+        linked_topics = []
+        if isinstance(topic_ids, list):
+            if len(topic_ids) != 2:
+                error(
+                    location,
+                    "topic_ids must reference exactly two language-specific "
+                    "Topic records: English and Bengali.",
+                )
+
+            if len(topic_ids) != len(set(
+                item for item in topic_ids if nonempty(item)
+            )):
+                error(location, "topic_ids must not contain duplicate IDs.")
+
+            for topic_id in topic_ids:
+                if not nonempty(topic_id):
+                    continue
+
+                topic = topic_records.get(topic_id)
+                if topic is None:
+                    error(location, f"Unknown topic_id: {topic_id}")
+                else:
+                    linked_topics.append(topic)
+
+        if len(linked_topics) == len(topic_ids) if isinstance(topic_ids, list) else False:
+            concept_ids = {
+                topic.get("concept_id") for topic in linked_topics
+            }
+            if len(concept_ids) != 1:
+                error(
+                    location,
+                    "All topic_ids must reference language-specific Topics "
+                    "sharing the same concept_id.",
+                )
+
+        related_topic_ids = record.get("related_topic_ids", [])
+        if not isinstance(related_topic_ids, list):
+            error(location, "related_topic_ids must be a list.")
+        else:
+            if len(related_topic_ids) != len(set(
+                item for item in related_topic_ids if nonempty(item)
+            )):
+                error(location, "related_topic_ids must not contain duplicates.")
+
+            primary_ids = set(topic_ids) if isinstance(topic_ids, list) else set()
+            for related_id in related_topic_ids:
+                if not nonempty(related_id):
+                    error(location, "related_topic_ids must contain non-empty strings.")
+                elif related_id in primary_ids:
+                    error(location, f"Related topic {related_id} is already a primary topic.")
+                elif related_id not in topic_records:
+                    error(location, f"Unknown related_topic_id: {related_id}")
+
+        question_type = record.get("question_type")
+        if not allowed(question_type, QUESTION_TYPES):
+            error(location, f"Invalid question_type: {question_type!r}")
+
+        validate_bilingual_text(
+            location, record.get("question_text"), "question_text"
+        )
+        validate_bilingual_text(
+            location, record.get("explanation"), "explanation"
+        )
+
+        if question_type == "creative":
+            validate_bilingual_text(
+                location, record.get("scenario"), "scenario"
+            )
+
+            subquestions = record.get("subquestions")
+            if not isinstance(subquestions, list):
+                error(location, "Creative subquestions must be a list.")
+            else:
+                if len(subquestions) != 4:
+                    error(location, "Creative questions must contain exactly four subquestions.")
+
+                expected_labels = ["a", "b", "c", "d"]
+                for index, subquestion in enumerate(subquestions):
+                    sub_location = f"{location} subquestions[{index}]"
+
+                    if not isinstance(subquestion, dict):
+                        error(sub_location, "Subquestion must be an object.")
+                        continue
+
+                    if not check_fields(
+                        sub_location,
+                        subquestion,
+                        {"label", "question_text", "model_answer", "suggested_marks"},
+                        set(),
+                    ):
+                        continue
+
+                    if subquestion.get("label") != expected_labels[index]:
+                        error(
+                            sub_location,
+                            f"Subquestion label must be {expected_labels[index]!r}.",
+                        )
+
+                    validate_bilingual_text(
+                        sub_location,
+                        subquestion.get("question_text"),
+                        "question_text",
+                    )
+                    validate_bilingual_text(
+                        sub_location,
+                        subquestion.get("model_answer"),
+                        "model_answer",
+                    )
+
+                    marks = subquestion.get("suggested_marks")
+                    if (
+                        isinstance(marks, bool)
+                        or not isinstance(marks, (int, float))
+                        or marks <= 0
+                    ):
+                        error(sub_location, "suggested_marks must be a positive number.")
+
+            if "options" in record or "correct_answer" in record:
+                error(location, "Creative questions must not contain MCQ options or correct_answer.")
+
+            if "model_answer" in record:
+                validate_bilingual_text(
+                    location, record["model_answer"], "model_answer"
+                )
+
+        elif "scenario" in record or "subquestions" in record:
+            error(location, "scenario and subquestions are only valid for creative questions.")
+
+        if question_type == "MCQ":
+            options = record.get("options")
+            if not isinstance(options, list):
+                error(location, "MCQ options must be a list.")
+            else:
+                if len(options) != 4:
+                    error(location, "MCQ options must contain exactly four options.")
+
+                option_ids = set()
+                for index, option in enumerate(options):
+                    option_location = f"{location} options[{index}]"
+
+                    if not isinstance(option, dict):
+                        error(option_location, "Option must be an object.")
+                        continue
+
+                    if not check_fields(
+                        option_location,
+                        option,
+                        {"option_id", "text", "explanation"},
+                        set(),
+                    ):
+                        continue
+
+                    option_id = option.get("option_id")
+                    if not nonempty(option_id):
+                        error(option_location, "option_id must be non-empty.")
+                    elif option_id in option_ids:
+                        error(option_location, f"Duplicate option_id: {option_id}")
+                    else:
+                        option_ids.add(option_id)
+
+                    validate_bilingual_text(
+                        option_location, option.get("text"), "text"
+                    )
+                    validate_bilingual_text(
+                        option_location, option.get("explanation"), "explanation"
+                    )
+
+                correct_answer = record.get("correct_answer")
+                if not nonempty(correct_answer) or correct_answer not in option_ids:
+                    error(
+                        location,
+                        "correct_answer must identify one of the option_ids.",
+                    )
+
+            if "model_answer" in record:
+                validate_bilingual_text(
+                    location, record["model_answer"], "model_answer"
+                )
+
+        elif question_type in QUESTION_TYPES:
+            if "model_answer" not in record:
+                error(location, "Non-MCQ questions require model_answer.")
+            else:
+                validate_bilingual_text(
+                    location, record.get("model_answer"), "model_answer"
+                )
+
+            if "correct_answer" in record and not nonempty(
+                record.get("correct_answer")
+            ):
+                error(location, "correct_answer must be non-empty when provided.")
+
+        if "suggested_marks" in record:
+            marks = record["suggested_marks"]
+            if (
+                isinstance(marks, bool)
+                or not isinstance(marks, (int, float))
+                or marks <= 0
+            ):
+                error(location, "suggested_marks must be a positive number.")
+
+        if not allowed(record.get("difficulty"), DIFFICULTIES):
+            error(location, f"Invalid difficulty: {record.get('difficulty')!r}")
+
+        origin = record.get("question_origin")
+        if not allowed(origin, QUESTION_ORIGINS):
+            error(location, f"Invalid question_origin: {origin!r}")
+
+        exam_reference = record.get("exam_reference")
+        if origin == "past_board_exam" and exam_reference is None:
+            error(location, "past_board_exam questions require exam_reference.")
+        elif exam_reference is not None:
+            if not isinstance(exam_reference, dict):
+                error(location, "exam_reference must be an object.")
+            else:
+                exam_required = {
+                    "examination_year",
+                    "education_board",
+                    "paper",
+                }
+                exam_optional = {"question_number"}
+
+                if check_fields(
+                    f"{location} exam_reference",
+                    exam_reference,
+                    exam_required,
+                    exam_optional,
+                ):
+                    year = exam_reference.get("examination_year")
+                    if (
+                        isinstance(year, bool)
+                        or not isinstance(year, int)
+                        or year <= 0
+                    ):
+                        error(
+                            location,
+                            "exam_reference.examination_year must be a positive integer.",
+                        )
+
+                    for field in ("education_board", "paper"):
+                        if not nonempty(exam_reference.get(field)):
+                            error(
+                                location,
+                                f"exam_reference.{field} must be non-empty.",
+                            )
+
+                    if "question_number" in exam_reference:
+                        question_number = exam_reference["question_number"]
+
+                        valid_question_number = (
+                            nonempty(question_number)
+                            or (
+                                isinstance(question_number, int)
+                                and not isinstance(question_number, bool)
+                                and question_number > 0
+                            )
+                        )
+
+                        if not valid_question_number:
+                            error(
+                                location,
+                                "exam_reference.question_number must be a "
+                                "non-empty string or positive integer.",
+                            )
+
+        check_references(
+            location,
+            record.get("source_references"),
+            source_ids,
+        )
+        check_statuses(location, record)
 
 
 def validate_language_content(location, value, language):
@@ -384,6 +749,79 @@ def validate_language_content(location, value, language):
                     error(example_location, "Example explanation must be non-empty.")
 
 
+
+def validate_practice(location, value, language):
+    practice_location = f"{location} [content_{language}.practice]"
+
+    if not isinstance(value, dict):
+        error(practice_location, "practice must be an object.")
+        return
+
+    if set(value) != {"mcqs", "short_answer"}:
+        error(
+            practice_location,
+            "practice must contain exactly mcqs and short_answer.",
+        )
+        return
+
+    mcqs = value["mcqs"]
+    if not isinstance(mcqs, list):
+        error(practice_location, "mcqs must be a list.")
+    else:
+        for index, question in enumerate(mcqs):
+            item_location = f"{practice_location}.mcqs[{index}]"
+
+            if not isinstance(question, dict):
+                error(item_location, "MCQ must be an object.")
+                continue
+
+            required = {
+                "id", "question", "options",
+                "correct_option", "explanation",
+            }
+            if set(question) != required:
+                error(item_location, "MCQ has missing or unexpected fields.")
+                continue
+
+            for field in ("id", "question", "explanation"):
+                if not nonempty(question[field]):
+                    error(item_location, f"{field} must be non-empty.")
+
+            options = question["options"]
+            if (
+                not isinstance(options, list)
+                or len(options) != 4
+                or any(not nonempty(option) for option in options)
+            ):
+                error(item_location, "options must contain exactly four non-empty strings.")
+
+            answer = question["correct_option"]
+            if (
+                not isinstance(answer, int)
+                or isinstance(answer, bool)
+                or answer not in range(4)
+            ):
+                error(item_location, "correct_option must be an integer from 0 to 3.")
+
+    short_answers = value["short_answer"]
+    if not isinstance(short_answers, list):
+        error(practice_location, "short_answer must be a list.")
+    else:
+        for index, question in enumerate(short_answers):
+            item_location = f"{practice_location}.short_answer[{index}]"
+
+            if not isinstance(question, dict):
+                error(item_location, "Short-answer question must be an object.")
+                continue
+
+            if set(question) != {"id", "question", "model_answer"}:
+                error(item_location, "Short-answer question has missing or unexpected fields.")
+                continue
+
+            for field in ("id", "question", "model_answer"):
+                if not nonempty(question[field]):
+                    error(item_location, f"{field} must be non-empty.")
+
 def validate_learning_content(records, source_ids):
     required = {
         "content_id", "content_type", "content_origin",
@@ -409,6 +847,15 @@ def validate_learning_content(records, source_ids):
 
         validate_language_content(location, record.get("content_en"), "en")
         validate_language_content(location, record.get("content_bn"), "bn")
+
+        for language in ("en", "bn"):
+            language_content = record.get(f"content_{language}")
+            if isinstance(language_content, dict) and "practice" in language_content:
+                validate_practice(
+                    location,
+                    language_content["practice"],
+                    language,
+                )
 
         check_statuses(location, record)
         check_references(
@@ -562,6 +1009,7 @@ def main():
     chapters = load_records(CHAPTER_DIR, "chapter_id", "Chapter")
     topics = load_records(TOPIC_DIR, "topic_id", "Topic")
     content = load_records(CONTENT_DIR, "content_id", "Learning Content")
+    questions = load_records(QUESTION_DIR, "question_id", "Question")
     sources = load_records(SOURCE_DIR, "source_id", "Source")
     curriculum_ids = load_curriculum_ids()
     chapter_indexes = load_chapter_indexes()
@@ -573,12 +1021,14 @@ def main():
         topics, set(concepts), set(chapters), set(content), set(sources)
     )
     validate_learning_content(content, set(sources))
+    validate_questions(questions, topics, set(sources))
 
     print("===== LEARNING CONTENT VALIDATION =====")
     print(f"Concept records: {len(concepts)}")
     print(f"Chapter records: {len(chapters)}")
     print(f"Topic records: {len(topics)}")
     print(f"Learning content records: {len(content)}")
+    print(f"Question records: {len(questions)}")
     print(f"Source records available: {len(sources)}")
     print(f"Curriculum records available: {len(curriculum_ids)}")
     print(f"Chapter indexes available: {len(chapter_indexes)}")

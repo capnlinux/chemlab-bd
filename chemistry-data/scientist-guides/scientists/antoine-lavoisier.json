@@ -1,0 +1,133 @@
+{
+  "scientist_id": "antoine-lavoisier",
+  "name_en": "Antoine-Laurent Lavoisier",
+  "name_bn": "অঁতোয়ান-লরাঁ লাভয়জিয়ে",
+  "introduction_en": "A French chemist whose quantitative experiments helped transform chemistry and establish a clearer understanding of combustion and conservation of mass.",
+  "introduction_bn": "একজন ফরাসি রসায়নবিদ, যাঁর পরিমাণগত পরীক্ষা রসায়নে বড় পরিবর্তন আনে এবং দহন ও ভর সংরক্ষণ সম্পর্কে স্পষ্ট ধারণা প্রতিষ্ঠায় সহায়তা করে।",
+  "birth": {
+    "year": 1743,
+    "date": null,
+    "precision": "year",
+    "is_approximate": false,
+    "range_start_year": null,
+    "range_end_year": null,
+    "notes_en": "",
+    "notes_bn": ""
+  },
+  "death": {
+    "year": 1794,
+    "date": null,
+    "precision": "year",
+    "is_approximate": false,
+    "range_start_year": null,
+    "range_end_year": null,
+    "notes_en": "",
+    "notes_bn": ""
+  },
+  "biography": {
+    "early_life": {
+      "en": "Antoine-Laurent Lavoisier was born in Paris in 1743. He grew up in a well-connected family and received a broad education.",
+      "bn": "অঁতোয়ান-লরাঁ লাভয়জিয়ে ১৭৪৩ সালে প্যারিসে জন্মগ্রহণ করেন। তিনি একটি সুসম্পর্কিত পরিবারে বেড়ে ওঠেন এবং বিস্তৃত শিক্ষা লাভ করেন।"
+    },
+    "education_and_career": {
+      "en": "He studied law but developed a strong interest in science, especially chemistry. He carried out scientific research while also holding public and administrative responsibilities.",
+      "bn": "তিনি আইন অধ্যয়ন করলেও বিজ্ঞানের, বিশেষ করে রসায়নের প্রতি গভীর আগ্রহী হয়ে ওঠেন। সরকারি ও প্রশাসনিক দায়িত্ব পালনের পাশাপাশি তিনি বৈজ্ঞানিক গবেষণা করেন।"
+    },
+    "historical_context": {
+      "en": "Eighteenth-century chemistry was still influenced by the phlogiston theory of combustion. Improved measurement and experiments were helping scientists reconsider explanations of chemical change.",
+      "bn": "অষ্টাদশ শতকের রসায়নে দহন সম্পর্কে ফ্লজিস্টন তত্ত্বের প্রভাব ছিল। উন্নত পরিমাপ ও পরীক্ষার মাধ্যমে বিজ্ঞানীরা রাসায়নিক পরিবর্তনের ব্যাখ্যা নতুনভাবে বিবেচনা করতে শুরু করেন।"
+    },
+    "scientific_work": {
+      "en": "Lavoisier used careful quantitative experiments to study combustion and reactions involving gases. He helped establish the role of oxygen in combustion, contributed to chemical nomenclature and articulated the conservation of mass in chemical reactions.",
+      "bn": "লাভয়জিয়ে দহন ও গ্যাস-সম্পর্কিত বিক্রিয়া অধ্যয়নে সতর্ক পরিমাণগত পরীক্ষা ব্যবহার করেন। দহনে অক্সিজেনের ভূমিকা প্রতিষ্ঠায়, রাসায়নিক নামকরণ উন্নয়নে এবং রাসায়নিক বিক্রিয়ায় ভর সংরক্ষণের ধারণা সুস্পষ্ট করতে তিনি অবদান রাখেন।"
+    },
+    "later_life_and_legacy": {
+      "en": "His work helped establish a more quantitative and systematic chemistry. He was executed during the French Revolution in 1794. His scientific work also involved important collaboration with his wife and colleague Marie-Anne Paulze Lavoisier.",
+      "bn": "তাঁর কাজ আরও পরিমাণগত ও সুশৃঙ্খল রসায়ন প্রতিষ্ঠায় সহায়তা করে। ফরাসি বিপ্লবের সময় ১৭৯৪ সালে তাঁর মৃত্যুদণ্ড কার্যকর করা হয়। তাঁর বৈজ্ঞানিক কাজে স্ত্রী ও সহকর্মী মারি-আন পলজ লাভয়জিয়েরের গুরুত্বপূর্ণ সহযোগিতা ছিল।"
+    }
+  },
+  "contributions": [
+    {
+      "contribution_id": "conservation-of-mass",
+      "title_en": "Conservation of mass in chemical reactions",
+      "title_bn": "রাসায়নিক বিক্রিয়ায় ভর সংরক্ষণ",
+      "description_en": "Through careful measurements of reactants and products, Lavoisier helped establish that in a closed chemical system the total mass remains constant during a chemical reaction.",
+      "description_bn": "বিক্রিয়ক ও উৎপাদের সতর্ক পরিমাপের মাধ্যমে লাভয়জিয়ে প্রতিষ্ঠায় সহায়তা করেন যে একটি বদ্ধ রাসায়নিক ব্যবস্থায় রাসায়নিক বিক্রিয়ার সময় মোট ভর অপরিবর্তিত থাকে।",
+      "date": {
+        "year": 1789,
+        "date": null,
+        "precision": "year",
+        "is_approximate": false,
+        "range_start_year": null,
+        "range_end_year": null,
+        "notes_en": "",
+        "notes_bn": ""
+      }
+    },
+    {
+      "contribution_id": "oxygen-and-combustion",
+      "title_en": "Explanation of oxygen's role in combustion",
+      "title_bn": "দহনে অক্সিজেনের ভূমিকার ব্যাখ্যা",
+      "description_en": "Lavoisier's experiments helped replace the phlogiston explanation of combustion with an account involving oxygen. This was a major part of the chemical revolution.",
+      "description_bn": "লাভয়জিয়েরের পরীক্ষা দহনের ফ্লজিস্টন-ভিত্তিক ব্যাখ্যার পরিবর্তে অক্সিজেন-সম্পর্কিত ব্যাখ্যা প্রতিষ্ঠায় সহায়তা করে। এটি রসায়নের বৈপ্লবিক পরিবর্তনের একটি গুরুত্বপূর্ণ অংশ ছিল।",
+      "date": {
+        "year": 1770,
+        "date": null,
+        "precision": "year",
+        "is_approximate": false,
+        "range_start_year": null,
+        "range_end_year": null,
+        "notes_en": "The change in combustion theory developed through a sequence of experiments and publications rather than a single event in one year.",
+        "notes_bn": "দহন তত্ত্বের পরিবর্তন এক বছরের একক ঘটনার মাধ্যমে নয়; ধারাবাহিক পরীক্ষা ও প্রকাশনার মাধ্যমে বিকশিত হয়।"
+      }
+    }
+  ],
+  "chemistry_significance": {
+    "en": "Lavoisier helped make chemistry a quantitative science by emphasizing careful measurement, clear chemical naming and conservation of mass. These ideas remain central to balancing chemical equations and understanding reactions.",
+    "bn": "সতর্ক পরিমাপ, স্পষ্ট রাসায়নিক নামকরণ ও ভর সংরক্ষণের ওপর গুরুত্ব দিয়ে লাভয়জিয়ে রসায়নকে পরিমাণগত বিজ্ঞানে পরিণত করতে সহায়তা করেন। রাসায়নিক সমীকরণ সমতা করা ও বিক্রিয়া বোঝার ক্ষেত্রে এসব ধারণা এখনো মৌলিক।"
+  },
+  "teaching_specialties": [
+    {
+      "specialty_id": "chemical-reactions-and-mass",
+      "role": "primary",
+      "title_en": "Chemical Reactions and Conservation of Mass",
+      "title_bn": "রাসায়নিক বিক্রিয়া ও ভর সংরক্ষণ",
+      "description_en": "Explains chemical change, quantitative measurement and why balanced equations conserve atoms and mass.",
+      "description_bn": "রাসায়নিক পরিবর্তন, পরিমাণগত পরিমাপ এবং সমতাকৃত সমীকরণে পরমাণু ও ভর সংরক্ষিত থাকার বিষয়টি ব্যাখ্যা করে।",
+      "concept_ids": [
+        "concept-chemistry-fundamentals-001",
+        "concept-elements-compounds-mixtures-001"
+      ]
+    }
+  ],
+  "concept_ids": [
+    "concept-chemistry-fundamentals-001",
+    "concept-elements-compounds-mixtures-001"
+  ],
+  "interesting_facts": [
+    {
+      "fact_id": "quantitative-method",
+      "fact_en": "Lavoisier's careful use of balances and measurements helped change the practice of chemistry.",
+      "fact_bn": "লাভয়জিয়েরের সতর্কভাবে দাঁড়িপাল্লা ও পরিমাপ ব্যবহারের পদ্ধতি রসায়নচর্চায় পরিবর্তন আনতে সাহায্য করে।"
+    },
+    {
+      "fact_id": "chemical-nomenclature",
+      "fact_en": "He contributed to a systematic chemical naming system that influenced modern chemical nomenclature.",
+      "fact_bn": "তিনি একটি সুশৃঙ্খল রাসায়নিক নামকরণ পদ্ধতিতে অবদান রাখেন, যা আধুনিক রাসায়নিক নামকরণকে প্রভাবিত করে।"
+    }
+  ],
+  "historical_accuracy_notes": {
+    "en": "Lavoisier's research was collaborative. Marie-Anne Paulze Lavoisier contributed through translation, illustration, documentation and scientific partnership; do not erase her role. The oxygen theory of combustion developed through multiple experiments and scientific debates.",
+    "bn": "লাভয়জিয়েরের গবেষণা ছিল সহযোগিতামূলক। অনুবাদ, চিত্রাঙ্কন, নথিবদ্ধকরণ ও বৈজ্ঞানিক অংশীদারত্বের মাধ্যমে মারি-আন পলজ লাভয়জিয়ে অবদান রাখেন; তাঁর ভূমিকা উপেক্ষা করা যাবে না। দহনে অক্সিজেনের তত্ত্ব বহু পরীক্ষা ও বৈজ্ঞানিক বিতর্কের মধ্য দিয়ে বিকশিত হয়।"
+  },
+  "source_references": [
+    {
+      "source_id": "src-shi-antoine-lavoisier",
+      "reference_role": "historical_reference",
+      "notes": "Biography, quantitative chemistry, conservation of mass and collaboration with Marie-Anne Paulze Lavoisier."
+    }
+  ],
+  "record_type": "scientist_guide",
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

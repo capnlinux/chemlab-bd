@@ -1,0 +1,133 @@
+{
+  "scientist_id": "marie-curie",
+  "name_en": "Marie Skłodowska Curie",
+  "name_bn": "মারি স্ক্লোদোভস্কা কুরি",
+  "introduction_en": "A pioneering physicist and chemist whose research on radioactivity led to the discovery of polonium and radium and transformed the study of atoms.",
+  "introduction_bn": "তেজস্ক্রিয়তা নিয়ে গবেষণার মাধ্যমে পোলোনিয়াম ও রেডিয়াম আবিষ্কারে অবদান রাখা এবং পরমাণু-গবেষণায় পরিবর্তন আনা একজন অগ্রগণ্য পদার্থবিজ্ঞানী ও রসায়নবিদ।",
+  "birth": {
+    "year": 1867,
+    "date": null,
+    "precision": "year",
+    "is_approximate": false,
+    "range_start_year": null,
+    "range_end_year": null,
+    "notes_en": "",
+    "notes_bn": ""
+  },
+  "death": {
+    "year": 1934,
+    "date": null,
+    "precision": "year",
+    "is_approximate": false,
+    "range_start_year": null,
+    "range_end_year": null,
+    "notes_en": "",
+    "notes_bn": ""
+  },
+  "biography": {
+    "early_life": {
+      "en": "Marie Skłodowska was born in Warsaw in 1867, when Poland was under partition. She grew up in a family that valued education, despite restrictions on educational opportunities.",
+      "bn": "মারি স্ক্লোদোভস্কা ১৮৬৭ সালে ওয়ারশতে জন্মগ্রহণ করেন, যখন পোল্যান্ড বিভক্ত শাসনের অধীনে ছিল। শিক্ষার সুযোগ সীমিত থাকা সত্ত্বেও তিনি শিক্ষাকে গুরুত্ব দেওয়া একটি পরিবারে বেড়ে ওঠেন।"
+    },
+    "education_and_career": {
+      "en": "She moved to Paris to study at the Sorbonne, where she studied physics and mathematics. She later worked with Pierre Curie, whom she married, in a research partnership.",
+      "bn": "তিনি সরবোনে পদার্থবিজ্ঞান ও গণিত অধ্যয়নের জন্য প্যারিসে যান। পরে পিয়ের কুরির সঙ্গে গবেষণায় কাজ করেন; তাঁদের মধ্যে বিবাহ ও বৈজ্ঞানিক সহযোগিতা গড়ে ওঠে।"
+    },
+    "historical_context": {
+      "en": "Her scientific career developed at a time when scientists were investigating newly observed forms of radiation and the structure of matter. Women faced substantial barriers in higher education and scientific institutions.",
+      "bn": "তাঁর বৈজ্ঞানিক কর্মজীবন এমন সময়ে বিকশিত হয়, যখন বিজ্ঞানীরা নতুনভাবে পর্যবেক্ষিত বিকিরণ ও পদার্থের গঠন নিয়ে গবেষণা করছিলেন। উচ্চশিক্ষা ও বৈজ্ঞানিক প্রতিষ্ঠানে নারীরা তখন উল্লেখযোগ্য বাধার সম্মুখীন হতেন।"
+    },
+    "scientific_work": {
+      "en": "Curie conducted systematic research on radioactivity, a term she helped establish. Working with Pierre Curie, she contributed to the discovery of polonium and radium and to the isolation and study of radioactive materials.",
+      "bn": "কুরি তেজস্ক্রিয়তা নিয়ে পদ্ধতিগত গবেষণা করেন এবং radioactivity পরিভাষাটির প্রতিষ্ঠায় ভূমিকা রাখেন। পিয়ের কুরির সঙ্গে কাজ করে তিনি পোলোনিয়াম ও রেডিয়াম আবিষ্কার এবং তেজস্ক্রিয় পদার্থ পৃথকীকরণ ও অধ্যয়নে অবদান রাখেন।"
+    },
+    "later_life_and_legacy": {
+      "en": "She received the 1903 Nobel Prize in Physics jointly with Pierre Curie and Henri Becquerel, and the 1911 Nobel Prize in Chemistry. Her work became foundational to later research in radioactivity and atomic science.",
+      "bn": "তিনি ১৯০৩ সালে পিয়ের কুরি ও অঁরি বেকেরেলের সঙ্গে যৌথভাবে পদার্থবিজ্ঞানে নোবেল পুরস্কার এবং ১৯১১ সালে রসায়নে নোবেল পুরস্কার পান। তাঁর গবেষণা পরবর্তী তেজস্ক্রিয়তা ও পরমাণুবিষয়ক গবেষণার ভিত্তি গঠনে সহায়তা করে।"
+    }
+  },
+  "contributions": [
+    {
+      "contribution_id": "polonium-and-radium",
+      "title_en": "Research leading to polonium and radium",
+      "title_bn": "পোলোনিয়াম ও রেডিয়াম আবিষ্কারে গবেষণা",
+      "description_en": "Marie Curie and Pierre Curie investigated radioactive minerals and announced the discovery of polonium and radium in 1898. The discoveries were collaborative and should not be attributed to Marie alone.",
+      "description_bn": "মারি কুরি ও পিয়ের কুরি তেজস্ক্রিয় খনিজ নিয়ে গবেষণা করেন এবং ১৮৯৮ সালে পোলোনিয়াম ও রেডিয়াম আবিষ্কারের ঘোষণা দেন। আবিষ্কার দুটি যৌথ গবেষণার ফল; এগুলোকে শুধু মারি কুরির একক অবদান বলা উচিত নয়।",
+      "date": {
+        "year": 1898,
+        "date": null,
+        "precision": "year",
+        "is_approximate": false,
+        "range_start_year": null,
+        "range_end_year": null,
+        "notes_en": "",
+        "notes_bn": ""
+      }
+    },
+    {
+      "contribution_id": "nobel-chemistry",
+      "title_en": "Nobel Prize in Chemistry",
+      "title_bn": "রসায়নে নোবেল পুরস্কার",
+      "description_en": "Curie received the 1911 Nobel Prize in Chemistry for her services to the advancement of chemistry through the discovery of the elements radium and polonium, the isolation of radium and the study of its nature and compounds.",
+      "description_bn": "রেডিয়াম ও পোলোনিয়াম আবিষ্কার, রেডিয়াম পৃথকীকরণ এবং এর ধর্ম ও যৌগ নিয়ে গবেষণার মাধ্যমে রসায়নের অগ্রগতিতে অবদানের জন্য কুরি ১৯১১ সালে রসায়নে নোবেল পুরস্কার পান।",
+      "date": {
+        "year": 1911,
+        "date": null,
+        "precision": "year",
+        "is_approximate": false,
+        "range_start_year": null,
+        "range_end_year": null,
+        "notes_en": "",
+        "notes_bn": ""
+      }
+    }
+  ],
+  "chemistry_significance": {
+    "en": "Curie's work helped establish radioactivity as a major field of scientific research and advanced the understanding of radioactive elements. It connects chemistry with atomic structure, isotopes and the behaviour of unstable nuclei.",
+    "bn": "কুরির গবেষণা তেজস্ক্রিয়তাকে বৈজ্ঞানিক গবেষণার একটি গুরুত্বপূর্ণ ক্ষেত্র হিসেবে প্রতিষ্ঠায় সহায়তা করে এবং তেজস্ক্রিয় মৌল সম্পর্কে জ্ঞান বাড়ায়। তাঁর কাজ রসায়নের সঙ্গে পরমাণুর গঠন, আইসোটোপ ও অস্থিতিশীল নিউক্লিয়াসের আচরণের সম্পর্ক বোঝায়।"
+  },
+  "teaching_specialties": [
+    {
+      "specialty_id": "radioactivity",
+      "role": "primary",
+      "title_en": "Radioactivity and Isotopes",
+      "title_bn": "তেজস্ক্রিয়তা ও আইসোটোপ",
+      "description_en": "Explains radioactive elements, isotopes and the historical development of research on radioactivity.",
+      "description_bn": "তেজস্ক্রিয় মৌল, আইসোটোপ এবং তেজস্ক্রিয়তা-গবেষণার ঐতিহাসিক বিকাশ ব্যাখ্যা করে।",
+      "concept_ids": [
+        "concept-radioactive-isotopes-uses-001",
+        "concept-isotopes-atomic-mass-001"
+      ]
+    }
+  ],
+  "concept_ids": [
+    "concept-radioactive-isotopes-uses-001",
+    "concept-isotopes-atomic-mass-001"
+  ],
+  "interesting_facts": [
+    {
+      "fact_id": "two-nobel-fields",
+      "fact_en": "She was the first woman to receive a Nobel Prize and the first person to receive Nobel Prizes in two different scientific fields.",
+      "fact_bn": "তিনি নোবেল পুরস্কারপ্রাপ্ত প্রথম নারী এবং দুটি ভিন্ন বৈজ্ঞানিক ক্ষেত্রে নোবেল পুরস্কারপ্রাপ্ত প্রথম ব্যক্তি।"
+    },
+    {
+      "fact_id": "polonium-name",
+      "fact_en": "Polonium was named in reference to Poland, Marie Curie's homeland.",
+      "fact_bn": "মারি কুরির জন্মভূমি পোল্যান্ডের নাম অনুসারে পোলোনিয়ামের নামকরণ করা হয়।"
+    }
+  ],
+  "historical_accuracy_notes": {
+    "en": "The discovery of polonium and radium involved Marie Curie and Pierre Curie; do not erase Pierre's collaboration. Henri Becquerel's work was also central to the 1903 Nobel recognition. Avoid implying that Curie alone discovered radioactivity.",
+    "bn": "পোলোনিয়াম ও রেডিয়াম আবিষ্কারে মারি কুরি ও পিয়ের কুরি উভয়েই যুক্ত ছিলেন; পিয়েরের সহযোগিতা উপেক্ষা করা যাবে না। ১৯০৩ সালের নোবেল স্বীকৃতিতে অঁরি বেকেরেলের কাজও গুরুত্বপূর্ণ ছিল। কুরি একাই তেজস্ক্রিয়তা আবিষ্কার করেছিলেন—এমন ধারণা দেওয়া যাবে না।"
+  },
+  "source_references": [
+    {
+      "source_id": "src-shi-marie-curie",
+      "reference_role": "historical_reference",
+      "notes": "Biography, radioactivity research, polonium and radium, and Nobel recognition."
+    }
+  ],
+  "record_type": "scientist_guide",
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

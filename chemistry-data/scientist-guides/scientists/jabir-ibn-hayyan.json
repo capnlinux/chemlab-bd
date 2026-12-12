@@ -1,0 +1,116 @@
+{
+  "scientist_id": "jabir-ibn-hayyan",
+  "name_en": "Jabir ibn Hayyan",
+  "name_bn": "জাবির ইবনে হাইয়ান",
+  "introduction_en": "A major figure in the history of Arabic alchemy, whose name became associated with a large body of influential scientific and alchemical writings.",
+  "introduction_bn": "আরবি আলকেমির ইতিহাসের একজন গুরুত্বপূর্ণ ব্যক্তিত্ব, যার নামের সঙ্গে বহু প্রভাবশালী বৈজ্ঞানিক ও আলকেমি-সংক্রান্ত রচনা যুক্ত হয়েছে।",
+  "birth": {
+    "year": null,
+    "date": null,
+    "precision": "unknown",
+    "is_approximate": false,
+    "range_start_year": null,
+    "range_end_year": null,
+    "notes_en": "Dates and aspects of the historical identity associated with this name are uncertain and debated.",
+    "notes_bn": "এই নামের সঙ্গে যুক্ত ঐতিহাসিক ব্যক্তির জন্মতারিখ এবং পরিচয়ের কিছু দিক অনিশ্চিত ও বিতর্কিত।"
+  },
+  "death": {
+    "year": null,
+    "date": null,
+    "precision": "unknown",
+    "is_approximate": false,
+    "range_start_year": null,
+    "range_end_year": null,
+    "notes_en": "A secure death date cannot be established from the cited source.",
+    "notes_bn": "উল্লিখিত উৎসের ভিত্তিতে নির্ভরযোগ্য মৃত্যুসাল নির্ধারণ করা যায় না।"
+  },
+  "biography": {
+    "early_life": {
+      "en": "Reliable details about the early life of the historical figure called Jabir ibn Hayyan are limited. Later traditions provide accounts, but these should not automatically be treated as established biography.",
+      "bn": "জাবির ইবনে হাইয়ান নামে পরিচিত ঐতিহাসিক ব্যক্তির শৈশব সম্পর্কে নির্ভরযোগ্য তথ্য সীমিত। পরবর্তী ঐতিহ্যে বিভিন্ন বিবরণ পাওয়া যায়, তবে সেগুলোকে সরাসরি প্রতিষ্ঠিত জীবনী হিসেবে ধরা উচিত নয়।"
+    },
+    "education_and_career": {
+      "en": "Traditional accounts connect Jabir with scholarly activity in the early Islamic world. The details of his education, career and personal life remain difficult to establish independently.",
+      "bn": "প্রচলিত বিবরণে জাবিরকে প্রাথমিক ইসলামী যুগের জ্ঞানচর্চার সঙ্গে যুক্ত করা হয়। তাঁর শিক্ষা, কর্মজীবন ও ব্যক্তিগত জীবনের বিস্তারিত তথ্য স্বাধীনভাবে নিশ্চিত করা কঠিন।"
+    },
+    "historical_context": {
+      "en": "The name Jabir ibn Hayyan became associated with a large corpus of Arabic alchemical writings. Modern scholarship has questioned whether all, or even most, of these works were written by one historical individual.",
+      "bn": "জাবির ইবনে হাইয়ান নামটি আরবি ভাষার বিপুলসংখ্যক আলকেমি-সংক্রান্ত রচনার সঙ্গে যুক্ত হয়েছে। আধুনিক গবেষণায় প্রশ্ন উঠেছে—এই রচনাগুলোর সবকটি, এমনকি অধিকাংশও, একজন ঐতিহাসিক ব্যক্তি লিখেছিলেন কি না।"
+    },
+    "scientific_work": {
+      "en": "The Jabirian writings discuss substances, laboratory practices, classification and transformations of materials. These texts are important historical evidence for the development of alchemical thought, but claims about specific inventions must be treated cautiously.",
+      "bn": "জাবিরীয় রচনাগুলোতে পদার্থ, পরীক্ষাগার-চর্চা, পদার্থের শ্রেণিবিন্যাস এবং পদার্থের রূপান্তর নিয়ে আলোচনা রয়েছে। আলকেমির বিকাশ বোঝার জন্য এগুলো গুরুত্বপূর্ণ ঐতিহাসিক প্রমাণ; তবে নির্দিষ্ট আবিষ্কারের কৃতিত্ব দেওয়ার ক্ষেত্রে সতর্কতা প্রয়োজন।"
+    },
+    "later_life_and_legacy": {
+      "en": "The Jabirian corpus influenced later traditions of alchemy. Its layered authorship and uncertain attribution are themselves important subjects in the history of science.",
+      "bn": "জাবিরীয় রচনাসমষ্টি পরবর্তী আলকেমি-চর্চাকে প্রভাবিত করেছে। এর বহুস্তরীয় রচয়িতা-পরিচয় ও অনিশ্চিত কৃতিত্ব নির্ধারণ বিজ্ঞান-ইতিহাসের গুরুত্বপূর্ণ আলোচ্য বিষয়।"
+    }
+  },
+  "contributions": [
+    {
+      "contribution_id": "jabirian-alchemical-corpus",
+      "title_en": "Jabirian alchemical writings",
+      "title_bn": "জাবিরীয় আলকেমি-সংক্রান্ত রচনা",
+      "description_en": "A body of Arabic texts associated with Jabir ibn Hayyan explored substances, material transformations and laboratory practices. Their authorship is disputed, so this contribution is attributed to the Jabirian tradition rather than confidently to one individual.",
+      "description_bn": "জাবির ইবনে হাইয়ানের সঙ্গে যুক্ত আরবি রচনাসমষ্টিতে পদার্থ, পদার্থের রূপান্তর ও পরীক্ষাগার-চর্চা আলোচনা করা হয়েছে। রচনাগুলোর লেখকত্ব বিতর্কিত; তাই এগুলোকে নিশ্চিতভাবে একজন ব্যক্তির অবদান না বলে জাবিরীয় ঐতিহ্যের অবদান হিসেবে উল্লেখ করা হয়।",
+      "date": {
+        "year": null,
+        "date": null,
+        "precision": "unknown",
+        "is_approximate": false,
+        "range_start_year": null,
+        "range_end_year": null,
+        "notes_en": "The cited historical source discusses disputed authorship; no single secure contribution date is assigned.",
+        "notes_bn": "উল্লিখিত ঐতিহাসিক উৎসে লেখকত্বের বিতর্ক আলোচনা করা হয়েছে; তাই নির্দিষ্ট অবদানের কোনো নিশ্চিত সাল দেওয়া হয়নি।"
+      }
+    }
+  ],
+  "chemistry_significance": {
+    "en": "Jabirian texts are useful for studying how alchemical traditions discussed materials, practical procedures and transformations before the development of modern chemistry. They should be studied as historical sources, not as proof that modern chemistry was already established.",
+    "bn": "আধুনিক রসায়নের বিকাশের আগে আলকেমির ঐতিহ্যে পদার্থ, ব্যবহারিক পদ্ধতি ও রূপান্তর কীভাবে আলোচনা করা হতো, তা বুঝতে জাবিরীয় রচনাগুলো সহায়ক। এগুলোকে ঐতিহাসিক উৎস হিসেবে পড়তে হবে; আধুনিক রসায়ন তখনই প্রতিষ্ঠিত ছিল—এমন প্রমাণ হিসেবে নয়।"
+  },
+  "teaching_specialties": [
+    {
+      "specialty_id": "history-of-chemistry",
+      "role": "primary",
+      "title_en": "History of Chemistry",
+      "title_bn": "রসায়নের ইতিহাস",
+      "description_en": "Introduces the historical development of chemical ideas and the importance of evaluating old scientific claims using historical evidence.",
+      "description_bn": "রাসায়নিক ধারণার ঐতিহাসিক বিকাশ এবং ঐতিহাসিক প্রমাণের ভিত্তিতে পুরোনো বৈজ্ঞানিক দাবির মূল্যায়নের গুরুত্ব তুলে ধরে।",
+      "concept_ids": [
+        "concept-chemistry-fundamentals-001",
+        "concept-elements-compounds-mixtures-001"
+      ]
+    }
+  ],
+  "concept_ids": [
+    "concept-chemistry-fundamentals-001",
+    "concept-elements-compounds-mixtures-001"
+  ],
+  "interesting_facts": [
+    {
+      "fact_id": "authorship-question",
+      "fact_en": "The authorship of many works associated with Jabir remains debated by historians.",
+      "fact_bn": "জাবিরের নামে পরিচিত বহু রচনার লেখকত্ব নিয়ে ইতিহাসবিদদের মধ্যে বিতর্ক রয়েছে।"
+    },
+    {
+      "fact_id": "historical-corpus",
+      "fact_en": "The Jabirian corpus is studied as an important part of the history of alchemy.",
+      "fact_bn": "আলকেমির ইতিহাসের গুরুত্বপূর্ণ অংশ হিসেবে জাবিরীয় রচনাসমষ্টি নিয়ে গবেষণা করা হয়।"
+    }
+  ],
+  "historical_accuracy_notes": {
+    "en": "Do not present traditional biographical stories, exact lifespan dates or specific inventions as settled facts. The source discusses uncertainty surrounding the historical identity and the authorship of the Jabirian corpus. The contribution record therefore refers to the textual tradition, not a securely identified individual author.",
+    "bn": "প্রচলিত জীবনীকথা, নির্দিষ্ট জীবনকাল বা বিশেষ আবিষ্কারের কৃতিত্বকে প্রতিষ্ঠিত সত্য হিসেবে উপস্থাপন করা যাবে না। উৎসে ঐতিহাসিক পরিচয় এবং জাবিরীয় রচনাসমষ্টির লেখকত্ব নিয়ে অনিশ্চয়তা আলোচনা করা হয়েছে। তাই অবদানের বিবরণে নিশ্চিতভাবে শনাক্ত একজন লেখকের বদলে রচনাগত ঐতিহ্যকে উল্লেখ করা হয়েছে।"
+  },
+  "source_references": [
+    {
+      "source_id": "src-nlm-jabir-ibn-hayyan",
+      "reference_role": "historical_reference",
+      "notes": "Historical identity, biographical uncertainty and disputed authorship of the Jabirian writings."
+    }
+  ],
+  "record_type": "scientist_guide",
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

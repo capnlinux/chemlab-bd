@@ -1,0 +1,131 @@
+{
+  "scientist_id": "niels-bohr",
+  "name_en": "Niels Henrik David Bohr",
+  "name_bn": "নিলস হেনরিক ডেভিড বোর",
+  "introduction_en": "A Danish physicist whose 1913 atomic model introduced quantized electron states and became an important step in the development of atomic theory.",
+  "introduction_bn": "একজন ডেনিশ পদার্থবিজ্ঞানী, যাঁর ১৯১৩ সালের পরমাণু মডেলে ইলেকট্রনের নির্দিষ্ট শক্তিস্তরের ধারণা গুরুত্বপূর্ণ ভূমিকা রাখে।",
+  "birth": {
+    "year": 1885,
+    "date": null,
+    "precision": "year",
+    "is_approximate": false,
+    "range_start_year": null,
+    "range_end_year": null,
+    "notes_en": "",
+    "notes_bn": ""
+  },
+  "death": {
+    "year": 1962,
+    "date": null,
+    "precision": "year",
+    "is_approximate": false,
+    "range_start_year": null,
+    "range_end_year": null,
+    "notes_en": "",
+    "notes_bn": ""
+  },
+  "biography": {
+    "early_life": {
+      "en": "Niels Bohr was born in Copenhagen, Denmark, in 1885. His family environment included strong interests in academic and intellectual life.",
+      "bn": "নিলস বোর ১৮৮৫ সালে ডেনমার্কের কোপেনহেগেনে জন্মগ্রহণ করেন। তাঁর পারিবারিক পরিবেশে শিক্ষা ও বুদ্ধিবৃত্তিক চর্চার গুরুত্ব ছিল।"
+    },
+    "education_and_career": {
+      "en": "He studied physics at the University of Copenhagen and later worked in England with leading physicists. He returned to Copenhagen and became a central figure in theoretical physics.",
+      "bn": "তিনি কোপেনহেগেন বিশ্ববিদ্যালয়ে পদার্থবিজ্ঞান অধ্যয়ন করেন এবং পরে ইংল্যান্ডে বিশিষ্ট পদার্থবিজ্ঞানীদের সঙ্গে কাজ করেন। এরপর কোপেনহেগেনে ফিরে তাত্ত্বিক পদার্থবিজ্ঞানের গুরুত্বপূর্ণ ব্যক্তিত্বে পরিণত হন।"
+    },
+    "historical_context": {
+      "en": "Bohr worked during a period when classical physics could not fully explain observations about atoms and their spectra. New quantum ideas were changing the understanding of microscopic matter.",
+      "bn": "বোর এমন এক সময়ে কাজ করেন, যখন ধ্রুপদি পদার্থবিজ্ঞান পরমাণু ও তাদের বর্ণালি-সংক্রান্ত পর্যবেক্ষণ পুরোপুরি ব্যাখ্যা করতে পারছিল না। নতুন কোয়ান্টাম ধারণা অতি ক্ষুদ্র পদার্থ সম্পর্কে মানুষের বোঝাপড়া বদলে দিচ্ছিল।"
+    },
+    "scientific_work": {
+      "en": "In 1913 Bohr proposed a model of the atom in which electrons could occupy particular allowed states and emit or absorb energy when changing between them. The model explained important features of hydrogen's spectrum.",
+      "bn": "১৯১৩ সালে বোর এমন একটি পরমাণু মডেল প্রস্তাব করেন, যেখানে ইলেকট্রন নির্দিষ্ট অনুমোদিত শক্তিস্তরে থাকতে পারে এবং এক স্তর থেকে অন্য স্তরে গেলে শক্তি শোষণ বা নির্গত হয়। এই মডেল হাইড্রোজেনের বর্ণালির গুরুত্বপূর্ণ বৈশিষ্ট্য ব্যাখ্যা করে।"
+    },
+    "later_life_and_legacy": {
+      "en": "Bohr received the 1922 Nobel Prize in Physics for his investigations of atomic structure and radiation. His model was later superseded by quantum mechanics, but it remains an important historical teaching model.",
+      "bn": "পরমাণুর গঠন ও বিকিরণ নিয়ে গবেষণার জন্য বোর ১৯২২ সালে পদার্থবিজ্ঞানে নোবেল পুরস্কার পান। পরে কোয়ান্টাম বলবিদ্যা তাঁর মডেলকে আরও উন্নত ব্যাখ্যা দিয়ে প্রতিস্থাপন করে, তবে শিক্ষায় এটি একটি গুরুত্বপূর্ণ ঐতিহাসিক মডেল হিসেবে ব্যবহৃত হয়।"
+    }
+  },
+  "contributions": [
+    {
+      "contribution_id": "bohr-atomic-model",
+      "title_en": "Bohr model of the atom",
+      "title_bn": "বোরের পরমাণু মডেল",
+      "description_en": "In 1913 Bohr proposed that electrons in an atom occupy specific allowed energy states. Transitions between these states involve absorption or emission of energy. The model was especially successful in explaining hydrogen's spectrum.",
+      "description_bn": "১৯১৩ সালে বোর প্রস্তাব করেন যে পরমাণুর ইলেকট্রন নির্দিষ্ট অনুমোদিত শক্তিস্তরে অবস্থান করে। এসব স্তরের মধ্যে পরিবর্তনের সময় শক্তি শোষিত বা নির্গত হয়। হাইড্রোজেনের বর্ণালি ব্যাখ্যায় মডেলটি বিশেষভাবে সফল হয়েছিল।",
+      "date": {
+        "year": 1913,
+        "date": null,
+        "precision": "year",
+        "is_approximate": false,
+        "range_start_year": null,
+        "range_end_year": null,
+        "notes_en": "",
+        "notes_bn": ""
+      }
+    },
+    {
+      "contribution_id": "nobel-atomic-structure",
+      "title_en": "Nobel recognition for atomic research",
+      "title_bn": "পরমাণু গবেষণার জন্য নোবেল স্বীকৃতি",
+      "description_en": "Bohr received the 1922 Nobel Prize in Physics for his services in the investigation of the structure of atoms and of the radiation emanating from them.",
+      "description_bn": "পরমাণুর গঠন এবং পরমাণু থেকে নির্গত বিকিরণ নিয়ে গবেষণায় অবদানের জন্য বোর ১৯২২ সালে পদার্থবিজ্ঞানে নোবেল পুরস্কার পান।",
+      "date": {
+        "year": 1922,
+        "date": null,
+        "precision": "year",
+        "is_approximate": false,
+        "range_start_year": null,
+        "range_end_year": null,
+        "notes_en": "",
+        "notes_bn": ""
+      }
+    }
+  ],
+  "chemistry_significance": {
+    "en": "The Bohr model helped explain quantized energy levels and atomic spectra. It provides a historical bridge to modern atomic theory, although electron behaviour is described more accurately by quantum mechanics.",
+    "bn": "বোরের মডেল শক্তিস্তরের কোয়ান্টাইজেশন ও পরমাণুর বর্ণালি ব্যাখ্যায় সহায়তা করে। এটি আধুনিক পরমাণু তত্ত্বে পৌঁছানোর একটি ঐতিহাসিক ধাপ, যদিও ইলেকট্রনের আচরণ কোয়ান্টাম বলবিদ্যা আরও নির্ভুলভাবে ব্যাখ্যা করে।"
+  },
+  "teaching_specialties": [
+    {
+      "specialty_id": "atomic-structure",
+      "role": "primary",
+      "title_en": "Atomic Structure",
+      "title_bn": "পরমাণুর গঠন",
+      "description_en": "Introduces the historical Bohr model, electron energy levels and the development toward modern atomic theory.",
+      "description_bn": "বোরের ঐতিহাসিক মডেল, ইলেকট্রনের শক্তিস্তর এবং আধুনিক পরমাণু তত্ত্বের দিকে অগ্রগতি পরিচয় করায়।",
+      "concept_ids": [
+        "concept-atomic-structure-subatomic-particles-001"
+      ]
+    }
+  ],
+  "concept_ids": [
+    "concept-atomic-structure-subatomic-particles-001"
+  ],
+  "interesting_facts": [
+    {
+      "fact_id": "hydrogen-spectrum",
+      "fact_en": "The Bohr model explained important features of the hydrogen emission spectrum.",
+      "fact_bn": "বোরের মডেল হাইড্রোজেনের নিঃসরণ বর্ণালির গুরুত্বপূর্ণ বৈশিষ্ট্য ব্যাখ্যা করতে পেরেছিল।"
+    },
+    {
+      "fact_id": "institute",
+      "fact_en": "The Niels Bohr Institute in Copenhagen is named in his honour.",
+      "fact_bn": "কোপেনহেগেনের নিলস বোর ইনস্টিটিউট তাঁর সম্মানে নামকরণ করা হয়েছে।"
+    }
+  ],
+  "historical_accuracy_notes": {
+    "en": "The Bohr model is not a complete modern description of atoms. Do not depict electrons as literal small planets following classical circular paths. Explain it as a historical model with quantized energy states, superseded by quantum mechanics.",
+    "bn": "বোরের মডেল পরমাণুর আধুনিক ও সম্পূর্ণ ব্যাখ্যা নয়। ইলেকট্রনকে ধ্রুপদি বৃত্তাকার পথে ঘোরা ক্ষুদ্র গ্রহ হিসেবে আক্ষরিকভাবে দেখানো যাবে না। নির্দিষ্ট শক্তিস্তরসহ একটি ঐতিহাসিক মডেল হিসেবে ব্যাখ্যা করতে হবে, যা পরে কোয়ান্টাম বলবিদ্যা দ্বারা উন্নত হয়েছে।"
+  },
+  "source_references": [
+    {
+      "source_id": "src-nbi-niels-bohr",
+      "reference_role": "historical_reference",
+      "notes": "Biography, atomic model, scientific career and Nobel recognition."
+    }
+  ],
+  "record_type": "scientist_guide",
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}
