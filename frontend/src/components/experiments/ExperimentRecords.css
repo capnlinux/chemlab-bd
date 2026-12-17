@@ -1,0 +1,48 @@
+.experiment-records {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.experiment-record-id {
+  margin: 0;
+  color: var(--text-secondary, #64748b);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.experiment-records .experiment-detail-heading h2 {
+  margin: 0.3rem 0 0;
+  font-size: 1.25rem;
+}
+
+.experiment-records .experiment-purpose h3,
+.experiment-records .experiment-observation-comparison h3 {
+  margin: 0 0 0.65rem;
+  font-size: 1rem;
+}
+
+.experiment-records .experiment-observation-comparison {
+  margin: 1rem 0;
+}
+
+.experiment-records .experiment-observation-comparison article {
+  min-width: 0;
+}
+
+.experiment-records .experiment-observation-comparison ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  line-height: 1.7;
+}
+
+.experiment-records .experiment-observation-comparison li + li {
+  margin-top: 0.6rem;
+}
+
+.experiment-records-empty {
+  padding: 1.25rem;
+  border: 1px solid var(--border-color, #d8e0e7);
+  border-radius: 12px;
+  background: var(--card-background, #fff);
+}

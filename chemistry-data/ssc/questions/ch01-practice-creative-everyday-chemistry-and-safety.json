@@ -82,5 +82,9 @@
         "bn": "'কঙ্কাল ও হাড়' চিহ্ন তীব্র বিষাক্ত পদার্থ নির্দেশ করে (ফিউম হুডে গ্লাভস ও মাস্ক পরে ব্যবহার্য)। 'আগুনের শিখা' চিহ্ন দাহ্য পদার্থ নির্দেশ করে (আগুন ও বার্নার থেকে দূরে রাখতে হবে)।"
       }
     }
-  ]
+  ],
+  "model_answer": {
+    "en": "a) Chemistry is the science of the composition, structure, properties, and changes of matter.\nb) In respiration, glucose reacts with O₂ to form new substances (CO₂, H₂O) and energy.\nc) Plants convert CO₂ and H₂O into glucose via photosynthesis, while chemists synthesize urea, TSP, and MOP fertilizers to supply N, P, and K nutrients for higher crop yields.\nd) 'Skull and Crossbones' marks acutely toxic chemicals (use in fume hood with gloves/mask). 'Flame' marks flammable liquids (keep away from burners and sparks).",
+    "bn": "a) পদার্থের গঠন, ধর্ম ও পরিবর্তন নিয়ে আলোচনাকারী বিজ্ঞানকে রসায়ন বলে।\nb) শ্বসনে গ্লুকোজ O₂-এর সাথে বিক্রিয়া করে নতুন পদার্থ CO₂, H₂O ও শক্তি উৎপন্ন করে।\nc) উদ্ভিদ সালোকসংশ্লেষণে CO₂ ও H₂O থেকে গ্লুকোজ তৈরি করে; আর রসায়নবিদরা ইউরিয়া, টিএসপি ও এমওপি সার তৈরি করে ফসলে N, P, K পুষ্টি জোগান দেন।\nd) 'কঙ্কাল ও হাড়' চিহ্ন তীব্র বিষাক্ত পদার্থ নির্দেশ করে (ফিউম হুডে গ্লাভস ও মাস্ক পরে ব্যবহার্য)। 'আগুনের শিখা' চিহ্ন দাহ্য পদার্থ নির্দেশ করে (আগুন ও বার্নার থেকে দূরে রাখতে হবে)।"
+  }
 }

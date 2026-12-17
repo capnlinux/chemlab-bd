@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-mole-experiments-001",
+  "title_en": "Experiments: Standard Solution & Lattice Water",
+  "title_bn": "ব্যবহারিক পরীক্ষণ: প্রমাণ দ্রবণ ও কেলাস পানি",
+  "description_en": "NCTB SSC Chemistry Chapter 6 — Experiments: Standard Solution & Lattice Water.",
+  "description_bn": "এনসিটিবি এসএসসি রসায়ন ষষ্ঠ অধ্যায় — ব্যবহারিক পরীক্ষণ: প্রমাণ দ্রবণ ও কেলাস পানি।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

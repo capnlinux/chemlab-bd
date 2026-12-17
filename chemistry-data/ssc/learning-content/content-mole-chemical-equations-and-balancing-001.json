@@ -2,8 +2,8 @@
   "content_id": "content-mole-chemical-equations-and-balancing-001",
   "content_type": "theory",
   "content_origin": "original_supplementary",
-  "title_en": "Chemical Reactions and Balancing Equations",
-  "title_bn": "রাসায়নিক বিক্রিয়া ও সমীকরণের সমতাকরণ",
+  "title_en": "6.3 Chemical Reactions, Equations & 6.3.1 Balancing Equations",
+  "title_bn": "৬.৩ রাসায়নিক বিক্রিয়া, সমীকরণ ও ৬.৩.১ সমীকরণের সমতাকরণ",
   "content_en": {
     "definition": "A chemical equation expresses reactants and products using symbols and formulae; balancing equalizes atom counts on both sides per the Law of Conservation of Mass.",
     "explanation": [
@@ -12,12 +12,16 @@
     ],
     "examples": [
       {
-        "example": "Mg + 2HCl = MgCl₂ + H₂",
-        "explanation": "Balancing Cl and H with coefficient 2 equalizes atoms on both sides."
+        "example": "1. Balancing Mg + HCl → MgCl₂ + H₂",
+        "explanation": "Product MgCl₂ has 2 Cl and H₂ has 2 H, so multiply HCl by 2: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)."
       },
       {
-        "example": "Al₂O₃ + 6HCl = 2AlCl₃ + 3H₂O",
-        "explanation": "Balance Al (2), then Cl (6), then H and O (3 H₂O)."
+        "example": "2. Balancing Na₂CO₃ + HCl → NaCl + H₂O + CO₂",
+        "explanation": "Multiply NaCl by 2 for Na, then HCl by 2 for Cl and H: Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g)."
+      },
+      {
+        "example": "3. Balancing Al₂O₃ + HCl → AlCl₃ + H₂O",
+        "explanation": "Multiply AlCl₃ by 2, H₂O by 3, and HCl by 6: Al₂O₃(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂O(l)."
       }
     ],
     "summary": "Balanced equations preserve every atom across reactants and products.",
@@ -26,9 +30,57 @@
         "id": "chemical-equations-and-balancing",
         "title": "Chemical Reactions and Balancing Equations",
         "paragraphs": [
-          "Physical states are shown in parentheses: (s) solid, (l) liquid, (g) gas, (aq) aqueous solution, and Δ above the arrow indicates heating.",
-          "Balancing steps: write correct formulae, balance atoms in compound molecules first and elemental molecules last using whole-number coefficients."
-        ]
+          "A change in which a substance loses its own properties and acquires a new set of properties is called a chemical change, and the process bringing about this change is called a chemical reaction. A chemical equation uses symbols, formulae, and signs to represent a chemical reaction briefly. The starting substances on the left are called reactants, and the newly formed substances on the right are called products.",
+          "Rules for writing chemical equations: (1) Write reactants on the left and products on the right, separated by an arrow (→) or an equal sign (=) when balanced. (2) Separate multiple reactants or products with plus (+) signs. (3) Equalize the number of atoms of each element on both sides—this is called balancing the chemical equation. (4) Use an arrow (→) if the equation is unbalanced. (5) Indicate physical states in parentheses: (s) for solid, (l) for liquid, (g) for gas, and (aq) for aqueous solution—for example, 2H₂(g) + O₂(g) → 2H₂O(l). (6) Write Δ above the arrow when heat is applied, such as 2Mg(NO₃)₂(s) →Δ→ 2MgO(s) + 4NO₂(g) + O₂(g).",
+          "6.3.1 Balancing Chemical Equations: Because chemical reactions obey the law of conservation of mass, the number of atoms of each element in the reactants must equal the number of atoms of that element in the products. To balance an equation, write correct formulae first, multiply compound formulae by suitable whole numbers (coefficients) to balance atoms in compounds first, and then balance uncombined elements."
+        ],
+        "tables": [
+          {
+            "id": "ch06-balancing-equations-worked-table",
+            "title": "Step-by-Step Balancing of Chemical Equations",
+            "columns": [
+              "Reaction",
+              "Unbalanced Equation",
+              "Balancing Steps",
+              "Final Balanced Equation"
+            ],
+            "rows": [
+              [
+                "Magnesium + HCl",
+                "Mg + HCl → MgCl₂ + H₂",
+                "Multiply HCl by 2 to balance 2 Cl and 2 H",
+                "Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)"
+              ],
+              [
+                "Sodium Carbonate + HCl",
+                "Na₂CO₃ + HCl → NaCl + H₂O + CO₂",
+                "Multiply NaCl by 2, then HCl by 2",
+                "Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g)"
+              ],
+              [
+                "Aluminium Oxide + HCl",
+                "Al₂O₃ + HCl → AlCl₃ + H₂O",
+                "Multiply AlCl₃ by 2, H₂O by 3, HCl by 6",
+                "Al₂O₃(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂O(l)"
+              ]
+            ]
+          }
+        ],
+        "worked_problems": [
+          {
+            "problem": "Balance the chemical equations: (a) Mg + HCl → MgCl₂ + H₂  (b) Na₂CO₃ + HCl → NaCl + H₂O + CO₂  (c) Al₂O₃ + HCl → AlCl₃ + H₂O",
+            "given": "Unbalanced equations with physical states",
+            "formula": "Total atoms of each element on reactant side = Total atoms on product side",
+            "steps": [
+              "(a) Multiply HCl by 2 to balance 2 Cl and 2 H: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g).",
+              "(b) Multiply NaCl by 2 (for 2 Na) and HCl by 2 (for 2 Cl and 2 H): Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g).",
+              "(c) Multiply AlCl₃ by 2 (2 Al), H₂O by 3 (3 O), and HCl by 6 (6 H, 6 Cl): Al₂O₃(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂O(l)."
+            ],
+            "answer": "(a) Mg + 2HCl → MgCl₂ + H₂; (b) Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂; (c) Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O",
+            "explanation": "Only stoichiometric coefficients in front of formulae may be changed—never alter subscripts inside a chemical formula."
+          }
+        ],
+        "heading": "6.3 Chemical Reactions and Chemical Equations & 6.3.1 Balancing"
       }
     ]
   },
@@ -40,12 +92,16 @@
     ],
     "examples": [
       {
-        "example": "Mg + 2HCl = MgCl₂ + H₂",
-        "explanation": "HCl-কে 2 দ্বারা গুণ করলে উভয় পাশে পরমাণু সমান হয়।"
+        "example": "১. Mg + HCl → MgCl₂ + H₂ সমতাকরণ",
+        "explanation": "HCl-কে 2 দ্বারা গুণ করলে উভয় পাশে সমান সংখ্যক পরমাণু হয়: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)।"
       },
       {
-        "example": "Al₂O₃ + 6HCl = 2AlCl₃ + 3H₂O",
-        "explanation": "প্রথমে Al (2), এরপর Cl (6) এবং শেষে H ও O (3 H₂O) সমতা করা হয়।"
+        "example": "২. Na₂CO₃ + HCl → NaCl + H₂O + CO₂ সমতাকরণ",
+        "explanation": "NaCl-কে 2 ও HCl-কে 2 দ্বারা গুণ: Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g)।"
+      },
+      {
+        "example": "৩. Al₂O₃ + HCl → AlCl₃ + H₂O সমতাকরণ",
+        "explanation": "AlCl₃-কে 2, H₂O-কে 3 এবং HCl-কে 6 দ্বারা গুণ: Al₂O₃(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂O(l)।"
       }
     ],
     "summary": "সমতাযুক্ত সমীকরণে বিক্রিয়ক ও উৎপাদের প্রতিটি মৌলের পরমাণু সংখ্যা সমান থাকে।",
@@ -54,9 +110,57 @@
         "id": "chemical-equations-and-balancing",
         "title": "রাসায়নিক বিক্রিয়া ও সমীকরণের সমতাকরণ",
         "paragraphs": [
-          "ভৌত অবস্থা বন্ধনীতে লেখা হয়: (s) কঠিন, (l) তরল, (g) গ্যাসীয়, (aq) জলীয় দ্রবণ এবং তীরের উপর Δ চিহ্ন তাপ বোঝায়।",
-          "সমতাকরণের নিয়ম: প্রথমে যৌগিক অণুর পরমাণু এবং পরে মৌলিক অণুর পরমাণু পূর্ণসংখ্যা দ্বারা গুণ করে সমান করতে হয়।"
-        ]
+          "যে পরিবর্তনের ফলে কোনো পদার্থ নিজস্ব ধর্ম হারিয়ে সম্পূর্ণ নতুন ধর্মবিশিষ্ট পদার্থে পরিণত হয় তাকে রাসায়নিক পরিবর্তন বলে এবং যে প্রক্রিয়ায় এ পরিবর্তন ঘটে তাকে রাসায়নিক বিক্রিয়া বলে। প্রতীক, সংকেত ও চিহ্নের সাহায্যে কোনো রাসায়নিক বিক্রিয়াকে সংক্ষেপে প্রকাশ করার পদ্ধতিকে রাসায়নিক সমীকরণ বলে। বিক্রিয়ার শুরুতে যে পদার্থগুলো অংশগ্রহণ করে তাদের বিক্রিয়ক এবং শেষে যে নতুন পদার্থ উৎপন্ন হয় তাদের উৎপাদ বলে।",
+          "সমীকরণ লেখার নিয়ম: (১) বাম দিকে বিক্রিয়ক ও ডান দিকে উৎপাদ লিখে মাঝে তীর (→) বা সমান (=) চিহ্ন বসানো হয়। (২) একাধিক বিক্রিয়ক বা উৎপাদের মাঝে যোগ (+) চিহ্ন দেওয়া হয়। (৩) উভয় পাশের প্রতিটি মৌলের পরমাণু সংখ্যা সমান করাকে সমীকরণের সমতাকরণ বলে। (৪) ভৌত অবস্থা বোঝাতে কঠিন (s), তরল (l), গ্যাসীয় (g) ও জলীয় দ্রবণ (aq) লেখা হয় এবং তাপ প্রয়োগ বোঝাতে তীর চিহ্নের ওপর Δ বসানো হয়।",
+          "৬.৩.১ সমীকরণের সমতাকরণ: ভরের নিত্যতা সূত্র অনুযায়ী বিক্রিয়ার আগে ও পরে প্রতিটি মৌলের মোট পরমাণু সংখ্যা সমান থাকে। সমতাকরণের সময় যৌগের সংকেতের সামনে উপযুক্ত পূর্ণসংখ্যা (সহগ) বসিয়ে প্রথমে যৌগিক পদার্থের পরমাণু এবং পরে মৌলিক পদার্থের পরমাণু সমতা করা হয়।"
+        ],
+        "tables": [
+          {
+            "id": "ch06-balancing-equations-worked-table-bn",
+            "title": "রাসায়নিক সমীকরণ সমতাকরণের ধাপসমূহ",
+            "columns": [
+              "বিক্রিয়া",
+              "অসমতাকৃত সমীকরণ",
+              "সমতাকরণের ধাপ",
+              "চূড়ান্ত সমতাকৃত সমীকরণ"
+            ],
+            "rows": [
+              [
+                "ম্যাগনেসিয়াম + HCl",
+                "Mg + HCl → MgCl₂ + H₂",
+                "Cl ও H সমান করতে HCl-কে 2 দ্বারা গুণ",
+                "Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)"
+              ],
+              [
+                "সোডিয়াম কার্বনেট + HCl",
+                "Na₂CO₃ + HCl → NaCl + H₂O + CO₂",
+                "NaCl-কে 2 এবং HCl-কে 2 দ্বারা গুণ",
+                "Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g)"
+              ],
+              [
+                "অ্যালুমিনিয়াম অক্সাইড + HCl",
+                "Al₂O₃ + HCl → AlCl₃ + H₂O",
+                "AlCl₃-কে 2, H₂O-কে 3 ও HCl-কে 6 দ্বারা গুণ",
+                "Al₂O₃(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂O(l)"
+              ]
+            ]
+          }
+        ],
+        "worked_problems": [
+          {
+            "problem": "সমীকরণসমূহ সমতাকরণ কর: (ক) Mg + HCl → MgCl₂ + H₂  (খ) Na₂CO₃ + HCl → NaCl + H₂O + CO₂  (গ) Al₂O₃ + HCl → AlCl₃ + H₂O",
+            "given": "অসমতাকৃত রাসায়নিক সমীকরণসমূহ",
+            "formula": "বিক্রিয়কের মোট পরমাণু সংখ্যা = উৎপাদের মোট পরমাণু সংখ্যা",
+            "steps": [
+              "(ক) HCl-কে 2 দ্বারা গুণ: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)।",
+              "(খ) NaCl-কে 2 ও HCl-কে 2 দ্বারা গুণ: Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g)।",
+              "(গ) AlCl₃-কে 2, H₂O-কে 3 এবং HCl-কে 6 দ্বারা গুণ: Al₂O₃(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂O(l)।"
+            ],
+            "answer": "(ক) Mg + 2HCl → MgCl₂ + H₂; (খ) Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂; (গ) Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O",
+            "explanation": "সমতাকরণের সময় সংকেতের সামনে সহগ বসাতে হয়, সংকেতের ভেতরের অণুসংখ্যা পরিবর্তন করা যায় না।"
+          }
+        ],
+        "heading": "৬.৩ রাসায়নিক বিক্রিয়া ও সমীকরণ এবং ৬.৩.১ সমতাকরণ"
       }
     ]
   },

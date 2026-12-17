@@ -1,0 +1,201 @@
+{
+  "content_id": "content-mole-sample-questions-001",
+  "title_en": "Sample Questions (MCQs, Creative & Short Answer)",
+  "title_bn": "নমুনা প্রশ্ন (বহুনির্বাচনি, সৃজনশীল ও সংক্ষিপ্ত উত্তর)",
+  "content_en": {
+    "sections": [
+      {
+        "id": "chapter-6-exercises-and-cq",
+        "title": "Chapter 6 Exercise Problems & Creative Questions",
+        "paragraphs": [
+          "Below are the complete, step-by-step solutions to every Sample Multiple Choice Question (1–6), Creative Question (1 & 2), and Short Answer Question (1–3) from the end of Chapter Six: Concept of Mole and Chemical Counting."
+        ],
+        "worked_problems": [
+          {
+            "problem": "Sample Multiple Choice Questions (1–6) with Step-by-Step Solutions",
+            "given": "1. 2 g H₂ at STP  2. Calcium phosphate  3–4. 5 g H₂ + 75 g Cl₂  5. 2×10²³ CO₂ molecules  6. 10 g CaCO₃",
+            "formula": "n = w/M = V/22.4 = N/(6.023×10²³)",
+            "steps": [
+              "1. Volume of 2 g H₂ (1 mol) at STP = 22.4 L → Correct: (c) 22.4 liter.",
+              "2. Calcium ion is Ca²⁺ and phosphate ion is PO₄³⁻ → Formula is Ca₃(PO₄)₂ → Correct: (d) Ca₃(PO₄)₂.",
+              "3. In H₂ + Cl₂ → 2HCl, 75 g Cl₂ is limiting: 2 × (75/71) × 6.023×10²³ = 1.27 × 10²⁴ Cl atoms → Correct: (a) 1.27×10²⁴.",
+              "4. 75 g Cl₂ reacts with (2×75)/71 = 2.11 g H₂, leaving 5 − 2.11 = 2.89 g = 1.44 mol H₂ → Correct: (a) 1.44 mole H₂.",
+              "5. Mass of 2×10²³ CO₂ molecules = (44 × 2×10²³)/(6.023×10²³) = 14.6 g → Correct: (c) 14.6g.",
+              "6. Formula units in 10 g CaCO₃ = (10 × 6.02×10²³)/100 = 6.02 × 10²² → Correct: (c) 6.02×10²²."
+            ],
+            "answer": "1.(c), 2.(d), 3.(a), 4.(a), 5.(c), 6.(c)",
+            "explanation": "Every MCQ follows directly from the mole relationships and limiting reactant stoichiometry."
+          },
+          {
+            "problem": "Creative Question 1: Two bottles contain 4 g HCl in 100 mL and 4 g NaOH in 100 mL. (a) What is a mole? (b) What do you understand by empirical formula and molecular formula? (c) Determine the composition of the salt formed by combining the solutions shown in the stem. (d) Will the molarity of the shown solutions be the same? Give a mathematical explanation.",
+            "given": "Bottle 1: 4 g HCl (M = 36.5) in 100 mL;  Bottle 2: 4 g NaOH (M = 40) in 100 mL",
+            "formula": "HCl + NaOH → NaCl + H₂O;  S = (w × 1000) / (V × M)",
+            "steps": [
+              "(a) One mole is the amount of substance containing 6.023 × 10²³ specified elementary entities, such as atoms, molecules, ions or formula units.",
+              "(b) An empirical formula shows the simplest whole-number ratio of atoms in a compound (e.g., CH), whereas a molecular formula shows the exact number of atoms in one molecule (e.g., C₆H₆).",
+              "(c) HCl + NaOH forms NaCl (M = 58.5): % Na = (23×100)/58.5 = 39.32%; % Cl = (35.5×100)/58.5 = 60.68%.",
+              "(d) S(HCl) = (4×1000)/(100×36.5) = 1.096 M; S(NaOH) = (4×1000)/(100×40) = 1.00 M. Because M(HCl) ≠ M(NaOH), their molarities are NOT the same (1.096 M > 1.00 M)."
+            ],
+            "answer": "(c) Na = 39.32%, Cl = 60.68%; (d) No, S(HCl) = 1.096 M ≠ S(NaOH) = 1.00 M",
+            "explanation": "Equal masses of solutes with different molar masses in equal volumes yield different molarities."
+          },
+          {
+            "problem": "Creative Question 2: 4.4 g carbon dioxide and 5 g calcium oxide are mixed to prepare 10 g CaCO₃. The expected yield is not met after the reaction is over. (a) What is the chemical equation? (b) Explain the molar volume of carbon dioxide. (c) Determine how many moles of carbon dioxide were used in the reaction. (d) Give a logical explanation of the lesser yield than expected in the reaction of the stem.",
+            "given": "w(CO₂) = 4.4 g (M=44);  w(CaO) = 5 g (M=56);  M(CaCO₃) = 100",
+            "formula": "CaO(s) + CO₂(g) → CaCO₃(s);  n = w / M",
+            "steps": [
+              "(a) Chemical equation: CaO(s) + CO₂(g) → CaCO₃(s).",
+              "(b) The volume occupied by 1 mole (44 g) of CO₂ gas at STP (0°C and 1 atm) is 22.4 L.",
+              "(c) Moles of CO₂ supplied = 4.4 / 44 = 0.10 mol (and 0.0893 mol reacts with the limiting 5 g CaO).",
+              "(d) 4.4 g CO₂ (0.1 mol) requires 5.6 g CaO to produce 10 g CaCO₃, but only 5 g CaO (0.0893 mol) is given. Thus CaO is the limiting reactant and yields at most (100 × 5)/56 = 8.93 g CaCO₃—less than 10 g."
+            ],
+            "answer": "(a) CaO + CO₂ → CaCO₃; (c) 0.10 mol supplied (0.0893 mol reacted); (d) CaO is limiting, yielding max 8.93 g < 10 g",
+            "explanation": "Because only 5 g CaO is supplied instead of 5.6 g, CaO limits the yield to 8.93 g."
+          },
+          {
+            "problem": "Short Answer Questions (1–3): 1. Explain the semi-molar solution of Na₂CO₃. 2. Explain how molarity relates to the number of moles of solute. 3. Calculate the mass of pure H₂SO₄ corresponding to 100 mL of a 0.1 M solution.",
+            "given": "M(Na₂CO₃) = 106;  M(H₂SO₄) = 98",
+            "formula": "S = n / V(L);  w = (S × V × M) / 1000",
+            "steps": [
+              "1. A semi-molar (0.5 M) Na₂CO₃ solution contains 0.5 × 106 = 53 g pure Na₂CO₃ dissolved per 1 L of solution at a fixed temperature.",
+              "2. Since S = n / V(L), at constant volume and temperature molarity is directly proportional to the number of moles of solute (n).",
+              "3. The theoretical mass of pure H₂SO₄ corresponding to 100 mL of a 0.1 M solution is: w = (0.1 × 100 × 98)/1000 = 0.98 g. This is a calculation only, not an instruction to prepare the solution."
+            ],
+            "answer": "1. 53 g Na₂CO₃/L (0.5 M); 2. S ∝ n at fixed V; 3. 0.98 g pure H₂SO₄ corresponds to 100 mL of 0.1 M solution.",
+            "explanation": "The third answer gives the theoretical solute mass only; practical acid preparation is outside this virtual learning activity."
+          }
+        ],
+        "heading": "Sample Questions (MCQs 1–6, Creative Questions 1–2 & Short Answer 1–3)"
+      }
+    ],
+    "definition": "This section provides worked solutions to the sample multiple-choice, creative and short-answer questions at the end of Chapter Six.",
+    "explanation": [
+      "Below are the complete, step-by-step solutions to every Sample Multiple Choice Question (1–6), Creative Question (1 & 2), and Short Answer Question (1–3) from the end of Chapter Six: Concept of Mole and Chemical Counting."
+    ],
+    "examples": [
+      {
+        "example": "Sample Multiple Choice Questions (1–6) with Step-by-Step Solutions",
+        "explanation": "Every MCQ follows directly from the mole relationships and limiting reactant stoichiometry."
+      },
+      {
+        "example": "Creative Question 1: Two bottles contain 4 g HCl in 100 mL and 4 g NaOH in 100 mL. (a) What is a mole? (b) What do you understand by empirical formula and molecular formula? (c) Determine the composition of the salt formed by combining the solutions shown in the stem. (d) Will the molarity of the shown solutions be the same? Give a mathematical explanation.",
+        "explanation": "Equal masses of solutes with different molar masses in equal volumes yield different molarities."
+      },
+      {
+        "example": "Creative Question 2: 4.4 g carbon dioxide and 5 g calcium oxide are mixed to prepare 10 g CaCO₃. The expected yield is not met after the reaction is over. (a) What is the chemical equation? (b) Explain the molar volume of carbon dioxide. (c) Determine how many moles of carbon dioxide were used in the reaction. (d) Give a logical explanation of the lesser yield than expected in the reaction of the stem.",
+        "explanation": "Because only 5 g CaO is supplied instead of 5.6 g, CaO limits the yield to 8.93 g."
+      },
+      {
+        "example": "Short Answer Questions (1–3): 1. Explain the semi-molar solution of Na₂CO₃. 2. Explain how molarity relates to the number of moles of solute. 3. Calculate the mass of pure H₂SO₄ corresponding to 100 mL of a 0.1 M solution.",
+        "explanation": "The third answer gives the theoretical solute mass only; practical acid preparation is outside this virtual learning activity."
+      }
+    ],
+    "summary": "Below are the complete, step-by-step solutions to every Sample Multiple Choice Question (1–6), Creative Question (1 & 2), and Short Answer Question (1–3) from the end of Chapter Six: Concept of Mole and Chemical Counting."
+  },
+  "content_bn": {
+    "sections": [
+      {
+        "id": "chapter-6-exercises-and-cq",
+        "title": "অনুশীলনীর গাণিতিক সমস্যা ও সৃজনশীল প্রশ্নের সমাধান",
+        "paragraphs": [
+          "নিচে ষষ্ঠ অধ্যায়ের অনুশীলনীর সকল বহুনির্বাচনি প্রশ্ন (১–৬), সৃজনশীল প্রশ্ন (১ ও ২) এবং সংক্ষিপ্ত উত্তর প্রশ্নের (১–৩) পূর্ণাঙ্গ ধাপে ধাপে সমাধান দেওয়া হলো।"
+        ],
+        "worked_problems": [
+          {
+            "problem": "বহুনির্বাচনি প্রশ্ন (১–৬) ও সমাধান",
+            "given": "১. STP-তে 2 g H₂  ২. ক্যালসিয়াম ফসফেট  ৩–৪. 5 g H₂ + 75 g Cl₂  ৫. 2×10²³ CO₂ অণু  ৬. 10 g CaCO₃",
+            "formula": "n = w/M = V/22.4 = N/(6.023×10²³)",
+            "steps": [
+              "১. প্রমাণ অবস্থায় 2 g H₂ (১ মোল)-এর আয়তন 22.4 L → সঠিক: (গ) 22.4 লিটার।",
+              "২. Ca²⁺ ও PO₄³⁻ দ্বারা গঠিত ক্যালসিয়াম ফসফেটের সংকেত Ca₃(PO₄)₂ → সঠিক: (ঘ) Ca₃(PO₄)₂।",
+              "৩. 75 g Cl₂ লিমিটিং বিক্রিয়ক; ব্যবহৃত Cl পরমাণু = 2 × (75/71) × 6.023×10²³ = 1.27×10²⁴ টি → সঠিক: (ক) 1.27×10²⁴।",
+              "৪. অবশিষ্ট H₂ = 5 − 2.11 = 2.89 g = 1.44 mol H₂ → সঠিক: (ক) 1.44 মোল H₂।",
+              "৫. 2×10²³ টি CO₂ অণুর ভর = (44 × 2×10²³)/(6.023×10²³) = 14.6 g → সঠিক: (গ) 14.6g।",
+              "৬. 10 g CaCO₃-এ সংকেত এককের সংখ্যা = (10 × 6.02×10²³)/100 = 6.02×10²² → সঠিক: (গ) 6.02×10²²।"
+            ],
+            "answer": "১.(গ), ২.(ঘ), ৩.(ক), ৪.(ক), ৫.(গ), ৬.(গ)",
+            "explanation": "প্রতিটি বহুনির্বাচনি প্রশ্ন মোল ও লিমিটিং বিক্রিয়কের সূত্র থেকে নির্ণীত।"
+          },
+          {
+            "problem": "সৃজনশীল প্রশ্ন ১: দুটি বোতলে যথাক্রমে 100 mL দ্রবণে 4 g HCl এবং 100 mL দ্রবণে 4 g NaOH আছে। (ক) মোল কী? (খ) স্থূল সংকেত ও আণবিক সংকেত বলতে কী বোঝ? (গ) উদ্দীপকের দ্রবণ দুটি একত্র করলে যে লবণ উৎপন্ন হয় তার শতকরা সংযুতি নির্ণয় কর। (ঘ) উদ্দীপকের দ্রবণ দুটির মোলারিটি কি একই হবে? গাণিতিকভাবে ব্যাখ্যা কর।",
+            "given": "বোতল-১: 100 mL-এ 4 g HCl (M=36.5); বোতল-২: 100 mL-এ 4 g NaOH (M=40)",
+            "formula": "HCl + NaOH → NaCl + H₂O; S = (w × 1000) / (V × M)",
+            "steps": [
+              "(ক) কোনো পদার্থের এক মোল হলো সেই পরিমাণ পদার্থ, যাতে 6.023 × 10²³টি নির্দিষ্ট মৌলিক কণা থাকে; যেমন পরমাণু, অণু, আয়ন বা সংকেত একক।",
+              "(খ) পরমাণুর ক্ষুদ্রতম পূর্ণসংখ্যার অনুপাত প্রকাশক সংকেত হলো স্থূল সংকেত (CH) এবং প্রকৃত সংখ্যা প্রকাশক সংকেত হলো আণবিক সংকেত (C₆H₆)।",
+              "(গ) উৎপন্ন লবণ NaCl (58.5): Na = (23×100)/58.5 = 39.32% এবং Cl = (35.5×100)/58.5 = 60.68%।",
+              "(ঘ) S(HCl) = (4×1000)/(100×36.5) = 1.096 M এবং S(NaOH) = (4×1000)/(100×40) = 1.00 M। আণবিক ভর ভিন্ন হওয়ায় মোলারিটি একই হবে না (1.096 M > 1.00 M)।"
+            ],
+            "answer": "(গ) Na = 39.32%, Cl = 60.68%; (ঘ) না, HCl (1.096 M) ও NaOH (1.00 M)-এর মোলারিটি ভিন্ন",
+            "explanation": "আণবিক ভর ভিন্ন হওয়ায় সমান ভরের দ্রব ভিন্ন মোলারিটি তৈরি করে।"
+          },
+          {
+            "problem": "সৃজনশীল প্রশ্ন ২: 10 g CaCO₃ প্রস্তুত করার জন্য 4.4 g CO₂ এবং 5 g CaO মিশ্রিত করা হলো। বিক্রিয়া শেষে কাঙ্ক্ষিত উৎপাদ পাওয়া গেল না। (ক) রাসায়নিক সমীকরণ কী? (খ) CO₂-এর মোলার আয়তন ব্যাখ্যা কর। (গ) বিক্রিয়ায় কত মোল CO₂ ব্যবহৃত হয়েছে নির্ণয় কর। (ঘ) কাঙ্ক্ষিত উৎপাদের চেয়ে কম উৎপাদ পাওয়ার কারণ বিশ্লেষণ কর।",
+            "given": "CO₂ = 4.4 g (M=44); CaO = 5 g (M=56); CaCO₃ (M=100)",
+            "formula": "CaO(s) + CO₂(g) → CaCO₃(s); n = w / M",
+            "steps": [
+              "(ক) প্রতীক, সংকেত ও চিহ্নের সাহায্যে রাসায়নিক বিক্রিয়াকে সংক্ষেপে প্রকাশ করার পদ্ধতিকে রাসায়নিক সমীকরণ বলে।",
+              "(খ) প্রমাণ অবস্থায় ১ মোল বা 44 g CO₂ গ্যাসের আয়তন 22.4 লিটার, যা এর মোলার আয়তন।",
+              "(গ) সরবরাহকৃত CO₂ = 4.4 / 44 = 0.10 mol (এবং 5 g CaO = 0.0893 mol লিমিটিং হওয়ায় 0.0893 mol CO₂ বিক্রিয়া করে)।",
+              "(ঘ) 4.4 g CO₂-এর সাথে সম্পূর্ণ বিক্রিয়া করতে 5.6 g CaO লাগে, কিন্তু আছে 5 g CaO। তাই CaO লিমিটিং বিক্রিয়ক এবং সর্বোচ্চ (100×5)/56 = 8.93 g CaCO₃ উৎপন্ন হয়—যা 10 g অপেক্ষা কম।"
+            ],
+            "answer": "(গ) 0.10 mol সরবরাহকৃত (0.0893 mol বিক্রিয়া করে); (ঘ) CaO লিমিটিং হওয়ায় সর্বোচ্চ 8.93 g CaCO₃ উৎপন্ন হয়",
+            "explanation": "CaO কম থাকায় এটি লিমিটিং বিক্রিয়ক হিসেবে উৎপাদ সীমিত করে।"
+          },
+          {
+            "problem": "সংক্ষিপ্ত উত্তর প্রশ্ন (১–৩): ১. Na₂CO₃-এর সেমিমোলার দ্রবণ ব্যাখ্যা কর। ২. মোলারিটি দ্রবের মোল সংখ্যার ওপর কীভাবে নির্ভর করে ব্যাখ্যা কর। ৩. 100 mL 0.1 M H₂SO₄ দ্রবণের জন্য বিশুদ্ধ H₂SO₄-এর তাত্ত্বিক ভর নির্ণয় কর।",
+            "given": "M(Na₂CO₃) = 106; M(H₂SO₄) = 98",
+            "formula": "S = n / V(L); w = (S × V × M) / 1000",
+            "steps": [
+              "১. নির্দিষ্ট তাপমাত্রায় ১ লিটার দ্রবণে 0.5 মোল অর্থাৎ 53 g Na₂CO₃ দ্রবীভূত থাকলে তাকে Na₂CO₃-এর সেমিমোলার (0.5 M) দ্রবণ বলে।",
+              "২. S = n / V(L), তাই নির্দিষ্ট তাপমাত্রা ও আয়তনে মোলারিটি দ্রবের মোল সংখ্যার (n) সমানুপাতিক।",
+              "৩. 100 mL 0.1 M দ্রবণের জন্য বিশুদ্ধ H₂SO₄-এর তাত্ত্বিক ভর: w = (0.1 × 100 × 98)/1000 = 0.98 g। এটি কেবল গাণিতিক হিসাব; দ্রবণ প্রস্তুতির নির্দেশনা নয়।"
+            ],
+            "answer": "১. প্রতি লিটারে 53 g Na₂CO₃ (0.5 M); ২. নির্দিষ্ট V-তে S ∝ n; ৩. 100 mL 0.1 M দ্রবণের জন্য 0.98 g বিশুদ্ধ H₂SO₄ প্রয়োজন।",
+            "explanation": "তৃতীয় উত্তরে কেবল তাত্ত্বিক দ্রবের ভর নির্ণয় করা হয়েছে; এই ভার্চুয়াল শিক্ষণ কার্যক্রমে বাস্তবে অ্যাসিডের দ্রবণ প্রস্তুত করা অন্তর্ভুক্ত নয়।"
+          }
+        ],
+        "heading": "নমুনা প্রশ্ন (বহুনির্বাচনি ১–৬, সৃজনশীল ১–২ ও সংক্ষিপ্ত উত্তর ১–৩)"
+      }
+    ],
+    "definition": "এই অংশে ষষ্ঠ অধ্যায়ের শেষের নমুনা বহুনির্বাচনি, সৃজনশীল ও সংক্ষিপ্ত উত্তর প্রশ্নগুলোর সমাধান দেওয়া হয়েছে।",
+    "explanation": [
+      "নিচে ষষ্ঠ অধ্যায়ের অনুশীলনীর সকল বহুনির্বাচনি প্রশ্ন (১–৬), সৃজনশীল প্রশ্ন (১ ও ২) এবং সংক্ষিপ্ত উত্তর প্রশ্নের (১–৩) পূর্ণাঙ্গ ধাপে ধাপে সমাধান দেওয়া হলো।"
+    ],
+    "examples": [
+      {
+        "example": "বহুনির্বাচনি প্রশ্ন (১–৬) ও সমাধান",
+        "explanation": "প্রতিটি বহুনির্বাচনি প্রশ্ন মোল ও লিমিটিং বিক্রিয়কের সূত্র থেকে নির্ণীত।"
+      },
+      {
+        "example": "সৃজনশীল প্রশ্ন ১: দুটি বোতলে যথাক্রমে 100 mL দ্রবণে 4 g HCl এবং 100 mL দ্রবণে 4 g NaOH আছে। (ক) মোল কী? (খ) স্থূল সংকেত ও আণবিক সংকেত বলতে কী বোঝ? (গ) উদ্দীপকের দ্রবণ দুটি একত্র করলে যে লবণ উৎপন্ন হয় তার শতকরা সংযুতি নির্ণয় কর। (ঘ) উদ্দীপকের দ্রবণ দুটির মোলারিটি কি একই হবে? গাণিতিকভাবে ব্যাখ্যা কর।",
+        "explanation": "আণবিক ভর ভিন্ন হওয়ায় সমান ভরের দ্রব ভিন্ন মোলারিটি তৈরি করে।"
+      },
+      {
+        "example": "সৃজনশীল প্রশ্ন ২: 10 g CaCO₃ প্রস্তুত করার জন্য 4.4 g CO₂ এবং 5 g CaO মিশ্রিত করা হলো। বিক্রিয়া শেষে কাঙ্ক্ষিত উৎপাদ পাওয়া গেল না। (ক) রাসায়নিক সমীকরণ কী? (খ) CO₂-এর মোলার আয়তন ব্যাখ্যা কর। (গ) বিক্রিয়ায় কত মোল CO₂ ব্যবহৃত হয়েছে নির্ণয় কর। (ঘ) কাঙ্ক্ষিত উৎপাদের চেয়ে কম উৎপাদ পাওয়ার কারণ বিশ্লেষণ কর।",
+        "explanation": "CaO কম থাকায় এটি লিমিটিং বিক্রিয়ক হিসেবে উৎপাদ সীমিত করে।"
+      },
+      {
+        "example": "সংক্ষিপ্ত উত্তর প্রশ্ন (১–৩): ১. Na₂CO₃-এর সেমিমোলার দ্রবণ ব্যাখ্যা কর। ২. মোলারিটি দ্রবের মোল সংখ্যার ওপর কীভাবে নির্ভর করে ব্যাখ্যা কর। ৩. 100 mL 0.1 M H₂SO₄ দ্রবণের জন্য বিশুদ্ধ H₂SO₄-এর তাত্ত্বিক ভর নির্ণয় কর।",
+        "explanation": "তৃতীয় উত্তরে কেবল তাত্ত্বিক দ্রবের ভর নির্ণয় করা হয়েছে; এই ভার্চুয়াল শিক্ষণ কার্যক্রমে বাস্তবে অ্যাসিডের দ্রবণ প্রস্তুত করা অন্তর্ভুক্ত নয়।"
+      }
+    ],
+    "summary": "নিচে ষষ্ঠ অধ্যায়ের অনুশীলনীর সকল বহুনির্বাচনি প্রশ্ন (১–৬), সৃজনশীল প্রশ্ন (১ ও ২) এবং সংক্ষিপ্ত উত্তর প্রশ্নের (১–৩) পূর্ণাঙ্গ ধাপে ধাপে সমাধান দেওয়া হলো।"
+  },
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    }
+  ]
+}

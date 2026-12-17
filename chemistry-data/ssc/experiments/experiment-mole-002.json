@@ -3,32 +3,32 @@
   "title_en": "Determination of Percentage of Water of Crystallization in Blue Vitriol",
   "title_bn": "তুঁতের কেলাস পানির শতকরা পরিমাণ নির্ণয়",
   "topic_ids": [
-    "topic-mole-percentage-yield-and-practicals-001",
-    "topic-mole-percentage-yield-and-practicals-001-bengali"
+    "topic-mole-experiments-001",
+    "topic-mole-experiments-001-bengali"
   ],
   "simulation_type": "qualitative_virtual_lab",
   "objective": {
-    "en": "Determine the percentage of water of crystallization in blue vitriol (CuSO₄·5H₂O) by heating to anhydrous white CuSO₄.",
-    "bn": "নীল তুঁতেকে (CuSO₄·5H₂O) তাপ দিয়ে সাদা অনার্দ্র CuSO₄-এ পরিণত করে কেলাস পানির শতকরা পরিমাণ নির্ণয় করা।"
+    "en": "Understand the determination of the percentage of water of crystallization in blue vitriol (CuSO₄·5H₂O) through a virtual model of its dehydration to anhydrous CuSO₄.",
+    "bn": "CuSO₄·5H₂O নীল তুঁতে থেকে অনার্দ্র CuSO₄ গঠনের ভার্চুয়াল মডেলের মাধ্যমে কেলাস পানির শতকরা পরিমাণ নির্ণয়ের ধারণা বোঝা।"
   },
   "textbook_observations": {
     "en": [
-      "Blue crystalline CuSO₄·5H₂O turns white upon gentle heating as 5 molecules of water of crystallization evaporate: CuSO₄·5H₂O → CuSO₄ + 5H₂O.",
-      "Cooling inside a desiccator prevents moisture reabsorption; % water = [(b − c) / (b − a)] × 100% (theoretical = 36.07%)."
+      "The textbook describes the loss of water of crystallization from blue CuSO₄·5H₂O and the formation of white anhydrous CuSO₄: CuSO₄·5H₂O → CuSO₄ + 5H₂O.",
+      "The textbook uses the mass relationship % water = [(b − c) / (b − a)] × 100%. The theoretical percentage calculated from molar masses is approximately 36.07%."
     ],
     "bn": [
-      "নীল দানাদার তুঁতেকে (CuSO₄·5H₂O) ধীরে ধীরে তাপ দিলে ৫ অণু কেলাস পানি বাষ্পীভূত হয়ে সাদা অনার্দ্র CuSO₄ উৎপন্ন হয়।",
-      "ডেসিকেটরে দ্রুত শীতল করলে পুনরায় জলীয় বাষ্প শোষণ রোধ হয়; কেলাস পানির শতকরা হার = [(b − c) / (b − a)] × 100% (তাত্ত্বিক মান 36.07%)।"
+      "পাঠ্যবইয়ে নীল CuSO₄·5H₂O থেকে কেলাস পানি অপসারিত হয়ে সাদা অনার্দ্র CuSO₄ গঠনের কথা বলা হয়েছে: CuSO₄·5H₂O → CuSO₄ + 5H₂O।",
+      "পাঠ্যবইয়ে ভরের সম্পর্কটি হলো: কেলাস পানির শতকরা হার = [(b − c) / (b − a)] × ১০০%। মোলার ভর থেকে হিসাব করা তাত্ত্বিক শতকরা মান প্রায় 36.07%।"
     ]
   },
   "simulated_observations": {
     "en": [
-      "Crucible mass = a g, crucible + blue vitriol = b g, after heating & cooling = c g.",
-      "Color transitions from bright blue to white powder."
+      "The virtual apparatus representation includes a porcelain bowl, tripod stand, wire gauze, heat source and desiccator, matching the textbook illustration.",
+      "The virtual model represents the blue-to-white color change and the mass labels a (empty bowl), b (bowl plus hydrated salt), and c (bowl plus material after dehydration and cooling)."
     ],
     "bn": [
-      "খালি ক্রুসিবলের ভর a g, তুঁতেসহ ভর b g এবং তাপ দেওয়ার পর শীতল অবস্থায় ভর c g।",
-      "বর্ণ উজ্জ্বল নীল থেকে সাদা গুঁড়ায় পরিবর্তিত হয়।"
+      "পাঠ্যবইয়ের চিত্রের সঙ্গে সামঞ্জস্য রেখে ভার্চুয়াল মডেলে পোর্সেলিন বাটি, ট্রাইপড স্ট্যান্ড, তারজালি, তাপের উৎস ও ডেসিকেটর দেখানো হবে।",
+      "ভার্চুয়াল মডেলে নীল থেকে সাদা বর্ণের পরিবর্তন এবং a (খালি বাটি), b (বাটি ও জলযুক্ত লবণ), c (পানি অপসারণ ও শীতলীকরণের পর বাটি ও পদার্থ)-এর ভর নির্দেশক দেখানো হবে।"
     ]
   },
   "simulation_assumptions": {
@@ -49,30 +49,30 @@
   },
   "scientific_notes": {
     "en": [
-      "Molar mass of CuSO₄·5H₂O = 249.5 g/mol, of which 5 × 18 = 90 g is water (90 / 249.5 × 100 = 36.07%)."
+      "Molar mass of CuSO₄·5H₂O is approximately 249.5 g/mol; its five water molecules contribute 90 g/mol. The theoretical water percentage is (90 / 249.5) × 100 ≈ 36.07%. This is a calculated value, not a simulated measurement."
     ],
     "bn": [
-      "CuSO₄·5H₂O-এর আণবিক ভর 249.5, যার মধ্যে ৫ অণু পানির ভর 90 g (শতকরা হার 36.07%)।"
+      "CuSO₄·5H₂O-এর মোলার ভর প্রায় 249.5 g/mol এবং পাঁচ অণু পানির মোট ভর 90 g/mol। তাই পানির তাত্ত্বিক শতকরা হার = (90 / 249.5) × ১০০ ≈ 36.07%। এটি হিসাবকৃত মান, ভার্চুয়াল পরিমাপের ফল নয়।"
     ]
   },
   "safety_notes": {
     "en": [
-      "Educational virtual model; handle hot porcelain crucibles with tongs and cool in a desiccator."
+      "This is a virtual educational model, not an instruction to perform a heating experiment. Heating chemicals and handling hot apparatus require a properly equipped school laboratory and qualified teacher supervision."
     ],
     "bn": [
-      "শিক্ষামূলক ভার্চুয়াল মডেল; উত্তপ্ত পোর্সেলিন ক্রুসিবল চিমটা দিয়ে ধরতে হবে এবং ডেসিকেটরে ঠান্ডা করতে হবে।"
+      "এটি একটি ভার্চুয়াল শিক্ষামূলক মডেল, তাপ প্রয়োগ করে পরীক্ষা করার নির্দেশনা নয়। রাসায়নিক পদার্থ উত্তপ্ত করা ও উত্তপ্ত যন্ত্রপাতি ব্যবহার কেবল উপযুক্ত বিদ্যালয় পরীক্ষাগারে যোগ্য শিক্ষকের তত্ত্বাবধানে করা যায়।"
     ]
   },
   "source_references": [
     {
       "source_id": "src-nctb-ssc-chemistry-2026-english",
       "reference_role": "primary_curriculum_source",
-      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 136–139."
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, practical: determination of water of crystallization in blue vitriol, pp. 138–139."
     },
     {
       "source_id": "src-nctb-ssc-chemistry-2026-bengali",
       "reference_role": "primary_curriculum_source",
-      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 136–139."
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, practical: determination of water of crystallization in blue vitriol, pp. 138–139."
     }
   ],
   "verification_status": "source_identified",

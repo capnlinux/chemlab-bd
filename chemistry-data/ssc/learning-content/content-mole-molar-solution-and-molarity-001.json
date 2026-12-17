@@ -2,8 +2,8 @@
   "content_id": "content-mole-molar-solution-and-molarity-001",
   "content_type": "theory",
   "content_origin": "original_supplementary",
-  "title_en": "Molar Solution and Molarity",
-  "title_bn": "মোলার দ্রবণ ও মোলারিটি",
+  "title_en": "6.1.3 Molar Solution & Preparation of Solutions",
+  "title_bn": "৬.১.৩ মোলার দ্রবণ ও বিভিন্ন মোলারিটির দ্রবণ প্রস্তুতি",
   "content_en": {
     "definition": "Molarity (S) is the number of moles of solute dissolved in 1 liter (1000 mL) of solution at a fixed temperature.",
     "explanation": [
@@ -13,12 +13,28 @@
     ],
     "examples": [
       {
-        "example": "250 mL of 0.2 M NaCl (M = 58.5)",
-        "explanation": "w = (0.2 × 250 × 58.5) / 1000 = 2.925 g NaCl."
+        "example": "1. Mass of NaCl needed to prepare 250 mL of 0.2 M solution",
+        "explanation": "Given: S = 0.2 M, V = 250 mL, M(NaCl) = 23 + 35.5 = 58.5. Using w = (S × V × M) / 1000 = (0.2 × 250 × 58.5) / 1000 = 2.925 g NaCl."
       },
       {
-        "example": "20 g Na₂CO₃ in 250 mL (M = 106)",
-        "explanation": "S = (20 × 1000) / (250 × 106) = 0.75 M."
+        "example": "2. Mass of Na₂CO₃ needed to prepare 2 L of 0.1 M solution",
+        "explanation": "Given: S = 0.1 M, V = 2 L = 2000 mL, M(Na₂CO₃) = 23×2 + 12 + 16×3 = 106. Using w = (0.1 × 2000 × 106) / 1000 = 21.2 g Na₂CO₃."
+      },
+      {
+        "example": "3. Molarity of a 250 mL solution containing 20 g Na₂CO₃",
+        "explanation": "Given: w = 20 g, V = 250 mL, M(Na₂CO₃) = 106. Using S = (w × 1000) / (V × M) = (20 × 1000) / (250 × 106) = 0.75 M."
+      },
+      {
+        "example": "4. Molarity of a 250 mL solution containing 5 g NaOH",
+        "explanation": "Given: w = 5 g, V = 250 mL, M(NaOH) = 23 + 16 + 1 = 40. Using S = (5 × 1000) / (250 × 40) = 0.5 M (a semimolar solution)."
+      },
+      {
+        "example": "5. Mass of Na₂CO₃ in 300 mL of 0.25 M solution",
+        "explanation": "Given: S = 0.25 M, V = 300 mL, M(Na₂CO₃) = 106. Using w = (0.25 × 300 × 106) / 1000 = 7.95 g Na₂CO₃."
+      },
+      {
+        "example": "6. Mass of H₂SO₄ in 200 mL of decimolar (0.1 M) solution",
+        "explanation": "Given: S = 0.1 M, V = 200 mL, M(H₂SO₄) = 98. Using w = (0.1 × 200 × 98) / 1000 = 1.96 g H₂SO₄."
       }
     ],
     "summary": "Use w = SVM / 1000 to solve molarity, solute mass, volume, or molar mass problems.",
@@ -27,10 +43,88 @@
         "id": "molar-solution-and-molarity",
         "title": "Molar Solution and Molarity",
         "paragraphs": [
-          "Solution = Solute + Solvent. At equal volume, a solution with less solute is dilute and one with more solute is concentrated (Fig 6.01).",
-          "1 molar (1 M) = 1 mol/L; semimolar = 0.5 M; decimolar = 0.1 M.",
-          "Standard solution formula: w = (S × V × M) / 1000, where w = solute mass (g), S = molarity (mol/L), V = solution volume (mL), M = molar mass."
-        ]
+          "To understand solutions clearly, try a simple everyday activity: take half a glass of water, add some edible table salt, and stir with a spoon. After a few moments, the salt crystals disappear into the water, forming a clear, uniform mixture called a solution. The substance that dissolves (salt) is the solute, and the liquid that dissolves it (water) is the solvent: Solution = Solute + Solvent. Whenever water is the solvent, the solution is called an aqueous solution.",
+          "Solutions can be dilute or concentrated depending on how much solute is dissolved in the same volume of solvent. For example, dissolving 10 g of salt in 250 mL of water gives a dilute solution, whereas dissolving 25 g of salt in 250 mL of water gives a concentrated solution.",
+          "Chemists measure concentration using Molarity (S). At a fixed temperature, if 1 mole of solute is dissolved in 1 liter (1000 mL) of solution, it is called a molar solution (1 M). Similarly, 2 moles in 1 L is 2 M, 0.5 mole in 1 L is 0.5 M (semimolar), and 0.1 mole in 1 L is 0.1 M (decimolar). Because volume changes with temperature, molarity depends on temperature. For calculations, we use w = (S × V × M) / 1000 and S = (w × 1000) / (V × M)."
+        ],
+        "tables": [
+          {
+            "id": "ch06-molarity-worked-problems-table",
+            "title": "All 6 Textbook Worked Math Problems on Molarity: w = (S × V × M) / 1000",
+            "columns": [
+              "Textbook Problem",
+              "Given Data",
+              "Formula & Substitution",
+              "Result"
+            ],
+            "rows": [
+              [
+                "1. Mass of NaCl in 250 mL of 0.2 M solution",
+                "S = 0.2 M, V = 250 mL, M(NaCl) = 58.5",
+                "w = (0.2 × 250 × 58.5) / 1000",
+                "2.925 g NaCl"
+              ],
+              [
+                "2. Mass of Na₂CO₃ in 2 L of 0.1 M solution",
+                "S = 0.1 M, V = 2000 mL, M(Na₂CO₃) = 106",
+                "w = (0.1 × 2000 × 106) / 1000",
+                "21.2 g Na₂CO₃"
+              ],
+              [
+                "3. Molarity of 20 g Na₂CO₃ in 250 mL",
+                "w = 20 g, V = 250 mL, M(Na₂CO₃) = 106",
+                "S = (20 × 1000) / (250 × 106)",
+                "0.75 M"
+              ],
+              [
+                "4. Molarity of 5 g NaOH in 250 mL",
+                "w = 5 g, V = 250 mL, M(NaOH) = 40",
+                "S = (5 × 1000) / (250 × 40)",
+                "0.5 M (Semimolar)"
+              ],
+              [
+                "5. Mass of Na₂CO₃ in 300 mL of 0.25 M solution",
+                "S = 0.25 M, V = 300 mL, M(Na₂CO₃) = 106",
+                "w = (0.25 × 300 × 106) / 1000",
+                "7.95 g Na₂CO₃"
+              ],
+              [
+                "6. Mass of H₂SO₄ in 200 mL of decimolar (0.1 M) solution",
+                "S = 0.1 M, V = 200 mL, M(H₂SO₄) = 98",
+                "w = (0.1 × 200 × 98) / 1000",
+                "1.96 g H₂SO₄"
+              ]
+            ]
+          }
+        ],
+        "worked_problems": [
+          {
+            "problem": "1. Textbook Examples (Solution Preparation & Mass): (a) How will you prepare 250 mL of 0.2 M NaCl solution? (b) How much Na₂CO₃ is present in 2 L of 0.1 M Na₂CO₃ solution? (c) How will you prepare 200 mL semimolar (0.5 M) Na₂CO₃ solution?",
+            "given": "M(NaCl) = 23 + 35.5 = 58.5;  M(Na₂CO₃) = 23×2 + 12 + 16×3 = 106",
+            "formula": "w = (S × V × M) / 1000",
+            "steps": [
+              "(a) w = (0.2 × 250 × 58.5) / 1000 = 2.925 g NaCl. Add 2.925 g NaCl to a 250 mL volumetric flask and fill with water up to the 250 mL mark.",
+              "(b) V = 2 L = 2000 mL → w = (0.1 × 2000 × 106) / 1000 = 21.2 g Na₂CO₃.",
+              "(c) Semimolar means S = 0.5 M → w = (0.5 × 200 × 106) / 1000 = 10.6 g Na₂CO₃ dissolved in water to make 200 mL solution."
+            ],
+            "answer": "(a) 2.925 g NaCl; (b) 21.2 g Na₂CO₃; (c) 10.6 g Na₂CO₃",
+            "explanation": "Always convert volume V into milliliters (mL) when using w = SVM / 1000."
+          },
+          {
+            "problem": "2. Textbook Examples (Molarity, Volume & Molar Mass) + Individual Tasks: (a) Find molarity when 20 g Na₂CO₃ is in 250 mL solution. (b) Find volume (mL) when 20 g Na₂CO₃ makes a 0.75 M solution. (c) 250 mL solution has 20 g solute and molarity 0.75 M—find M. (d) Individual Tasks: Find molarity of 4 g NaOH in 100 mL and 4 g HCl in 100 mL.",
+            "given": "w = 20 g, V = 250 mL, M(Na₂CO₃) = 106;  M(NaOH) = 40, M(HCl) = 36.5",
+            "formula": "S = (w×1000)/(V×M),  V = (1000×w)/(S×M),  M = (1000×w)/(S×V)",
+            "steps": [
+              "(a) S = (20 × 1000) / (250 × 106) = 0.75 M.",
+              "(b) V = (1000 × 20) / (0.75 × 106) = 250 mL (251.57 mL exact).",
+              "(c) M = (1000 × 20) / (0.75 × 250) = 106 g/mol.",
+              "(d) For 4 g NaOH in 100 mL: S = (4 × 1000) / (100 × 40) = 1 M. For 4 g HCl in 100 mL: S = (4 × 1000) / (100 × 36.5) = 1.096 M."
+            ],
+            "answer": "(a) 0.75 M; (b) 250 mL; (c) 106; (d) NaOH = 1 M, HCl = 1.096 M",
+            "explanation": "Equal masses (4 g) of NaOH and HCl in 100 mL give different molarities because their molar masses differ."
+          }
+        ],
+        "heading": "6.1.3 Molar Solution & Preparation of Solutions with Different Molarities"
       }
     ]
   },
@@ -43,12 +137,28 @@
     ],
     "examples": [
       {
-        "example": "250 mL 0.2 M NaCl দ্রবণ",
-        "explanation": "w = (0.2 × 250 × 58.5) / 1000 = 2.925 g NaCl।"
+        "example": "১. 250 mL 0.2 M NaCl দ্রবণ তৈরিতে প্রয়োজনীয় NaCl-এর ভর",
+        "explanation": "দেওয়া আছে: S = 0.2 M, V = 250 mL, M(NaCl) = 58.5। সূত্র: w = (S × V × M) / 1000 = (0.2 × 250 × 58.5) / 1000 = 2.925 g NaCl।"
       },
       {
-        "example": "250 mL দ্রবণে 20 g Na₂CO₃",
-        "explanation": "S = (20 × 1000) / (250 × 106) = 0.75 M।"
+        "example": "২. 2 L 0.1 M Na₂CO₃ দ্রবণ তৈরিতে প্রয়োজনীয় Na₂CO₃-এর ভর",
+        "explanation": "দেওয়া আছে: S = 0.1 M, V = 2 L = 2000 mL, M(Na₂CO₃) = 106। সূত্র: w = (0.1 × 2000 × 106) / 1000 = 21.2 g Na₂CO₃।"
+      },
+      {
+        "example": "৩. 250 mL দ্রবণে 20 g Na₂CO₃ দ্রবীভূত থাকলে দ্রবণের মোলারিটি",
+        "explanation": "দেওয়া আছে: w = 20 g, V = 250 mL, M = 106। সূত্র: S = (w × 1000) / (V × M) = (20 × 1000) / (250 × 106) = 0.75 M।"
+      },
+      {
+        "example": "৪. 250 mL দ্রবণে 5 g NaOH দ্রবীভূত থাকলে দ্রবণের মোলারিটি",
+        "explanation": "দেওয়া আছে: w = 5 g, V = 250 mL, M(NaOH) = 40। সূত্র: S = (5 × 1000) / (250 × 40) = 0.5 M (সেমিমোলার দ্রবণ)।"
+      },
+      {
+        "example": "৫. 300 mL 0.25 M Na₂CO₃ দ্রবণে দ্রবীভূত Na₂CO₃-এর ভর",
+        "explanation": "দেওয়া আছে: S = 0.25 M, V = 300 mL, M = 106। সূত্র: w = (0.25 × 300 × 106) / 1000 = 7.95 g Na₂CO₃।"
+      },
+      {
+        "example": "৬. 200 mL ডেসিমোলার (0.1 M) H₂SO₄ দ্রবণে H₂SO₄-এর ভর",
+        "explanation": "দেওয়া আছে: S = 0.1 M, V = 200 mL, M(H₂SO₄) = 98। সূত্র: w = (0.1 × 200 × 98) / 1000 = 1.96 g H₂SO₄।"
       }
     ],
     "summary": "ঘনমাত্রা ও দ্রবণ প্রস্তুতির সকল সমস্যায় w = SVM / 1000 সূত্রটি ব্যবহৃত হয়।",
@@ -57,10 +167,88 @@
         "id": "molar-solution-and-molarity",
         "title": "মোলার দ্রবণ ও মোলারিটি",
         "paragraphs": [
-          "দ্রবণ = দ্রব + দ্রাবক। নির্দিষ্ট আয়তনে দ্রব কম থাকলে লঘু দ্রবণ এবং বেশি থাকলে গাঢ় দ্রবণ হয় (চিত্র ৬.০১)।",
-          "মোলার দ্রবণ = 1 M, সেমিমোলার দ্রবণ = 0.5 M এবং ডেসিমোলার দ্রবণ = 0.1 M।",
-          "প্রমাণ দ্রবণের সূত্র: w = (S × V × M) / 1000; যেখানে w = দ্রবের ভর (g), S = মোলারিটি, V = আয়তন (mL), M = আণবিক ভর।"
-        ]
+          "দ্রবণ সহজে বোঝার জন্য আধা গ্লাস পানিতে কিছু খাবার লবণ নিয়ে চামচ দিয়ে নাড়ো। কিছুক্ষণ পর লবণ পানিতে সম্পূর্ণ মিশে অদৃশ্য হয়ে যাবে। এই সমসত্ত্ব মিশ্রণকেই দ্রবণ বলে। যে পদার্থ দ্রবীভূত হয় (লবণ) তাকে দ্রব এবং যে তরলে দ্রবীভূত হয় (পানি) তাকে দ্রাবক বলে: দ্রবণ = দ্রব + দ্রাবক। দ্রাবক পানি হলে তাকে জলীয় দ্রবণ বলে।",
+          "একই আয়তনের দ্রাবকে দ্রবের পরিমাণের ভিন্নতায় দ্রবণ লঘু বা ঘন হয়। যেমন 250 mL পানিতে 10 g লবণ থাকলে তা লঘু দ্রবণ এবং 250 mL পানিতে 25 g লবণ থাকলে তা ঘন দ্রবণ।",
+          "নির্দিষ্ট তাপমাত্রায় ১ লিটার (1000 mL) দ্রবণে ১ মোল দ্রব দ্রবীভূত থাকলে তাকে মোলার দ্রবণ (1 M) বলে। একইভাবে 0.5 M দ্রবণকে সেমিমোলার এবং 0.1 M দ্রবণকে ডেসিমোলার দ্রবণ বলে। তাপমাত্রা পরিবর্তনে আয়তন পরিবর্তিত হয় বলে মোলারিটি তাপমাত্রার ওপর নির্ভরশীল। গাণিতিক সূত্র: w = (S × V × M) / 1000 এবং S = (w × 1000) / (V × M)।"
+        ],
+        "tables": [
+          {
+            "id": "ch06-molarity-worked-problems-table-bn",
+            "title": "মোলারিটি বিষয়ক পাঠ্যবইয়ের ৬টি গাণিতিক সমস্যা: w = (S × V × M) / 1000",
+            "columns": [
+              "পাঠ্যবইয়ের সমস্যা",
+              "প্রদত্ত তথ্য",
+              "সূত্র ও মান বসানো",
+              "ফলাফল"
+            ],
+            "rows": [
+              [
+                "১. 250 mL 0.2 M NaCl দ্রবণে দ্রবের ভর",
+                "S = 0.2 M, V = 250 mL, M = 58.5",
+                "w = (0.2 × 250 × 58.5) / 1000",
+                "2.925 g NaCl"
+              ],
+              [
+                "২. 2 L 0.1 M Na₂CO₃ দ্রবণে দ্রবের ভর",
+                "S = 0.1 M, V = 2000 mL, M = 106",
+                "w = (0.1 × 2000 × 106) / 1000",
+                "21.2 g Na₂CO₃"
+              ],
+              [
+                "৩. 250 mL দ্রবণে 20 g Na₂CO₃-এর মোলারিটি",
+                "w = 20 g, V = 250 mL, M = 106",
+                "S = (20 × 1000) / (250 × 106)",
+                "0.75 M"
+              ],
+              [
+                "৪. 250 mL দ্রবণে 5 g NaOH-এর মোলারিটি",
+                "w = 5 g, V = 250 mL, M = 40",
+                "S = (5 × 1000) / (250 × 40)",
+                "0.5 M (সেমিমোলার)"
+              ],
+              [
+                "৫. 300 mL 0.25 M Na₂CO₃ দ্রবণে দ্রবের ভর",
+                "S = 0.25 M, V = 300 mL, M = 106",
+                "w = (0.25 × 300 × 106) / 1000",
+                "7.95 g Na₂CO₃"
+              ],
+              [
+                "৬. 200 mL ডেসিমোলার (0.1 M) H₂SO₄ দ্রবণে ভর",
+                "S = 0.1 M, V = 200 mL, M = 98",
+                "w = (0.1 × 200 × 98) / 1000",
+                "1.96 g H₂SO₄"
+              ]
+            ]
+          }
+        ],
+        "worked_problems": [
+          {
+            "problem": "১. পাঠ্যবইয়ের উদাহরণ (দ্রবণ প্রস্তুতি ও ভর): (ক) 250 mL 0.2 M NaCl দ্রবণ কীভাবে তৈরি করবে? (খ) 2 L 0.1 M Na₂CO₃ দ্রবণে কত গ্রাম Na₂CO₃ আছে? (গ) 200 mL সেমিমোলার (0.5 M) Na₂CO₃ দ্রবণ কীভাবে তৈরি করবে?",
+            "given": "M(NaCl) = 58.5;  M(Na₂CO₃) = 106",
+            "formula": "w = (S × V × M) / 1000",
+            "steps": [
+              "(ক) w = (0.2 × 250 × 58.5) / 1000 = 2.925 g NaCl মেপে 250 mL আয়তনিক ফ্লাস্কে পানি দিয়ে দাগ পর্যন্ত পূর্ণ করতে হবে।",
+              "(খ) V = 2000 mL → w = (0.1 × 2000 × 106) / 1000 = 21.2 g Na₂CO₃।",
+              "(গ) সেমিমোলার অর্থ S = 0.5 M → w = (0.5 × 200 × 106) / 1000 = 10.6 g Na₂CO₃।"
+            ],
+            "answer": "(ক) 2.925 g NaCl; (খ) 21.2 g Na₂CO₃; (গ) 10.6 g Na₂CO₃",
+            "explanation": "w = SVM / 1000 সূত্রে আয়তন V সর্বদা মিলিলিটার (mL) এককে বসাতে হয়।"
+          },
+          {
+            "problem": "২. মোলারিটি, আয়তন, আণবিক ভর ও একক কাজ: (ক) 250 mL দ্রবণে 20 g Na₂CO₃ থাকলে মোলারিটি কত? (খ) 20 g Na₂CO₃ দ্বারা 0.75 M দ্রবণ তৈরি করলে আয়তন কত? (গ) 250 mL 0.75 M দ্রবণে 20 g দ্রব থাকলে আণবিক ভর কত? (ঘ) একক কাজ: 100 mL দ্রবণে 4 g NaOH এবং 100 mL দ্রবণে 4 g HCl-এর মোলারিটি নির্ণয় কর।",
+            "given": "M(Na₂CO₃) = 106; M(NaOH) = 40; M(HCl) = 36.5",
+            "formula": "S = (w×1000)/(V×M),  V = (1000×w)/(S×M),  M = (1000×w)/(S×V)",
+            "steps": [
+              "(ক) S = (20 × 1000) / (250 × 106) = 0.75 M।",
+              "(খ) V = (1000 × 20) / (0.75 × 106) = 250 mL।",
+              "(গ) M = (1000 × 20) / (0.75 × 250) = 106।",
+              "(ঘ) 4 g NaOH (100 mL): S = (4 × 1000) / (100 × 40) = 1 M। 4 g HCl (100 mL): S = (4 × 1000) / (100 × 36.5) = 1.096 M।"
+            ],
+            "answer": "(ক) 0.75 M; (খ) 250 mL; (গ) 106; (ঘ) NaOH = 1 M, HCl = 1.096 M",
+            "explanation": "আণবিক ভর ভিন্ন হওয়ায় সমান ভরের (4 g) NaOH ও HCl ভিন্ন মোলারিটির দ্রবণ তৈরি করে।"
+          }
+        ],
+        "heading": "৬.১.৩ মোলার দ্রবণ ও বিভিন্ন মোলারিটির দ্রবণ প্রস্তুতি"
       }
     ]
   },

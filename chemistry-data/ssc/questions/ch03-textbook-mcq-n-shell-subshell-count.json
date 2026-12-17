@@ -10,8 +10,8 @@
     "bn": "পরমাণুর N শক্তিস্তরে কয়টি উপশক্তিস্তর থাকে?"
   },
   "explanation": {
-    "en": "The N shell has n = 4, so it contains four subshells: s, p, d and f.",
-    "bn": "N শক্তিস্তরের n = 4। তাই এতে s, p, d ও f—মোট চারটি উপশক্তিস্তর থাকে।"
+    "en": "The N shell has principal quantum number n = 4, so it contains four subshells: s, p, d and f.",
+    "bn": "N শেলের প্রধান কোয়ান্টাম সংখ্যা n = 4। তাই এতে s, p, d ও f — মোট চারটি উপশক্তিস্তর থাকে।"
   },
   "difficulty": "easy",
   "question_origin": "textbook",

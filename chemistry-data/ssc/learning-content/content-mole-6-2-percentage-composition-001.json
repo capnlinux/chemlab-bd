@@ -1,0 +1,107 @@
+{
+  "content_id": "content-mole-6-2-percentage-composition-001",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "title_en": "6.2 The Percentage Composition of Elements in Compounds",
+  "title_bn": "৬.২ যৌগে মৌলের শতকরা সংযুতি",
+  "content_en": {
+    "definition": "The gram measurement of an element present in a 100 gram compound is called the percentage composition of that element; an empirical formula shows the ratio of atoms in a molecule, while a molecular formula shows the actual number of atoms.",
+    "explanation": [
+      "Percentage composition of an element in a compound = (atomic mass of element × number of atoms × 100) / molecular mass of compound.",
+      "Empirical formula (6.2.1): (1) divide % composition by atomic mass; (2) divide quotients by the smallest quotient and multiply by a nearest common number to turn them into integers; (3) write those integers to the right of element symbols; (4) omit the integer 1.",
+      "Molecular formula (6.2.2) = (Empirical Formula)_n, where n = Molecular mass of compound / Mass of empirical formula. Empirical formulas can also be found from molecular formulas by simplifying atom ratios (e.g., C₆H₁₂O₆ → CH₂O; C₆H₆ → CH; C₂H₄ → CH₂)."
+    ],
+    "examples": [
+      {
+        "example": "HCl (36.5): H = (1 × 100)/36.5 = 2.74%, Cl = (35.5 × 100)/36.5 = 97.26%",
+        "explanation": "In 100 g of HCl, 2.74 g is H and 97.26 g is Cl."
+      },
+      {
+        "example": "H₂O₂ → HO; C₆H₁₂O₆ → CH₂O; CH (mass 13) with molecular mass 78 → n = 6 → C₆H₆",
+        "explanation": "Empirical formula gives simplest atom ratio; multiplying by n gives the molecular formula."
+      }
+    ],
+    "summary": "Percentage composition gives grams of an element in 100 g of compound; empirical formula gives the simplest atom ratio; molecular formula equals (empirical formula)_n.",
+    "sections": [
+      {
+        "id": "percentage-composition",
+        "title": "6.2 The Percentage Composition of Elements in Compounds",
+        "paragraphs": [
+          "The gram measurement of an element present in a 100 gram compound is called the percentage composition of that element. The molecular formula of a compound is the source to determine the percentage composition of its elements.",
+          "Percent composition of an element in a compound = (atomic mass of element × number of atoms × 100) / molecular mass of compound."
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": []
+      },
+      {
+        "id": "empirical-and-molecular-formula",
+        "title": "6.2.1 Percent Composition & Empirical Formula; 6.2.2 Molecular Formula",
+        "paragraphs": [
+          "6.2.1 Empirical Formula: The formula that shows the ratio of the number of atoms of different elements present in a molecule is called the empirical formula (e.g., H₂O₂ has 2 H and 2 O atoms, ratio 1:1 → HO). Steps: (1) divide percent composition of elements by atomic mass; (2) divide quotients by the smallest quotient and multiply by a common nearest number to turn them into integers; (3) apply integers to the right of respective element symbols; (4) do not write anything if the integer is 1.",
+          "6.2.2 Molecular Formula: First determine the empirical formula. If empirical formula mass equals molecular mass, the empirical formula is also the molecular formula. Otherwise, Molecular Formula = (Empirical Formula)_n, where n = Molecular mass of compound / Mass of empirical formula. From molecular formulas we can also get empirical formulas by dividing atom counts by their common ratio (glucose C₆H₁₂O₆ → CH₂O; benzene C₆H₆ → CH; ethene C₂H₄ → CH₂; H₂O and H₂SO₄ have identical empirical and molecular formulas)."
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": []
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "কোনো যৌগের ১০০ গ্রামের মধ্যে কোনো মৌল যত গ্রাম থাকে তাকে ঐ মৌলের শতকরা সংযুতি বলে; স্থূল সংকেত অণুতে পরমাণুগুলোর অনুপাত এবং আণবিক সংকেত প্রকৃত পরমাণু সংখ্যা প্রকাশ করে।",
+    "explanation": [
+      "যৌগে মৌলের শতকরা সংযুতি = (মৌলের পারমাণবিক ভর × পরমাণুর সংখ্যা × ১০০) / যৌগের আণবিক ভর।",
+      "স্থূল সংকেত (৬.২.১): (১) শতকরা সংযুতিকে পারমাণবিক ভর দিয়ে ভাগ; (২) ক্ষুদ্রতম ভাগফল দিয়ে ভাগ করে প্রয়োজনে নিকটতম পূর্ণসংখ্যায় নেওয়া; (৩) প্রতীকের ডানে পূর্ণসংখ্যা বসানো; (৪) ১ থাকলে না লেখা।",
+      "আণবিক সংকেত (৬.২.২) = (স্থূল সংকেত)_n, যেখানে n = যৌগের আণবিক ভর / স্থূল সংকেতের ভর। আণবিক সংকেত থেকেও পরমাণুর অনুপাত সরল করে স্থূল সংকেত পাওয়া যায় (যেমন C₆H₁₂O₆ → CH₂O; C₆H₆ → CH; C₂H₄ → CH₂)।"
+    ],
+    "examples": [
+      {
+        "example": "HCl (৩৬.৫): H = (১ × ১০০)/৩৬.৫ = ২.৭৪%, Cl = (৩৫.৫ × ১০০)/৩৬.৫ = ৯৭.২৬%",
+        "explanation": "১০০ গ্রাম HCl-এ ২.৭৪ গ্রাম H এবং ৯৭.২৬ গ্রাম Cl থাকে।"
+      },
+      {
+        "example": "H₂O₂ → HO; C₆H₁₂O₆ → CH₂O; স্থূল সংকেত CH (ভর ১৩) ও আণবিক ভর ৭৮ হলে n = ৬ → C₆H₆",
+        "explanation": "স্থূল সংকেত পরমাণুর সরল অনুপাত দেখায় এবং n দিয়ে গুণ করলে আণবিক সংকেত পাওয়া যায়।"
+      }
+    ],
+    "summary": "১০০ গ্রাম যৌগে মৌলের গ্রাম পরিমাণই শতকরা সংযুতি; স্থূল সংকেত পরমাণুর সরল অনুপাত দেয় এবং আণবিক সংকেত হলো (স্থূল সংকেত)_n।",
+    "sections": [
+      {
+        "id": "percentage-composition-bn",
+        "title": "৬.২ যৌগে মৌলের শতকরা সংযুতি",
+        "paragraphs": [
+          "কোনো যৌগের ১০০ গ্রামের মধ্যে কোনো মৌল যত গ্রাম থাকে তাকে ঐ মৌলের শতকরা সংযুতি বলে। যৌগের আণবিক সংকেত থেকে বিভিন্ন মৌলের শতকরা সংযুতি নির্ণয় করা যায়।",
+          "যৌগে মৌলের শতকরা সংযুতি = (মৌলের পারমাণবিক ভর × পরমাণুর সংখ্যা × ১০০) / যৌগের আণবিক ভর।"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": []
+      },
+      {
+        "id": "empirical-and-molecular-formula-bn",
+        "title": "৬.২.১ শতকরা সংযুতি ও স্থূল সংকেত; ৬.২.২ আণবিক সংকেত নির্ণয়",
+        "paragraphs": [
+          "৬.২.১ স্থূল সংকেত: যে সংকেত দিয়ে অণুতে বিদ্যমান বিভিন্ন মৌলের পরমাণু সংখ্যার অনুপাত প্রকাশ করা হয় তাকে স্থূল সংকেত বলে (যেমন H₂O₂-এ অনুপাত ১:১ → HO)। ধাপসমূহ: (১) শতকরা সংযুতিকে পারমাণবিক ভর দিয়ে ভাগ; (২) ক্ষুদ্রতম ভাগফল দিয়ে ভাগ করে প্রয়োজনে পূর্ণসংখ্যায় নেওয়া; (৩) প্রতীকের ডানে পূর্ণসংখ্যা বসানো; (৪) ১ হলে না লেখা।",
+          "৬.২.২ আণবিক সংকেত: প্রথমে স্থূল সংকেত বের করে স্থূল সংকেতের ভর ও আণবিক ভর তুলনা করতে হয়; সমান হলে সেটিই আণবিক সংকেত, নইলে আণবিক সংকেত = (স্থূল সংকেত)_n, যেখানে n = যৌগের আণবিক ভর / স্থূল সংকেতের ভর। গ্লুকোজ C₆H₁₂O₆ → CH₂O, বেনজিন C₆H₆ → CH, ইথিন C₂H₄ → CH₂; H₂O ও H₂SO₄-এর স্থূল ও আণবিক সংকেত একই।"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": []
+      }
+    ]
+  },
+  "publication_status": "draft",
+  "verification_status": "source_identified",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6; independently written learning content."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6; independently written learning content."
+    }
+  ]
+}

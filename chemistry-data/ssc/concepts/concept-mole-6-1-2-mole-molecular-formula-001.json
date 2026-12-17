@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-mole-6-1-2-mole-molecular-formula-001",
+  "title_en": "6.1.2 Mole and Molecular Formula",
+  "title_bn": "৬.১.২ মোল ও আণবিক সংকেত",
+  "description_en": "NCTB SSC Chemistry Chapter 6 — 6.1.2 Mole and Molecular Formula.",
+  "description_bn": "এনসিটিবি এসএসসি রসায়ন ষষ্ঠ অধ্যায় — ৬.১.২ মোল ও আণবিক সংকেত।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

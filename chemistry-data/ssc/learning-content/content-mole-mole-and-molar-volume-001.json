@@ -2,8 +2,8 @@
   "content_id": "content-mole-mole-and-molar-volume-001",
   "content_type": "theory",
   "content_origin": "original_supplementary",
-  "title_en": "Mole and Molar Volume of Gases",
-  "title_bn": "মোল ও গ্যাসের মোলার আয়তন",
+  "title_en": "6.1 Mole & 6.1.1 Molar Volume of Gas",
+  "title_bn": "৬.১ মোল ও ৬.১.১ গ্যাসের মোলার আয়তন",
   "content_en": {
     "definition": "A mole is the chemical counting unit containing Avogadro's number (6.023 × 10²³) of particles, and 1 mole of any gas at STP (0°C, 1 atm) occupies 22.4 L.",
     "explanation": [
@@ -14,16 +14,28 @@
     ],
     "examples": [
       {
-        "example": "Mass of 1 H₂O molecule",
-        "explanation": "18 g / (6.023 × 10²³) = 2.99 × 10⁻²³ g."
+        "example": "1. Relative molecular mass & 1 mole mass of Cl₂, NaCl, and CuSO₄·5H₂O",
+        "explanation": "Cl₂: 35.5 × 2 = 71 (1 mol = 71 g). NaCl: 23 + 35.5 = 58.5 (1 mol = 58.5 g). CuSO₄·5H₂O: 63.5 + 32 + 16×4 + 5×(1×2 + 16) = 249.5 (1 mol = 249.5 g)."
       },
       {
-        "example": "Molecules in 1 g H₂SO₄ (M = 98)",
-        "explanation": "(6.023 × 10²³) / 98 = 6.14 × 10²¹ molecules."
+        "example": "2. Mass of 1 molecule of water (H₂O) in grams",
+        "explanation": "Molar mass of H₂O = 18 g/mol. 6.023 × 10²³ molecules of H₂O have a mass of 18 g. Therefore, mass of 1 molecule = 18 / (6.023 × 10²³) = 2.99 × 10⁻²³ g."
       },
       {
-        "example": "Volume of 10 g H₂ at STP (M = 2)",
-        "explanation": "n = 10 / 2 = 5 mol → V = 5 × 22.4 L = 112 L."
+        "example": "3. Number of molecules in 1 g of H₂SO₄",
+        "explanation": "Molar mass of H₂SO₄ = 1×2 + 32 + 16×4 = 98 g/mol. 98 g H₂SO₄ contains 6.023 × 10²³ molecules. Thus, 1 g H₂SO₄ contains (6.023 × 10²³) / 98 = 6.14 × 10²¹ molecules."
+      },
+      {
+        "example": "4. Volume of 10 g hydrogen gas (H₂) at STP",
+        "explanation": "Molar mass of H₂ = 2 g/mol. At STP (0°C, 1 atm), 2 g (1 mol) H₂ occupies 22.4 L. Therefore, 10 g H₂ occupies (22.4 × 10) / 2 = 112 L."
+      },
+      {
+        "example": "5. Number of water molecules in 5 g of H₂O",
+        "explanation": "Molar mass of H₂O = 18 g/mol. Number of molecules N = (w × 6.023 × 10²³) / M = (5 × 6.023 × 10²³) / 18 = 1.673 × 10²³ molecules."
+      },
+      {
+        "example": "6. Number of CO₂ molecules in 10 L at STP",
+        "explanation": "At STP, 22.4 L CO₂ contains 6.023 × 10²³ molecules. Therefore, 10 L CO₂ contains (6.023 × 10²³ × 10) / 22.4 = 2.689 × 10²³ molecules."
       }
     ],
     "summary": "1 mole = molar mass in grams = 6.023 × 10²³ particles = 22.4 L gas at STP.",
@@ -32,11 +44,134 @@
         "id": "mole-and-molar-volume",
         "title": "Mole and Molar Volume of Gases",
         "paragraphs": [
-          "6.023 × 10²³ particles (atoms, molecules, or ions) equal 1 mole. This constant is Avogadro's number (Nₐ).",
-          "Atomic or molecular mass expressed in grams equals 1 mole: 12 g C = 1 mol C, 18 g H₂O = 1 mol H₂O, 71 g Cl₂ = 1 mol Cl₂, 58.5 g NaCl = 1 mol NaCl, 249.5 g CuSO₄·5H₂O = 1 mol CuSO₄·5H₂O.",
-          "At Standard Temperature and Pressure (STP: 0°C, 1 atm), 1 mole of any gas occupies 22.4 L (molar volume).",
-          "Unified mole equation: n = w / M = V / 22.4 = N / (6.023 × 10²³)."
-        ]
+          "In everyday life, we count small items using convenient group units: 12 items make 1 dozen, 100 items make 1 hundred, and 1000 items make 1 thousand. Atoms, molecules, and ions are unimaginably tiny, so chemists use a much larger counting unit called the mole. Just as 1 dozen O₂ molecules means 12 O₂ molecules, 1 mole of O₂ molecules means 6.023 × 10²³ O₂ molecules.",
+          "This special constant—6.023 × 10²³—is called Avogadro's number (N_A). One mole of any atom contains 6.023 × 10²³ atoms, one mole of any molecule contains 6.023 × 10²³ molecules, and one mole of any ion contains 6.023 × 10²³ ions.",
+          "When the atomic mass of an element or the molecular mass of a compound is expressed in grams, that exact mass equals 1 mole of the substance. For example, 12 g of carbon is 1 mole of C atoms, and 18 g of water (H₂O) is 1 mole of H₂O molecules containing 6.023 × 10²³ molecules.",
+          "How to calculate molecular mass: Add the atomic masses of every atom inside one molecule. A chlorine molecule (Cl₂) has two Cl atoms (2 × 35.5 = 71, so 1 mole Cl₂ = 71 g), NaCl has formula mass 23 + 35.5 = 58.5 (1 mole = 58.5 g), and CuSO₄·5H₂O has molecular mass 63.5 + 32 + 64 + 5×18 = 249.5 (1 mole = 249.5 g).",
+          "Molar Volume of Gases: The volume occupied by 1 mole of a gas is called its molar volume. At Standard Temperature and Pressure (STP: 0°C or 273 K temperature and 1 atm pressure), 1 mole of any gas—such as 2 g H₂, 32 g O₂, 44 g CO₂, or 17 g NH₃—always occupies exactly 22.4 L."
+        ],
+        "tables": [
+          {
+            "id": "ch06-mole-molar-mass-and-worked-math",
+            "title": "Worked Math Problems: Mole, Mass, Particles, and Molar Volume at STP",
+            "columns": [
+              "Problem / Substance",
+              "Formula Used",
+              "Step-by-Step Calculation",
+              "Final Result"
+            ],
+            "rows": [
+              [
+                "Relative molecular mass of Cl₂, NaCl, CuSO₄·5H₂O",
+                "M = Σ(atomic mass × count)",
+                "Cl₂: 35.5×2 = 71; NaCl: 23+35.5 = 58.5; CuSO₄·5H₂O: 63.5+32+64+5(18) = 249.5",
+                "71 g, 58.5 g, 249.5 g per 1 mol"
+              ],
+              [
+                "Mass of 1 molecule of H₂O",
+                "m = M / (6.023 × 10²³)",
+                "18 g / (6.023 × 10²³)",
+                "2.99 × 10⁻²³ g"
+              ],
+              [
+                "Number of molecules in 1 g H₂SO₄",
+                "N = (w × 6.023 × 10²³) / M",
+                "(1 × 6.023 × 10²³) / 98",
+                "6.14 × 10²¹ molecules"
+              ],
+              [
+                "Volume of 10 g H₂ gas at STP",
+                "V = (w / M) × 22.4 L",
+                "n = 10 / 2 = 5 mol; V = 5 × 22.4 L",
+                "112 L at STP"
+              ],
+              [
+                "Number of molecules in 5 g H₂O",
+                "N = (w × 6.023 × 10²³) / M",
+                "(5 × 6.023 × 10²³) / 18",
+                "1.673 × 10²³ molecules"
+              ],
+              [
+                "Number of molecules in 10 L CO₂ at STP",
+                "N = (V × 6.023 × 10²³) / 22.4",
+                "(10 × 6.023 × 10²³) / 22.4",
+                "2.689 × 10²³ molecules"
+              ]
+            ]
+          }
+        ],
+        "worked_problems": [
+          {
+            "problem": "Find the mass of 1 molecule of water (H₂O) in grams.",
+            "given": "Molar mass of H₂O, M = 18 g/mol; Avogadro's number, N_A = 6.023 × 10²³",
+            "formula": "m = M / N_A",
+            "steps": [
+              "1 mole of H₂O = 18 g contains 6.023 × 10²³ molecules.",
+              "Mass of 1 molecule of H₂O = 18 g / (6.023 × 10²³).",
+              "m = 2.9885 × 10⁻²³ g ≈ 2.99 × 10⁻²³ g."
+            ],
+            "answer": "2.99 × 10⁻²³ g",
+            "explanation": "Dividing the gram molecular mass by Avogadro's constant gives the exact mass of a single molecule."
+          },
+          {
+            "problem": "How many molecules are present in 1 g of H₂SO₄?",
+            "given": "Mass w = 1 g; Molar mass of H₂SO₄, M = 1×2 + 32 + 16×4 = 98 g/mol",
+            "formula": "N = (w × 6.023 × 10²³) / M",
+            "steps": [
+              "98 g of H₂SO₄ contains 6.023 × 10²³ molecules.",
+              "1 g of H₂SO₄ contains (1 × 6.023 × 10²³) / 98 molecules.",
+              "N = 6.1459 × 10²¹ ≈ 6.14 × 10²¹ molecules."
+            ],
+            "answer": "6.14 × 10²¹ molecules",
+            "explanation": "First find moles n = w/M, then multiply by Avogadro's number."
+          },
+          {
+            "problem": "What is the volume of 10 g of hydrogen gas (H₂) at STP?",
+            "given": "Mass w = 10 g; Molar mass of H₂, M = 2 g/mol; Molar volume at STP = 22.4 L",
+            "formula": "V = (w / M) × 22.4 L",
+            "steps": [
+              "At STP (0°C and 1 atm), 2 g (1 mol) H₂ occupies 22.4 L.",
+              "Number of moles n = 10 g / 2 g/mol = 5 mol.",
+              "Volume V = 5 × 22.4 L = 112 L."
+            ],
+            "answer": "112 L at STP",
+            "explanation": "1 mole of any ideal gas occupies 22.4 L at standard temperature and pressure."
+          },
+          {
+            "problem": "Calculate the number of molecules in 5 g of H₂O and in 10 L of CO₂ at STP.",
+            "given": "w(H₂O) = 5 g, M(H₂O) = 18 g/mol; V(CO₂) = 10 L at STP",
+            "formula": "N = (w × N_A)/M  and  N = (V × N_A)/22.4",
+            "steps": [
+              "For 5 g H₂O: N = (5 × 6.023 × 10²³) / 18 = 1.673 × 10²³ molecules.",
+              "For 10 L CO₂ at STP: N = (10 × 6.023 × 10²³) / 22.4 = 2.689 × 10²³ molecules."
+            ],
+            "answer": "1.673 × 10²³ H₂O molecules; 2.689 × 10²³ CO₂ molecules",
+            "explanation": "Both mass and STP gas volume convert directly to particle count via the mole."
+          },
+          {
+            "problem": "Individual Task (p. 113): Determine the number of H, S and O atoms in 1 g H₂SO₄.",
+            "given": "1 mole H₂SO₄ = 98 g = 6.023 × 10²³ molecules; 1 molecule has 2 H, 1 S, 4 O atoms",
+            "formula": "N_atoms = (w / M) × N_A × atoms per molecule",
+            "steps": [
+              "Number of H₂SO₄ molecules in 1 g = (6.023 × 10²³) / 98 = 6.146 × 10²¹ molecules.",
+              "H atoms = 2 × 6.146 × 10²¹ = 1.229 × 10²²;  S atoms = 1 × 6.146 × 10²¹ = 6.146 × 10²¹;  O atoms = 4 × 6.146 × 10²¹ = 2.458 × 10²²."
+            ],
+            "answer": "H = 1.23×10²², S = 6.15×10²¹, O = 2.46×10²² atoms",
+            "explanation": "Multiply the number of molecules by each element's subscript in H₂SO₄."
+          },
+          {
+            "problem": "Individual Tasks (pp. 113–114): (a) How many H atoms are there in 5 liter CH₄ gas at standard condition? (b) What is the volume of 5 CO₂ molecules at standard condition?",
+            "given": "1 mole gas at STP = 22.4 L = 6.023 × 10²³ molecules; 1 CH₄ has 4 H atoms",
+            "formula": "n = V / 22.4 = N / (6.023 × 10²³)",
+            "steps": [
+              "(a) CH₄ molecules in 5 L at STP = (5 / 22.4) × 6.023 × 10²³ = 1.344 × 10²³ → H atoms = 4 × 1.344 × 10²³ = 5.38 × 10²³ H atoms.",
+              "(b) 6.023 × 10²³ CO₂ molecules occupy 22.4 L → 5 CO₂ molecules occupy (22.4 × 5) / (6.023 × 10²³) = 1.86 × 10⁻²² L."
+            ],
+            "answer": "(a) 5.38 × 10²³ H atoms; (b) 1.86 × 10⁻²² L",
+            "explanation": "Direct application of molar volume (22.4 L) and Avogadro's number at STP."
+          }
+        ],
+        "heading": "6.1 Mole & 6.1.1 Molar Volume of Gas"
       }
     ]
   },
@@ -50,16 +185,28 @@
     ],
     "examples": [
       {
-        "example": "১টি H₂O অণুর ভর",
-        "explanation": "18 / (6.023 × 10²³) = 2.99 × 10⁻²³ g।"
+        "example": "১. Cl₂, NaCl ও CuSO₄·5H₂O-এর আপেক্ষিক আণবিক ভর ও ১ মোল ভর",
+        "explanation": "Cl₂: 35.5 × 2 = 71 (১ মোল = 71 g)। NaCl: 23 + 35.5 = 58.5 (১ মোল = 58.5 g)। CuSO₄·5H₂O: 63.5 + 32 + 64 + 5×18 = 249.5 (১ মোল = 249.5 g)।"
       },
       {
-        "example": "1 g H₂SO₄-এ অণুর সংখ্যা",
-        "explanation": "(6.023 × 10²³) / 98 = 6.14 × 10²¹ টি অণু।"
+        "example": "২. ১টি পানির (H₂O) অণুর ভর নির্ণয়",
+        "explanation": "H₂O-এর আণবিক ভর = 18। 6.023 × 10²³ টি H₂O অণুর ভর 18 g। সুতরাং ১টি অণুর ভর = 18 / (6.023 × 10²³) = 2.99 × 10⁻²³ g।"
       },
       {
-        "example": "প্রমাণ অবস্থায় 10 g H₂ গ্যাসের আয়তন",
-        "explanation": "n = 10 / 2 = 5 mol → V = 5 × 22.4 = 112 L।"
+        "example": "৩. 1 g H₂SO₄-এ অণুর সংখ্যা নির্ণয়",
+        "explanation": "H₂SO₄-এর আণবিক ভর = 98। 98 g H₂SO₄-এ অণু থাকে 6.023 × 10²³ টি। অতএব 1 g H₂SO₄-এ অণু থাকে (6.023 × 10²³) / 98 = 6.14 × 10²¹ টি।"
+      },
+      {
+        "example": "৪. প্রমাণ অবস্থায় 10 g H₂ গ্যাসের আয়তন নির্ণয়",
+        "explanation": "H₂-এর আণবিক ভর = 2। প্রমাণ অবস্থায় (0°C ও 1 atm) 2 g H₂ গ্যাসের আয়তন 22.4 L। সুতরাং 10 g H₂ গ্যাসের আয়তন = (22.4 × 10) / 2 = 112 L।"
+      },
+      {
+        "example": "৫. 5 g H₂O-তে পানির অণুর সংখ্যা নির্ণয়",
+        "explanation": "H₂O-এর আণবিক ভর = 18। অণুর সংখ্যা N = (w × 6.023 × 10²³) / M = (5 × 6.023 × 10²³) / 18 = 1.673 × 10²³ টি।"
+      },
+      {
+        "example": "৬. প্রমাণ অবস্থায় 10 L CO₂ গ্যাসে অণুর সংখ্যা নির্ণয়",
+        "explanation": "প্রমাণ অবস্থায় 22.4 L CO₂ গ্যাসে অণু থাকে 6.023 × 10²³ টি। সুতরাং 10 L CO₂ গ্যাসে অণু থাকে (6.023 × 10²³ × 10) / 22.4 = 2.689 × 10²³ টি।"
       }
     ],
     "summary": "১ মোল = গ্রাম আণবিক ভর = 6.023 × 10²³ টি কণা = প্রমাণ অবস্থায় 22.4 L গ্যাস।",
@@ -68,11 +215,133 @@
         "id": "mole-and-molar-volume",
         "title": "মোল ও গ্যাসের মোলার আয়তন",
         "paragraphs": [
-          "6.023 × 10²³ টি পরমাণু, অণু বা আয়নে ১ মোল হয়। এই সংখ্যাটিকে অ্যাভোগেড্রোর সংখ্যা বলে।",
-          "পারমাণবিক বা আণবিক ভরকে গ্রামে প্রকাশ করলে ১ মোল পাওয়া যায়: 12 g C = 1 mol C, 18 g H₂O = 1 mol H₂O, 71 g Cl₂ = 1 mol Cl₂, 58.5 g NaCl = 1 mol NaCl, 249.5 g CuSO₄·5H₂O = 1 mol CuSO₄·5H₂O।",
-          "প্রমাণ তাপমাত্রা ও চাপে (0°C, 1 atm) ১ মোল গ্যাসীয় পদার্থের আয়তন 22.4 লিটার।",
-          "মোল সংখ্যার সমন্বিত সূত্র: n = w / M = V / 22.4 = N / (6.023 × 10²³)।"
-        ]
+          "দৈনন্দিন জীবনে আমরা ছোট বস্তু গণনার জন্য সুবিধাজনক একক ব্যবহার করি—যেমন ১২টি বস্তুতে ১ ডজন, ১০০টিতে ১ শতক এবং ১০০০টিতে ১ হাজার। পরমাণু, অণু ও আয়ন অতি ক্ষুদ্র হওয়ায় রসায়নবিদরা এগুলো গণনার জন্য 'মোল' নামক একটি বৃহৎ একক ব্যবহার করেন। যেমন ১২টি O₂ অণু = ১ ডজন O₂, ঠিক তেমনি 6.023 × 10²³ টি O₂ অণু = ১ মোল O₂।",
+          "এই বিশেষ সংখ্যাটিকে (6.023 × 10²³) অ্যাভোগাড্রো সংখ্যা (N_A) বলা হয়। ১ মোল পরমাণুতে 6.023 × 10²³ টি পরমাণু, ১ মোল অণুতে 6.023 × 10²³ টি অণু এবং ১ মোল আয়নে 6.023 × 10²³ টি আয়ন থাকে।",
+          "কোনো মৌলের পারমাণবিক ভর বা যৌগের আণবিক ভরকে গ্রাম এককে প্রকাশ করলে যে পরিমাণ পাওয়া যায়, তাকে ঐ পদার্থের ১ মোল বলে। যেমন 12 g কার্বন = ১ মোল কার্বন এবং 18 g পানি (H₂O) = ১ মোল পানি।",
+          "আণবিক ভর নির্ণয়ের নিয়ম: কোনো অণুতে উপস্থিত সকল পরমাণুর পারমাণবিক ভর যোগ করলে আণবিক ভর পাওয়া যায়। যেমন Cl₂-এর ভর = 2 × 35.5 = 71 (১ মোল = 71 g), NaCl = 58.5 (১ মোল = 58.5 g) এবং তুঁতে (CuSO₄·5H₂O) = 249.5 (১ মোল = 249.5 g)।",
+          "মোলার আয়তন: ১ মোল গ্যাসীয় পদার্থ যে আয়তন দখল করে তাকে মোলার আয়তন বলে। প্রমাণ অবস্থায় (STP: 0°C বা 273 K তাপমাত্রা এবং 1 atm চাপ) ১ মোল যেকোনো গ্যাসের আয়তন সর্বদা 22.4 L হয়।"
+        ],
+        "tables": [
+          {
+            "id": "ch06-mole-molar-mass-and-worked-math-bn",
+            "title": "গাণিতিক সমস্যাবলি: মোল, ভর, কণার সংখ্যা ও প্রমাণ অবস্থায় মোলার আয়তন",
+            "columns": [
+              "সমস্যা / পদার্থ",
+              "প্রয়োজনীয় সূত্র",
+              "ধাপে ধাপে হিসাব",
+              "চূড়ান্ত ফলাফল"
+            ],
+            "rows": [
+              [
+                "Cl₂, NaCl ও CuSO₄·5H₂O-এর ১ মোল ভর",
+                "M = পারমাণবিক ভরের সমষ্টি",
+                "Cl₂: 35.5×2 = 71; NaCl: 23+35.5 = 58.5; CuSO₄·5H₂O: 63.5+32+64+90 = 249.5",
+                "71 g, 58.5 g, 249.5 g"
+              ],
+              [
+                "১টি H₂O অণুর ভর নির্ণয়",
+                "m = M / (6.023 × 10²³)",
+                "18 g / (6.023 × 10²³)",
+                "2.99 × 10⁻²³ g"
+              ],
+              [
+                "1 g H₂SO₄-এ অণুর সংখ্যা",
+                "N = (w × 6.023 × 10²³) / M",
+                "(1 × 6.023 × 10²³) / 98",
+                "6.14 × 10²¹ টি অণু"
+              ],
+              [
+                "প্রমাণ অবস্থায় 10 g H₂ গ্যাসের আয়তন",
+                "V = (w / M) × 22.4 L",
+                "n = 10 / 2 = 5 mol; V = 5 × 22.4 L",
+                "112 L"
+              ],
+              [
+                "5 g H₂O-তে পানির অণুর সংখ্যা",
+                "N = (w × 6.023 × 10²³) / M",
+                "(5 × 6.023 × 10²³) / 18",
+                "1.673 × 10²³ টি অণু"
+              ],
+              [
+                "প্রমাণ অবস্থায় 10 L CO₂ গ্যাসে অণুর সংখ্যা",
+                "N = (V × 6.023 × 10²³) / 22.4",
+                "(10 × 6.023 × 10²³) / 22.4",
+                "2.689 × 10²³ টি অণু"
+              ]
+            ]
+          }
+        ],
+        "worked_problems": [
+          {
+            "problem": "১টি পানির (H₂O) অণুর ভর গ্রামে নির্ণয় কর।",
+            "given": "H₂O-এর মোলার ভর M = 18 g/mol; অ্যাভোগাড্রো সংখ্যা N_A = 6.023 × 10²³",
+            "formula": "m = M / N_A",
+            "steps": [
+              "১ মোল H₂O = 18 g-এ অণু থাকে 6.023 × 10²³ টি।",
+              "১টি H₂O অণুর ভর = 18 / (6.023 × 10²³) g।",
+              "m = 2.99 × 10⁻²³ g।"
+            ],
+            "answer": "2.99 × 10⁻²³ g",
+            "explanation": "গ্রাম আণবিক ভরকে অ্যাভোগাড্রো সংখ্যা দিয়ে ভাগ করলে একটি অণুর ভর পাওয়া যায়।"
+          },
+          {
+            "problem": "1 g H₂SO₄-এ কতটি অণু আছে?",
+            "given": "ভর w = 1 g; H₂SO₄-এর আণবিক ভর M = 98 g/mol",
+            "formula": "N = (w × 6.023 × 10²³) / M",
+            "steps": [
+              "98 g H₂SO₄-এ অণু থাকে 6.023 × 10²³ টি।",
+              "1 g H₂SO₄-এ অণু থাকে (1 × 6.023 × 10²³) / 98 = 6.14 × 10²¹ টি।"
+            ],
+            "answer": "6.14 × 10²¹ টি অণু",
+            "explanation": "মোল সংখ্যা n = w/M বের করে অ্যাভোগাড্রো সংখ্যা দিয়ে গুণ করা হয়েছে।"
+          },
+          {
+            "problem": "প্রমাণ অবস্থায় (STP) 10 g হাইড্রোজেন (H₂) গ্যাসের আয়তন কত?",
+            "given": "ভর w = 10 g; H₂-এর মোলার ভর M = 2 g/mol; মোলার আয়তন = 22.4 L",
+            "formula": "V = (w / M) × 22.4 L",
+            "steps": [
+              "প্রমাণ অবস্থায় 2 g (১ মোল) H₂ গ্যাসের আয়তন 22.4 L।",
+              "মোল সংখ্যা n = 10 / 2 = 5 mol।",
+              "আয়তন V = 5 × 22.4 = 112 L।"
+            ],
+            "answer": "112 L",
+            "explanation": "প্রমাণ অবস্থায় ১ মোল যেকোনো গ্যাসের আয়তন 22.4 L।"
+          },
+          {
+            "problem": "5 g H₂O এবং প্রমাণ অবস্থায় 10 L CO₂ গ্যাসে অণুর সংখ্যা নির্ণয় কর।",
+            "given": "w(H₂O) = 5 g, M = 18; V(CO₂) = 10 L",
+            "formula": "N = (w × N_A)/M এবং N = (V × N_A)/22.4",
+            "steps": [
+              "5 g H₂O-তে অণু = (5 × 6.023 × 10²³) / 18 = 1.673 × 10²³ টি।",
+              "10 L CO₂-তে অণু = (10 × 6.023 × 10²³) / 22.4 = 2.689 × 10²³ টি।"
+            ],
+            "answer": "1.673 × 10²³ টি H₂O অণু; 2.689 × 10²³ টি CO₂ অণু",
+            "explanation": "ভর ও গ্যাসের আয়তন উভয় থেকেই মোলের মাধ্যমে কণার সংখ্যা নির্ণয় করা যায়।"
+          },
+          {
+            "problem": "একক কাজ: 1 g H₂SO₄-এ H, S এবং O পরমাণুর সংখ্যা নির্ণয় কর।",
+            "given": "1 মোল H₂SO₄ = 98 g = 6.023 × 10²³ টি অণু",
+            "formula": "পরমাণু সংখ্যা = (w / M) × N_A × অণুতে পরমাণু সংখ্যা",
+            "steps": [
+              "1 g H₂SO₄-এ অণু = (6.023 × 10²³)/98 = 6.146 × 10²¹ টি।",
+              "H পরমাণু = 2 × 6.146×10²¹ = 1.23×10²² টি; S পরমাণু = 6.15×10²¹ টি; O পরমাণু = 4 × 6.146×10²¹ = 2.46×10²² টি।"
+            ],
+            "answer": "H = 1.23×10²², S = 6.15×10²¹, O = 2.46×10²² টি",
+            "explanation": "মোট অণু সংখ্যাকে প্রতিটি মৌলের পরমাণু সংখ্যা দ্বারা গুণ করতে হয়।"
+          },
+          {
+            "problem": "একক কাজ: (ক) প্রমাণ অবস্থায় 5 লিটার CH₄ গ্যাসে কতটি H পরমাণু আছে? (খ) প্রমাণ অবস্থায় 5টি CO₂ অণুর আয়তন কত?",
+            "given": "STP-তে 1 মোল = 22.4 L = 6.023 × 10²³ টি অণু",
+            "formula": "n = V / 22.4 = N / (6.023 × 10²³)",
+            "steps": [
+              "(ক) 5 L CH₄-এ অণু = (5/22.4) × 6.023×10²³ = 1.344×10²³ টি → H পরমাণু = 4 × 1.344×10²³ = 5.38 × 10²³ টি।",
+              "(খ) 5টি CO₂ অণুর আয়তন = (22.4 × 5) / (6.023 × 10²³) = 1.86 × 10⁻²² L।"
+            ],
+            "answer": "(ক) 5.38 × 10²³ টি H পরমাণু; (খ) 1.86 × 10⁻²² L",
+            "explanation": "প্রমাণ অবস্থায় মোলার আয়তন 22.4 L ব্যবহার করে নির্ণীত।"
+          }
+        ],
+        "heading": "৬.১ মোল ও ৬.১.১ গ্যাসের মোলার আয়তন"
       }
     ]
   },

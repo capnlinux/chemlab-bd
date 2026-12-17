@@ -6,12 +6,12 @@
   ],
   "question_type": "short_answer",
   "question_text": {
-    "en": "Explain the statement: 'The mass number of Al is 27.'",
+    "en": "‘The mass number of Al is 27.’ Explain.",
     "bn": "‘Al-এর ভরসংখ্যা ২৭’—ব্যাখ্যা করো।"
   },
   "explanation": {
-    "en": "Aluminium has atomic number 13, so its nucleus contains 13 protons. For the isotope with mass number 27, neutron number = 27 − 13 = 14. Thus the mass number is the total number of protons and neutrons: 13 + 14 = 27.",
-    "bn": "অ্যালুমিনিয়ামের পারমাণবিক সংখ্যা ১৩, তাই এর নিউক্লিয়াসে ১৩টি প্রোটন থাকে। ভরসংখ্যা ২৭ হলে নিউট্রন সংখ্যা = ২৭ − ১৩ = ১৪। সুতরাং ভরসংখ্যা = প্রোটন ও নিউট্রনের মোট সংখ্যা = ১৩ + ১৪ = ২৭।"
+    "en": "Mass number A = proton number + neutron number. For aluminium-27, A = 13 + 14 = 27.",
+    "bn": "ভরসংখ্যা A = প্রোটন সংখ্যা + নিউট্রন সংখ্যা। অ্যালুমিনিয়াম-২৭-এর ক্ষেত্রে A = ১৩ + ১৪ = ২৭।"
   },
   "difficulty": "easy",
   "question_origin": "textbook",
@@ -19,19 +19,19 @@
     {
       "source_id": "src-nctb-ssc-chemistry-2026-english",
       "reference_role": "primary_curriculum_source",
-      "printed_page": 57
+      "printed_page": 58
     },
     {
       "source_id": "src-nctb-ssc-chemistry-2026-bengali",
       "reference_role": "primary_curriculum_source",
-      "printed_page": 57
+      "printed_page": 58
     }
   ],
   "verification_status": "source_identified",
   "publication_status": "draft",
   "model_answer": {
-    "en": "Al has 13 protons and 14 neutrons; A = Z + N = 13 + 14 = 27.",
-    "bn": "Al-এ ১৩টি প্রোটন ও ১৪টি নিউট্রন থাকে; A = Z + N = ১৩ + ১৪ = ২৭।"
+    "en": "The mass number is the total number of protons and neutrons in the nucleus. Aluminium has 13 protons and, in the nuclide aluminium-27, 14 neutrons. Therefore, its mass number is 13 + 14 = 27.",
+    "bn": "ভরসংখ্যা হলো নিউক্লিয়াসে প্রোটন ও নিউট্রনের মোট সংখ্যা। অ্যালুমিনিয়ামের পারমাণবিক সংখ্যা ১৩, তাই এতে ১৩টি প্রোটন থাকে। অ্যালুমিনিয়াম-২৭-এর নিউট্রন সংখ্যা ১৪। সুতরাং ভরসংখ্যা = ১৩ + ১৪ = ২৭।"
   },
   "suggested_marks": 2
 }

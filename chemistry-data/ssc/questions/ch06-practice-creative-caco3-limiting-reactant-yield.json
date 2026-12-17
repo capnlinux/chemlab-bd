@@ -1,10 +1,8 @@
 {
   "question_id": "ch06-practice-creative-caco3-limiting-reactant-yield",
   "topic_ids": [
-    "topic-mole-stoichiometry-and-limiting-reactant-001",
-    "topic-mole-stoichiometry-and-limiting-reactant-001-bengali",
-    "topic-mole-percentage-yield-and-practicals-001",
-    "topic-mole-percentage-yield-and-practicals-001-bengali"
+    "topic-mole-6-4-limiting-reactant-001",
+    "topic-mole-6-4-limiting-reactant-001-bengali"
   ],
   "question_type": "creative",
   "difficulty": "challenging",
@@ -84,5 +82,15 @@
         "bn": "0.1 mol CO₂-এর জন্য 5.6 g CaO প্রয়োজন, কিন্তু আছে 5 g CaO। CaO লিমিটিং হওয়ায় 10 g-এর বদলে 8.93 g CaCO₃ উৎপন্ন হয়।"
       }
     }
+  ],
+  "model_answer": {
+    "en": "a) Shorthand representation of a chemical reaction using symbols, formulae, and signs.\nb) 1 mole (44 g) of CO₂ occupies 22.4 L at STP (0°C, 1 atm).\nc) n = w / M = 4.4 / 44 = 0.1 mol CO₂.\nd) CaO (56 g) + CO₂ (44 g) → CaCO₃ (100 g). 0.1 mol CO₂ needs 5.6 g CaO, but only 5 g CaO is supplied. CaO is limiting, yielding (100×5)/56 = 8.93 g CaCO₃ instead of 10 g.",
+    "bn": "a) প্রতীক, সংকেত ও চিহ্নের সাহায্যে রাসায়নিক বিক্রিয়া প্রকাশকে রাসায়নিক সমীকরণ বলে।\nb) প্রমাণ অবস্থায় (0°C, 1 atm) ১ মোল (44 g) CO₂-এর আয়তন 22.4 L।\nc) n = w / M = 4.4 / 44 = 0.1 মোল CO₂।\nd) 0.1 mol CO₂-এর জন্য 5.6 g CaO প্রয়োজন, কিন্তু আছে 5 g CaO। CaO লিমিটিং হওয়ায় 10 g-এর বদলে 8.93 g CaCO₃ উৎপন্ন হয়।"
+  },
+  "related_topic_ids": [
+    "topic-mole-6-3-2-stoichiometry-001",
+    "topic-mole-6-3-2-stoichiometry-001-bengali",
+    "topic-mole-6-5-percentage-yield-001",
+    "topic-mole-6-5-percentage-yield-001-bengali"
   ]
 }

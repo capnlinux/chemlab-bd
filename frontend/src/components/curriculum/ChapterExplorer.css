@@ -1020,3 +1020,106 @@
   max-width: none;
   width: 100%;
 }
+
+/* Hierarchical chapter topic navigation */
+.chapter-topic-tree {
+  display: grid;
+  gap: 18px;
+}
+
+.chapter-topic-node {
+  min-width: 0;
+}
+
+.chapter-topic-card {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid #e2ebe4;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.chapter-topic-card-copy {
+  min-width: 0;
+}
+
+.chapter-topic-card:not(:disabled):hover {
+  border-color: #24764f;
+  background: #f5faf6;
+}
+
+.chapter-topic-card:focus-visible {
+  outline: 3px solid #24764f;
+  outline-offset: 3px;
+}
+
+.chapter-topic-card:disabled {
+  cursor: default;
+  opacity: 0.7;
+}
+
+.chapter-topic-action {
+  flex-shrink: 0;
+  color: #24764f;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.chapter-topic-number {
+  display: block;
+  margin-bottom: 5px;
+  color: #24764f;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.chapter-topic-card h3 {
+  margin: 0;
+  color: #263c32;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.chapter-topic-child-count {
+  display: inline-block;
+  margin-top: 7px;
+  color: #718078;
+  font-size: 12px;
+}
+
+.chapter-topic-children {
+  display: grid;
+  gap: 10px;
+  margin: 10px 0 0 24px;
+  padding-left: 18px;
+  border-left: 2px solid #dce9df;
+}
+
+.chapter-topic-node--child .chapter-topic-card {
+  background: #f8fbf8;
+  padding: 16px 18px;
+}
+
+.chapter-topic-node--child .chapter-topic-card h3 {
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .chapter-topic-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .chapter-topic-children {
+    margin-left: 10px;
+    padding-left: 12px;
+  }
+}

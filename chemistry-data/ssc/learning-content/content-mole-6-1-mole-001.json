@@ -1,0 +1,162 @@
+{
+  "content_id": "content-mole-6-1-mole-001",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "title_en": "6.1 Mole",
+  "title_bn": "৬.১ মোল",
+  "content_en": {
+    "definition": "The quantity of a chemical substance that contains the Avogadro number (6.023 × 10²³) of molecules, atoms or ions is called the mole of that substance; when the atomic mass of atoms and the molecular mass of molecules are expressed in grams, that quantity is one mole.",
+    "explanation": [
+      "Chemistry involves qualitative analysis (identifying an element and its properties) and quantitative analysis (determining the amount of a substance through chemical counting, usually using the mole as the unit).",
+      "Just as 12 nos of O₂ = 1 dozen, 100 nos = 1 hundred, and 1000 nos = 1 thousand, 6.023 × 10²³ nos of O₂ = 1 mole O₂. One mole of atoms contains 6.023 × 10²³ atoms, one mole of molecules contains 6.023 × 10²³ molecules, and one mole of ions contains 6.023 × 10²³ ions. This constant (6.023 × 10²³) is the Avogadro number.",
+      "12 grams of C contains 6.023 × 10²³ C atoms (1 mole C atom), and 18 grams of H₂O contains 6.023 × 10²³ H₂O molecules (1 mole H₂O). Molecular mass is the sum of atomic masses of all atoms in a molecule.",
+      "At standard temperature and pressure (STP: 0°C and 1 atm), 1 mole of any gas occupies 22.4 L (molar volume). For moles n, mass w (g), volume V (L at STP), molecule count N, and molar mass M: n = w/M = V/22.4 = N / (6.023 × 10²³).",
+      "A molar (1 M) solution contains 1 mole of solute per 1 liter of solution at a fixed temperature (0.5 M = semi-molar, 0.1 M = decimolar). Mass of solute for volume V in mL: w = (S × V × M) / 1000."
+    ],
+    "examples": [
+      {
+        "example": "Cl₂: 35.5 × 2 = 71 (1 mol Cl₂ = 71 g); NaCl: 23 + 35.5 = 58.5 (1 mol NaCl = 58.5 g)",
+        "explanation": "Summing atomic masses gives molecular mass; expressing it in grams gives one mole."
+      },
+      {
+        "example": "CuSO₄·5H₂O: (1 × 63.5) + (1 × 32) + (9 × 16) + (10 × 1) = 249.5 (1 mol = 249.5 g)",
+        "explanation": "Count every atom in both the anhydrous salt and the five water molecules."
+      },
+      {
+        "example": "1 mol H₂O (18 g) = 6.023 × 10²³ H₂O molecules = 22.4 L if vaporized at STP",
+        "explanation": "One mole links mass in grams, number of particles, and (for gases at STP) volume in liters."
+      }
+    ],
+    "summary": "One mole equals 6.023 × 10²³ particles (Avogadro's number) or gram-atomic/gram-molecular mass, equals 22.4 L for any gas at STP, and connects to molarity through w = SVM / 1000.",
+    "sections": [
+      {
+        "id": "mole-and-molecular-mass",
+        "title": "6.1 Mole & Molecular Mass",
+        "paragraphs": [
+          "The word mole is the unit of any chemical measurement. Just as 12 nos of O₂ = 1 dozen, 100 nos = 1 hundred, and 1000 nos = 1 thousand, 6.023 × 10²³ nos of O₂ = 1 mole O₂.",
+          "1 mole atom contains 6.023 × 10²³ atoms, 1 mole molecule contains 6.023 × 10²³ molecules, and 1 mole ion contains 6.023 × 10²³ ions. This number (6.023 × 10²³) is called the Avogadro number.",
+          "The quantity of a chemical substance that contains the Avogadro number (6.023 × 10²³) of molecules, atoms or ions is called the mole of that substance. For example, 12 grams of C contains 6.023 × 10²³ C atoms, and 18 grams of H₂O contains 6.023 × 10²³ H₂O molecules.",
+          "When the atomic mass of atoms and the molecular mass of molecules are expressed in grams, that is one mole: 12 g C = 1 mole C atom; 18 g H₂O = 1 mole H₂O.",
+          "The summation of atomic masses of all atoms constituting a molecule is its molecular mass: Cl₂ = 35.5 × 2 = 71 (1 mol = 71 g); NaCl = 23 + 35.5 = 58.5 (1 mol = 58.5 g); CuSO₄·5H₂O (1 Cu, 1 S, 9 O, 10 H) = 63.5 + 32 + 144 + 10 = 249.5 (1 mol = 249.5 g)."
+        ],
+        "tables": [
+          {
+            "id": "table-6-1-mole-relations",
+            "title": "Core Mole Relationships (Section 6.1)",
+            "columns": [
+              "Quantity",
+              "Symbol / Unit",
+              "Relation to 1 Mole"
+            ],
+            "rows": [
+              [
+                "Particles (atoms/molecules/ions)",
+                "N",
+                "6.023 × 10²³ per mole (Avogadro number)"
+              ],
+              [
+                "Mass of substance",
+                "w (g), M (g/mol)",
+                "1 mol = M grams; n = w / M"
+              ],
+              [
+                "Gas volume at STP (0°C, 1 atm)",
+                "V (L)",
+                "1 mol gas = 22.4 L; n = V / 22.4"
+              ],
+              [
+                "Molar solution solute mass",
+                "w (g), S (M), V (mL)",
+                "w = (S × V × M) / 1000"
+              ]
+            ]
+          }
+        ],
+        "examples": [],
+        "bullet_points": [
+          "1 mole of any entity (atom, molecule, or ion) always contains 6.023 × 10²³ units.",
+          "STP means 0°C temperature and 1 atm pressure, where 1 mole of any gas occupies 22.4 L.",
+          "Molarity (S) is moles of solute per 1 L solution (0.5 M = semi-molar, 0.1 M = decimolar)."
+        ]
+      },
+      {
+        "id": "molar-volume-formula-solution",
+        "title": "6.1.1 Molar Volume, 6.1.2 Mole & Molecular Formula, 6.1.3 Molar Solution",
+        "paragraphs": [
+          "6.1.1 Molar Volume of Gas: The volume occupied by 1 mole of a gaseous substance is its molar volume. At STP (0°C and 1 atm), 1 mole of gas is 22.4 L. Thus n = w/M = V/22.4 = N / (6.023 × 10²³).",
+          "6.1.2 Mole and Molecular Formula: Expressing the molecular mass from a molecular formula in grams gives 1 mole (gram-molecular mass). For H₂O (molecular mass 18), 18 g is 1 mole of water: 1 molecule has 2 H and 1 O atom, while 1 mole H₂O (18 g) has 2 mol H atoms (2 g, 1.20 × 10²⁴ atoms), 1 mol O atoms (16 g, 6.023 × 10²³ atoms), and 6.023 × 10²³ H₂O molecules.",
+          "6.1.3 Molar Solution: At a fixed temperature, 1 mole of solute in 1 L solution is a 1 molar solution (2 moles/L = 2 molar). Solution = solute + solvent; with water as solvent, it is an aqueous solution. Dilute vs. concentrated is relative: less solute in a given amount of solvent (or more solvent) is dilute; more solute is concentrated. Molarity is moles of solute per liter of solution (0.5 M = semi-molar, 0.1 M = decimolar). In a volumetric flask, weigh the solute, dissolve in some water, and fill to the mark using w = (S × V × M) / 1000 (V in mL)."
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": []
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "কোনো পদার্থের যে পরিমাণে অ্যাভোগেড্রোর সংখ্যা (৬.০২৩ × ১০²³ টি) পরমাণু, অণু বা আয়ন থাকে তাকে ঐ পদার্থের মোল বলে; পরমাণুর পারমাণবিক ভর এবং অণুর আণবিক ভরকে গ্রাম এককে প্রকাশ করলে এক মোল পাওয়া যায়।",
+    "explanation": [
+      "রসায়নে গুণগত বিশ্লেষণ (মৌল ও তার ধর্ম শনাক্তকরণ) এবং পরিমাণগত বিশ্লেষণ (পদার্থের পরিমাণ নির্ণয়) আলোচিত হয়; রাসায়নিক গণনায় সাধারণত মোল একক ব্যবহৃত হয়।",
+      "যেমন ১২টি O₂ = ১ ডজন, ১০০টি = ১ শতক, ১০০০টি = ১ হাজার, তেমনি ৬.০২৩ × ১০²³ টি O₂ = ১ মোল O₂। ১ মোল পরমাণুতে ৬.০২৩ × ১০²³ টি পরমাণু, ১ মোল অণুতে ৬.০২৩ × ১০²³ টি অণু এবং ১ মোল আয়নে ৬.০২৩ × ১০²³ টি আয়ন থাকে; ৬.০২৩ × ১০²³ সংখ্যাটিকে অ্যাভোগেড্রোর সংখ্যা বলে।",
+      "১২ গ্রাম C-এ ৬.০২৩ × ১০²³ টি C পরমাণু (১ মোল C পরমাণু) এবং ১৮ গ্রাম H₂O-এ ৬.০২৩ × ১০²³ টি H₂O অণু (১ মোল H₂O) থাকে। অণুর সব পরমাণুর পারমাণবিক ভরের যোগফল আণবিক ভর।",
+      "প্রমাণ তাপমাত্রা ও চাপে (STP: ০°C ও ১ atm) ১ মোল গ্যাসের আয়তন ২২.৪ লিটার (মোলার আয়তন)। মোল সংখ্যা n, ভর w (g), আয়তন V (L), অণুর সংখ্যা N ও আণবিক ভর M হলে: n = w/M = V/২২.৪ = N / (৬.০২৩ × ১০²³)।",
+      "নির্দিষ্ট তাপমাত্রায় ১ লিটার দ্রবণে ১ মোল দ্রব থাকলে ১ মোলার দ্রবণ (০.৫ M = সেমিমোলার, ০.১ M = ডেসিমোলার)। আয়তন V (mL) হলে সূত্র: w = (S × V × M) / ১০০০।"
+    ],
+    "examples": [
+      {
+        "example": "Cl₂: ৩৫.৫ × ২ = ৭১ (১ মোল Cl₂ = ৭১ g); NaCl: ২৩ + ৩৫.৫ = ৫৮.৫ (১ মোল NaCl = ৫৮.৫ g)",
+        "explanation": "অণুর সব পরমাণুর পারমাণবিক ভর যোগ করলে আণবিক ভর এবং গ্রামে প্রকাশ করলে ১ মোল পাওয়া যায়।"
+      },
+      {
+        "example": "CuSO₄·5H₂O: (১ × ৬৩.৫) + (১ × ৩২) + (৯ × ১৬) + (১০ × ১) = ২৪৯.৫ (১ মোল = ২৪৯.৫ g)",
+        "explanation": "সংকেতে থাকা সব পরমাণুর পারমাণবিক ভর যোগ করতে হবে।"
+      }
+    ],
+    "summary": "১ মোল মানে ৬.০২৩ × ১০²³ টি কণা (অ্যাভোগেড্রোর সংখ্যা) বা গ্রাম-পারমাণবিক/আণবিক ভর; প্রমাণ অবস্থায় যেকোনো গ্যাসের ১ মোল ২২.৪ লিটার এবং দ্রবণের সূত্র w = SVM / ১০০০।",
+    "sections": [
+      {
+        "id": "mole-and-molecular-mass-bn",
+        "title": "৬.১ মোল ও আণবিক ভর",
+        "paragraphs": [
+          "মোল হলো রাসায়নিক পদার্থ পরিমাপের একক। ১২টি O₂ = ১ ডজন, ১০০টি = ১ শতক, ১০০০টি = ১ হাজার; তেমনি ৬.০২৩ × ১০²³ টি O₂ = ১ মোল O₂।",
+          "১ মোল পরমাণুতে ৬.০২৩ × ১০²³ টি পরমাণু, ১ মোল অণুতে ৬.০২৩ × ১০²³ টি অণু এবং ১ মোল আয়নে ৬.০২৩ × ১০²³ টি আয়ন থাকে। ৬.০২৩ × ১০²³ সংখ্যাটিকে অ্যাভোগেড্রোর সংখ্যা বলে।",
+          "যে পরিমাণে ৬.০২৩ × ১০²³ টি পরমাণু, অণু বা আয়ন থাকে তা ঐ পদার্থের মোল—যেমন ১২ গ্রাম C-এ ৬.০২৩ × ১০²³ টি C পরমাণু ও ১৮ গ্রাম H₂O-এ ৬.০২৩ × ১০²³ টি H₂O অণু থাকে। পারমাণবিক বা আণবিক ভরকে গ্রামে প্রকাশ করলে এক মোল হয়।",
+          "অণুর সব পরমাণুর পারমাণবিক ভরের যোগফল আণবিক ভর: Cl₂ = ৩৫.৫ × ২ = ৭১ (১ মোল = ৭১ g); NaCl = ২৩ + ৩৫.৫ = ৫৮.৫ (১ মোল = ৫৮.৫ g); CuSO₄·5H₂O = ৬৩.৫ + ৩২ + ১৪৪ + ১০ = ২৪৯.৫ (১ মোল = ২৪৯.৫ g)।"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [
+          "১ মোল পরমাণু, অণু বা আয়নে সর্বদা ৬.০২৩ × ১০²³ টি কণা থাকে।",
+          "প্রমাণ অবস্থা (০°C ও ১ atm)-এ যেকোনো গ্যাসের ১ মোলের আয়তন ২২.৪ লিটার।",
+          "মোলারিটি হলো প্রতি লিটার দ্রবণে দ্রবীভূত দ্রবের মোল সংখ্যা (০.৫ M = সেমিমোলার, ০.১ M = ডেসিমোলার)।"
+        ]
+      },
+      {
+        "id": "molar-volume-formula-solution-bn",
+        "title": "৬.১.১ মোলার আয়তন, ৬.১.২ মোল ও আণবিক সংকেত, ৬.১.৩ মোলার দ্রবণ",
+        "paragraphs": [
+          "৬.১.১ গ্যাসের মোলার আয়তন: ১ মোল গ্যাসীয় পদার্থ যে আয়তন দখল করে তা মোলার আয়তন; প্রমাণ অবস্থায় (০°C ও ১ atm) ১ মোল গ্যাসের আয়তন ২২.৪ লিটার। n = w/M = V/২২.৪ = N / (৬.০২৩ × ১০²³)।",
+          "৬.১.২ মোল এবং আণবিক সংকেত: আণবিক সংকেত থেকে প্রাপ্ত আণবিক ভরকে গ্রামে প্রকাশ করলে ১ মোল পাওয়া যায়। H₂O (আণবিক ভর ১৮)-এর ১৮ গ্রাম হলো ১ মোল পানি: ১ অণুতে ২টি H ও ১টি O পরমাণু থাকে, আর ১ মোল H₂O (১৮ g)-এ ২ মোল H পরমাণু (২ g, ১.২০ × ১০²⁴ টি), ১ মোল O পরমাণু (১৬ g, ৬.০২৩ × ১০²³ টি) ও ৬.০২৩ × ১০²³ টি H₂O অণু থাকে।",
+          "৬.১.৩ মোলার দ্রবণ: নির্দিষ্ট তাপমাত্রায় ১ লিটার দ্রবণে ১ মোল দ্রব থাকলে ১ মোলার দ্রবণ (২ মোল/L = ২ মোলার)। দ্রবণ = দ্রব + দ্রাবক; পানি দ্রাবক হলে জলীয় দ্রবণ। কম দ্রব থাকলে লঘু ও বেশি দ্রব থাকলে গাঢ় দ্রবণ। আয়তনিক ফ্লাস্কে দ্রব ওজন করে সামান্য পানিতে দ্রবীভূত করে নির্দিষ্ট দাগ পর্যন্ত পানি পূর্ণ করা হয়; সূত্র: w = (S × V × M) / ১০০০ (V মিলিলিটারে)।"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": []
+      }
+    ]
+  },
+  "publication_status": "draft",
+  "verification_status": "source_identified",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6; independently written learning content."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6; independently written learning content."
+    }
+  ]
+}

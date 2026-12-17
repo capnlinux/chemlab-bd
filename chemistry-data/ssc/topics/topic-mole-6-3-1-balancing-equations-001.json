@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-mole-6-3-1-balancing-equations-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-006",
+  "concept_id": "concept-mole-6-3-1-balancing-equations-001",
+  "title_en": "6.3.1 Balancing Chemical Equations",
+  "title_bn": "৬.৩.১ রাসায়নিক সমীকরণের সমতাকরণ",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "6.3.1 Balancing Chemical Equations",
+    "৬.৩.১ রাসায়নিক সমীকরণের সমতাকরণ"
+  ],
+  "prerequisites": [],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-mole-6-3-1-balancing-equations-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": [],
+  "parent_topic_id": "topic-mole-6-3-chemical-equations-001"
+}

@@ -2,8 +2,8 @@
   "content_id": "content-mole-stoichiometry-and-limiting-reactant-001",
   "content_type": "theory",
   "content_origin": "original_supplementary",
-  "title_en": "Stoichiometry and Limiting Reactant",
-  "title_bn": "স্টয়কিওমিতি ও লিমিটিং বিক্রিয়ক",
+  "title_en": "6.3.2 Mole and Chemical Equation (Stoichiometry) & 6.4 Limiting Reactant",
+  "title_bn": "৬.৩.২ মোল ও রাসায়নিক সমীকরণ (স্টয়কিওমিতি) এবং ৬.৪ লিমিটিং বিক্রিয়ক",
   "content_en": {
     "definition": "Stoichiometry calculates quantitative relationships between reactants and products, while the limiting reactant is consumed completely first and limits product formation.",
     "explanation": [
@@ -13,12 +13,20 @@
     ],
     "examples": [
       {
-        "example": "5 g Mg + excess O₂",
-        "explanation": "(32 × 5) / 48 = 3.33 g O₂ reacts."
+        "example": "1. O₂ required and MgO formed from 5 g Mg",
+        "explanation": "2Mg (48 g) + O₂ (32 g) → 2MgO (80 g). O₂ = (32 × 5)/48 = 3.33 g; MgO = (80 × 5)/48 = 8.33 g."
       },
       {
-        "example": "5 N₂ molecules + excess H₂",
-        "explanation": "Produces 2 × 5 = 10 NH₃ molecules."
+        "example": "2. Mass of MgO produced from 20 g Mg",
+        "explanation": "48 g Mg produces 80 g MgO. Thus 20 g Mg produces (80 × 20)/48 = 33.33 g MgO."
+      },
+      {
+        "example": "3. Limiting reactant: 5 N₂ + 12 H₂ molecules",
+        "explanation": "N₂ + 3H₂ → 2NH₃. 5 N₂ requires 15 H₂, only 12 H₂ supplied. H₂ is limiting; 8 NH₃ formed and 1 N₂ left over."
+      },
+      {
+        "example": "4. Limiting reactant: 5 g H₂ + 75 g Cl₂",
+        "explanation": "H₂ (2 g) + Cl₂ (71 g) → 2HCl (73 g). 75 g Cl₂ reacts with (2×75)/71 = 2.11 g H₂. Cl₂ is limiting; 2.89 g (1.44 mol) H₂ excess."
       }
     ],
     "summary": "Always identify the limiting reactant first before calculating theoretical product yield.",
@@ -27,10 +35,87 @@
         "id": "stoichiometry-and-limiting-reactant",
         "title": "Stoichiometry and Limiting Reactant",
         "paragraphs": [
-          "From 2Mg(s) + O₂(g) → 2MgO(s): 2 mol Mg (48 g) reacts with 1 mol O₂ (32 g) to form 2 mol MgO (80 g).",
-          "When 4 Mg atoms react with 4 O₂ molecules (Fig 6.02), 4 Mg atoms consume 2 O₂ molecules to form 4 MgO units, leaving 2 O₂ molecules in excess; thus Mg is the limiting reactant.",
-          "When 5 g H₂ is mixed with 75 g Cl₂ (H₂ + Cl₂ → 2HCl), 5 g H₂ needs 177.5 g Cl₂; since only 75 g Cl₂ is supplied, Cl₂ is the limiting reactant."
-        ]
+          "6.3.2 Mole and Chemical Equation (Stoichiometry): The branch of chemistry that deals with calculating the amounts of products from reactants and reactants from products using a balanced chemical equation is called Stoichiometry. For example, in 2Mg(s) + O₂(g) → 2MgO(s), 2 moles of Mg (48 g) react with 1 mole of O₂ (32 g) to produce 2 moles of MgO (80 g). When gases are involved at STP, 1 mole of any gas corresponds to 22.4 liters.",
+          "6.4 Limiting Reactant: Among multiple reactants in a chemical reaction, the reactant whose amount is less than the required stoichiometric amount—and therefore gets completely consumed first—is called the limiting reactant. Identifying the limiting reactant tells us how much of the other reactant will react, how much excess residue will remain, and how much product will be formed."
+        ],
+        "tables": [
+          {
+            "id": "ch06-stoichiometry-limiting-math-table",
+            "title": "Worked Math Problems: Stoichiometry & Limiting Reactants",
+            "columns": [
+              "Textbook Problem",
+              "Balanced Equation",
+              "Calculation",
+              "Conclusion"
+            ],
+            "rows": [
+              [
+                "1. O₂ needed & MgO from 5 g Mg",
+                "2Mg (48 g) + O₂ (32 g) → 2MgO (80 g)",
+                "O₂ = (32×5)/48 = 3.33 g; MgO = (80×5)/48 = 8.33 g",
+                "3.33 g O₂; 8.33 g MgO"
+              ],
+              [
+                "2. MgO from 20 g Mg",
+                "48 g Mg → 80 g MgO",
+                "MgO = (80 × 20) / 48",
+                "33.33 g MgO"
+              ],
+              [
+                "3. 5 N₂ + 12 H₂ molecules",
+                "N₂ + 3H₂ → 2NH₃",
+                "5 N₂ needs 15 H₂; only 12 H₂ supplied",
+                "H₂ limiting; 8 NH₃ formed, 1 N₂ excess"
+              ],
+              [
+                "4. 5 g H₂ + 75 g Cl₂",
+                "H₂ (2 g) + Cl₂ (71 g) → 2HCl (73 g)",
+                "75 g Cl₂ needs (2×75)/71 = 2.11 g H₂; excess = 2.89 g",
+                "Cl₂ limiting; 2.89 g H₂ excess"
+              ]
+            ]
+          }
+        ],
+        "worked_problems": [
+          {
+            "problem": "1. Stoichiometry of Mg + O₂: (a) How much O₂ is needed for 5 g Mg? (b) How much MgO is produced from 2 g Mg? (c) How much O₂ is needed to produce 10 g MgO? (d) How many NH₃ molecules are produced from 5 N₂ molecules?",
+            "given": "2Mg (48 g) + O₂ (32 g) → 2MgO (80 g);  N₂ + 3H₂ → 2NH₃",
+            "formula": "Stoichiometric ratio from balanced equation",
+            "steps": [
+              "(a) 48 g Mg reacts with 32 g O₂ → 5 g Mg reacts with (32 × 5) / 48 = 3.33 g O₂.",
+              "(b) 48 g Mg produces 80 g MgO → 2 g Mg produces (2 × 80) / 48 = 3.33 g MgO.",
+              "(c) 80 g MgO requires 32 g O₂ → 10 g MgO requires (32 × 10) / 80 = 4 g O₂.",
+              "(d) 1 molecule N₂ produces 2 molecules NH₃ → 5 molecules N₂ produce 2 × 5 = 10 molecules NH₃."
+            ],
+            "answer": "(a) 3.33 g O₂; (b) 3.33 g MgO; (c) 4 g O₂; (d) 10 NH₃ molecules",
+            "explanation": "Every ratio comes directly from the balanced equation coefficients and molar masses."
+          },
+          {
+            "problem": "2. Limiting Reactant: (a) 4 O₂ molecules are mixed with 4 Mg atoms—which is limiting? (b) What if 30 O₂ molecules are mixed with 70 Mg atoms? (c) 75 g Cl₂ is mixed with 5 g H₂—which is limiting and how much H₂ is left over?",
+            "given": "2Mg + O₂ → 2MgO;  H₂ (2 g) + Cl₂ (71 g) → 2HCl (73 g)",
+            "formula": "Compare supplied amount vs. stoichiometric requirement",
+            "steps": [
+              "(a) 2 Mg atoms need 1 O₂ molecule → 4 Mg atoms need 2 O₂ molecules. Since 4 O₂ are given, 2 O₂ remain left over and Mg is the limiting reactant.",
+              "(b) 70 Mg atoms require 70 / 2 = 35 O₂ molecules, but only 30 O₂ are given → O₂ is the limiting reactant.",
+              "(c) 2 g H₂ needs 71 g Cl₂ → 5 g H₂ needs (71 × 5)/2 = 177.5 g Cl₂, but only 75 g Cl₂ is supplied → Cl₂ is limiting. 75 g Cl₂ reacts with (2 × 75)/71 = 2.11 g H₂, leaving 5 − 2.11 = 2.89 g (1.44 mol) H₂ excess."
+            ],
+            "answer": "(a) Mg limiting (2 O₂ left); (b) O₂ limiting; (c) Cl₂ limiting (2.89 g or 1.44 mol H₂ left)",
+            "explanation": "Always check which reactant runs out first before calculating product or leftover amounts."
+          },
+          {
+            "problem": "Do it Yourself Tasks: (a) How many moles of O₂ is necessary to produce 6 moles of water? (b) How much NH₃ in liter will be formed out of 4 liter N₂ at STP? (c) Find out how much H₂ is left over when 75 g Cl₂ reacts with 5 g H₂.",
+            "given": "2H₂ + O₂ → 2H₂O;  N₂(g) + 3H₂(g) → 2NH₃(g);  H₂ (2 g) + Cl₂ (71 g) → 2HCl",
+            "formula": "Stoichiometric mole, volume (22.4 L), and mass ratios",
+            "steps": [
+              "(a) 2 mol H₂O requires 1 mol O₂ → 6 mol H₂O requires 6 / 2 = 3 moles of O₂.",
+              "(b) 1 L N₂ produces 2 L NH₃ at STP → 4 L N₂ produces 2 × 4 = 8 liters of NH₃.",
+              "(c) 71 g Cl₂ reacts with 2 g H₂ → 75 g Cl₂ reacts with (2 × 75)/71 = 2.11 g H₂ → leftover H₂ = 5 − 2.11 = 2.89 g (or 1.44 mol) H₂."
+            ],
+            "answer": "(a) 3 moles O₂; (b) 8 liters NH₃; (c) 2.89 g (1.44 mol) H₂ left over",
+            "explanation": "All three Do it Yourself tasks from Sections 6.3.2 and 6.4."
+          }
+        ],
+        "heading": "6.3.2 Mole and Chemical Equation & 6.4 Limiting Reactant"
       }
     ]
   },
@@ -43,12 +128,20 @@
     ],
     "examples": [
       {
-        "example": "5 g Mg দহনে প্রয়োজনীয় O₂",
-        "explanation": "(32 × 5) / 48 = 3.33 g O₂।"
+        "example": "১. 5 g Mg দহনে প্রয়োজনীয় O₂ ও উৎপন্ন MgO",
+        "explanation": "2Mg (48 g) + O₂ (32 g) → 2MgO (80 g)। O₂ = 3.33 g; MgO = 8.33 g।"
       },
       {
-        "example": "৫টি N₂ অণু থেকে উৎপন্ন NH₃",
-        "explanation": "2 × 5 = 10 টি NH₃ অণু।"
+        "example": "২. 20 g Mg থেকে উৎপন্ন MgO-এর ভর",
+        "explanation": "20 g Mg থেকে (80 × 20)/48 = 33.33 g MgO উৎপন্ন হয়।"
+      },
+      {
+        "example": "৩. 5টি N₂ ও 12টি H₂ অণুতে লিমিটিং বিক্রিয়ক",
+        "explanation": "H₂ লিমিটিং বিক্রিয়ক; 8টি NH₃ উৎপন্ন হয় এবং 1টি N₂ অবশিষ্ট থাকে।"
+      },
+      {
+        "example": "৪. 5 g H₂ ও 75 g Cl₂ বিক্রিয়ায় লিমিটিং বিক্রিয়ক",
+        "explanation": "Cl₂ লিমিটিং বিক্রিয়ক এবং 5 − 2.11 = 2.89 g (1.44 mol) H₂ অবশিষ্ট থাকে।"
       }
     ],
     "summary": "উৎপাদের পরিমাণ হিসাব করার আগে সর্বদা লিমিটিং বিক্রিয়ক নির্ণয় করতে হয়।",
@@ -57,10 +150,87 @@
         "id": "stoichiometry-and-limiting-reactant",
         "title": "স্টয়কিওমিতি ও লিমিটিং বিক্রিয়ক",
         "paragraphs": [
-          "2Mg(s) + O₂(g) → 2MgO(s) সমীকরণ অনুযায়ী 2 mol Mg (48 g) এবং 1 mol O₂ (32 g) বিক্রিয়া করে 2 mol MgO (80 g) উৎপন্ন করে।",
-          "৪টি Mg পরমাণুর সাথে ৪টি O₂ অণু মেশালে (চিত্র ৬.০২) ২টি O₂ অণু বিক্রিয়া করে এবং ২টি O₂ অণু উদ্বৃত্ত থাকে; তাই Mg লিমিটিং বিক্রিয়ক।",
-          "5 g H₂ ও 75 g Cl₂ মেশালে 5 g H₂-এর জন্য 177.5 g Cl₂ প্রয়োজন; কম থাকায় Cl₂ লিমিটিং বিক্রিয়ক।"
-        ]
+          "৬.৩.২ মোল ও রাসায়নিক সমীকরণ (স্টয়কিওমিতি): রসায়নের যে শাখায় রাসায়নিক সমীকরণ থেকে বিক্রিয়কের পরিমাণ হতে উৎপাদের পরিমাণ এবং উৎপাদের পরিমাণ হতে বিক্রিয়কের পরিমাণ হিসাব করা হয় তাকে স্টয়কিওমিতি বলে। যেমন 2Mg(s) + O₂(g) → 2MgO(s) সমীকরণ অনুযায়ী 2 মোল Mg (48 g) এবং 1 মোল O₂ (32 g) বিক্রিয়া করে 2 মোল MgO (80 g) উৎপন্ন করে। প্রমাণ অবস্থায় গ্যাসীয় পদার্থের ক্ষেত্রে 1 মোল = 22.4 লিটার ধরা হয়।",
+          "৬.৪ লিমিটিং বিক্রিয়ক: একাধিক বিক্রিয়কের মধ্যে যে বিক্রিয়কটি স্টয়কিওমেট্রিক পরিমাণের চেয়ে কম থাকে এবং বিক্রিয়ায় প্রথমেই সম্পূর্ণরূপে নিঃশেষ হয়ে যায় তাকে লিমিটিং বিক্রিয়ক বলে। লিমিটিং বিক্রিয়কের পরিমাণ থেকেই কতটুকু উৎপাদ তৈরি হবে এবং অন্য বিক্রিয়কের কতটুকু অবশিষ্ট থাকবে তা নির্ণয় করা যায়।"
+        ],
+        "tables": [
+          {
+            "id": "ch06-stoichiometry-limiting-math-table-bn",
+            "title": "স্টয়কিওমিতি ও লিমিটিং বিক্রিয়ক গাণিতিক সমস্যা",
+            "columns": [
+              "সমস্যা",
+              "সমীকরণ",
+              "হিসাব",
+              "সিদ্ধান্ত"
+            ],
+            "rows": [
+              [
+                "১. 5 g Mg দহন",
+                "2Mg (48 g) + O₂ (32 g) → 2MgO (80 g)",
+                "O₂ = 3.33 g; MgO = 8.33 g",
+                "3.33 g O₂; 8.33 g MgO"
+              ],
+              [
+                "২. 20 g Mg থেকে MgO",
+                "48 g Mg → 80 g MgO",
+                "MgO = (80 × 20) / 48",
+                "33.33 g MgO"
+              ],
+              [
+                "৩. 5 N₂ + 12 H₂ অণু",
+                "N₂ + 3H₂ → 2NH₃",
+                "5 N₂-এর জন্য 15 H₂ লাগে, আছে 12 H₂",
+                "H₂ লিমিটিং; 8 NH₃ উৎপন্ন"
+              ],
+              [
+                "৪. 5 g H₂ + 75 g Cl₂",
+                "H₂ (2 g) + Cl₂ (71 g) → 2HCl (73 g)",
+                "75 g Cl₂-এ 2.11 g H₂ লাগে; অবশিষ্ট 2.89 g",
+                "Cl₂ লিমিটিং; 2.89 g H₂ অবশিষ্ট"
+              ]
+            ]
+          }
+        ],
+        "worked_problems": [
+          {
+            "problem": "১. স্টয়কিওমিতি সমস্যা: (ক) 5 g Mg দহনে কত গ্রাম O₂ লাগে? (খ) 2 g Mg থেকে কত গ্রাম MgO উৎপন্ন হয়? (গ) 10 g MgO উৎপাদনে কত গ্রাম O₂ লাগে? (ঘ) 5টি N₂ অণু থেকে কতটি NH₃ অণু উৎপন্ন হয়?",
+            "given": "2Mg (48 g) + O₂ (32 g) → 2MgO (80 g); N₂ + 3H₂ → 2NH₃",
+            "formula": "সমতাকৃত সমীকরণের মোল ও ভর অনুপাত",
+            "steps": [
+              "(ক) 5 g Mg দহনে প্রয়োজনীয় O₂ = (32 × 5)/48 = 3.33 g।",
+              "(খ) 2 g Mg থেকে উৎপন্ন MgO = (2 × 80)/48 = 3.33 g।",
+              "(গ) 10 g MgO উৎপাদনে প্রয়োজনীয় O₂ = (32 × 10)/80 = 4 g।",
+              "(ঘ) 5টি N₂ অণু থেকে উৎপন্ন NH₃ = 2 × 5 = 10টি।"
+            ],
+            "answer": "(ক) 3.33 g O₂; (খ) 3.33 g MgO; (গ) 4 g O₂; (ঘ) 10টি NH₃ অণু",
+            "explanation": "সমতাকৃত সমীকরণের সহগ ও মোলার ভর থেকে সরাসরি সব হিসাব করা যায়।"
+          },
+          {
+            "problem": "২. লিমিটিং বিক্রিয়ক সমস্যা: (ক) 4টি O₂ অণু ও 4টি Mg পরমাণু; (খ) 30টি O₂ অণু ও 70টি Mg পরমাণু; (গ) 75 g Cl₂ ও 5 g H₂ মিশ্রিত করলে লিমিটিং বিক্রিয়ক ও অবশিষ্ট পরিমাণ নির্ণয় কর।",
+            "given": "2Mg + O₂ → 2MgO; H₂ (2 g) + Cl₂ (71 g) → 2HCl (73 g)",
+            "formula": "প্রয়োজনীয় ও সরবরাহকৃত পরিমাণের তুলনা",
+            "steps": [
+              "(ক) 4টি Mg পরমাণুর জন্য 2টি O₂ অণু লাগে; আছে 4টি O₂। তাই Mg লিমিটিং বিক্রিয়ক ও 2টি O₂ অবশিষ্ট থাকে।",
+              "(খ) 70টি Mg পরমাণুর জন্য 35টি O₂ লাগে, কিন্তু আছে 30টি O₂; তাই O₂ লিমিটিং বিক্রিয়ক।",
+              "(গ) 75 g Cl₂-এর সাথে বিক্রিয়া করতে (2 × 75)/71 = 2.11 g H₂ লাগে। তাই Cl₂ লিমিটিং এবং 5 − 2.11 = 2.89 g (1.44 mol) H₂ অবশিষ্ট থাকে।"
+            ],
+            "answer": "(ক) Mg লিমিটিং; (খ) O₂ লিমিটিং; (গ) Cl₂ লিমিটিং (2.89 g বা 1.44 mol H₂ অবশিষ্ট)",
+            "explanation": "যে বিক্রিয়কটি প্রথমে নিঃশেষ হয় সেটিই লিমিটিং বিক্রিয়ক।"
+          },
+          {
+            "problem": "নিজে কর: (ক) 6 মোল পানি উৎপন্ন করতে কত মোল O₂ প্রয়োজন? (খ) প্রমাণ অবস্থায় 4 লিটার N₂ থেকে কত লিটার NH₃ উৎপন্ন হবে? (গ) 75 g Cl₂ ও 5 g H₂-এর বিক্রিয়ায় কতটুকু H₂ অবশিষ্ট থাকবে?",
+            "given": "2H₂ + O₂ → 2H₂O;  N₂ + 3H₂ → 2NH₃;  H₂ (2 g) + Cl₂ (71 g) → 2HCl",
+            "formula": "স্টয়কিওমেট্রিক মোল, আয়তন ও ভর অনুপাত",
+            "steps": [
+              "(ক) 2 mol H₂O-এর জন্য 1 mol O₂ লাগে → 6 mol H₂O-এর জন্য 3 মোল O₂ প্রয়োজন।",
+              "(খ) 1 L N₂ থেকে 2 L NH₃ উৎপন্ন হয় → 4 L N₂ থেকে 8 লিটার NH₃ উৎপন্ন হবে।",
+              "(গ) 75 g Cl₂-এর সাথে 2.11 g H₂ বিক্রিয়া করে → অবশিষ্ট H₂ = 5 − 2.11 = 2.89 g (1.44 মোল)।"
+            ],
+            "answer": "(ক) 3 মোল O₂; (খ) 8 লিটার NH₃; (গ) 2.89 g (1.44 মোল) H₂ অবশিষ্ট",
+            "explanation": "৬.৩.২ ও ৬.৪ অনুচ্ছেদের সকল 'নিজে কর' সমস্যার সমাধান।"
+          }
+        ],
+        "heading": "৬.৩.২ মোল ও রাসায়নিক সমীকরণ এবং ৬.৪ লিমিটিং বিক্রিয়ক"
       }
     ]
   },

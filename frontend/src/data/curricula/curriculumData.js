@@ -29,6 +29,27 @@ const topicRecords = Object.values(
   })
 )
 
+const experimentRecords = Object.values(
+  import.meta.glob('../../../../chemistry-data/ssc/experiments/*.json', {
+    eager: true,
+    import: 'default',
+  })
+)
+
+const questionRecords = Object.values(
+  import.meta.glob('../../../../chemistry-data/ssc/questions/*.json', {
+    eager: true,
+    import: 'default',
+  })
+)
+
+const experimentsById = Object.fromEntries(
+  experimentRecords.map((experiment) => [
+    experiment.experiment_id,
+    experiment,
+  ])
+)
+
 const chaptersById = Object.fromEntries(
   chapterRecords.map((chapter) => [chapter.chapter_id, chapter])
 )
@@ -36,6 +57,46 @@ const chaptersById = Object.fromEntries(
 const topicsById = Object.fromEntries(
   topicRecords.map((topic) => [topic.topic_id, topic])
 )
+
+function getTopicNumber(topic, language) {
+  const title =
+    language === 'Bengali' ? topic.title_bn : topic.title_en
+
+  const match = title?.match(/^\s*([0-9০-৯]+(?:\.[0-9০-৯]+)*)/)
+
+  return match?.[1] || ''
+}
+
+function buildTopicHierarchy(topics, language) {
+  // Clone records so imported JSON objects are never mutated.
+  const nodes = topics.map((topic) => ({
+    ...topic,
+    topic_number: getTopicNumber(topic, language),
+    children: [],
+  }))
+
+  const nodesById = new Map(
+    nodes.map((topic) => [topic.topic_id, topic])
+  )
+
+  const roots = []
+
+  // Iteration preserves the chapter's explicit topic_ids ordering.
+  for (const topic of nodes) {
+    const parent = nodesById.get(topic.parent_topic_id)
+
+    if (parent && parent !== topic) {
+      parent.children.push(topic)
+    } else {
+      roots.push(topic)
+    }
+  }
+
+  return {
+    roots,
+    ordered: nodes,
+  }
+}
 
 function getChapterStatus(chapter, topics) {
   if (!topics.length) {
@@ -77,14 +138,54 @@ export function getCurriculumData(curriculumId) {
       ? chaptersById[indexedChapter.chapter_id]
       : null
 
-    const topics = (chapter?.topic_ids || [])
+    // Follow the chapter's explicit curriculum order, as in Chapters 1–5.
+    const chapterTopics = (chapter?.topic_ids || [])
       .map((topicId) => topicsById[topicId])
       .filter(Boolean)
+
+    const theoryTopics = chapterTopics.filter(
+      (topic) => topic.topic_type !== 'practical'
+    )
+
+    const {
+      roots: learningTopics,
+      ordered: navigableTopics,
+    } = buildTopicHierarchy(theoryTopics, curriculum.language)
 
     const title =
       curriculum.language === 'Bengali'
         ? indexedChapter.title_bn
         : indexedChapter.title_en
+
+    const experimentIds = [
+      ...new Set(
+        chapterTopics.flatMap((topic) => topic.experiment_ids || [])
+      ),
+    ]
+
+    // Resolve questions through the current chapter's topic relationships.
+    // Each question is counted once, even when it references both editions.
+    const chapterTopicIds = new Set(
+      chapterTopics.map((topic) => topic.topic_id)
+    )
+
+    const questions = questionRecords.filter((question) =>
+      (question.topic_ids || []).some((topicId) =>
+        chapterTopicIds.has(topicId)
+      )
+    )
+
+    const publishedQuestions = questions.filter(
+      (question) => question.publication_status === 'published'
+    )
+
+    const experiments = experimentIds
+      .map((experimentId) => experimentsById[experimentId])
+      .filter(Boolean)
+
+    const publishedExperiments = experiments.filter(
+      (experiment) => experiment.publication_status === 'published'
+    )
 
     return {
       number: indexedChapter.chapter_number,
@@ -94,14 +195,28 @@ export function getCurriculumData(curriculumId) {
       title_bn: indexedChapter.title_bn,
       textbook_page_start: indexedChapter.textbook_page_start,
       textbook_page_end: indexedChapter.textbook_page_end,
-      topicIds: topics.map((topic) => topic.topic_id),
+
+      topicIds: chapterTopics.map((topic) => topic.topic_id),
+      learningTopics,
+      navigableTopics,
+
       learningContentIds: [
         ...new Set(
-          topics.flatMap((topic) => topic.learning_content_ids || [])
+          theoryTopics.flatMap((topic) => topic.learning_content_ids || [])
         ),
       ],
-      status: getChapterStatus(chapter, topics),
-      experiments: [],
+
+      status: getChapterStatus(chapter, chapterTopics),
+
+      questions,
+      publishedQuestions,
+      questionCount: questions.length,
+      publishedQuestionCount: publishedQuestions.length,
+
+      experiments,
+      publishedExperiments,
+      experimentCount: experiments.length,
+      publishedExperimentCount: publishedExperiments.length,
     }
   })
 

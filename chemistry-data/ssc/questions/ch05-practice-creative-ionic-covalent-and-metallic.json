@@ -82,5 +82,9 @@
         "bn": "A যৌগ (MgO) তীব্র স্থিরবৈদ্যুতিক আকর্ষণে গঠিত উচ্চ গলনাঙ্কের আয়নিক কঠিন পদার্থ; পক্ষান্তরে B (CO₂, দ্বিবন্ধন O=C=O দ্বারা গঠিত সমযোজী অণু) দুর্বল ভ্যান ডার ওয়ালস বলের কারণে কক্ষ তাপমাত্রায় গ্যাসীয় এবং পানিতে স্বল্প দ্রবণীয়।"
       }
     }
-  ]
+  ],
+  "model_answer": {
+    "en": "a) The combining capacity of an element with other elements (measured by H atoms or valence electrons shared/transferred) is called its valency.\nb) Z (Mg, Z=12) is a metal whose positive kernels slide past each other within a sea of delocalized electrons without breaking the metallic bond.\nc) Z is Mg (2,8,2) and Y is O (2,6). Mg donates 2 valence electrons to O, forming Mg²⁺ and O²⁻ ions that attract electrostatically to form ionic MgO (compound A).\nd) Compound A (MgO) is a high-melting ionic solid with strong electrostatic forces, whereas B (CO₂, formed by double covalent bonds O=C=O) is a non-polar gas at room temperature held by weak van der Waals forces and is only sparingly soluble in water.",
+    "bn": "a) কোনো মৌলের অন্য মৌলের সাথে যুক্ত হওয়ার সামর্থ্যকে যোজনী বলে।\nb) Z (ম্যাগনেসিয়াম) একটি ধাতু; আঘাত করলে সঞ্চরণশীল ইলেকট্রনের সমুদ্রে ধনাত্মক আয়নগুলো স্থান পরিবর্তন করলেও ধাতব বন্ধন ভাঙে না।\nc) Z হলো Mg (2,8,2) এবং Y হলো O (2,6)। Mg দুটি ইলেকট্রন O-কে দান করে Mg²⁺ ও O²⁻ আয়ন গঠন করে এবং স্থিরবৈদ্যুতিক আকর্ষণে আয়নিক MgO (A যৌগ) গঠিত হয়।\nd) A যৌগ (MgO) তীব্র স্থিরবৈদ্যুতিক আকর্ষণে গঠিত উচ্চ গলনাঙ্কের আয়নিক কঠিন পদার্থ; পক্ষান্তরে B (CO₂, দ্বিবন্ধন O=C=O দ্বারা গঠিত সমযোজী অণু) দুর্বল ভ্যান ডার ওয়ালস বলের কারণে কক্ষ তাপমাত্রায় গ্যাসীয় এবং পানিতে স্বল্প দ্রবণীয়।"
+  }
 }

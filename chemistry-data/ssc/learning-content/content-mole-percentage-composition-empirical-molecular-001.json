@@ -2,8 +2,8 @@
   "content_id": "content-mole-percentage-composition-empirical-molecular-001",
   "content_type": "theory",
   "content_origin": "original_supplementary",
-  "title_en": "Percentage Composition, Empirical and Molecular Formulae",
-  "title_bn": "শতকরা সংযুতি, স্থূল সংকেত ও আণবিক সংকেত",
+  "title_en": "6.2 Percentage Composition, Empirical Formula & Molecular Formula",
+  "title_bn": "৬.২ যৌগে মৌলের শতকরা সংযুতি, স্থূল সংকেত ও আণবিক সংকেত",
   "content_en": {
     "definition": "Percentage composition is the mass in grams of an element in 100 g of a compound; empirical formula gives the simplest ratio of atoms, and molecular formula gives actual atom counts.",
     "explanation": [
@@ -13,23 +13,163 @@
     ],
     "examples": [
       {
-        "example": "H₂SO₄ (M = 98) composition",
-        "explanation": "H = 2.04%, S = 32.65%, O = 65.30%."
+        "example": "1. Percentage composition of H₂O",
+        "explanation": "M(H₂O) = 1×2 + 16 = 18. % H = (1×2×100)/18 = 11.11%; % O = (16×1×100)/18 = 88.89%."
       },
       {
-        "example": "C = 92.31%, H = 7.69%, M = 78",
-        "explanation": "Empirical formula = CH (mass 13); n = 78 / 13 = 6 → Molecular formula = C₆H₆."
+        "example": "2. Percentage composition of H₂SO₄",
+        "explanation": "M(H₂SO₄) = 98. % H = (2×100)/98 = 2.04%; % S = (32×100)/98 = 32.65%; % O = (64×100)/98 = 65.30%."
+      },
+      {
+        "example": "3. Percentage composition of Al₂(SO₄)₃",
+        "explanation": "M = 27×2 + (32 + 64)×3 = 342. % Al = (54×100)/342 = 15.79%; % S = (96×100)/342 = 28.07%; % O = (192×100)/342 = 56.14%."
+      },
+      {
+        "example": "4. Percentage composition & water of crystallization in CuSO₄·5H₂O",
+        "explanation": "M = 63.5 + 32 + 64 + 5×18 = 249.5. % Cu = 25.45%, % S = 12.83%, % O = 57.72%, % H = 4.01%. Percentage of water of crystallization = (90×100)/249.5 = 36.07%."
+      },
+      {
+        "example": "5. Empirical & molecular formula of benzene (92.31% C, 7.69% H, M = 78)",
+        "explanation": "C: 92.31/12 = 7.69; H: 7.69/1 = 7.69 → ratio 1:1 → empirical formula CH (mass 13). n = 78/13 = 6 → molecular formula C₆H₆."
+      },
+      {
+        "example": "6. Empirical & molecular formula of glucose (40% C, 6.67% H, 53.33% O, M = 180)",
+        "explanation": "C: 40/12 = 3.33; H: 6.67/1 = 6.67; O: 53.33/16 = 3.33 → ratio 1:2:1 → empirical formula CH₂O (mass 30). n = 180/30 = 6 → molecular formula C₆H₁₂O₆."
       }
     ],
     "summary": "Percentage composition determines the empirical formula, and multiplying by n yields the molecular formula.",
     "sections": [
       {
-        "id": "percentage-composition-empirical-molecular",
-        "title": "Percentage Composition, Empirical and Molecular Formulae",
+        "heading": "6.2 The Percentage Composition of Elements in Compounds",
         "paragraphs": [
-          "Percentage composition = (Atomic mass × Number of atoms × 100) / Molecular mass.",
-          "Empirical formula steps: (1) Divide each % by atomic mass; (2) Divide all quotients by the smallest quotient to get whole numbers; (3) Write whole numbers as subscripts.",
-          "Molecular formula = (Empirical formula)ₙ, where n = Molecular mass / Empirical formula mass (e.g., C₆H₁₂O₆ has empirical formula CH₂O; C₆H₆ has CH)."
+          "The gram measurement of an element present in a 100 gram compound is called the percentage composition of that element. The molecular formula of a compound is the source to determine the percentage composition of various elements in the compound.",
+          "Percent composition of an element in a compound = (atomic mass of element × number of atoms × 100) / (molecular mass of compound) %. For example, in HCl (molecular mass = 1 + 35.5 = 36.5), 36.5 g HCl contains 1 g H and 35.5 g Cl. Thus, % of H = (1 × 100) / 36.5 = 2.74% and % of Cl = (35.5 × 100) / 36.5 = 97.26% (or 100 − 2.74 = 97.26%)."
+        ],
+        "worked_problems": [
+          {
+            "problem": "Example 1: Find out the percent composition of H and O in H₂O.",
+            "given": "Molecular mass of H₂O = 1×2 + 16 = 18 g",
+            "formula": "% of element = (atomic mass × number of atoms × 100) / molecular mass",
+            "steps": [
+              "In 18 g H₂O, mass of H = 2 g → in 100 g H₂O, H = (2 × 100) / 18 = 11.11%.",
+              "Percent composition of O = 100 − 11.11 = 88.89%."
+            ],
+            "answer": "H = 11.11%, O = 88.89%",
+            "explanation": "The percentages of H and O sum to 100%."
+          },
+          {
+            "problem": "Example 2: Determine the percent composition of H, S and O in H₂SO₄.",
+            "given": "Molecular mass of H₂SO₄ = 1×2 + 32×1 + 16×4 = 98",
+            "formula": "% = (atomic mass × number of atoms × 100) / 98",
+            "steps": [
+              "% of H = (1 × 2 × 100) / 98 = 2.04%.",
+              "% of S = (32 × 1 × 100) / 98 = 32.65%.",
+              "% of O = (16 × 4 × 100) / 98 = 65.3%."
+            ],
+            "answer": "H = 2.04%, S = 32.65%, O = 65.3%",
+            "explanation": "Direct application of the percentage composition formula."
+          },
+          {
+            "problem": "Example 3: Find out the percent composition of aluminium, sulfur and oxygen in Al₂(SO₄)₃.",
+            "given": "Molecular mass of Al₂(SO₄)₃ = 27×2 + (32×1 + 16×4)×3 = 342",
+            "formula": "% = (atomic mass × number of atoms × 100) / 342",
+            "steps": [
+              "% of Al = (27 × 2 × 100) / 342 = 15.78%.",
+              "% of S = (32 × 3 × 100) / 342 = 28.07%.",
+              "% of O = (16 × 12 × 100) / 342 = 56.14%."
+            ],
+            "answer": "Al = 15.78%, S = 28.07%, O = 56.14%",
+            "explanation": "There are 2 Al, 3 S, and 12 O atoms in one formula unit of Al₂(SO₄)₃."
+          },
+          {
+            "problem": "Do it Yourself: Find out the percent composition of Na and Cl in NaCl.",
+            "given": "Atomic mass of Na = 23, Cl = 35.5; Molecular mass of NaCl = 23 + 35.5 = 58.5",
+            "formula": "% = (atomic mass × 1 × 100) / 58.5",
+            "steps": [
+              "% of Na = (23 × 100) / 58.5 = 39.32%.",
+              "% of Cl = (35.5 × 100) / 58.5 = 60.68%."
+            ],
+            "answer": "Na = 39.32%, Cl = 60.68%",
+            "explanation": "39.32% + 60.68% = 100.00%."
+          }
+        ]
+      },
+      {
+        "heading": "6.2.1 Percent Composition and Empirical Formula",
+        "paragraphs": [
+          "The formula that shows the ratio of the number of atoms of different elements present in a molecule is called the empirical formula. For example, hydrogen peroxide (H₂O₂) has 2 H atoms and 2 O atoms (ratio 1 : 1), so its empirical formula is HO.",
+          "Steps to determine Empirical Formula from Percent Composition: Step 1: Divide the percent composition of each element by its atomic mass. Step 2: Divide all quotients by the smallest quotient and multiply by a small integer if needed to make them whole numbers. Step 3: Write these integers as subscripts to the right of each element's symbol (Step 4: omit the subscript if it is 1)."
+        ],
+        "worked_problems": [
+          {
+            "problem": "Example 1: In a compound, C = 92.31% and H = 7.69%. Determine its empirical formula.",
+            "given": "C = 92.31% (atomic mass 12), H = 7.69% (atomic mass 1)",
+            "formula": "Relative moles = % / atomic mass",
+            "steps": [
+              "Step 1: C = 92.31 / 12 = 7.69;  H = 7.69 / 1 = 7.69.",
+              "Step 2: Divide by smallest (7.69): C = 7.69 / 7.69 = 1;  H = 7.69 / 7.69 = 1.",
+              "Step 3–4: Empirical formula is C₁H₁ = CH."
+            ],
+            "answer": "CH",
+            "explanation": "Equal relative mole numbers give a 1 : 1 atomic ratio."
+          },
+          {
+            "problem": "Example 2: A compound has H = 2.04%, S = 32.65%, and O = 65.30%. Determine its empirical formula.",
+            "given": "H = 2.04%, S = 32.65%, O = 65.30%",
+            "formula": "Divide % by atomic mass, then divide by smallest quotient",
+            "steps": [
+              "Step 1: H = 2.04 / 1 = 2.04;  S = 32.65 / 32 = 1.02;  O = 65.30 / 16 = 4.08.",
+              "Step 2: Divide by smallest (1.02): H = 2.04/1.02 = 2;  S = 1.02/1.02 = 1;  O = 4.08/1.02 = 4.",
+              "Step 3–4: Empirical formula = H₂S₁O₄ = H₂SO₄."
+            ],
+            "answer": "H₂SO₄",
+            "explanation": "Simplest whole-number ratio H : S : O is 2 : 1 : 4."
+          },
+          {
+            "problem": "Example 3: Hydrogen and oxygen in a compound have percent compositions 11.11% and 88.89%. What is its empirical formula?",
+            "given": "H = 11.11%, O = 88.89%",
+            "formula": "Divide % by atomic mass, then divide by smallest quotient",
+            "steps": [
+              "Step 1: H = 11.11 / 1 = 11.11;  O = 88.89 / 16 = 5.55.",
+              "Step 2: Divide by smallest (5.55): H = 11.11 / 5.55 = 2;  O = 5.55 / 5.55 = 1.",
+              "Step 3–4: Empirical formula = H₂O₁ = H₂O."
+            ],
+            "answer": "H₂O",
+            "explanation": "Simplest ratio H : O is 2 : 1."
+          },
+          {
+            "problem": "Do It Yourself: An experiment showed that a compound consists of 3 g carbon atom and 8 g oxygen atom. Determine the empirical formula of the compound.",
+            "given": "Mass of C = 3 g (atomic mass 12), Mass of O = 8 g (atomic mass 16)",
+            "formula": "Mole ratio = (mass of element / atomic mass)",
+            "steps": [
+              "Relative moles: C = 3 / 12 = 0.25;  O = 8 / 16 = 0.50.",
+              "Divide by smallest (0.25): C = 0.25 / 0.25 = 1;  O = 0.50 / 0.25 = 2.",
+              "Empirical formula = C₁O₂ = CO₂."
+            ],
+            "answer": "CO₂",
+            "explanation": "You can find the empirical formula directly from element masses in grams without converting to % first."
+          }
+        ]
+      },
+      {
+        "heading": "6.2.2 Determining the Molecular Formula of a Compound from Percent Composition",
+        "paragraphs": [
+          "To determine the molecular formula from percent composition, find the empirical formula first. If the empirical formula mass equals the molecular mass, they are identical; otherwise, Molecular Formula = (Empirical Formula)_n, where n = (Molecular Mass of Compound) / (Mass of Empirical Formula).",
+          "Determining Molecular Formula / Empirical Formula from Each Other: A glucose (C₆H₁₂O₆) molecule has 6 C, 12 H, and 6 O atoms (ratio 6 : 12 : 6 = 1 : 2 : 1), so its empirical formula is CH₂O. Benzene (C₆H₆) has empirical formula CH, and ethene (C₂H₄) has empirical formula CH₂. For H₂O and H₂SO₄, the empirical and molecular formulae are identical."
+        ],
+        "worked_problems": [
+          {
+            "problem": "Example: Percent composition of a compound is C = 92.31%, H = 7.69%, and its molecular mass is 78. Determine its molecular formula.",
+            "given": "C = 92.31%, H = 7.69%, Molecular mass = 78",
+            "formula": "Molecular Formula = (Empirical Formula)_n,  n = Molecular Mass / Empirical Formula Mass",
+            "steps": [
+              "C = 92.31/12 = 7.69 and H = 7.69/1 = 7.69 → ratio 1 : 1 → Empirical formula = CH.",
+              "Mass of empirical formula CH = 12×1 + 1×1 = 13.",
+              "n = 78 / 13 = 6 → Molecular formula = (CH)₆ = C₆H₆."
+            ],
+            "answer": "C₆H₆ (Benzene)",
+            "explanation": "Multiplying every subscript in CH by n = 6 gives C₆H₆."
+          }
         ]
       }
     ]
@@ -43,23 +183,161 @@
     ],
     "examples": [
       {
-        "example": "H₂SO₄-এর শতকরা সংযুতি",
-        "explanation": "H = 2.04%, S = 32.65%, O = 65.30%।"
+        "example": "১. H₂O-এর শতকরা সংযুতি নির্ণয়",
+        "explanation": "M(H₂O) = 18। % H = (2×100)/18 = 11.11%; % O = (16×100)/18 = 88.89%।"
       },
       {
-        "example": "C = 92.31%, H = 7.69%, M = 78",
-        "explanation": "স্থূল সংকেত CH; n = 78 / 13 = 6 → আণবিক সংকেত C₆H₆।"
+        "example": "২. H₂SO₄-এর শতকরা সংযুতি নির্ণয়",
+        "explanation": "M(H₂SO₄) = 98। % H = 2.04%, % S = 32.65%, % O = 65.30%।"
+      },
+      {
+        "example": "৩. Al₂(SO₄)₃-এর শতকরা সংযুতি নির্ণয়",
+        "explanation": "M = 342। % Al = (54×100)/342 = 15.79%, % S = (96×100)/342 = 28.07%, % O = (192×100)/342 = 56.14%।"
+      },
+      {
+        "example": "৪. CuSO₄·5H₂O-এর শতকরা সংযুতি ও কেলাস পানির শতকরা পরিমাণ",
+        "explanation": "M = 249.5। % Cu = 25.45%, % S = 12.83%, % O = 57.72%, % H = 4.01%। কেলাস পানির শতকরা পরিমাণ = (90×100)/249.5 = 36.07%।"
+      },
+      {
+        "example": "৫. বেনজিনের স্থূল ও আণবিক সংকেত (C = 92.31%, H = 7.69%, M = 78)",
+        "explanation": "C = 92.31/12 = 7.69; H = 7.69/1 = 7.69 → অনুপাত 1:1 → স্থূল সংকেত CH (ভর 13)। n = 78/13 = 6 → আণবিক সংকেত C₆H₆।"
+      },
+      {
+        "example": "৬. গ্লুকোজের স্থূল ও আণবিক সংকেত (C = 40%, H = 6.67%, O = 53.33%, M = 180)",
+        "explanation": "C = 3.33, H = 6.67, O = 3.33 → অনুপাত 1:2:1 → স্থূল সংকেত CH₂O (ভর 30)। n = 180/30 = 6 → আণবিক সংকেত C₆H₁₂O₆।"
       }
     ],
     "summary": "শতকরা সংযুতি থেকে স্থূল সংকেত এবং n গুণ করে আণবিক সংকেত নির্ণয় করা হয়।",
     "sections": [
       {
-        "id": "percentage-composition-empirical-molecular",
-        "title": "শতকরা সংযুতি, স্থূল সংকেত ও আণবিক সংকেত",
+        "heading": "৬.২ যৌগে মৌলের শতকরা সংযুতি",
         "paragraphs": [
-          "শতকরা সংযুতি = (পারমাণবিক ভর × পরমাণুর সংখ্যা × 100) / যৌগের আণবিক ভর।",
-          "স্থূল সংকেত: শতকরা সংযুতিকে পারমাণবিক ভর দিয়ে ভাগ করে প্রাপ্ত ভাগফলগুলোকে ক্ষুদ্রতম সংখ্যা দিয়ে ভাগ করে পূর্ণসংখ্যায় নিতে হয়।",
-          "আণবিক সংকেত = (স্থূল সংকেত)ₙ; যেখানে n = আণবিক ভর / স্থূল সংকেতের ভর (গ্লুকোজ C₆H₁₂O₆ → CH₂O; বেনজিন C₆H₆ → CH)।"
+          "কোনো যৌগের 100 গ্রাম ভরের মধ্যে কোনো নির্দিষ্ট মৌল যত গ্রাম থাকে তাকে ঐ মৌলের শতকরা সংযুতি বলে। কোনো যৌগের আণবিক সংকেত থেকে মৌলসমূহের শতকরা সংযুতি নির্ণয় করা যায়।",
+          "মৌলের শতকরা সংযুতি = (মৌলের পারমাণবিক ভর × পরমাণুর সংখ্যা × 100) / যৌগের আণবিক ভর %। যেমন HCl-এর আণবিক ভর = 1 + 35.5 = 36.5; এতে H-এর শতকরা সংযুতি = (1 × 100)/36.5 = 2.74% এবং Cl-এর শতকরা সংযুতি = (35.5 × 100)/36.5 = 97.26%।"
+        ],
+        "worked_problems": [
+          {
+            "problem": "উদাহরণ ১: H₂O-তে H ও O-এর শতকরা সংযুতি নির্ণয় কর।",
+            "given": "H₂O-এর আণবিক ভর = 2 + 16 = 18 g",
+            "formula": "শতকরা সংযুতি = (পারমাণবিক ভর × পরমাণুর সংখ্যা × 100) / আণবিক ভর",
+            "steps": [
+              "18 g H₂O-তে H আছে 2 g → 100 g H₂O-তে H = (2 × 100)/18 = 11.11%।",
+              "O-এর শতকরা সংযুতি = 100 − 11.11 = 88.89%।"
+            ],
+            "answer": "H = 11.11%, O = 88.89%",
+            "explanation": "H ও O-এর শতকরা সংযুতির যোগফল 100%।"
+          },
+          {
+            "problem": "উদাহরণ ২: H₂SO₄-এ H, S ও O-এর শতকরা সংযুতি নির্ণয় কর।",
+            "given": "H₂SO₄-এর আণবিক ভর = 1×2 + 32×1 + 16×4 = 98",
+            "formula": "শতকরা সংযুতি = (পারমাণবিক ভর × পরমাণুর সংখ্যা × 100) / 98",
+            "steps": [
+              "H = (1 × 2 × 100)/98 = 2.04%।",
+              "S = (32 × 1 × 100)/98 = 32.65%।",
+              "O = (16 × 4 × 100)/98 = 65.3%।"
+            ],
+            "answer": "H = 2.04%, S = 32.65%, O = 65.3%",
+            "explanation": "সূত্রে মান বসিয়ে সরাসরি শতকরা সংযুতি নির্ণয় করা হয়েছে।"
+          },
+          {
+            "problem": "উদাহরণ ৩: Al₂(SO₄)₃ যৌগে অ্যালুমিনিয়াম, সালফার ও অক্সিজেনের শতকরা সংযুতি নির্ণয় কর।",
+            "given": "Al₂(SO₄)₃-এর আণবিক ভর = 27×2 + (32 + 64)×3 = 342",
+            "formula": "শতকরা সংযুতি = (পারমাণবিক ভর × পরমাণুর সংখ্যা × 100) / 342",
+            "steps": [
+              "Al = (27 × 2 × 100)/342 = 15.78%।",
+              "S = (32 × 3 × 100)/342 = 28.07%।",
+              "O = (16 × 12 × 100)/342 = 56.14%।"
+            ],
+            "answer": "Al = 15.78%, S = 28.07%, O = 56.14%",
+            "explanation": "Al₂(SO₄)₃ সংকেতে 2টি Al, 3টি S এবং 12টি O পরমাণু আছে।"
+          },
+          {
+            "problem": "নিজে কর: NaCl-এ Na ও Cl-এর শতকরা সংযুতি নির্ণয় কর।",
+            "given": "Na = 23, Cl = 35.5; NaCl-এর আণবিক ভর = 58.5",
+            "formula": "শতকরা সংযুতি = (পারমাণবিক ভর × 1 × 100) / 58.5",
+            "steps": [
+              "Na = (23 × 100)/58.5 = 39.32%।",
+              "Cl = (35.5 × 100)/58.5 = 60.68%।"
+            ],
+            "answer": "Na = 39.32%, Cl = 60.68%",
+            "explanation": "39.32% + 60.68% = 100.00%।"
+          }
+        ]
+      },
+      {
+        "heading": "৬.২.১ শতকরা সংযুতি ও স্থূল সংকেত",
+        "paragraphs": [
+          "যে সংকেত কোনো যৌগের অণুতে উপস্থিত বিভিন্ন মৌলের পরমাণুসমূহের ক্ষুদ্রতম পূর্ণসংখ্যার অনুপাত প্রকাশ করে তাকে স্থূল সংকেত বলে। যেমন হাইড্রোজেন পারঅক্সাইডে (H₂O₂) ২টি H ও ২টি O পরমাণু (অনুপাত 1 : 1) থাকায় এর স্থূল সংকেত HO।",
+          "শতকরা সংযুতি থেকে স্থূল সংকেত নির্ণয়ের ধাপ: ধাপ ১: প্রতিটি মৌলের শতকরা পরিমাণকে নিজ নিজ পারমাণবিক ভর দ্বারা ভাগ কর। ধাপ ২: ভাগফলগুলোর মধ্যে ক্ষুদ্রতম সংখ্যা দ্বারা সবগুলো ভাগফলকে ভাগ কর এবং প্রয়োজনে ক্ষুদ্র পূর্ণসংখ্যা দ্বারা গুণ করে পূর্ণসংখ্যায় পরিণত কর। ধাপ ৩: প্রাপ্ত পূর্ণসংখ্যাগুলো প্রতীকের ডানপাশে নিচে বসাও (ধাপ ৪: সংখ্যাটি 1 হলে লেখার প্রয়োজন নেই)।"
+        ],
+        "worked_problems": [
+          {
+            "problem": "উদাহরণ ১: কোনো যৌগে C = 92.31% এবং H = 7.69% হলে স্থূল সংকেত নির্ণয় কর।",
+            "given": "C = 92.31%, H = 7.69%",
+            "formula": "আপেক্ষিক মোল = শতকরা পরিমাণ / পারমাণবিক ভর",
+            "steps": [
+              "ধাপ ১: C = 92.31/12 = 7.69; H = 7.69/1 = 7.69।",
+              "ধাপ ২: ক্ষুদ্রতম সংখ্যা 7.69 দ্বারা ভাগ করে C = 1, H = 1।",
+              "ধাপ ৩–৪: স্থূল সংকেত C₁H₁ = CH।"
+            ],
+            "answer": "CH",
+            "explanation": "C ও H পরমাণুর অনুপাত 1 : 1।"
+          },
+          {
+            "problem": "উদাহরণ ২: কোনো যৌগে H = 2.04%, S = 32.65% এবং O = 65.30% হলে স্থূল সংকেত নির্ণয় কর।",
+            "given": "H = 2.04%, S = 32.65%, O = 65.30%",
+            "formula": "পারমাণবিক ভর দ্বারা ভাগ ও ক্ষুদ্রতম ভাগফল দ্বারা ভাগ",
+            "steps": [
+              "ধাপ ১: H = 2.04/1 = 2.04; S = 32.65/32 = 1.02; O = 65.30/16 = 4.08।",
+              "ধাপ ২: ক্ষুদ্রতম 1.02 দ্বারা ভাগ করে H = 2, S = 1, O = 4।",
+              "ধাপ ৩–৪: স্থূল সংকেত H₂S₁O₄ = H₂SO₄।"
+            ],
+            "answer": "H₂SO₄",
+            "explanation": "H : S : O = 2 : 1 : 4।"
+          },
+          {
+            "problem": "উদাহরণ ৩: কোনো যৌগে H = 11.11% এবং O = 88.89% হলে স্থূল সংকেত নির্ণয় কর।",
+            "given": "H = 11.11%, O = 88.89%",
+            "formula": "পারমাণবিক ভর দ্বারা ভাগ ও ক্ষুদ্রতম ভাগফল দ্বারা ভাগ",
+            "steps": [
+              "ধাপ ১: H = 11.11/1 = 11.11; O = 88.89/16 = 5.55।",
+              "ধাপ ২: ক্ষুদ্রতম 5.55 দ্বারা ভাগ করে H = 2, O = 1।",
+              "ধাপ ৩–৪: স্থূল সংকেত H₂O₁ = H₂O।"
+            ],
+            "answer": "H₂O",
+            "explanation": "H : O = 2 : 1।"
+          },
+          {
+            "problem": "নিজে কর: একটি পরীক্ষায় দেখা গেল কোনো যৌগে 3 g কার্বন পরমাণু ও 8 g অক্সিজেন পরমাণু আছে। যৌগটির স্থূল সংকেত নির্ণয় কর।",
+            "given": "C-এর ভর = 3 g, O-এর ভর = 8 g",
+            "formula": "মোল অনুপাত = ভর / পারমাণবিক ভর",
+            "steps": [
+              "C = 3/12 = 0.25; O = 8/16 = 0.50।",
+              "ক্ষুদ্রতম 0.25 দ্বারা ভাগ করে C = 1, O = 2 → স্থূল সংকেত CO₂।"
+            ],
+            "answer": "CO₂",
+            "explanation": "গ্রাম ভর থেকে সরাসরি মোল অনুপাত বের করে স্থূল সংকেত নির্ণয় করা যায়।"
+          }
+        ]
+      },
+      {
+        "heading": "৬.২.২ শতকরা সংযুতি থেকে আণবিক সংকেত নির্ণয়",
+        "paragraphs": [
+          "শতকরা সংযুতি থেকে আণবিক সংকেত নির্ণয়ের জন্য প্রথমে স্থূল সংকেত নির্ণয় করতে হয়। যদি স্থূল সংকেত ভর ও আণবিক ভর সমান হয় তবে স্থূল সংকেতই আণবিক সংকেত; অন্যথায় আণবিক সংকেত = (স্থূল সংকেত)_n, যেখানে n = যৌগের আণবিক ভর / স্থূল সংকেত ভর।",
+          "আণবিক সংকেত থেকে স্থূল সংকেত নির্ণয়: গ্লুকোজের (C₆H₁₂O₆) পরমাণু অনুপাত C : H : O = 6 : 12 : 6 = 1 : 2 : 1, তাই স্থূল সংকেত CH₂O। বেনজিনের (C₆H₆) স্থূল সংকেত CH এবং ইথিনের (C₂H₄) স্থূল সংকেত CH₂। কিন্তু H₂O ও H₂SO₄-এর স্থূল ও আণবিক সংকেত অভিন্ন।"
+        ],
+        "worked_problems": [
+          {
+            "problem": "উদাহরণ: কোনো যৌগের শতকরা সংযুতি C = 92.31%, H = 7.69% এবং আণবিক ভর 78 হলে আণবিক সংকেত নির্ণয় কর।",
+            "given": "C = 92.31%, H = 7.69%, আণবিক ভর = 78",
+            "formula": "আণবিক সংকেত = (স্থূল সংকেত)_n,  n = আণবিক ভর / স্থূল সংকেত ভর",
+            "steps": [
+              "স্থূল সংকেত = CH এবং স্থূল সংকেত ভর = 12×1 + 1×1 = 13।",
+              "n = 78 / 13 = 6 → আণবিক সংকেত = (CH)₆ = C₆H₆।"
+            ],
+            "answer": "C₆H₆ (বেনজিন)",
+            "explanation": "স্থূল সংকেত CH-কে n = 6 দ্বারা গুণ করলে আণবিক সংকেত C₆H₆ পাওয়া যায়।"
+          }
         ]
       }
     ]

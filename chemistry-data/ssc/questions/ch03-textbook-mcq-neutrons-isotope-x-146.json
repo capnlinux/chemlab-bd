@@ -10,8 +10,8 @@
     "bn": "X-এর পারমাণবিক সংখ্যা ৬৩ হলে ¹⁴⁶X-এ নিউট্রন সংখ্যা কত?"
   },
   "explanation": {
-    "en": "Use N = A − Z. Here A = 146 and Z = 63, so N = 83.",
-    "bn": "N = A − Z সূত্র প্রয়োগ করি। এখানে A = ১৪৬ এবং Z = ৬৩। সুতরাং N = ৮৩।"
+    "en": "Neutron number = mass number − atomic number = 146 − 63 = 83.",
+    "bn": "নিউট্রন সংখ্যা = ভরসংখ্যা − পারমাণবিক সংখ্যা = ১৪৬ − ৬৩ = ৮৩।"
   },
   "difficulty": "medium",
   "question_origin": "textbook",

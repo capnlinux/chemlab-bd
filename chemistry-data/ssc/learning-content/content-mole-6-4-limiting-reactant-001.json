@@ -1,0 +1,83 @@
+{
+  "content_id": "content-mole-6-4-limiting-reactant-001",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "title_en": "6.4 Limiting Reactant",
+  "title_bn": "৬.৪ লিমিটিং বিক্রিয়ক",
+  "content_en": {
+    "definition": "Among multiple reactants, the reactant whose amount is less than the stoichiometric amount is called the limiting reactant.",
+    "explanation": [
+      "Reactants participate in a chemical reaction and products are formed. Whichever reactant is present in less than the required stoichiometric ratio runs out first.",
+      "The limiting reactant determines how much of each reactant reacts, how much excess reactant remains, and how much product is produced."
+    ],
+    "examples": [
+      {
+        "example": "2Mg + O₂ → 2MgO with 4 Mg atoms and 4 O₂ molecules → Mg is limiting (2 O₂ remain leftover)",
+        "explanation": "4 Mg atoms require 2 O₂ molecules; Mg finishes first, so Mg is the limiting reactant."
+      },
+      {
+        "example": "H₂ + Cl₂ → 2HCl with 5 g H₂ and 75 g Cl₂ → Cl₂ is limiting",
+        "explanation": "5 g H₂ requires (71 × 5)/2 = 177.5 g Cl₂, but only 75 g Cl₂ is present, so Cl₂ runs out first."
+      }
+    ],
+    "summary": "The limiting reactant is the reactant present in less than its stoichiometric requirement; it runs out first and controls product yield and leftover excess.",
+    "sections": [
+      {
+        "id": "limiting-reactant",
+        "title": "6.4 Limiting Reactant",
+        "paragraphs": [
+          "Substances participating in a chemical reaction are called reactants, and those formed are products. Among multiple reactants, the reactant whose amount is less than the stoichiometric amount is called the limiting reactant.",
+          "The limiting reactant tells us how much of which reactant will react, what residue will be left over, and how much of which product will be produced."
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": []
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "একাধিক বিক্রিয়কের মধ্যে যে বিক্রিয়কটির পরিমাণ স্টয়কিওমিতি পরিমাণ থেকে কম থাকে তাকে লিমিটিং বিক্রিয়ক বলে।",
+    "explanation": [
+      "রাসায়নিক বিক্রিয়ায় অংশগ্রহণকারী পদার্থ বিক্রিয়ক এবং উৎপন্ন পদার্থ উৎপাদ; স্টয়কিওমিতিক পরিমাণের চেয়ে কম থাকা বিক্রিয়কটি আগে শেষ হয়ে যায়।",
+      "লিমিটিং বিক্রিয়ক থেকেই কোন বিক্রিয়ক কতটুকু খরচ হবে, কতটুকু উদ্বৃত্ত থাকবে এবং কতটুকু উৎপাদ তৈরি হবে তা নির্ণয় করা যায়।"
+    ],
+    "examples": [
+      {
+        "example": "2Mg + O₂ → 2MgO-এ ৪টি Mg পরমাণু ও ৪টি O₂ অণু নিলে Mg লিমিটিং বিক্রিয়ক (২টি O₂ উদ্বৃত্ত থাকে)",
+        "explanation": "৪টি Mg পরমাণুর জন্য ২টি O₂ অণু লাগে; Mg আগে শেষ হওয়ায় এটিই লিমিটিং বিক্রিয়ক।"
+      },
+      {
+        "example": "H₂ + Cl₂ → 2HCl-এ ৫ g H₂ ও ৭৫ g Cl₂ নিলে Cl₂ লিমিটিং বিক্রিয়ক",
+        "explanation": "৫ g H₂-এর জন্য ১৭৭.৫ g Cl₂ দরকার, কিন্তু আছে ৭৫ g—তাই Cl₂ আগে শেষ হয়।"
+      }
+    ],
+    "summary": "স্টয়কিওমিতিক পরিমাণের চেয়ে কম থাকা বিক্রিয়কই লিমিটিং বিক্রিয়ক; এটি আগে শেষ হয়ে যায় এবং উৎপাদ ও উদ্বৃত্তের পরিমাণ নির্ধারণ করে।",
+    "sections": [
+      {
+        "id": "limiting-reactant-bn",
+        "title": "৬.৪ লিমিটিং বিক্রিয়ক",
+        "paragraphs": [
+          "রাসায়নিক বিক্রিয়ায় অংশগ্রহণকারী পদার্থ বিক্রিয়ক এবং উৎপন্ন পদার্থ উৎপাদ। একাধিক বিক্রিয়কের মধ্যে যে বিক্রিয়কটির পরিমাণ স্টয়কিওমিতি পরিমাণ থেকে কম থাকে তাকে লিমিটিং বিক্রিয়ক বলে।",
+          "লিমিটিং বিক্রিয়কের পরিমাণ থেকেই বোঝা যায় বিক্রিয়ায় কোনটি কতটুকু খরচ হবে, কোনটি কতটুকু অবশিষ্ট বা উদ্বৃত্ত থাকবে এবং কতটুকু উৎপাদ তৈরি হবে।"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": []
+      }
+    ]
+  },
+  "publication_status": "draft",
+  "verification_status": "source_identified",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6; independently written learning content."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6; independently written learning content."
+    }
+  ]
+}

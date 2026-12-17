@@ -38,3 +38,13 @@ Thumbs.db
 chemistry-data/periodic-table/profile-backups/
 chemistry-data/sources/backups/
 documentation/backups/
+
+# Temporary development and extraction files
+extracted/
+chemistry-data/.backups/
+*.bak
+*.bak-*
+*.backup
+*.backup-*
+*.backup-*
+*.chapter3-backup

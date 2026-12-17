@@ -1,0 +1,109 @@
+{
+  "content_id": "content-mole-6-3-chemical-equations-001",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "title_en": "6.3 Chemical Reactions and Chemical Equations",
+  "title_bn": "৬.৩ রাসায়নিক বিক্রিয়া ও রাসায়নিক সমীকরণ",
+  "content_en": {
+    "definition": "A chemical equation briefly represents a chemical reaction using symbols, formulas and signs; stoichiometry is the branch of chemistry dealing with measurements of products from reactants and reactants from products using a balanced chemical equation.",
+    "explanation": [
+      "Chemical change gives new properties; reactants sit on the left and products on the right with = or →, joined by + when multiple. Physical states are written in parentheses: (s) solid, (l) liquid, (g) gas, (aq) aqueous; Δ above the arrow means heat.",
+      "Balancing (6.3.1) follows conservation of mass so each element has equal atoms on both sides: balance compound molecules first, then elements.",
+      "Stoichiometry (6.3.2) uses balanced mole, particle, mass, and (for gases at STP, 22.4 L/mol) volume relationships."
+    ],
+    "examples": [
+      {
+        "example": "2Mg(s) + O₂(g) → 2MgO(s): 2 mol (48 g) Mg + 1 mol (32 g) O₂ → 2 mol (80 g) MgO",
+        "explanation": "Stoichiometry shows exact mass, mole, particle, and (for gases at STP) volume proportions."
+      },
+      {
+        "example": "Al₂O₃ + 6HCl = 2AlCl₃ + 3H₂O",
+        "explanation": "Balance Al (2 AlCl₃), then Cl (6 HCl), then H and O (3 H₂O)."
+      }
+    ],
+    "summary": "Chemical equations use symbols, formulas, state tags ((s), (l), (g), (aq)), and Δ; balancing preserves atoms per element; stoichiometry calculates quantities from balanced equations.",
+    "sections": [
+      {
+        "id": "chemical-equations-and-balancing",
+        "title": "6.3 Chemical Reactions & Equations; 6.3.1 Balancing",
+        "paragraphs": [
+          "A chemical change gives a substance new properties; the process is a chemical reaction, and its brief representation using symbols, formulas and signs is a chemical equation. Starting substances are reactants and newly formed substances are products.",
+          "Rules: (1) reactants on left, products on right, with = or → in between; (2) write symbols/formulas and connect multiple items with +; (3) equalize atoms of each element on both sides (balancing); (4) use → when unbalanced; (5) write physical states in parentheses—(s) solid, (l) liquid, (g) gas, (aq) aqueous; (6) to show heat produced/absorbed, balance the equation and state physical conditions, placing Δ above the arrow when heat is applied.",
+          "6.3.1 Balancing: By conservation of mass, reactant and product atom counts for each element must match. Multiply formulas by suitable numbers (1, 2, 3, 4...), balancing compound molecules first and elements next."
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": []
+      },
+      {
+        "id": "stoichiometry",
+        "title": "6.3.2 Mole and Chemical Equation (Stoichiometry)",
+        "paragraphs": [
+          "Stoichiometry deals with measurements of products from reactants and reactants from products; mole information gathered from a chemical equation is the stoichiometry of that reaction.",
+          "From stoichiometry we find how many particles, moles, grams, or (for gases at STP, 22.4 L per mole) liters participate and form."
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": []
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "প্রতীক, সংকেত ও চিহ্নের সাহায্যে রাসায়নিক বিক্রিয়াকে সংক্ষেপে উপস্থাপন করার সমীকরণকে রাসায়নিক সমীকরণ বলে; সমতাযুক্ত সমীকরণ থেকে বিক্রিয়ক ও উৎপাদের পরিমাণের হিসাবই স্টয়কিওমিতি।",
+    "explanation": [
+      "রাসায়নিক পরিবর্তনে নতুন ধর্ম সৃষ্টি হয়; বামে বিক্রিয়ক ও ডানে উৎপাদ লিখে মাঝে = বা → চিহ্ন বসে, একাধিক হলে + চিহ্ন দেওয়া হয়। ভৌত অবস্থা প্রথম বন্ধনীতে—(s) কঠিন, (l) তরল, (g) গ্যাসীয়, (aq) জলীয় দ্রবণ—এবং তাপ প্রয়োগে তীরের ওপরে Δ চিহ্ন লেখা হয়।",
+      "সমতাকরণ (৬.৩.১) ভরের সংরক্ষণসূত্র অনুযায়ী উভয় পাশে প্রতিটি মৌলের পরমাণু সমান করে: আগে যৌগিক অণু ও পরে মৌলিক অণুর সমতা করতে হয়।",
+      "স্টয়কিওমিতি (৬.৩.২) সমীকরণের মোল, কণা, ভর ও প্রমাণ অবস্থায় গ্যাসের আয়তন (২২.৪ L/mol)-এর সম্পর্ক দিয়ে হিসাব করে।"
+    ],
+    "examples": [
+      {
+        "example": "2Mg(s) + O₂(g) → 2MgO(s): ২ মোল (৪৮ g) Mg + ১ মোল (৩২ g) O₂ → ২ মোল (৮০ g) MgO",
+        "explanation": "সমতাযুক্ত সমীকরণ থেকে কণা, মোল, গ্রাম ও গ্যাসের ক্ষেত্রে প্রমাণ অবস্থার আয়তন পাওয়া যায়।"
+      },
+      {
+        "example": "Al₂O₃ + 6HCl = 2AlCl₃ + 3H₂O",
+        "explanation": "আগে Al ও Cl-এর সমতা করে পরে H ও O-এর সমতা করলে সমীকরণ সমতাকৃত হয়।"
+      }
+    ],
+    "summary": "রাসায়নিক সমীকরণে প্রতীক, সংকেত, ভৌত অবস্থা ও Δ ব্যবহৃত হয়; সমতায় উভয় পাশে পরমাণু সমান থাকে এবং স্টয়কিওমিতি দিয়ে পরিমাণ নির্ণয় করা হয়।",
+    "sections": [
+      {
+        "id": "chemical-equations-and-balancing-bn",
+        "title": "৬.৩ রাসায়নিক বিক্রিয়া ও সমীকরণ; ৬.৩.১ সমতাকরণ",
+        "paragraphs": [
+          "যে পরিবর্তনে পদার্থ নতুন ধর্ম লাভ করে তা রাসায়নিক পরিবর্তন, প্রক্রিয়াটি রাসায়নিক বিক্রিয়া এবং এর সংক্ষিপ্ত প্রকাশ রাসায়নিক সমীকরণ। অংশগ্রহণকারী পদার্থ বিক্রিয়ক এবং নতুন সৃষ্ট পদার্থ উৎপাদ।",
+          "নিয়মাবলি: (১) বামে বিক্রিয়ক ও ডানে উৎপাদ লিখে মাঝে = বা → বসানো; (২) প্রতীক/সংকেত লিখে একাধিক হলে + দেওয়া; (৩) উভয় পাশে পরমাণুর সংখ্যা সমান করা; (৪) সমতা না থাকলে → দেওয়া; (৫) ভৌত অবস্থা প্রথম বন্ধনীতে—(s) কঠিন, (l) তরল, (g) গ্যাসীয়, (aq) জলীয় দ্রবণ; (৬) তাপ শোষিত বা উৎপন্ন হলে সমতা ও ভৌত অবস্থা উল্লেখ করে তাপ প্রয়োগে তীরের ওপরে Δ চিহ্ন দেওয়া।",
+          "৬.৩.১ সমতাকরণ: ভরের সংরক্ষণসূত্র অনুযায়ী উভয় পাশে প্রতিটি মৌলের পরমাণু সমান থাকতে হবে। ১, ২, ৩, ৪... দিয়ে গুণ করে প্রথমে যৌগিক অণুর ও পরে মৌলিক অণুর পরমাণু সমান করতে হয়।"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": []
+      },
+      {
+        "id": "stoichiometry-bn",
+        "title": "৬.৩.২ মোল এবং রাসায়নিক সমীকরণ (স্টয়কিওমিতি)",
+        "paragraphs": [
+          "বিক্রিয়কের পরিমাণ থেকে উৎপাদ এবং উৎপাদের পরিমাণ থেকে বিক্রিয়কের পরিমাণের হিসাবই স্টয়কিওমিতি; সমীকরণ থেকে প্রাপ্ত মোল সংক্রান্ত তথ্যই বিক্রিয়ার স্টয়কিওমিতি।",
+          "এ থেকে কত কণা, কত মোল, কত গ্রাম বা প্রমাণ অবস্থায় গ্যাসের ক্ষেত্রে কত লিটার বিক্রিয়া ও উৎপন্ন হয় তা নির্ণয় করা যায়।"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": []
+      }
+    ]
+  },
+  "publication_status": "draft",
+  "verification_status": "source_identified",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6; independently written learning content."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6; independently written learning content."
+    }
+  ]
+}

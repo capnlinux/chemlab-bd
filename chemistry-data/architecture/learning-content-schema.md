@@ -627,3 +627,11 @@ scientific facts.
 Original memory aids and student-submitted contributions must
 remain distinguishable from verified scientific information.
 
+## Topic hierarchy
+
+A topic may include the optional field `parent_topic_id` to identify its
+parent topic. The referenced topic must exist, belong to the same chapter,
+and must not create a self-reference or a parent-child cycle. Topics without
+this field are top-level topics. Language-specific topic records should
+maintain their own valid parent references.
+

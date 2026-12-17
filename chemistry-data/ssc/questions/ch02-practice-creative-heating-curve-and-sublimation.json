@@ -82,5 +82,9 @@
         "bn": "ঢাকনাযুক্ত বিকারে মিশ্রণটিকে তাপ দিলে NH₄Cl সরাসরি বাষ্প হয়ে ঠান্ডা ঢাকনায় জমা হয় এবং নিচে বিশুদ্ধ NaCl থেকে যায়।"
       }
     }
-  ]
+  ],
+  "model_answer": {
+    "en": "a) The rapid escape of gas molecules from high pressure to low pressure through a fine pinhole.\nb) Pure urea melts sharply at 133°C; if it melts over a lower range, impurities are present.\nc) At 0°C (solid + liquid) and 100°C (liquid + gas), supplied heat is absorbed as latent heat to break intermolecular attractions without raising temperature.\nd) Heating the mixture in a covered beaker causes NH₄Cl to sublime directly to gas and re-condense on the cold lid, leaving pure NaCl behind.",
+    "bn": "a) সরু ছিদ্রপথে উচ্চচাপ থেকে নিম্নচাপের দিকে গ্যাসের সজোরে বেরিয়ে আসাকে নিঃসরণ বলে।\nb) বিশুদ্ধ ইউরিয়া ঠিক 133°C তাপমাত্রায় গলে; এর চেয়ে কম পরিসরে গললে ভেজাল আছে।\nc) 0°C (কঠিন + তরল) ও 100°C (তরল + বাষ্প) রেখায় প্রদত্ত তাপ সুপ্ততাপ হিসেবে আন্তঃআণবিক আকর্ষণ বল ভাঙতে ব্যয় হয়, তাই তাপমাত্রা বাড়ে না।\nd) ঢাকনাযুক্ত বিকারে মিশ্রণটিকে তাপ দিলে NH₄Cl সরাসরি বাষ্প হয়ে ঠান্ডা ঢাকনায় জমা হয় এবং নিচে বিশুদ্ধ NaCl থেকে যায়।"
+  }
 }

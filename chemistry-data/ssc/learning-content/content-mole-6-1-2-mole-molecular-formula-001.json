@@ -1,0 +1,213 @@
+{
+  "content_id": "content-mole-6-1-2-mole-molecular-formula-001",
+  "content_type": "theory",
+  "content_origin": "original_supplementary",
+  "title_en": "6.1.2 Mole and Molecular Formula",
+  "title_bn": "৬.১.২ মোল ও আণবিক সংকেত",
+  "content_en": {
+    "definition": "Expressing the molecular mass obtained from a molecular formula in grams defines 1 gram molecular mass (1 mole) of that compound.",
+    "explanation": [
+      "From the molecular formula H₂O (molecular mass = 18), we know: (1) Name is water; (2) Formula of 1 molecule and 1 mole is H₂O.",
+      "(3) 1 molecule contains 2 H atoms and 1 O atom; 1 mole contains 2 mol H atoms (2 g) and 1 mol O atoms (16 g), totaling 18 g.",
+      "(4) 1 mol H₂O contains 1.20 × 10²⁴ H atoms, 6.023 × 10²³ O atoms, and 6.023 × 10²³ H₂O molecules."
+    ],
+    "examples": [
+      {
+        "example": "1. Quantitative information from the formula H₂O",
+        "explanation": "H₂O represents 1 molecule (2 H atoms + 1 O atom) or 1 mole (18 g = 6.023 × 10²³ molecules = 2 g H + 16 g O, mass ratio 1:8)."
+      },
+      {
+        "example": "2. Quantitative information from the formula CO₂",
+        "explanation": "CO₂ represents 1 molecule of carbon dioxide (1 C atom + 2 O atoms) or 1 mole = 44 g (12 g carbon + 32 g oxygen, mass ratio 3:8, occupying 22.4 L at STP)."
+      }
+    ],
+    "summary": "A molecular formula links atomic counts with molar ratios and gram masses.",
+    "sections": [
+      {
+        "id": "mole-and-molecular-formula",
+        "title": "Mole and Molecular Formula",
+        "paragraphs": [
+          "A molecular formula gives both qualitative and quantitative information about a molecular substance. Qualitatively, H₂O identifies water and shows that it contains hydrogen (H) and oxygen (O).",
+          "Quantitatively, one H₂O molecule contains 2 hydrogen atoms and 1 oxygen atom, making 3 atoms in total. Therefore, 1 mole of H₂O contains 2 moles of hydrogen atoms and 1 mole of oxygen atoms. Using the textbook value N_A = 6.023 × 10²³ mol⁻¹, these correspond to 1.2046 × 10²⁴ hydrogen atoms and 6.023 × 10²³ oxygen atoms.",
+          "By mass, 1 mole of H₂O contains 2 g of hydrogen and 16 g of oxygen, giving a total molar mass of 18 g/mol and a mass ratio H:O = 1:8. Similarly, CO₂ has a molar mass of 44 g/mol, with 12 g of carbon and 32 g of oxygen per mole; its mass ratio C:O = 3:8. One mole of a gas occupies approximately 22.4 L only under the textbook's stated STP conditions (0°C and 1 atm)."
+        ],
+        "tables": [
+          {
+            "id": "ch06-molecular-formula-h2o-insights",
+            "title": "Seven Quantitative Facts Derived from the Molecular Formula H₂O",
+            "columns": [
+              "Property",
+              "Molecular Scale (1 Molecule)",
+              "Molar Scale (1 Mole = 18 g)"
+            ],
+            "rows": [
+              [
+                "1. Compound Name",
+                "Water",
+                "Water"
+              ],
+              [
+                "2. Chemical Formula",
+                "H₂O",
+                "H₂O"
+              ],
+              [
+                "3. Component Elements",
+                "Hydrogen (H) and Oxygen (O)",
+                "Hydrogen (H) and Oxygen (O)"
+              ],
+              [
+                "4. Number of Atoms",
+                "2 H atoms + 1 O atom = 3 atoms",
+                "2 mol H atoms + 1 mol O atoms = 3 mol atoms"
+              ],
+              [
+                "5. Particle Count",
+                "1 molecule H₂O",
+                "1.2046 × 10²⁴ H atoms + 6.023 × 10²³ O atoms"
+              ],
+              [
+                "6. Mass Ratio",
+                "H : O = 2 : 16 = 1 : 8",
+                "2 g H + 16 g O = 18 g H₂O (1 : 8)"
+              ],
+              [
+                "7. Relative & Gram Molecular Mass",
+                "Relative molecular mass = 18",
+                "1 gram molecular mass = 18 g"
+              ]
+            ]
+          }
+        ],
+        "worked_problems": [
+          {
+            "problem": "Explain the qualitative and quantitative information conveyed by the molecular formulae H₂O and CO₂.",
+            "given": "Molecular formulae: H₂O and CO₂; relative molecular masses: 18 and 44 respectively; N_A = 6.023 × 10²³ mol⁻¹.",
+            "formula": "Number of particles = number of moles × N_A; molar mass = mass of 1 mole.",
+            "steps": [
+              "Qualitatively, H₂O represents water, which contains hydrogen and oxygen; CO₂ contains carbon and oxygen.",
+              "One H₂O molecule contains 2 H atoms and 1 O atom. One CO₂ molecule contains 1 C atom and 2 O atoms.",
+              "One mole of H₂O has a mass of 18 g and contains 6.023 × 10²³ molecules. It contains 2 mol of H atoms = 1.2046 × 10²⁴ atoms and 1 mol of O atoms = 6.023 × 10²³ atoms.",
+              "The mass composition of 1 mol H₂O is 2 g H + 16 g O = 18 g; therefore H:O = 1:8.",
+              "One mole of CO₂ has a mass of 44 g, consisting of 12 g C and 32 g O; therefore C:O = 3:8.",
+              "At the textbook's STP conditions (0°C and 1 atm), 1 mol of an ideal gas occupies approximately 22.4 L. This gas-volume relationship is conditional on temperature and pressure."
+            ],
+            "answer": "H₂O: 18 g/mol; H:O mass ratio = 1:8; per mole, 1.2046 × 10²⁴ H atoms and 6.023 × 10²³ O atoms. CO₂: 44 g/mol; C:O mass ratio = 3:8.",
+            "explanation": "A molecular formula communicates the constituent elements and their atomic ratio. Combined with relative atomic masses and the mole concept, it also gives molar mass, mass composition and particle counts."
+          }
+        ],
+        "heading": "6.1.2 Mole and Molecular Formula"
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "কোনো পদার্থের আণবিক সংকেত থেকে প্রাপ্ত আণবিক ভরকে গ্রামে প্রকাশ করলে তাকে ১ গ্রাম আণবিক ভর বা ১ মোল বলে।",
+    "explanation": [
+      "H₂O (আণবিক ভর = 18) আণবিক সংকেত থেকে জানা যায়: (১) নাম পানি; (২) ১ অণু ও ১ মোল পানির সংকেত H₂O।",
+      "(৩) ১ অণুতে ২টি H ও ১টি O পরমাণু আছে; ১ মোল H₂O অণুতে ২ মোল H পরমাণু (2 g) ও ১ মোল O পরমাণু (16 g) মিলে মোট 18 g।",
+      "(৪) ১ মোল H₂O অণুতে H পরমাণু 1.20 × 10²⁴ টি, O পরমাণু 6.023 × 10²³ টি এবং H₂O অণু 6.023 × 10²³ টি।"
+    ],
+    "examples": [
+      {
+        "example": "১. H₂O আণবিক সংকেত থেকে প্রাপ্ত পরিমাণগত তথ্য",
+        "explanation": "H₂O দ্বারা ১টি অণু (২টি H পরমাণু + ১টি O পরমাণু) বা ১ মোল (18 g = 6.023 × 10²³ টি অণু = 2 g H + 16 g O, ভরের অনুপাত 1:8) বোঝায়।"
+      },
+      {
+        "example": "২. CO₂ আণবিক সংকেত থেকে প্রাপ্ত পরিমাণগত তথ্য",
+        "explanation": "CO₂ দ্বারা ১টি কার্বন ডাইঅক্সাইড অণু (১টি C + ২টি O পরমাণু) বা ১ মোল = 44 g (12 g কার্বন + 32 g অক্সিজেন, ভরের অনুপাত 3:8, STP-তে আয়তন 22.4 L) বোঝায়।"
+      }
+    ],
+    "summary": "আণবিক সংকেত থেকে অণু-পরমাণুর সংখ্যা, মোল অনুপাত ও গ্রাম ভরের হিসাব পাওয়া যায়।",
+    "sections": [
+      {
+        "id": "mole-and-molecular-formula",
+        "title": "মোল এবং আণবিক সংকেত",
+        "paragraphs": [
+          "আণবিক সংকেত কোনো আণবিক পদার্থের গুণগত ও পরিমাণগত উভয় ধরনের তথ্য প্রকাশ করে। গুণগতভাবে H₂O সংকেতটি পানি নির্দেশ করে এবং জানায় যে এতে হাইড্রোজেন (H) ও অক্সিজেন (O) আছে।",
+          "পরিমাণগতভাবে একটি H₂O অণুতে ২টি হাইড্রোজেন পরমাণু ও ১টি অক্সিজেন পরমাণু থাকে; অর্থাৎ মোট ৩টি পরমাণু। তাই ১ মোল H₂O-তে ২ মোল হাইড্রোজেন পরমাণু এবং ১ মোল অক্সিজেন পরমাণু থাকে। পাঠ্যবইয়ে ব্যবহৃত N_A = 6.023 × 10²³ mol⁻¹ মান অনুযায়ী, এগুলোর সংখ্যা যথাক্রমে 1.2046 × 10²⁴ টি হাইড্রোজেন পরমাণু এবং 6.023 × 10²³ টি অক্সিজেন পরমাণু।",
+          "ভরের দিক থেকে ১ মোল H₂O-তে ২ g হাইড্রোজেন ও ১৬ g অক্সিজেন থাকে। মোট মোলার ভর ১৮ g/mol এবং ভরের অনুপাত H:O = ১:৮। একইভাবে, CO₂-এর মোলার ভর ৪৪ g/mol; প্রতি মোলে ১২ g কার্বন ও ৩২ g অক্সিজেন থাকে এবং ভরের অনুপাত C:O = ৩:৮। গ্যাসের ১ মোল আয়তন প্রায় ২২.৪ L হয় কেবল পাঠ্যবইয়ে নির্ধারিত STP (০°C ও ১ atm) অবস্থায়।"
+        ],
+        "tables": [
+          {
+            "id": "ch06-molecular-formula-h2o-insights-bn",
+            "title": "H₂O আণবিক সংকেত থেকে প্রাপ্ত ৭টি পরিমাণগত তথ্য",
+            "columns": [
+              "বৈশিষ্ট্য",
+              "আণবিক স্কেল (১টি অণু)",
+              "মোলার স্কেল (১ মোল = 18 g)"
+            ],
+            "rows": [
+              [
+                "১. যৌগের নাম",
+                "পানি (Water)",
+                "পানি (Water)"
+              ],
+              [
+                "২. সংকেত",
+                "H₂O",
+                "H₂O"
+              ],
+              [
+                "৩. উপাদান মৌল",
+                "হাইড্রোজেন (H) ও অক্সিজেন (O)",
+                "হাইড্রোজেন (H) ও অক্সিজেন (O)"
+              ],
+              [
+                "৪. পরমাণুর সংখ্যা",
+                "২টি H পরমাণু + ১টি O পরমাণু = ৩টি পরমাণু",
+                "২ মোল H পরমাণু + ১ মোল O পরমাণু = ৩ মোল পরমাণু"
+              ],
+              [
+                "৫. কণার সংখ্যা",
+                "১টি H₂O অণু",
+                "1.2046 × 10²⁴ টি H পরমাণু ও 6.023 × 10²³ টি O পরমাণু"
+              ],
+              [
+                "৬. ভরের অনুপাত",
+                "H : O = 2 : 16 = 1 : 8",
+                "2 g H + 16 g O = 18 g H₂O (1 : 8)"
+              ],
+              [
+                "৭. আপেক্ষিক ও গ্রাম আণবিক ভর",
+                "আপেক্ষিক আণবিক ভর = 18",
+                "১ গ্রাম আণবিক ভর = 18 g"
+              ]
+            ]
+          }
+        ],
+        "worked_problems": [
+          {
+            "problem": "H₂O ও CO₂ আণবিক সংকেত থেকে প্রাপ্ত গুণগত ও পরিমাণগত তথ্য ব্যাখ্যা কর।",
+            "given": "আণবিক সংকেত: H₂O ও CO₂; আপেক্ষিক আণবিক ভর যথাক্রমে ১৮ ও ৪৪; N_A = 6.023 × 10²³ mol⁻¹।",
+            "formula": "কণার সংখ্যা = মোলের সংখ্যা × N_A; মোলার ভর = ১ মোল পদার্থের ভর।",
+            "steps": [
+              "গুণগতভাবে H₂O পানি নির্দেশ করে, যা হাইড্রোজেন ও অক্সিজেন দিয়ে গঠিত। CO₂ কার্বন ও অক্সিজেন দিয়ে গঠিত।",
+              "একটি H₂O অণুতে ২টি H ও ১টি O পরমাণু থাকে। একটি CO₂ অণুতে ১টি C ও ২টি O পরমাণু থাকে।",
+              "১ মোল H₂O-এর ভর ১৮ g এবং এতে 6.023 × 10²³ টি অণু থাকে। এতে H পরমাণু থাকে ২ মোল = 1.2046 × 10²⁴ টি এবং O পরমাণু থাকে ১ মোল = 6.023 × 10²³ টি।",
+              "১ মোল H₂O-তে ২ g H ও ১৬ g O থাকে। তাই ভরের অনুপাত H:O = ১:৮।",
+              "১ মোল CO₂-এর ভর ৪৪ g; এতে ১২ g C ও ৩২ g O থাকে। তাই ভরের অনুপাত C:O = ৩:৮।",
+              "পাঠ্যবইয়ে নির্ধারিত STP (০°C ও ১ atm) অবস্থায় ১ মোল আদর্শ গ্যাসের আয়তন প্রায় ২২.৪ L। এই আয়তনের সম্পর্কটি নির্দিষ্ট তাপমাত্রা ও চাপের জন্য প্রযোজ্য।"
+            ],
+            "answer": "H₂O: ১৮ g/mol; H:O ভরের অনুপাত = ১:৮; প্রতি মোলে 1.2046 × 10²⁴ টি H পরমাণু ও 6.023 × 10²³ টি O পরমাণু। CO₂: ৪৪ g/mol; C:O ভরের অনুপাত = ৩:৮।",
+            "explanation": "আণবিক সংকেত থেকে পদার্থের উপাদান মৌল ও পরমাণুর অনুপাত জানা যায়। আপেক্ষিক পারমাণবিক ভর ও মোলের ধারণা ব্যবহার করে মোলার ভর, ভরের গঠন এবং কণার সংখ্যাও নির্ণয় করা যায়।"
+          }
+        ],
+        "heading": "৬.১.২ মোল ও আণবিক সংকেত"
+      }
+    ]
+  },
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 111–115."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 111–115."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

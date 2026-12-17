@@ -2,8 +2,8 @@
   "content_id": "content-mole-percentage-yield-and-practicals-001",
   "content_type": "theory",
   "content_origin": "original_supplementary",
-  "title_en": "Percentage Yield and Laboratory Practicals",
-  "title_bn": "উৎপাদের শতকরা পরিমাণ ও ব্যবহারিক পরীক্ষণ",
+  "title_en": "6.5 Calculation of the Percentage of Yield & Experiments",
+  "title_bn": "৬.৫ উৎপাদের শতকরা পরিমাণ নির্ণয় ও ব্যবহারিক পরীক্ষণ",
   "content_en": {
     "definition": "Percentage yield is (Actual yield × 100) / Theoretical yield; primary standard Na₂CO₃ (0.1 M) and blue vitriol (CuSO₄·5H₂O) crystallization water are determined experimentally.",
     "explanation": [
@@ -13,12 +13,20 @@
     ],
     "examples": [
       {
-        "example": "2 g Mg yields 3.25 g MgO (theoretical 3.33 g)",
-        "explanation": "% yield = (3.25 × 100) / 3.33 = 97.6%."
+        "example": "1. Percentage yield: 2 g Mg → 3.25 g MgO",
+        "explanation": "Theoretical MgO = (80×2)/48 = 3.33 g. % Yield = (3.25 / 3.33) × 100% = 97.6%."
       },
       {
-        "example": "80 g CaCO₃ yields 39 g CaO (theoretical 44.8 g)",
-        "explanation": "% yield = (39 × 100) / 44.8 = 87.05%."
+        "example": "2. Percentage yield: 80 g CaCO₃ → 39 g CaO",
+        "explanation": "CaCO₃ (100 g) → CaO (56 g) + CO₂ (44 g). Theoretical CaO = 44.8 g. % Yield = (39 / 44.8) × 100% = 87.05%."
+      },
+      {
+        "example": "3. Practical 1: 250 mL of 0.1 M Na₂CO₃ solution",
+        "explanation": "w = (0.1 × 250 × 106) / 1000 = 2.65 g anhydrous Na₂CO₃ in a 250 mL volumetric flask."
+      },
+      {
+        "example": "4. Practical 2: Water of crystallization in CuSO₄·5H₂O",
+        "explanation": "% H₂O = [(b − c) / (b − a)] × 100% (theoretical = 90 / 249.5 × 100% = 36.07%)."
       }
     ],
     "summary": "Percentage yield measures reaction efficiency, while volumetric and gravimetric practicals apply mole calculations in the lab.",
@@ -27,10 +35,35 @@
         "id": "percentage-yield-and-practicals",
         "title": "Percentage Yield and Laboratory Practicals",
         "paragraphs": [
-          "Analar grade chemicals are 99% pure. Because reactants are rarely 100% pure, actual yield is lower than theoretical yield.",
-          "Practical 1 (Fig 6.03): Dissolve 2.65 g pure dry Na₂CO₃ in distilled water inside a 250 mL volumetric flask and fill to the 250 mL mark to prepare 0.1 M Na₂CO₃.",
-          "Practical 2 (Fig 6.04): Heating blue CuSO₄·5H₂O drives off 5H₂O vapor, leaving white anhydrous CuSO₄; % water of crystallization = [(b − c) / (b − a)] × 100% (theoretical = 90 / 249.5 × 100 = 36.07%)."
-        ]
+          "6.5 Calculation of the Percentage of Yield: In real laboratory and industrial reactions, chemical reactants are rarely 100% pure. The purest commercially available chemical reagents are called Analar (or Analar grade) substances, which are 99% pure. Impure substances are purified by crystallization, distillation, fractional distillation, or chromatography, yet small losses and side reactions still prevent 100% actual yield. Percentage of yield = (Amount of Product Obtained / Calculated Theoretical Amount of Product) × 100%.",
+          "Experiment 1 — Preparation of 0.1 M Na₂CO₃ Solution in a 250 mL Volumetric Flask: Anhydrous Na₂CO₃ is a primary standard substance because it is pure, dry, non-hygroscopic, and maintains stable molarity. Using w = (0.1 × 250 × 106)/1000 = 2.65 g, weigh 2.65 g dry Na₂CO₃ in a weighing bottle, transfer it through a funnel into a clean 250 mL volumetric flask, dissolve in half the distilled water by swirling, and fill carefully up to the 250 mL calibration mark.",
+          "Experiment 2 — Percentage of Lattice Water in Blue Vitriol (CuSO₄·5H₂O): Blue vitriol contains 5 molecules of water of crystallization per formula unit. Weigh an empty porcelain bowl (a g), add blue vitriol and reweigh (b g, so hydrate mass = b − a g), then heat gently on a tripod stand until the blue crystals turn completely white (anhydrous CuSO₄). Cool in a desiccator so it does not reabsorb moisture and weigh quickly (c g). Vaporized water = (b − c) g, so % lattice water = [(b − c) / (b − a)] × 100% (theoretical = 90/249.5 × 100% = 36.07%)."
+        ],
+        "worked_problems": [
+          {
+            "problem": "1. Calculate percentage yield when: (a) 2 g Mg produces 3.25 g MgO; (b) 80 g CaCO₃ decomposes into 39 g CaO.",
+            "given": "(a) 2Mg (48 g) → 2MgO (80 g); (b) CaCO₃ (100 g) → CaO (56 g) + CO₂ (44 g)",
+            "formula": "Percentage Yield = (Actual Product / Theoretical Product) × 100%",
+            "steps": [
+              "(a) Theoretical MgO from 2 g Mg = (80 × 2) / 48 = 3.33 g. % Yield = (3.25 / 3.33) × 100% = 97.6%.",
+              "(b) Theoretical CaO from 80 g CaCO₃ = (56 × 80) / 100 = 44.8 g. % Yield = (39 / 44.8) × 100% = 87.05%."
+            ],
+            "answer": "(a) 97.6%; (b) 87.05%",
+            "explanation": "Real-world yield is below 100% due to reactant impurities, side reactions, and handling loss."
+          },
+          {
+            "problem": "2. Lab Practicals: (a) Mass of Na₂CO₃ needed for 250 mL 0.1 M solution; (b) Water of crystallization formula in CuSO₄·5H₂O.",
+            "given": "M(Na₂CO₃) = 106; Crucible = a g, Crucible + CuSO₄·5H₂O = b g, After heating = c g",
+            "formula": "w = (S × V × M) / 1000  and  % H₂O = [(b − c) / (b − a)] × 100%",
+            "steps": [
+              "(a) w = (0.1 × 250 × 106) / 1000 = 2.65 g anhydrous Na₂CO₃ dissolved up to the 250 mL mark.",
+              "(b) Mass of hydrated salt = (b − a) g; Mass of water driven off = (b − c) g → % H₂O = [(b − c) / (b − a)] × 100% (theoretical = 36.07%)."
+            ],
+            "answer": "(a) 2.65 g Na₂CO₃; (b) % H₂O = [(b − c)/(b − a)] × 100% (36.07% theoretical)",
+            "explanation": "Heating blue CuSO₄·5H₂O drives off 5 molecules of water of crystallization, turning it into white anhydrous CuSO₄."
+          }
+        ],
+        "heading": "6.5 Percentage of Yield & Laboratory Experiments"
       }
     ]
   },
@@ -43,12 +76,20 @@
     ],
     "examples": [
       {
-        "example": "2 g Mg থেকে 3.25 g MgO প্রাপ্তি",
-        "explanation": "উৎপাদের শতকরা পরিমাণ = (3.25 × 100) / 3.33 = 97.6%।"
+        "example": "১. 2 g Mg থেকে 3.25 g MgO পাওয়া গেলে শতকরা উৎপাদ",
+        "explanation": "তাত্ত্বিক MgO = 3.33 g। শতকরা উৎপাদ = (3.25 / 3.33) × 100% = 97.6%।"
       },
       {
-        "example": "80 g CaCO₃ থেকে 39 g CaO প্রাপ্তি",
-        "explanation": "উৎপাদের শতকরা পরিমাণ = (39 × 100) / 44.8 = 87.05%।"
+        "example": "২. 80 g CaCO₃ থেকে 39 g CaO পাওয়া গেলে শতকরা উৎপাদ",
+        "explanation": "তাত্ত্বিক CaO = 44.8 g। শতকরা উৎপাদ = (39 / 44.8) × 100% = 87.05%।"
+      },
+      {
+        "example": "৩. ব্যবহারিক ১: 250 mL 0.1 M Na₂CO₃ দ্রবণ প্রস্তুতি",
+        "explanation": "w = (0.1 × 250 × 106) / 1000 = 2.65 g অনার্দ্র Na₂CO₃ প্রয়োজন।"
+      },
+      {
+        "example": "৪. ব্যবহারিক ২: তুঁতের (CuSO₄·5H₂O) কেলাস পানি নির্ণয়",
+        "explanation": "% পানি = [(b − c) / (b − a)] × 100% (তাত্ত্বিক মান = 36.07%)।"
       }
     ],
     "summary": "উৎপাদের শতকরা পরিমাণ বিক্রিয়ার দক্ষতা নির্দেশ করে এবং ব্যবহারিক পরীক্ষণে মোল গণনার প্রয়োগ ঘটায়।",
@@ -57,10 +98,35 @@
         "id": "percentage-yield-and-practicals",
         "title": "উৎপাদের শতকরা পরিমাণ ও ব্যবহারিক পরীক্ষণ",
         "paragraphs": [
-          "99% বিশুদ্ধ বিকারককে অ্যানালার গ্রেড বলে। বিক্রিয়ক শতভাগ বিশুদ্ধ না হওয়ায় প্রকৃত উৎপাদ তাত্ত্বিক উৎপাদের চেয়ে কম হয়।",
-          "পরীক্ষণ ১ (চিত্র ৬.০৩): 250 mL আয়তনিক ফ্লাস্কে 2.65 g বিশুদ্ধ শুষ্ক Na₂CO₃ দ্রবীভূত করে দাগ পর্যন্ত পানি পূর্ণ করলে 0.1 M দ্রবণ তৈরি হয়।",
-          "পরীক্ষণ ২ (চিত্র ৬.০৪): নীল তুঁতেকে (CuSO₄·5H₂O) তাপ দিলে ৫ অণু পানি বাষ্পীভূত হয়ে সাদা অনার্দ্র CuSO₄ থাকে; কেলাস পানির শতকরা পরিমাণ = [(b − c) / (b − a)] × 100%।"
-        ]
+          "৬.৫ উৎপাদের শতকরা পরিমাণ নির্ণয়: রাসায়নিক বিক্রিয়ায় ব্যবহৃত বিক্রিয়ক সর্বদা 100% বিশুদ্ধ থাকে না। সবচেয়ে বিশুদ্ধ রাসায়নিক দ্রব্যকে অ্যানালার (Analar grade) পদার্থ বলে, যা 99% বিশুদ্ধ। ভেজাল ও পার্শ্ব-বিক্রিয়ার কারণে প্রাপ্ত উৎপাদ তাত্ত্বিক উৎপাদের চেয়ে কম হয়। শতকরা উৎপাদ = (বিক্রিয়ায় প্রাপ্ত উৎপাদের পরিমাণ / হিসাবকৃত তাত্ত্বিক উৎপাদের পরিমাণ) × 100%।",
+          "ব্যবহারিক পরীক্ষা ১ — 250 mL আয়তনিক ফ্লাস্কে 0.1 M Na₂CO₃ দ্রবণ প্রস্তুতি: অনার্দ্র Na₂CO₃ একটি প্রাইমারি স্ট্যান্ডার্ড পদার্থ। w = (0.1 × 250 × 106)/1000 = 2.65 g শুষ্ক Na₂CO₃ ওজন বোতলে মেপে ফানেলের সাহায্যে পরিষ্কার 250 mL আয়তনিক ফ্লাস্কে নিয়ে অর্ধেক পাতিত পানিতে ঝাঁকিয়ে দ্রবীভূত করতে হয় এবং পরে 250 mL দাগ পর্যন্ত পাতিত পানি যোগ করতে হয়।",
+          "ব্যবহারিক পরীক্ষা ২ — তুঁতের (CuSO₄·5H₂O) কেলাস পানির শতকরা পরিমাণ নির্ণয়: নীল বর্ণের তুঁতেতে ৫ অণু কেলাস পানি থাকে। খালি চীনামাটির বাটির ভর (a g) এবং তুঁতেসহ বাটির ভর (b g) নিয়ে ধীরে ধীরে তাপ দিলে কেলাস পানি বাষ্পীভূত হয়ে সাদা অনার্দ্র CuSO₄-এ পরিণত হয়। ডেসিকেটরে ঠান্ডা করে দ্রুত ভর (c g) নিলে অপসারিত পানি = (b − c) g এবং কেলাস পানির শতকরা পরিমাণ = [(b − c) / (b − a)] × 100% (তাত্ত্বিক মান = 36.07%)।"
+        ],
+        "worked_problems": [
+          {
+            "problem": "১. শতকরা উৎপাদ নির্ণয় কর: (ক) 2 g Mg থেকে 3.25 g MgO পাওয়া গেলে; (খ) 80 g CaCO₃ বিয়োজনে 39 g CaO পাওয়া গেলে।",
+            "given": "(ক) 48 g Mg → 80 g MgO; (খ) 100 g CaCO₃ → 56 g CaO",
+            "formula": "শতকরা উৎপাদ = (প্রাপ্ত উৎপাদ / তাত্ত্বিক উৎপাদ) × 100%",
+            "steps": [
+              "(ক) তাত্ত্বিক MgO = (80 × 2) / 48 = 3.33 g। শতকরা উৎপাদ = (3.25 / 3.33) × 100% = 97.6%।",
+              "(খ) তাত্ত্বিক CaO = (56 × 80) / 100 = 44.8 g। শতকরা উৎপাদ = (39 / 44.8) × 100% = 87.05%।"
+            ],
+            "answer": "(ক) 97.6%; (খ) 87.05%",
+            "explanation": "বিক্রিয়কের ভেজাল ও পার্শ্ব-বিক্রিয়ার কারণে প্রাপ্ত উৎপাদ তাত্ত্বিক উৎপাদের চেয়ে কম হয়।"
+          },
+          {
+            "problem": "২. ব্যবহারিক পরীক্ষা: (ক) 250 mL 0.1 M Na₂CO₃ প্রস্তুতি; (খ) তুঁতের (CuSO₄·5H₂O) কেলাস পানি নির্ণয়।",
+            "given": "M(Na₂CO₃) = 106; খালি ক্রুসিবল = a g, তুঁতেসহ = b g, তাপের পর = c g",
+            "formula": "w = (S × V × M) / 1000 এবং % পানি = [(b − c) / (b − a)] × 100%",
+            "steps": [
+              "(ক) w = (0.1 × 250 × 106) / 1000 = 2.65 g অনার্দ্র Na₂CO₃ মেপে 250 mL আয়তনিক ফ্লাস্কে দ্রবণ তৈরি করতে হয়।",
+              "(খ) কেলাস পানির শতকরা পরিমাণ = [(b − c) / (b − a)] × 100% (তাত্ত্বিক মান = 36.07%)।"
+            ],
+            "answer": "(ক) 2.65 g Na₂CO₃; (খ) % পানি = [(b − c)/(b − a)] × 100%",
+            "explanation": "নীল বর্ণের তুঁতেকে উত্তপ্ত করলে ৫ অণু কেলাস পানি অপসারিত হয়ে সাদা অনার্দ্র CuSO₄ উৎপন্ন হয়।"
+          }
+        ],
+        "heading": "৬.৫ উৎপাদের শতকরা পরিমাণ ও ব্যবহারিক পরীক্ষণ"
       }
     ]
   },

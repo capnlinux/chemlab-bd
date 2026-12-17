@@ -1,0 +1,21 @@
+{
+  "concept_id": "concept-mole-6-3-chemical-equations-001",
+  "title_en": "6.3 Chemical Reactions and Chemical Equations",
+  "title_bn": "৬.৩ রাসায়নিক বিক্রিয়া ও রাসায়নিক সমীকরণ",
+  "description_en": "NCTB SSC Chemistry Chapter 6 — 6.3 Chemical Reactions and Chemical Equations.",
+  "description_bn": "এনসিটিবি এসএসসি রসায়ন ষষ্ঠ অধ্যায় — ৬.৩ রাসায়নিক বিক্রিয়া ও রাসায়নিক সমীকরণ।",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

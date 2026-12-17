@@ -514,5 +514,61 @@ class LearningContentValidatorTests(unittest.TestCase):
         self.assertIn("question_ids must not contain duplicate IDs", output)
 
 
+    def test_topic_accepts_valid_parent_topic_id(self):
+        parent = self.topic()
+        parent["topic_id"] = "topic-parent-test-001"
+        child = self.topic()
+        child["parent_topic_id"] = "topic-parent-test-001"
+        self.write("topics", "topic-parent-test-001.json", parent)
+        self.write("topics", "topic-test-001.json", child)
+
+        result, output = self.validate()
+        self.assertEqual(result, 0, output)
+
+    def test_topic_rejects_missing_parent_topic_id(self):
+        record = self.topic()
+        record["parent_topic_id"] = "topic-missing-parent-001"
+        self.write("topics", "topic-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("Unknown parent_topic_id", output)
+
+    def test_topic_rejects_cross_chapter_parent(self):
+        parent = self.topic()
+        parent["topic_id"] = "topic-parent-test-001"
+        parent["chapter_id"] = "chapter-other-001"
+        child = self.topic()
+        child["parent_topic_id"] = "topic-parent-test-001"
+        self.write("topics", "topic-parent-test-001.json", parent)
+        self.write("topics", "topic-test-001.json", child)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("Parent topic must belong to the same chapter", output)
+
+    def test_topic_rejects_itself_as_parent(self):
+        record = self.topic()
+        record["parent_topic_id"] = "topic-test-001"
+        self.write("topics", "topic-test-001.json", record)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("cannot be its own parent", output)
+
+    def test_topic_rejects_parent_cycle(self):
+        english = self.topic()
+        bengali = self.topic()
+        english["parent_topic_id"] = "topic-test-001-bengali"
+        bengali["topic_id"] = "topic-test-001-bengali"
+        bengali["parent_topic_id"] = "topic-test-001"
+        self.write("topics", "topic-test-001.json", english)
+        self.write("topics", "topic-test-001-bengali.json", bengali)
+
+        result, output = self.validate()
+        self.assertEqual(result, 1)
+        self.assertIn("must not contain cycles", output)
+
+
 if __name__ == "__main__":
     unittest.main()

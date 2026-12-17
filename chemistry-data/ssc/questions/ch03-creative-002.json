@@ -1,0 +1,97 @@
+{
+  "question_id": "ch03-creative-002",
+  "topic_ids": [
+    "topic-chemistry-fundamentals-006",
+    "topic-chemistry-fundamentals-006-bengali"
+  ],
+  "question_type": "creative",
+  "question_text": {
+    "en": "Answer all four questions based on the given stem.",
+    "bn": "উদ্দীপকের আলোকে চারটি প্রশ্নের উত্তর দাও।"
+  },
+  "scenario": {
+    "en": "An element X has three isotopes: ²⁰X with natural abundance 90.92%, ²¹X with 0.25%, and ²²X with 8.82%. A second element Y has atomic number 11. The printed abundances total 99.99% because of rounding.",
+    "bn": "X মৌলের তিনটি আইসোটোপ রয়েছে: ²⁰X-এর প্রাকৃতিক প্রাচুর্য ৯০.৯২%, ²¹X-এর ০.২৫% এবং ²²X-এর ৮.৮২%। Y মৌলের পারমাণবিক সংখ্যা ১১। মুদ্রিত প্রাচুর্যের যোগফল ৯৯.৯৯%, যা রাউন্ডিংয়ের কারণে হয়েছে।"
+  },
+  "subquestions": [
+    {
+      "label": "a",
+      "question_text": {
+        "en": "What is an element (fundamental substance)?",
+        "bn": "মৌলিক পদার্থ কাকে বলে?"
+      },
+      "model_answer": {
+        "en": "An element is a pure substance consisting of atoms with the same atomic number; its atoms have the same number of protons.",
+        "bn": "যে বিশুদ্ধ পদার্থের সব পরমাণুর পারমাণবিক সংখ্যা একই, অর্থাৎ নিউক্লিয়াসে প্রোটন সংখ্যা একই, তাকে মৌল বলে।"
+      },
+      "suggested_marks": 1
+    },
+    {
+      "label": "b",
+      "question_text": {
+        "en": "Why does the 19th electron of potassium enter 4s instead of 3d? Explain.",
+        "bn": "পটাশিয়ামের ১৯তম ইলেকট্রন 3d-তে না গিয়ে 4s-এ যায় কেন? ব্যাখ্যা করো।"
+      },
+      "model_answer": {
+        "en": "In the introductory Aufbau ordering used here, the 4s subshell is lower in energy than 3d and is filled first. The n + l value is 4 for 4s and 5 for 3d, so 4s is filled before 3d.",
+        "bn": "এখানে ব্যবহৃত প্রাথমিক Aufbau বিন্যাস অনুযায়ী 4s উপশক্তিস্তরের শক্তি 3d-এর চেয়ে কম, তাই 4s আগে পূর্ণ হয়। 4s-এর জন্য n + l = ৪ এবং 3d-এর জন্য n + l = ৫; তাই 3d-এর আগে 4s-এ ইলেকট্রন প্রবেশ করে।"
+      },
+      "suggested_marks": 2
+    },
+    {
+      "label": "c",
+      "question_text": {
+        "en": "Calculate the relative atomic mass of X from the given data.",
+        "bn": "উদ্দীপকের তথ্যের আলোকে X-এর আপেক্ষিক পারমাণবিক ভর নির্ণয় করো।"
+      },
+      "model_answer": {
+        "en": "Using the listed abundances as percentages: (20 × 90.92 + 21 × 0.25 + 22 × 8.82) / 100 = 20.1769, approximately 20.18. The listed abundances total 99.99%, which is attributable to rounding in the printed data.",
+        "bn": "প্রদত্ত শতকরা প্রাচুর্য ব্যবহার করে: (২০ × ৯০.৯২ + ২১ × ০.২৫ + ২২ × ৮.৮২) / ১০০ = ২০.১৭৬৯, অর্থাৎ প্রায় ২০.১৮। প্রদত্ত প্রাচুর্যের যোগফল ৯৯.৯৯%; মুদ্রিত মানের rounding-এর কারণে এই সামান্য পার্থক্য হয়েছে।"
+      },
+      "suggested_marks": 3
+    },
+    {
+      "label": "d",
+      "question_text": {
+        "en": "Compare the angular momentum of the outermost electrons of X and Y.",
+        "bn": "X ও Y-এর সর্বশেষ শক্তিস্তরের ইলেকট্রনের কৌণিক ভরবেগের তুলনা করো।"
+      },
+      "model_answer": {
+        "en": "The printed stem does not state the atomic number of X. Its isotope mass numbers alone do not uniquely determine its element or electron configuration. Therefore, the requested comparison cannot be determined uniquely from the supplied information. The question needs the atomic number of X or another explicit identification.",
+        "bn": "মুদ্রিত উদ্দীপকে X-এর পারমাণবিক সংখ্যা দেওয়া নেই। শুধু আইসোটোপের ভরসংখ্যা থেকে মৌল বা ইলেকট্রন বিন্যাস নিশ্চিতভাবে নির্ধারণ করা যায় না। তাই দেওয়া তথ্য থেকে চাওয়া তুলনা নির্দিষ্টভাবে করা সম্ভব নয়। প্রশ্নটির জন্য X-এর পারমাণবিক সংখ্যা অথবা মৌলের পরিচয় উল্লেখ করা প্রয়োজন।"
+      },
+      "suggested_marks": 4
+    }
+  ],
+  "explanation": {
+    "en": "This question assesses the definition of an element, the introductory Aufbau ordering, weighted-average atomic mass and the use of atomic structure in comparing electrons. Part (d) requires clarification because the printed stem omits the atomic number of X.",
+    "bn": "এই প্রশ্নে মৌলের সংজ্ঞা, প্রাথমিক Aufbau বিন্যাস, ওজনযুক্ত গড় পারমাণবিক ভর এবং ইলেকট্রনের তুলনায় পরমাণুর গঠন সম্পর্কে ধারণা যাচাই করা হয়। মুদ্রিত উদ্দীপকে X-এর পারমাণবিক সংখ্যা অনুপস্থিত থাকায় (ঘ) অংশটি স্পষ্ট করা প্রয়োজন।"
+  },
+  "difficulty": "challenging",
+  "question_origin": "textbook",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 58,
+      "notes": "NCTB SSC Chemistry 2026, English Version."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "printed_page": 58,
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version."
+    }
+  ],
+  "verification_status": "clarification_required",
+  "publication_status": "draft",
+  "related_topic_ids": [
+    "topic-chemistry-fundamentals-005",
+    "topic-chemistry-fundamentals-005-bengali"
+  ],
+  "model_answer": {
+    "en": "The question assesses the definition of an element, electron-filling order, weighted-average atomic mass and angular momentum. Part (d) cannot be uniquely answered because the printed stem does not identify the atomic number of X.",
+    "bn": "প্রশ্নটিতে মৌলের সংজ্ঞা, ইলেকট্রন বিন্যাসের ক্রম, ওজনযুক্ত গড় পারমাণবিক ভর এবং কৌণিক ভরবেগ যাচাই করা হয়। মুদ্রিত উদ্দীপকে X-এর পারমাণবিক সংখ্যা উল্লেখ না থাকায় (ঘ) অংশের নির্দিষ্ট উত্তর নির্ণয় করা যায় না।"
+  },
+  "suggested_marks": 10
+}

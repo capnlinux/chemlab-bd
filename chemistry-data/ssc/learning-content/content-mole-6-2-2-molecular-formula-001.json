@@ -1,0 +1,97 @@
+{
+  "content_id": "content-mole-6-2-2-molecular-formula-001",
+  "title_en": "6.2.2 Determining the Molecular Formula of a Compound from Percent Composition",
+  "title_bn": "৬.২.২ শতকরা সংযুতি থেকে আণবিক সংকেত নির্ণয়",
+  "content_en": {
+    "sections": [
+      {
+        "heading": "6.2.2 Determining the Molecular Formula of a Compound from Percent Composition",
+        "paragraphs": [
+          "To determine the molecular formula from percent composition, first determine the empirical formula. If the empirical formula mass equals the molecular mass, the empirical and molecular formulae are identical. Otherwise: Molecular Formula = (Empirical Formula)ₙ, where n = (Molecular Mass of Compound) / (Empirical Formula Mass). The value of n must be a positive whole number.",
+          "Examples of determining empirical formulae from molecular formulae: A glucose (C₆H₁₂O₆) molecule has 6 C, 12 H, and 6 O atoms (ratio 6 : 12 : 6 = 1 : 2 : 1), so its empirical formula is CH₂O. Benzene (C₆H₆) has empirical formula CH, and ethene (C₂H₄) has empirical formula CH₂. For H₂O and H₂SO₄, the empirical and molecular formulae are identical."
+        ],
+        "worked_problems": [
+          {
+            "problem": "Example: Percent composition of a compound is C = 92.31%, H = 7.69%, and its molecular mass is 78. Determine its molecular formula.",
+            "given": "C = 92.31%, H = 7.69%, Molecular mass = 78",
+            "formula": "Molecular Formula = (Empirical Formula)_n,  n = Molecular Mass / Empirical Formula Mass",
+            "steps": [
+              "C = 92.31/12 = 7.69 and H = 7.69/1 = 7.69 → ratio 1 : 1 → Empirical formula = CH.",
+              "Mass of empirical formula CH = 12×1 + 1×1 = 13.",
+              "n = 78 / 13 = 6 → Molecular formula = (CH)₆ = C₆H₆."
+            ],
+            "answer": "C₆H₆ (Benzene)",
+            "explanation": "Multiplying every subscript in CH by n = 6 gives C₆H₆."
+          }
+        ],
+        "id": "molecular-formula-from-percentage"
+      }
+    ],
+    "definition": "To determine the molecular formula from percent composition, first determine the empirical formula. If the empirical formula mass equals the molecular mass, the empirical and molecular formulae are identical. Otherwise: Molecular Formula = (Empirical Formula)ₙ, where n = (Molecular Mass of Compound) / (Empirical Formula Mass). The value of n must be a positive whole number.",
+    "explanation": [
+      "To determine the molecular formula from percent composition, first determine the empirical formula. If the empirical formula mass equals the molecular mass, the empirical and molecular formulae are identical. Otherwise: Molecular Formula = (Empirical Formula)ₙ, where n = (Molecular Mass of Compound) / (Empirical Formula Mass). The value of n must be a positive whole number.",
+      "Examples of determining empirical formulae from molecular formulae: A glucose (C₆H₁₂O₆) molecule has 6 C, 12 H, and 6 O atoms (ratio 6 : 12 : 6 = 1 : 2 : 1), so its empirical formula is CH₂O. Benzene (C₆H₆) has empirical formula CH, and ethene (C₂H₄) has empirical formula CH₂. For H₂O and H₂SO₄, the empirical and molecular formulae are identical."
+    ],
+    "examples": [
+      {
+        "example": "Example: Percent composition of a compound is C = 92.31%, H = 7.69%, and its molecular mass is 78. Determine its molecular formula.",
+        "explanation": "Multiplying every subscript in CH by n = 6 gives C₆H₆."
+      }
+    ],
+    "summary": "Examples of determining empirical formulae from molecular formulae: A glucose (C₆H₁₂O₆) molecule has 6 C, 12 H, and 6 O atoms (ratio 6 : 12 : 6 = 1 : 2 : 1), so its empirical formula is CH₂O. Benzene (C₆H₆) has empirical formula CH, and ethene (C₂H₄) has empirical formula CH₂. For H₂O and H₂SO₄, the empirical and molecular formulae are identical."
+  },
+  "content_bn": {
+    "sections": [
+      {
+        "heading": "৬.২.২ শতকরা সংযুতি থেকে আণবিক সংকেত নির্ণয়",
+        "paragraphs": [
+          "শতকরা সংযুতি থেকে আণবিক সংকেত নির্ণয়ের জন্য প্রথমে স্থূল সংকেত নির্ণয় করতে হয়। যদি স্থূল সংকেত ভর ও আণবিক ভর সমান হয়, তবে স্থূল সংকেতই আণবিক সংকেত। অন্যথায়: আণবিক সংকেত = (স্থূল সংকেত)ₙ, যেখানে n = যৌগের আণবিক ভর / স্থূল সংকেত ভর। এখানে n একটি ধনাত্মক পূর্ণসংখ্যা হবে।",
+          "আণবিক সংকেত থেকে স্থূল সংকেত নির্ণয়ের উদাহরণ: গ্লুকোজের (C₆H₁₂O₆) পরমাণু অনুপাত C : H : O = 6 : 12 : 6 = 1 : 2 : 1, তাই স্থূল সংকেত CH₂O। বেনজিনের (C₆H₆) স্থূল সংকেত CH এবং ইথিনের (C₂H₄) স্থূল সংকেত CH₂। H₂O ও H₂SO₄-এর স্থূল ও আণবিক সংকেত অভিন্ন।"
+        ],
+        "worked_problems": [
+          {
+            "problem": "উদাহরণ: কোনো যৌগের শতকরা সংযুতি C = 92.31%, H = 7.69% এবং আণবিক ভর 78 হলে আণবিক সংকেত নির্ণয় কর।",
+            "given": "C = 92.31%, H = 7.69%, আণবিক ভর = 78",
+            "formula": "আণবিক সংকেত = (স্থূল সংকেত)_n,  n = আণবিক ভর / স্থূল সংকেত ভর",
+            "steps": [
+              "ধাপ ১: C = 92.31/12 = 7.69 এবং H = 7.69/1 = 7.69। তাই C : H = 1 : 1 এবং স্থূল সংকেত CH।",
+              "ধাপ ২: স্থূল সংকেত CH-এর ভর = 12×1 + 1×1 = 13।",
+              "ধাপ ৩: n = 78/13 = 6। তাই আণবিক সংকেত = (CH)₆ = C₆H₆।"
+            ],
+            "answer": "C₆H₆ (বেনজিন)",
+            "explanation": "স্থূল সংকেত CH-কে n = 6 দ্বারা গুণ করলে আণবিক সংকেত C₆H₆ পাওয়া যায়।"
+          }
+        ],
+        "id": "molecular-formula-from-percentage"
+      }
+    ],
+    "definition": "শতকরা সংযুতি থেকে আণবিক সংকেত নির্ণয়ের জন্য প্রথমে স্থূল সংকেত নির্ণয় করতে হয়। যদি স্থূল সংকেত ভর ও আণবিক ভর সমান হয়, তবে স্থূল সংকেতই আণবিক সংকেত। অন্যথায়: আণবিক সংকেত = (স্থূল সংকেত)ₙ, যেখানে n = যৌগের আণবিক ভর / স্থূল সংকেত ভর। এখানে n একটি ধনাত্মক পূর্ণসংখ্যা হবে।",
+    "explanation": [
+      "শতকরা সংযুতি থেকে আণবিক সংকেত নির্ণয়ের জন্য প্রথমে স্থূল সংকেত নির্ণয় করতে হয়। যদি স্থূল সংকেত ভর ও আণবিক ভর সমান হয়, তবে স্থূল সংকেতই আণবিক সংকেত। অন্যথায়: আণবিক সংকেত = (স্থূল সংকেত)ₙ, যেখানে n = যৌগের আণবিক ভর / স্থূল সংকেত ভর। এখানে n একটি ধনাত্মক পূর্ণসংখ্যা হবে।",
+      "আণবিক সংকেত থেকে স্থূল সংকেত নির্ণয়ের উদাহরণ: গ্লুকোজের (C₆H₁₂O₆) পরমাণু অনুপাত C : H : O = 6 : 12 : 6 = 1 : 2 : 1, তাই স্থূল সংকেত CH₂O। বেনজিনের (C₆H₆) স্থূল সংকেত CH এবং ইথিনের (C₂H₄) স্থূল সংকেত CH₂। H₂O ও H₂SO₄-এর স্থূল ও আণবিক সংকেত অভিন্ন।"
+    ],
+    "examples": [
+      {
+        "example": "উদাহরণ: কোনো যৌগের শতকরা সংযুতি C = 92.31%, H = 7.69% এবং আণবিক ভর 78 হলে আণবিক সংকেত নির্ণয় কর।",
+        "explanation": "স্থূল সংকেত CH-কে n = 6 দ্বারা গুণ করলে আণবিক সংকেত C₆H₆ পাওয়া যায়।"
+      }
+    ],
+    "summary": "আণবিক সংকেত থেকে স্থূল সংকেত নির্ণয়ের উদাহরণ: গ্লুকোজের (C₆H₁₂O₆) পরমাণু অনুপাত C : H : O = 6 : 12 : 6 = 1 : 2 : 1, তাই স্থূল সংকেত CH₂O। বেনজিনের (C₆H₆) স্থূল সংকেত CH এবং ইথিনের (C₂H₄) স্থূল সংকেত CH₂। H₂O ও H₂SO₄-এর স্থূল ও আণবিক সংকেত অভিন্ন।"
+  },
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    }
+  ]
+}

@@ -6,15 +6,21 @@
   "title_bn": "মোলের ধারণা ও রাসায়নিক গণনা",
   "textbook_page_start": 109,
   "textbook_page_end": 141,
-  "content_status": "complete",
+  "content_status": "in_development",
   "topic_ids": [
-    "topic-mole-mole-and-molar-volume-001",
-    "topic-mole-mole-and-molecular-formula-001",
-    "topic-mole-molar-solution-and-molarity-001",
-    "topic-mole-percentage-composition-empirical-molecular-001",
-    "topic-mole-chemical-equations-and-balancing-001",
-    "topic-mole-stoichiometry-and-limiting-reactant-001",
-    "topic-mole-percentage-yield-and-practicals-001"
+    "topic-mole-6-1-mole-001",
+    "topic-mole-6-1-1-molar-volume-001",
+    "topic-mole-6-1-2-mole-molecular-formula-001",
+    "topic-mole-6-1-3-molar-solution-001",
+    "topic-mole-6-2-percentage-composition-001",
+    "topic-mole-6-2-1-empirical-formula-001",
+    "topic-mole-6-2-2-molecular-formula-001",
+    "topic-mole-6-3-chemical-equations-001",
+    "topic-mole-6-3-1-balancing-equations-001",
+    "topic-mole-6-3-2-stoichiometry-001",
+    "topic-mole-6-4-limiting-reactant-001",
+    "topic-mole-6-5-percentage-yield-001",
+    "topic-mole-experiments-001"
   ],
   "source_references": [
     {

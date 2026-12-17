@@ -4,6 +4,7 @@ import { getChemistryKnowledgeByIds } from '../../data/chemistryKnowledge'
 import ChapterLesson from './ChapterLesson'
 import ChapterTwoExperiments from '../experiments/ChapterTwoExperiments'
 import CarbonDioxideExperiment from '../experiments/CarbonDioxideExperiment'
+import ExperimentRecords from '../experiments/ExperimentRecords'
 import './ChapterExplorer.css'
 
 const curricula = {
@@ -34,6 +35,9 @@ const labels = {
     openExperiments: 'Explore 7 demonstrations',
     backToChapter: '← Back to chapter',
     experimentRecords: 'experiment records',
+    experimentsInDevelopment: 'experiment records in development',
+    openCarbonDioxideSimulation: 'Explore simulation',
+    questionsInDevelopment: 'question records in development',
     practice: 'Practice',
     practiceDescription: 'Test your understanding with chemistry questions.',
     eyebrow: 'BANGLADESH · NCTB CURRICULUM',
@@ -63,6 +67,9 @@ const labels = {
     openExperiments: '৭টি পরীক্ষণ দেখুন',
     backToChapter: '← অধ্যায়ে ফিরে যান',
     experimentRecords: 'টি পরীক্ষণের রেকর্ড',
+    experimentsInDevelopment: 'টি পরীক্ষণের রেকর্ড উন্নয়নাধীন',
+    openCarbonDioxideSimulation: 'সিমুলেশন দেখুন',
+    questionsInDevelopment: 'টি প্রশ্নের রেকর্ড উন্নয়নাধীন',
     practice: 'অনুশীলন',
     practiceDescription: 'রসায়নের প্রশ্নের মাধ্যমে নিজের বোঝাপড়া যাচাই করুন।',
     eyebrow: 'বাংলাদেশ · এনসিটিবি পাঠ্যক্রম',
@@ -97,7 +104,7 @@ function getPageRange(chapter) {
 
 function ChapterExplorer({ language = 'en' }) {
   const [selectedChapter, setSelectedChapter] = useState(null)
-  const [showLesson, setShowLesson] = useState(false)
+  const [selectedTopic, setSelectedTopic] = useState(null)
   const [showExperiments, setShowExperiments] = useState(false)
   const [selectedCurriculumId, setSelectedCurriculumId] = useState(() => {
     const savedEdition = localStorage.getItem('chemlab-ssc-curriculum')
@@ -110,9 +117,28 @@ function ChapterExplorer({ language = 'en' }) {
   const text = labels[language] || labels.en
   const curriculum = curricula[selectedCurriculumId]
 
-  const selectedChapterLessons = selectedChapter
-    ? getChemistryKnowledgeByIds(selectedChapter.learningContentIds)
+  const selectedTopicLessons = selectedTopic
+    ? getChemistryKnowledgeByIds(selectedTopic.learning_content_ids || [])
     : []
+
+  const chapterNavigableTopics = (selectedChapter?.navigableTopics || [])
+    .filter((topic) => (topic.learning_content_ids || []).length > 0)
+
+  const selectedTopicIndex = selectedTopic
+    ? chapterNavigableTopics.findIndex(
+        (topic) => topic.topic_id === selectedTopic.topic_id
+      )
+    : -1
+
+  const previousTopic =
+    selectedTopicIndex > 0
+      ? chapterNavigableTopics[selectedTopicIndex - 1]
+      : null
+
+  const nextTopic =
+    selectedTopicIndex >= 0
+      ? chapterNavigableTopics[selectedTopicIndex + 1] || null
+      : null
 
   function handleEditionChange(event) {
     const curriculumId = event.target.value
@@ -120,7 +146,7 @@ function ChapterExplorer({ language = 'en' }) {
     setSelectedCurriculumId(curriculumId)
     localStorage.setItem('chemlab-ssc-curriculum', curriculumId)
     setSelectedChapter(null)
-    setShowLesson(false)
+    setSelectedTopic(null)
     setShowExperiments(false)
   }
 
@@ -138,19 +164,75 @@ function ChapterExplorer({ language = 'en' }) {
           <ChapterTwoExperiments language={language} />
         ) : Number(selectedChapter.number) === 4 ? (
           <CarbonDioxideExperiment language={language} />
-        ) : null}
+        ) : (
+          <ExperimentRecords
+            experiments={selectedChapter.publishedExperiments || []}
+            language={language}
+          />
+        )}
       </section>
     )
   }
 
-  if (selectedChapter && showLesson && selectedChapterLessons.length > 0) {
+  if (selectedChapter && selectedTopic && selectedTopicLessons.length > 0) {
     return (
       <ChapterLesson
-        records={selectedChapterLessons}
+        key={selectedTopic.topic_id}
+        records={selectedTopicLessons}
         chapter={selectedChapter}
         language={language}
-        onBack={() => setShowLesson(false)}
+        onBack={() => setSelectedTopic(null)}
+        onPreviousTopic={
+          previousTopic ? () => setSelectedTopic(previousTopic) : null
+        }
+        onNextTopic={
+          nextTopic ? () => setSelectedTopic(nextTopic) : null
+        }
       />
+    )
+  }
+
+  function renderTopic(topic, depth = 0) {
+    const isBangla = language === 'bn'
+    const title = isBangla ? topic.title_bn : topic.title_en
+    const hasContent = (topic.learning_content_ids || []).length > 0
+
+    return (
+      <div
+        className={`chapter-topic-node${depth > 0 ? ' chapter-topic-node--child' : ''}`}
+        key={topic.topic_id}
+      >
+        <button
+          type="button"
+          className="chapter-topic-card"
+          disabled={!hasContent}
+          onClick={() => setSelectedTopic(topic)}
+        >
+          <div className="chapter-topic-card-copy">
+            <span className="chapter-topic-number">
+              {topic.topic_number || ''}
+            </span>
+            <h3>{title}</h3>
+            {topic.children?.length > 0 && (
+              <span className="chapter-topic-child-count">
+                {topic.children.length}{' '}
+                {isBangla ? 'টি উপবিষয়' : 'subtopics'}
+              </span>
+            )}
+          </div>
+          <span className="chapter-topic-action">
+            {hasContent
+              ? (isBangla ? 'পড়া শুরু করুন' : 'Open topic') + ' →'
+              : text.comingSoon}
+          </span>
+        </button>
+
+        {topic.children?.length > 0 && (
+          <div className="chapter-topic-children">
+            {topic.children.map((child) => renderTopic(child, depth + 1))}
+          </div>
+        )}
+      </div>
     )
   }
 
@@ -161,7 +243,7 @@ function ChapterExplorer({ language = 'en' }) {
           className="chapter-back-button"
           onClick={() => {
             setSelectedChapter(null)
-            setShowLesson(false)
+                    setSelectedTopic(null)
             setShowExperiments(false)
           }}
         >
@@ -184,34 +266,28 @@ function ChapterExplorer({ language = 'en' }) {
           </div>
 
           <h2>
-            {language === 'bn'
-              ? 'এই অধ্যায়ে যা যা রয়েছে'
-              : 'Explore this chapter'}
+            {language === 'bn' ? 'এই অধ্যায়ের বিষয়সমূহ' : 'Chapter topics'}
+          </h2>
+
+          {selectedChapter.learningTopics?.length > 0 ? (
+            <div className="chapter-topic-tree">
+              {selectedChapter.learningTopics.map((topic) => renderTopic(topic))}
+            </div>
+          ) : (
+            <p className="option-status">{text.comingSoon}</p>
+          )}
+
+          <h2 className="chapter-resources-heading">
+            {language === 'bn' ? 'অন্যান্য কার্যক্রম' : 'Other activities'}
           </h2>
 
           <div className="chapter-learning-options">
             <article className="learning-option">
-              <span>📖</span>
-              <h3>{text.learn}</h3>
-              <p>{text.learnDescription}</p>
-              {selectedChapterLessons.length > 0 ? (
-                <button
-                  type="button"
-                  className="lesson-start-button"
-                  onClick={() => setShowLesson(true)}
-                >
-                  {text.openLesson} →
-                </button>
-              ) : (
-                <span className="option-status">{text.comingSoon}</span>
-              )}
-            </article>
-
-            <article className="learning-option">
               <span>🧪</span>
               <h3>{text.experiments}</h3>
               <p>{text.experimentsDescription}</p>
-              {[2, 4].includes(Number(selectedChapter.number)) ? (
+              {[2, 4].includes(Number(selectedChapter.number)) ||
+              (selectedChapter.publishedExperimentCount || 0) > 0 ? (
                 <button
                   type="button"
                   className="lesson-start-button"
@@ -219,14 +295,16 @@ function ChapterExplorer({ language = 'en' }) {
                 >
                   {Number(selectedChapter.number) === 2
                     ? text.openExperiments
-                    : (language === 'bn' ? 'পরীক্ষণ দেখুন' : 'Explore experiment')} →
+                    : Number(selectedChapter.number) === 4
+                      ? text.openCarbonDioxideSimulation
+                      : `${selectedChapter.publishedExperimentCount} ${text.experimentRecords}`} →
                 </button>
-              ) : (
+              ) : selectedChapter.experimentCount > 0 ? (
                 <span className="option-status">
-                  {selectedChapter.experiments?.length
-                    ? `${selectedChapter.experiments.length} ${text.experimentRecords}`
-                    : text.comingSoon}
+                  {`${selectedChapter.experimentCount} ${text.experimentsInDevelopment}`}
                 </span>
+              ) : (
+                <span className="option-status">{text.comingSoon}</span>
               )}
             </article>
 
@@ -234,7 +312,11 @@ function ChapterExplorer({ language = 'en' }) {
               <span>✍️</span>
               <h3>{text.practice}</h3>
               <p>{text.practiceDescription}</p>
-              <span className="option-status">{text.comingSoon}</span>
+              <span className="option-status">
+                {selectedChapter.questionCount > 0
+                  ? `${selectedChapter.questionCount} ${text.questionsInDevelopment}`
+                  : text.comingSoon}
+              </span>
             </article>
           </div>
         </div>
@@ -283,7 +365,7 @@ function ChapterExplorer({ language = 'en' }) {
             key={chapter.number}
             onClick={() => {
               setSelectedChapter(chapter)
-              setShowLesson(false)
+                        setSelectedTopic(null)
               setShowExperiments(false)
             }}
           >

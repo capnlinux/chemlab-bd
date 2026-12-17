@@ -1,0 +1,211 @@
+{
+  "content_id": "content-mole-6-3-2-stoichiometry-001",
+  "title_en": "6.3.2 Mole and Chemical Equation",
+  "title_bn": "৬.৩.২ মোল ও রাসায়নিক সমীকরণ",
+  "content_en": {
+    "sections": [
+      {
+        "heading": "6.3.2 Mole and Chemical Equation (Stoichiometry)",
+        "paragraphs": [
+          "Stoichiometry is the branch of chemistry concerned with calculating the amounts of reactants and products using a balanced chemical equation. For example, in 2Mg(s) + O₂(g) → 2MgO(s), 2 moles of Mg atoms react with 1 mole of O₂ molecules to produce 2 moles of MgO. This corresponds to 48 g Mg + 32 g O₂ → 80 g MgO. In terms of particles, 2 × 6.023 × 10²³ Mg atoms react with 6.023 × 10²³ O₂ molecules to form 2 × 6.023 × 10²³ MgO formula units. When gaseous reactants and products are measured under the standard conditions used in this textbook, 1 mole of gas occupies 22.4 L."
+        ],
+        "worked_problems": [
+          {
+            "problem": "1. How much oxygen is necessary for 5 g of magnesium to react completely and produce magnesium oxide?",
+            "given": "2Mg + O₂ → 2MgO; 48 g Mg reacts with 32 g O₂.",
+            "formula": "Required O₂ mass = (O₂ mass / Mg mass) × given Mg mass",
+            "steps": [
+              "48 g Mg reacts with 32 g O₂.",
+              "Therefore, 5 g Mg reacts with (32 × 5) / 48 = 3.33 g O₂."
+            ],
+            "answer": "3.33 g O₂",
+            "explanation": "Use the mass ratio obtained from the balanced equation."
+          },
+          {
+            "problem": "2. How many grams of magnesium oxide are produced when 2 g of magnesium reacts with the necessary amount of oxygen?",
+            "given": "2Mg + O₂ → 2MgO; 48 g Mg produces 80 g MgO.",
+            "formula": "MgO mass = (MgO mass / Mg mass) × given Mg mass",
+            "steps": [
+              "48 g Mg produces 80 g MgO.",
+              "Therefore, 2 g Mg produces (80 × 2) / 48 = 3.33 g MgO."
+            ],
+            "answer": "3.33 g MgO",
+            "explanation": "The calculation assumes sufficient oxygen for complete reaction."
+          },
+          {
+            "problem": "3. How many grams of oxygen are required to produce 10 g of magnesium oxide?",
+            "given": "2Mg + O₂ → 2MgO; 32 g O₂ produces 80 g MgO.",
+            "formula": "Required O₂ mass = (O₂ mass / MgO mass) × given MgO mass",
+            "steps": [
+              "80 g MgO is produced using 32 g O₂.",
+              "Therefore, 10 g MgO requires (32 × 10) / 80 = 4 g O₂."
+            ],
+            "answer": "4 g O₂",
+            "explanation": "Use the oxygen-to-magnesium-oxide mass ratio from the balanced equation."
+          },
+          {
+            "problem": "Ammonia particle-count calculation: How many NH₃ molecules can form from 5 N₂ molecules?",
+            "given": "N₂ + 3H₂ → 2NH₃",
+            "formula": "Molecular ratio from the balanced chemical equation",
+            "steps": [
+              "The balanced equation shows that 1 molecule of N₂ produces 2 molecules of NH₃ when sufficient H₂ is available.",
+              "Therefore, 5 N₂ molecules produce 5 × 2 = 10 NH₃ molecules."
+            ],
+            "answer": "10 NH₃ molecules.",
+            "explanation": "The coefficients in a balanced equation represent relative numbers of particles as well as mole ratios."
+          },
+          {
+            "problem": "Practice: (a) How many moles of O₂ are required to produce 6 moles of H₂O? (b) What volume of NH₃ is formed from 4 L of N₂ at STP?",
+            "given": "2H₂ + O₂ → 2H₂O; N₂(g) + 3H₂(g) → 2NH₃(g)",
+            "formula": "Use balanced-equation mole ratios and, for gases at the same temperature and pressure, volume ratios.",
+            "steps": [
+              "(a) 2 mol H₂O requires 1 mol O₂. Therefore, 6 mol H₂O requires 6 ÷ 2 = 3 mol O₂.",
+              "(b) 1 volume of N₂ produces 2 volumes of NH₃ at the same temperature and pressure. Therefore, 4 L N₂ produces 8 L NH₃ at STP, assuming sufficient H₂."
+            ],
+            "answer": "(a) 3 mol O₂; (b) 8 L NH₃.",
+            "explanation": "The gas-volume relationship applies when gases are compared at the same temperature and pressure."
+          }
+        ],
+        "id": "stoichiometry"
+      }
+    ],
+    "definition": "Stoichiometry is the branch of chemistry concerned with calculating the amounts of reactants and products using a balanced chemical equation. For example, in 2Mg(s) + O₂(g) → 2MgO(s), 2 moles of Mg atoms react with 1 mole of O₂ molecules to produce 2 moles of MgO. This corresponds to 48 g Mg + 32 g O₂ → 80 g MgO. In terms of particles, 2 × 6.023 × 10²³ Mg atoms react with 6.023 × 10²³ O₂ molecules to form 2 × 6.023 × 10²³ MgO formula units. When gaseous reactants and products are measured under the standard conditions used in this textbook, 1 mole of gas occupies 22.4 L.",
+    "explanation": [
+      "Stoichiometry is the branch of chemistry concerned with calculating the amounts of reactants and products using a balanced chemical equation. For example, in 2Mg(s) + O₂(g) → 2MgO(s), 2 moles of Mg atoms react with 1 mole of O₂ molecules to produce 2 moles of MgO. This corresponds to 48 g Mg + 32 g O₂ → 80 g MgO. In terms of particles, 2 × 6.023 × 10²³ Mg atoms react with 6.023 × 10²³ O₂ molecules to form 2 × 6.023 × 10²³ MgO formula units. When gaseous reactants and products are measured under the standard conditions used in this textbook, 1 mole of gas occupies 22.4 L."
+    ],
+    "examples": [
+      {
+        "example": "1. How much oxygen is necessary for 5 g of magnesium to react completely and produce magnesium oxide?",
+        "explanation": "Use the mass ratio obtained from the balanced equation."
+      },
+      {
+        "example": "2. How many grams of magnesium oxide are produced when 2 g of magnesium reacts with the necessary amount of oxygen?",
+        "explanation": "The calculation assumes sufficient oxygen for complete reaction."
+      },
+      {
+        "example": "3. How many grams of oxygen are required to produce 10 g of magnesium oxide?",
+        "explanation": "Use the oxygen-to-magnesium-oxide mass ratio from the balanced equation."
+      },
+      {
+        "example": "Ammonia particle-count calculation: How many NH₃ molecules can form from 5 N₂ molecules?",
+        "explanation": "The coefficients in a balanced equation represent relative numbers of particles as well as mole ratios."
+      },
+      {
+        "example": "Practice: (a) How many moles of O₂ are required to produce 6 moles of H₂O? (b) What volume of NH₃ is formed from 4 L of N₂ at STP?",
+        "explanation": "The gas-volume relationship applies when gases are compared at the same temperature and pressure."
+      }
+    ],
+    "summary": "Stoichiometry is the branch of chemistry concerned with calculating the amounts of reactants and products using a balanced chemical equation. For example, in 2Mg(s) + O₂(g) → 2MgO(s), 2 moles of Mg atoms react with 1 mole of O₂ molecules to produce 2 moles of MgO. This corresponds to 48 g Mg + 32 g O₂ → 80 g MgO. In terms of particles, 2 × 6.023 × 10²³ Mg atoms react with 6.023 × 10²³ O₂ molecules to form 2 × 6.023 × 10²³ MgO formula units. When gaseous reactants and products are measured under the standard conditions used in this textbook, 1 mole of gas occupies 22.4 L."
+  },
+  "content_bn": {
+    "sections": [
+      {
+        "heading": "৬.৩.২ মোল ও রাসায়নিক সমীকরণ (স্টয়কিওমিতি)",
+        "paragraphs": [
+          "স্টয়কিওমিতি হলো রসায়নের সেই শাখা, যেখানে সমতাকৃত রাসায়নিক সমীকরণের সাহায্যে বিক্রিয়ক ও উৎপাদের পরিমাণের হিসাব করা হয়। যেমন, 2Mg(s) + O₂(g) → 2MgO(s) সমীকরণ অনুযায়ী 2 মোল Mg পরমাণু 1 মোল O₂ অণুর সঙ্গে বিক্রিয়া করে 2 মোল MgO উৎপন্ন করে। ভরের হিসাবে, 48 g Mg + 32 g O₂ → 80 g MgO। কণার হিসাবে, 2 × 6.023 × 10²³টি Mg পরমাণু 6.023 × 10²³টি O₂ অণুর সঙ্গে বিক্রিয়া করে 2 × 6.023 × 10²³টি MgO সংকেত একক উৎপন্ন করে। এই পাঠ্যবইয়ে ব্যবহৃত প্রমাণ অবস্থায় 1 মোল গ্যাসের আয়তন 22.4 L।"
+        ],
+        "worked_problems": [
+          {
+            "problem": "১. 5 g ম্যাগনেসিয়াম সম্পূর্ণভাবে বিক্রিয়া করে ম্যাগনেসিয়াম অক্সাইড তৈরি করতে কত গ্রাম অক্সিজেন প্রয়োজন?",
+            "given": "2Mg + O₂ → 2MgO; 48 g Mg-এর সঙ্গে 32 g O₂ বিক্রিয়া করে।",
+            "formula": "প্রয়োজনীয় O₂-এর ভর = (O₂-এর ভর / Mg-এর ভর) × প্রদত্ত Mg-এর ভর",
+            "steps": [
+              "48 g Mg-এর সঙ্গে 32 g O₂ বিক্রিয়া করে।",
+              "সুতরাং, 5 g Mg-এর সঙ্গে (32 × 5) / 48 = 3.33 g O₂ বিক্রিয়া করবে।"
+            ],
+            "answer": "3.33 g O₂",
+            "explanation": "সমতাকৃত সমীকরণ থেকে পাওয়া ভরের অনুপাত ব্যবহার করতে হবে।"
+          },
+          {
+            "problem": "২. 2 g ম্যাগনেসিয়ামের সঙ্গে প্রয়োজনীয় পরিমাণ অক্সিজেন বিক্রিয়া করালে কত গ্রাম ম্যাগনেসিয়াম অক্সাইড উৎপন্ন হবে?",
+            "given": "2Mg + O₂ → 2MgO; 48 g Mg থেকে 80 g MgO উৎপন্ন হয়।",
+            "formula": "MgO-এর ভর = (MgO-এর ভর / Mg-এর ভর) × প্রদত্ত Mg-এর ভর",
+            "steps": [
+              "48 g Mg থেকে 80 g MgO উৎপন্ন হয়।",
+              "সুতরাং, 2 g Mg থেকে (80 × 2) / 48 = 3.33 g MgO উৎপন্ন হবে।"
+            ],
+            "answer": "3.33 g MgO",
+            "explanation": "এখানে সম্পূর্ণ বিক্রিয়ার জন্য পর্যাপ্ত অক্সিজেন আছে বলে ধরা হয়েছে।"
+          },
+          {
+            "problem": "৩. 10 g ম্যাগনেসিয়াম অক্সাইড উৎপন্ন করতে কত গ্রাম অক্সিজেন প্রয়োজন?",
+            "given": "2Mg + O₂ → 2MgO; 32 g O₂ থেকে 80 g MgO উৎপন্ন হয়।",
+            "formula": "প্রয়োজনীয় O₂-এর ভর = (O₂-এর ভর / MgO-এর ভর) × প্রদত্ত MgO-এর ভর",
+            "steps": [
+              "80 g MgO উৎপন্ন করতে 32 g O₂ প্রয়োজন।",
+              "সুতরাং, 10 g MgO উৎপন্ন করতে (32 × 10) / 80 = 4 g O₂ প্রয়োজন।"
+            ],
+            "answer": "4 g O₂",
+            "explanation": "সমতাকৃত সমীকরণ থেকে পাওয়া অক্সিজেন ও ম্যাগনেসিয়াম অক্সাইডের ভরের অনুপাত ব্যবহার করতে হবে।"
+          },
+          {
+            "problem": "অ্যামোনিয়ার অণু গণনা: ৫টি N₂ অণু থেকে কতটি NH₃ অণু উৎপন্ন হতে পারে?",
+            "given": "N₂ + 3H₂ → 2NH₃",
+            "formula": "সমতাকৃত রাসায়নিক সমীকরণের অণু অনুপাত",
+            "steps": [
+              "সমতাকৃত সমীকরণ অনুযায়ী পর্যাপ্ত H₂ থাকলে ১টি N₂ অণু থেকে ২টি NH₃ অণু উৎপন্ন হয়।",
+              "অতএব, ৫টি N₂ অণু থেকে ৫ × ২ = ১০টি NH₃ অণু উৎপন্ন হবে।"
+            ],
+            "answer": "১০টি NH₃ অণু।",
+            "explanation": "সমতাকৃত রাসায়নিক সমীকরণের সহগ কণার আপেক্ষিক সংখ্যা এবং মোল অনুপাত প্রকাশ করে।"
+          },
+          {
+            "problem": "নিজে কর: (ক) ৬ মোল H₂O উৎপন্ন করতে কত মোল O₂ প্রয়োজন? (খ) প্রমাণ অবস্থায় ৪ L N₂ থেকে কত L NH₃ উৎপন্ন হবে?",
+            "given": "2H₂ + O₂ → 2H₂O; N₂(g) + 3H₂(g) → 2NH₃(g)",
+            "formula": "সমতাকৃত সমীকরণের মোল অনুপাত এবং একই তাপমাত্রা ও চাপে গ্যাসের আয়তন অনুপাত।",
+            "steps": [
+              "(ক) ২ mol H₂O উৎপন্ন করতে ১ mol O₂ লাগে। তাই ৬ mol H₂O উৎপন্ন করতে ৬ ÷ ২ = ৩ mol O₂ প্রয়োজন।",
+              "(খ) একই তাপমাত্রা ও চাপে ১ আয়তন N₂ থেকে ২ আয়তন NH₃ উৎপন্ন হয়। তাই পর্যাপ্ত H₂ থাকলে প্রমাণ অবস্থায় ৪ L N₂ থেকে ৮ L NH₃ উৎপন্ন হবে।"
+            ],
+            "answer": "(ক) ৩ mol O₂; (খ) ৮ L NH₃।",
+            "explanation": "গ্যাসের আয়তনের অনুপাত একই তাপমাত্রা ও চাপে প্রযোজ্য।"
+          }
+        ],
+        "id": "stoichiometry"
+      }
+    ],
+    "definition": "স্টয়কিওমিতি হলো রসায়নের সেই শাখা, যেখানে সমতাকৃত রাসায়নিক সমীকরণের সাহায্যে বিক্রিয়ক ও উৎপাদের পরিমাণের হিসাব করা হয়। যেমন, 2Mg(s) + O₂(g) → 2MgO(s) সমীকরণ অনুযায়ী 2 মোল Mg পরমাণু 1 মোল O₂ অণুর সঙ্গে বিক্রিয়া করে 2 মোল MgO উৎপন্ন করে। ভরের হিসাবে, 48 g Mg + 32 g O₂ → 80 g MgO। কণার হিসাবে, 2 × 6.023 × 10²³টি Mg পরমাণু 6.023 × 10²³টি O₂ অণুর সঙ্গে বিক্রিয়া করে 2 × 6.023 × 10²³টি MgO সংকেত একক উৎপন্ন করে। এই পাঠ্যবইয়ে ব্যবহৃত প্রমাণ অবস্থায় 1 মোল গ্যাসের আয়তন 22.4 L।",
+    "explanation": [
+      "স্টয়কিওমিতি হলো রসায়নের সেই শাখা, যেখানে সমতাকৃত রাসায়নিক সমীকরণের সাহায্যে বিক্রিয়ক ও উৎপাদের পরিমাণের হিসাব করা হয়। যেমন, 2Mg(s) + O₂(g) → 2MgO(s) সমীকরণ অনুযায়ী 2 মোল Mg পরমাণু 1 মোল O₂ অণুর সঙ্গে বিক্রিয়া করে 2 মোল MgO উৎপন্ন করে। ভরের হিসাবে, 48 g Mg + 32 g O₂ → 80 g MgO। কণার হিসাবে, 2 × 6.023 × 10²³টি Mg পরমাণু 6.023 × 10²³টি O₂ অণুর সঙ্গে বিক্রিয়া করে 2 × 6.023 × 10²³টি MgO সংকেত একক উৎপন্ন করে। এই পাঠ্যবইয়ে ব্যবহৃত প্রমাণ অবস্থায় 1 মোল গ্যাসের আয়তন 22.4 L।"
+    ],
+    "examples": [
+      {
+        "example": "১. 5 g ম্যাগনেসিয়াম সম্পূর্ণভাবে বিক্রিয়া করে ম্যাগনেসিয়াম অক্সাইড তৈরি করতে কত গ্রাম অক্সিজেন প্রয়োজন?",
+        "explanation": "সমতাকৃত সমীকরণ থেকে পাওয়া ভরের অনুপাত ব্যবহার করতে হবে।"
+      },
+      {
+        "example": "২. 2 g ম্যাগনেসিয়ামের সঙ্গে প্রয়োজনীয় পরিমাণ অক্সিজেন বিক্রিয়া করালে কত গ্রাম ম্যাগনেসিয়াম অক্সাইড উৎপন্ন হবে?",
+        "explanation": "এখানে সম্পূর্ণ বিক্রিয়ার জন্য পর্যাপ্ত অক্সিজেন আছে বলে ধরা হয়েছে।"
+      },
+      {
+        "example": "৩. 10 g ম্যাগনেসিয়াম অক্সাইড উৎপন্ন করতে কত গ্রাম অক্সিজেন প্রয়োজন?",
+        "explanation": "সমতাকৃত সমীকরণ থেকে পাওয়া অক্সিজেন ও ম্যাগনেসিয়াম অক্সাইডের ভরের অনুপাত ব্যবহার করতে হবে।"
+      },
+      {
+        "example": "অ্যামোনিয়ার অণু গণনা: ৫টি N₂ অণু থেকে কতটি NH₃ অণু উৎপন্ন হতে পারে?",
+        "explanation": "সমতাকৃত রাসায়নিক সমীকরণের সহগ কণার আপেক্ষিক সংখ্যা এবং মোল অনুপাত প্রকাশ করে।"
+      },
+      {
+        "example": "নিজে কর: (ক) ৬ মোল H₂O উৎপন্ন করতে কত মোল O₂ প্রয়োজন? (খ) প্রমাণ অবস্থায় ৪ L N₂ থেকে কত L NH₃ উৎপন্ন হবে?",
+        "explanation": "গ্যাসের আয়তনের অনুপাত একই তাপমাত্রা ও চাপে প্রযোজ্য।"
+      }
+    ],
+    "summary": "স্টয়কিওমিতি হলো রসায়নের সেই শাখা, যেখানে সমতাকৃত রাসায়নিক সমীকরণের সাহায্যে বিক্রিয়ক ও উৎপাদের পরিমাণের হিসাব করা হয়। যেমন, 2Mg(s) + O₂(g) → 2MgO(s) সমীকরণ অনুযায়ী 2 মোল Mg পরমাণু 1 মোল O₂ অণুর সঙ্গে বিক্রিয়া করে 2 মোল MgO উৎপন্ন করে। ভরের হিসাবে, 48 g Mg + 32 g O₂ → 80 g MgO। কণার হিসাবে, 2 × 6.023 × 10²³টি Mg পরমাণু 6.023 × 10²³টি O₂ অণুর সঙ্গে বিক্রিয়া করে 2 × 6.023 × 10²³টি MgO সংকেত একক উৎপন্ন করে। এই পাঠ্যবইয়ে ব্যবহৃত প্রমাণ অবস্থায় 1 মোল গ্যাসের আয়তন 22.4 L।"
+  },
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    }
+  ]
+}

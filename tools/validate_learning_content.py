@@ -327,6 +327,7 @@ def validate_topics(records, concept_ids, chapter_ids, content_ids, source_ids):
         "question_ids",
         "assessment_ids",
         "knowledge_connection_ids",
+        "parent_topic_id",
     }
 
     for identifier, record in records.items():
@@ -370,7 +371,7 @@ def validate_topics(records, concept_ids, chapter_ids, content_ids, source_ids):
                 if nonempty(content_id) and content_id not in content_ids:
                     error(location, f"Unknown learning_content_id: {content_id}")
 
-        for field in sorted(optional):
+        for field in sorted(optional - {"parent_topic_id"}):
             if field not in record:
                 continue
 
@@ -388,6 +389,50 @@ def validate_topics(records, concept_ids, chapter_ids, content_ids, source_ids):
             record.get("source_references"),
             source_ids,
         )
+
+    # Validate optional parent-child topic relationships.
+    for identifier, record in records.items():
+        if "parent_topic_id" not in record:
+            continue
+
+        parent_id = record.get("parent_topic_id")
+        location = f"Topic {identifier}"
+
+        if not nonempty(parent_id):
+            error(location, "parent_topic_id must be a non-empty string.")
+        elif parent_id == identifier:
+            error(location, "A topic cannot be its own parent.")
+        elif parent_id not in records:
+            error(location, f"Unknown parent_topic_id: {parent_id!r}")
+        elif records[parent_id].get("chapter_id") != record.get("chapter_id"):
+            error(location, "Parent topic must belong to the same chapter.")
+
+    # Detect cycles in the parent-topic graph.
+    reported_cycles = set()
+    for start_id in records:
+        path = []
+        positions = {}
+        current_id = start_id
+
+        while current_id in records:
+            if current_id in positions:
+                cycle = frozenset(path[positions[current_id]:])
+                if cycle not in reported_cycles:
+                    error(
+                        f"Topic {start_id}",
+                        "Topic parent relationships must not contain cycles.",
+                    )
+                    reported_cycles.add(cycle)
+                break
+
+            positions[current_id] = len(path)
+            path.append(current_id)
+
+            parent_id = records[current_id].get("parent_topic_id")
+            if not nonempty(parent_id):
+                break
+            current_id = parent_id
+
 
 def validate_bilingual_text(location, value, field):
     field_location = f"{location}.{field}"

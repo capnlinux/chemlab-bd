@@ -6,12 +6,12 @@
   ],
   "question_type": "short_answer",
   "question_text": {
-    "en": "Why is the relative mass of an electron considered zero?",
-    "bn": "ইলেকট্রনের আপেক্ষিক ভর শূন্য ধরা হয় কেন?"
+    "en": "Why is the relative mass of an electron considered zero? Explain.",
+    "bn": "ইলেকট্রনের আপেক্ষিক ভরকে শূন্য ধরা হয় কেন? ব্যাখ্যা করো।"
   },
   "explanation": {
-    "en": "The electron's mass is not actually zero. Its mass is much smaller than the mass of a proton or neutron (about 1/1836 of a proton), so at this introductory level its relative mass is approximated as zero when calculating mass number.",
-    "bn": "ইলেকট্রনের ভর প্রকৃতপক্ষে শূন্য নয়। প্রোটন বা নিউট্রনের ভরের তুলনায় এর ভর অনেক কম (প্রোটনের প্রায় ১/১৮৩৬ অংশ)। তাই এই স্তরের গণনায় ভরসংখ্যা নির্ণয়ের সময় ইলেকট্রনের আপেক্ষিক ভরকে আনুমানিক শূন্য ধরা হয়।"
+    "en": "The textbook's zero is an approximation for relative mass, not a statement that an electron has no physical mass.",
+    "bn": "পাঠ্যবইয়ে শূন্য বলা হয়েছে আপেক্ষিক ভরের আনুমানিক হিসাবের জন্য; এর অর্থ ইলেকট্রনের প্রকৃত ভর নেই—এমন নয়।"
   },
   "difficulty": "easy",
   "question_origin": "textbook",
@@ -19,19 +19,19 @@
     {
       "source_id": "src-nctb-ssc-chemistry-2026-english",
       "reference_role": "primary_curriculum_source",
-      "printed_page": 57
+      "printed_page": 58
     },
     {
       "source_id": "src-nctb-ssc-chemistry-2026-bengali",
       "reference_role": "primary_curriculum_source",
-      "printed_page": 57
+      "printed_page": 58
     }
   ],
   "verification_status": "source_identified",
   "publication_status": "draft",
   "model_answer": {
-    "en": "Electron mass is approximately 1/1836 of proton mass, so its relative mass is treated as approximately zero in this context—not literally zero.",
-    "bn": "ইলেকট্রনের ভর প্রোটনের ভরের প্রায় ১/১৮৩৬ অংশ। তাই এই প্রসঙ্গে এর আপেক্ষিক ভরকে আনুমানিক শূন্য ধরা হয়; প্রকৃতপক্ষে শূন্য নয়।"
+    "en": "An electron's mass is much smaller than the mass of a proton or neutron—approximately 1/1836 of a proton's mass. In introductory relative-mass calculations it is therefore treated as approximately zero. Its actual mass is not zero.",
+    "bn": "ইলেকট্রনের ভর প্রোটন বা নিউট্রনের ভরের তুলনায় অনেক কম—প্রোটনের ভরের প্রায় ১/১৮৩৬। তাই প্রাথমিক আপেক্ষিক ভরের হিসাবের সুবিধার্থে একে প্রায় শূন্য ধরা হয়। তবে ইলেকট্রনের প্রকৃত ভর শূন্য নয়।"
   },
   "suggested_marks": 2
 }

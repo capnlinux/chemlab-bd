@@ -6,6 +6,7 @@ import ChemicalBondDiagram from './ChemicalBondDiagram'
 import StatesOfMatterDiagram from './StatesOfMatterDiagram'
 import AtomicAndPeriodicDiagram from './AtomicAndPeriodicDiagram'
 import MoleCalculationDiagram from './MoleCalculationDiagram'
+import WorkedProblems from './WorkedProblems'
 import {
   getElementById,
   profiles,
@@ -248,7 +249,14 @@ function LessonTables({ tables, language, onElementSelect }) {
 }
 
 
-function ChapterLesson({ records = [], chapter, language = 'en', onBack }) {
+function ChapterLesson({
+  records = [],
+  chapter,
+  language = 'en',
+  onBack,
+  onPreviousTopic,
+  onNextTopic,
+}) {
   const isBangla = language === 'bn'
   const [selectedUnitId, setSelectedUnitId] = useState(null)
   const [selectedElementId, setSelectedElementId] = useState(null)
@@ -266,9 +274,11 @@ function ChapterLesson({ records = [], chapter, language = 'en', onBack }) {
         keyTerms: 'গুরুত্বপূর্ণ পরিভাষা',
         examples: 'উদাহরণ',
         summary: 'মূল কথা',
-        previous: '← আগের বিষয়',
-        next: 'পরের বিষয় →',
-        progress: 'বিষয়',
+        previous: '← আগের অংশ',
+        next: 'পরের অংশ →',
+        progress: 'অংশ',
+        previousTopic: '← আগের বিষয়',
+        nextTopic: 'পরের বিষয় →',
         draft: 'এটি সম্পূরক শিক্ষাসামগ্রীর খসড়া। বিষয়বস্তুটি এখনো চূড়ান্তভাবে যাচাই করা হয়নি এবং এটি NCTB-এর আনুষ্ঠানিক শিক্ষাসামগ্রী নয়।',
         hero: 'রসায়নের জগৎ অন্বেষণ করো',
         explore: 'এই অধ্যায়ের বিষয়গুলো',
@@ -286,9 +296,11 @@ function ChapterLesson({ records = [], chapter, language = 'en', onBack }) {
         keyTerms: 'Key terms',
         examples: 'Examples',
         summary: 'Key takeaways',
-        previous: '← Previous topic',
-        next: 'Next topic →',
-        progress: 'Topic',
+        previous: '← Previous section',
+        next: 'Next section →',
+        progress: 'Section',
+        previousTopic: '← Previous topic',
+        nextTopic: 'Next topic →',
         draft: 'This is draft supplementary learning content. It has not yet completed final verification and is not official NCTB material.',
         hero: 'Explore the world of chemistry',
         explore: 'Topics in this chapter',
@@ -307,7 +319,8 @@ function ChapterLesson({ records = [], chapter, language = 'en', onBack }) {
     if (sections.length) {
       return sections.map((section, index) => ({
         id: `${record.contentId}-${section.id || index}`,
-        title: section.title,
+        title: section.title || section.heading ||
+          (isBangla ? record.titleBn : record.titleEn),
         section,
         record,
         content,
@@ -361,6 +374,8 @@ function ChapterLesson({ records = [], chapter, language = 'en', onBack }) {
           language={language}
           onElementSelect={setSelectedElementId}
         />
+
+        <WorkedProblems problems={section.worked_problems} language={language} />
 
         {section.visual_type !== 'research-process' &&
           section.bullet_points?.length > 0 && (
@@ -595,7 +610,7 @@ function ChapterLesson({ records = [], chapter, language = 'en', onBack }) {
                     )}
                 </section>
 
-                <nav className="chapter-topic-navigation" aria-label="Topic navigation">
+                <nav className="chapter-topic-navigation" aria-label="Section navigation">
                   <button
                     type="button"
                     disabled={selectedIndex === 0}
@@ -637,6 +652,27 @@ function ChapterLesson({ records = [], chapter, language = 'en', onBack }) {
           <p>{labels.draft}</p>
         </aside>
       </article>
+
+      <nav
+        className="chapter-topic-navigation chapter-curriculum-topic-navigation"
+        aria-label={isBangla ? 'বিষয় নেভিগেশন' : 'Curriculum topic navigation'}
+      >
+        <button
+          type="button"
+          disabled={!onPreviousTopic}
+          onClick={onPreviousTopic || undefined}
+        >
+          {labels.previousTopic}
+        </button>
+
+        <button
+          type="button"
+          disabled={!onNextTopic}
+          onClick={onNextTopic || undefined}
+        >
+          {labels.nextTopic}
+        </button>
+      </nav>
 
       {selectedElement && (
         <div

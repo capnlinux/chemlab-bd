@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-mole-6-2-2-molecular-formula-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-006",
+  "concept_id": "concept-mole-6-2-2-molecular-formula-001",
+  "title_en": "6.2.2 Determining the Molecular Formula of a Compound from Percent Composition",
+  "title_bn": "৬.২.২ শতকরা সংযুতি থেকে আণবিক সংকেত নির্ণয়",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "6.2.2 Determining the Molecular Formula of a Compound from Percent Composition",
+    "৬.২.২ শতকরা সংযুতি থেকে আণবিক সংকেত নির্ণয়"
+  ],
+  "prerequisites": [],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-mole-6-2-2-molecular-formula-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": [],
+  "parent_topic_id": "topic-mole-6-2-percentage-composition-001"
+}

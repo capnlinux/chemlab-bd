@@ -1,0 +1,89 @@
+{
+  "content_id": "content-mole-experiments-001",
+  "title_en": "Experiments: Standard Solution & Lattice Water",
+  "title_bn": "ব্যবহারিক পরীক্ষণ: প্রমাণ দ্রবণ ও কেলাস পানি",
+  "content_en": {
+    "sections": [
+      {
+        "heading": "Experiments (0.1 M Na₂CO₃ Standard Solution & Lattice Water of CuSO₄·5H₂O)",
+        "paragraphs": [
+          "Experiment 2 — Percentage of Lattice Water in Blue Vitriol (CuSO₄·5H₂O): Blue vitriol contains 5 molecules of water of crystallization per formula unit. Weigh an empty porcelain bowl (a g), add blue vitriol and reweigh (b g, so hydrate mass = b − a g), then heat gently on a tripod stand until the blue crystals turn completely white (anhydrous CuSO₄). Cool in a desiccator so it does not reabsorb moisture and weigh quickly (c g). Vaporized water = (b − c) g, so % lattice water = [(b − c) / (b − a)] × 100% (theoretical = 90/249.5 × 100% = 36.07%)."
+        ],
+        "worked_problems": [
+          {
+            "problem": "2. Lab Practicals: (a) Mass of Na₂CO₃ needed for 250 mL 0.1 M solution; (b) Water of crystallization formula in CuSO₄·5H₂O.",
+            "given": "M(Na₂CO₃) = 106; Crucible = a g, Crucible + CuSO₄·5H₂O = b g, After heating = c g",
+            "formula": "w = (S × V × M) / 1000  and  % H₂O = [(b − c) / (b − a)] × 100%",
+            "steps": [
+              "(a) w = (0.1 × 250 × 106) / 1000 = 2.65 g anhydrous Na₂CO₃ dissolved up to the 250 mL mark.",
+              "(b) Mass of hydrated salt = (b − a) g; Mass of water driven off = (b − c) g → % H₂O = [(b − c) / (b − a)] × 100% (theoretical = 36.07%)."
+            ],
+            "answer": "(a) 2.65 g Na₂CO₃; (b) % H₂O = [(b − c)/(b − a)] × 100% (36.07% theoretical)",
+            "explanation": "Heating blue CuSO₄·5H₂O drives off 5 molecules of water of crystallization, turning it into white anhydrous CuSO₄."
+          }
+        ]
+      }
+    ],
+    "definition": "The percentage of water of crystallization expresses the mass of water in a hydrated salt as a percentage of the hydrate's total mass.",
+    "explanation": [
+      "Experiment 2 — Percentage of Lattice Water in Blue Vitriol (CuSO₄·5H₂O): Blue vitriol contains 5 molecules of water of crystallization per formula unit. Weigh an empty porcelain bowl (a g), add blue vitriol and reweigh (b g, so hydrate mass = b − a g), then heat gently on a tripod stand until the blue crystals turn completely white (anhydrous CuSO₄). Cool in a desiccator so it does not reabsorb moisture and weigh quickly (c g). Vaporized water = (b − c) g, so % lattice water = [(b − c) / (b − a)] × 100% (theoretical = 90/249.5 × 100% = 36.07%)."
+    ],
+    "examples": [
+      {
+        "example": "2. Lab Practicals: (a) Mass of Na₂CO₃ needed for 250 mL 0.1 M solution; (b) Water of crystallization formula in CuSO₄·5H₂O.",
+        "explanation": "Heating blue CuSO₄·5H₂O drives off 5 molecules of water of crystallization, turning it into white anhydrous CuSO₄."
+      }
+    ],
+    "summary": "Experiment 2 — Percentage of Lattice Water in Blue Vitriol (CuSO₄·5H₂O): Blue vitriol contains 5 molecules of water of crystallization per formula unit. Weigh an empty porcelain bowl (a g), add blue vitriol and reweigh (b g, so hydrate mass = b − a g), then heat gently on a tripod stand until the blue crystals turn completely white (anhydrous CuSO₄). Cool in a desiccator so it does not reabsorb moisture and weigh quickly (c g). Vaporized water = (b − c) g, so % lattice water = [(b − c) / (b − a)] × 100% (theoretical = 90/249.5 × 100% = 36.07%)."
+  },
+  "content_bn": {
+    "sections": [
+      {
+        "heading": "ব্যবহারিক পরীক্ষণ (0.1 M Na₂CO₃ দ্রবণ ও CuSO₄·5H₂O-এর কেলাস পানি)",
+        "paragraphs": [
+          "ব্যবহারিক পরীক্ষা ২ — তুঁতের (CuSO₄·5H₂O) কেলাস পানির শতকরা পরিমাণ নির্ণয়: নীল বর্ণের তুঁতেতে ৫ অণু কেলাস পানি থাকে। খালি চীনামাটির বাটির ভর (a g) এবং তুঁতেসহ বাটির ভর (b g) নিয়ে ধীরে ধীরে তাপ দিলে কেলাস পানি বাষ্পীভূত হয়ে সাদা অনার্দ্র CuSO₄-এ পরিণত হয়। ডেসিকেটরে ঠান্ডা করে দ্রুত ভর (c g) নিলে অপসারিত পানি = (b − c) g এবং কেলাস পানির শতকরা পরিমাণ = [(b − c) / (b − a)] × 100% (তাত্ত্বিক মান = 36.07%)।"
+        ],
+        "worked_problems": [
+          {
+            "problem": "২. ব্যবহারিক পরীক্ষা: (ক) 250 mL 0.1 M Na₂CO₃ প্রস্তুতি; (খ) তুঁতের (CuSO₄·5H₂O) কেলাস পানি নির্ণয়।",
+            "given": "M(Na₂CO₃) = 106; খালি ক্রুসিবল = a g, তুঁতেসহ = b g, তাপের পর = c g",
+            "formula": "w = (S × V × M) / 1000 এবং % পানি = [(b − c) / (b − a)] × 100%",
+            "steps": [
+              "(ক) w = (0.1 × 250 × 106) / 1000 = 2.65 g অনার্দ্র Na₂CO₃ মেপে 250 mL আয়তনিক ফ্লাস্কে দ্রবণ তৈরি করতে হয়।",
+              "(খ) কেলাস পানির শতকরা পরিমাণ = [(b − c) / (b − a)] × 100% (তাত্ত্বিক মান = 36.07%)।"
+            ],
+            "answer": "(ক) 2.65 g Na₂CO₃; (খ) % পানি = [(b − c)/(b − a)] × 100%",
+            "explanation": "নীল বর্ণের তুঁতেকে উত্তপ্ত করলে ৫ অণু কেলাস পানি অপসারিত হয়ে সাদা অনার্দ্র CuSO₄ উৎপন্ন হয়।"
+          }
+        ]
+      }
+    ],
+    "definition": "কেলাস পানির শতকরা পরিমাণ হলো হাইড্রেটেড লবণের মোট ভরের তুলনায় এতে থাকা কেলাস পানির ভরের শতকরা অনুপাত।",
+    "explanation": [
+      "ব্যবহারিক পরীক্ষা ২ — তুঁতের (CuSO₄·5H₂O) কেলাস পানির শতকরা পরিমাণ নির্ণয়: নীল বর্ণের তুঁতেতে ৫ অণু কেলাস পানি থাকে। খালি চীনামাটির বাটির ভর (a g) এবং তুঁতেসহ বাটির ভর (b g) নিয়ে ধীরে ধীরে তাপ দিলে কেলাস পানি বাষ্পীভূত হয়ে সাদা অনার্দ্র CuSO₄-এ পরিণত হয়। ডেসিকেটরে ঠান্ডা করে দ্রুত ভর (c g) নিলে অপসারিত পানি = (b − c) g এবং কেলাস পানির শতকরা পরিমাণ = [(b − c) / (b − a)] × 100% (তাত্ত্বিক মান = 36.07%)।"
+    ],
+    "examples": [
+      {
+        "example": "২. ব্যবহারিক পরীক্ষা: (ক) 250 mL 0.1 M Na₂CO₃ প্রস্তুতি; (খ) তুঁতের (CuSO₄·5H₂O) কেলাস পানি নির্ণয়।",
+        "explanation": "নীল বর্ণের তুঁতেকে উত্তপ্ত করলে ৫ অণু কেলাস পানি অপসারিত হয়ে সাদা অনার্দ্র CuSO₄ উৎপন্ন হয়।"
+      }
+    ],
+    "summary": "ব্যবহারিক পরীক্ষা ২ — তুঁতের (CuSO₄·5H₂O) কেলাস পানির শতকরা পরিমাণ নির্ণয়: নীল বর্ণের তুঁতেতে ৫ অণু কেলাস পানি থাকে। খালি চীনামাটির বাটির ভর (a g) এবং তুঁতেসহ বাটির ভর (b g) নিয়ে ধীরে ধীরে তাপ দিলে কেলাস পানি বাষ্পীভূত হয়ে সাদা অনার্দ্র CuSO₄-এ পরিণত হয়। ডেসিকেটরে ঠান্ডা করে দ্রুত ভর (c g) নিলে অপসারিত পানি = (b − c) g এবং কেলাস পানির শতকরা পরিমাণ = [(b − c) / (b − a)] × 100% (তাত্ত্বিক মান = 36.07%)।"
+  },
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    }
+  ]
+}

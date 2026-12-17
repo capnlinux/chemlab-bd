@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-mole-6-1-2-mole-molecular-formula-001-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-006",
+  "concept_id": "concept-mole-6-1-2-mole-molecular-formula-001",
+  "title_en": "6.1.2 Mole and Molecular Formula",
+  "title_bn": "৬.১.২ মোল ও আণবিক সংকেত",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "6.1.2 Mole and Molecular Formula",
+    "৬.১.২ মোল ও আণবিক সংকেত"
+  ],
+  "prerequisites": [],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-mole-6-1-2-mole-molecular-formula-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": [],
+  "parent_topic_id": "topic-mole-6-1-mole-001-bengali"
+}

@@ -1,0 +1,75 @@
+{
+  "content_id": "content-mole-6-5-percentage-yield-001",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "title_en": "6.5 Calculation of the Percentage of Yield",
+  "title_bn": "৬.৫ উৎপাদের শতকরা পরিমাণ হিসাব",
+  "content_en": {
+    "definition": "Percentage of yield = (Amount of product obtained from reaction × 100) / Calculated amount of product from reaction.",
+    "explanation": [
+      "Reactants are not always 100% pure. The purest chemical substances/reagents—99% pure—are called Analar or Analar grade substances. Impurities are purified by crystallization, distillation, fractional distillation, chromatography, etc.",
+      "When reactants are not 100% pure or purification is incomplete, actual yield is less than the amount calculated from the limiting reactant."
+    ],
+    "examples": [
+      {
+        "example": "2 g Mg yields 3.25 g MgO (theoretical from 48 g Mg → 80 g MgO is 3.33 g) → (3.25 × 100)/3.33 = 97.6%",
+        "explanation": "Divide actual product obtained by calculated product and multiply by 100."
+      }
+    ],
+    "summary": "Analar grade reagents are 99% pure; impurities or incomplete purification can lower actual yield below the calculated amount. Percentage of yield = (Obtained × 100) / Calculated.",
+    "sections": [
+      {
+        "id": "percentage-yield",
+        "title": "6.5 Calculation of the Percentage of Yield",
+        "paragraphs": [
+          "The reactants used in chemical reactions are not always found as 100% pure. The purest chemical substances/reagents—99% pure—are called Analar or Analar grade substances. Impure substances are purified through crystallization, distillation, fractional distillation, chromatography, etc.",
+          "Many times purification fails to yield 100% pure products, or reactants are not 100% pure, so actual yield is less than calculated from the limiting reactant. Percentage of yield = (Amount of product obtained from reaction × 100) / Calculated amount of product from reaction."
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": []
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "উৎপাদের শতকরা পরিমাণ = (বিক্রিয়া হওয়ার পরে প্রাপ্ত প্রকৃত উৎপাদের পরিমাণ × ১০০) / রাসায়নিক বিক্রিয়ায় সমীকরণ থেকে হিসাবকৃত উৎপাদের পরিমাণ।",
+    "explanation": [
+      "বিক্রিয়ক সবসময় ১০০% বিশুদ্ধ হয় না; ৯৯% বিশুদ্ধ পদার্থকে অ্যানালার বা অ্যানালার গ্রেড পদার্থ বলে। কেলাসন, পাতন, আংশিক পাতন, ক্রোমাটোগ্রাফি ইত্যাদি দিয়ে বিশুদ্ধ করা হয়।",
+      "বিক্রিয়ক ১০০% বিশুদ্ধ না হলে বা বিশুদ্ধকরণ অসম্পূর্ণ থাকলে লিমিটিং বিক্রিয়ক থেকে হিসাবকৃত পরিমাণের চেয়ে কম উৎপাদ পাওয়া যায়।"
+    ],
+    "examples": [
+      {
+        "example": "২ g Mg থেকে ৩.২৫ g MgO পাওয়া গেলে (হিসাবকৃত ৩.৩৩ g) → (৩.২৫ × ১০০)/৩.৩৩ = ৯৭.৬%",
+        "explanation": "প্রাপ্ত প্রকৃত পরিমাণকে হিসাবকৃত পরিমাণ দিয়ে ভাগ করে ১০০ দিয়ে গুণ করলে শতকরা পরিমাণ পাওয়া যায়।"
+      }
+    ],
+    "summary": "অ্যানালার গ্রেড পদার্থ ৯৯% বিশুদ্ধ; বিশুদ্ধতার ঘাটতিতে প্রকৃত উৎপাদ কম হতে পারে। শতকরা পরিমাণ = (প্রাপ্ত পরিমাণ × ১০০) / হিসাবকৃত পরিমাণ।",
+    "sections": [
+      {
+        "id": "percentage-yield-bn",
+        "title": "৬.৫ উৎপাদের শতকরা পরিমাণ হিসাব",
+        "paragraphs": [
+          "রাসায়নিক বিক্রিয়ায় ব্যবহৃত বিক্রিয়কগুলো সবসময় ১০০% বিশুদ্ধ হয় না। ৯৯% বিশুদ্ধ পদার্থকে অ্যানালার বা অ্যানালার গ্রেড পদার্থ বলে; কেলাসন, পাতন, আংশিক পাতন, ক্রোমাটোগ্রাফি ইত্যাদি প্রক্রিয়ায় বিশুদ্ধকরণ করা হয়।",
+          "বিক্রিয়ক ১০০% বিশুদ্ধ না হলে লিমিটিং বিক্রিয়ক থেকে হিসাবকৃত উৎপাদের চেয়ে কম উৎপাদ তৈরি হয়। শতকরা পরিমাণ = (বিক্রিয়া হওয়ার পরে প্রাপ্ত প্রকৃত উৎপাদের পরিমাণ × ১০০) / সমীকরণ থেকে হিসাবকৃত উৎপাদের পরিমাণ।"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": []
+      }
+    ]
+  },
+  "publication_status": "draft",
+  "verification_status": "source_identified",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6; independently written learning content."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6; independently written learning content."
+    }
+  ]
+}

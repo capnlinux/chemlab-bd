@@ -1,0 +1,101 @@
+{
+  "content_id": "content-mole-6-3-1-balancing-equations-001",
+  "title_en": "6.3.1 Balancing Chemical Equations",
+  "title_bn": "৬.৩.১ রাসায়নিক সমীকরণের সমতাকরণ",
+  "content_en": {
+    "sections": [
+      {
+        "heading": "6.3.1 Balancing Chemical Equations",
+        "paragraphs": [
+          "Chemical equations are balanced according to the law of conservation of mass. Therefore, the number of atoms of each element must be equal on the reactant and product sides. First, write the correct chemical formulae. Then place suitable whole-number coefficients before the formulae to balance the atoms. Change coefficients only; never change the subscripts within a chemical formula. After balancing, count the atoms of every element on both sides to verify the equation.",
+          "A useful balancing approach is to begin with the correct formulae of all reactants and products. Adjust their coefficients using suitable whole numbers until the number of atoms of each element is equal on both sides. When compound substances are present, balance their atoms first, followed by atoms of elements that occur independently. Finally, check every element on both sides.",
+          "After an equation has been balanced, it may also be written with an equals sign (=), as shown in the textbook. The reaction arrow (→) is used to indicate the direction from reactants to products."
+        ],
+        "worked_problems": [
+          {
+            "problem": "Balance the chemical equations: (a) Mg + HCl → MgCl₂ + H₂  (b) Na₂CO₃ + HCl → NaCl + H₂O + CO₂  (c) Al₂O₃ + HCl → AlCl₃ + H₂O",
+            "given": "Unbalanced equations with physical states",
+            "formula": "Total atoms of each element on reactant side = Total atoms on product side",
+            "steps": [
+              "(a) Balance chlorine and hydrogen by placing coefficient 2 before HCl: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g). Atom check: Mg = 1 on each side; H = 2 on each side; Cl = 2 on each side.",
+              "(b) Place coefficient 2 before NaCl to balance sodium, then coefficient 2 before HCl to balance chlorine and hydrogen: Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g). Atom check: Na = 2, C = 1, O = 3, H = 2 and Cl = 2 on each side.",
+              "(c) Place coefficient 2 before AlCl₃ to balance aluminium, 3 before H₂O to balance oxygen, and 6 before HCl to balance hydrogen and chlorine: Al₂O₃(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂O(l). Atom check: Al = 2, O = 3, H = 6 and Cl = 6 on each side."
+            ],
+            "answer": "(a) Mg + 2HCl → MgCl₂ + H₂; (b) Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂; (c) Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O",
+            "explanation": "The coefficients give the relative numbers of particles or moles in the reaction. Only coefficients may be changed during balancing; changing a formula subscript would represent a different substance."
+          }
+        ],
+        "id": "balancing-chemical-equations"
+      }
+    ],
+    "definition": "Chemical equations are balanced according to the law of conservation of mass. Therefore, the number of atoms of each element must be equal on the reactant and product sides. First, write the correct chemical formulae. Then place suitable whole-number coefficients before the formulae to balance the atoms. Change coefficients only; never change the subscripts within a chemical formula. After balancing, count the atoms of every element on both sides to verify the equation.",
+    "explanation": [
+      "Chemical equations are balanced according to the law of conservation of mass. Therefore, the number of atoms of each element must be equal on the reactant and product sides. First, write the correct chemical formulae. Then place suitable whole-number coefficients before the formulae to balance the atoms. Change coefficients only; never change the subscripts within a chemical formula. After balancing, count the atoms of every element on both sides to verify the equation.",
+      "A useful balancing approach is to begin with the correct formulae of all reactants and products. Adjust their coefficients using suitable whole numbers until the number of atoms of each element is equal on both sides. When compound substances are present, balance their atoms first, followed by atoms of elements that occur independently. Finally, check every element on both sides.",
+      "After an equation has been balanced, it may also be written with an equals sign (=), as shown in the textbook. The reaction arrow (→) is used to indicate the direction from reactants to products."
+    ],
+    "examples": [
+      {
+        "example": "Balance the chemical equations: (a) Mg + HCl → MgCl₂ + H₂  (b) Na₂CO₃ + HCl → NaCl + H₂O + CO₂  (c) Al₂O₃ + HCl → AlCl₃ + H₂O",
+        "explanation": "The coefficients give the relative numbers of particles or moles in the reaction. Only coefficients may be changed during balancing; changing a formula subscript would represent a different substance."
+      }
+    ],
+    "summary": "Chemical equations are balanced according to the law of conservation of mass. Therefore, the number of atoms of each element must be equal on the reactant and product sides. First, write the correct chemical formulae. Then place suitable whole-number coefficients before the formulae to balance the atoms. Change coefficients only; never change the subscripts within a chemical formula. After balancing, count the atoms of every element on both sides to verify the equation."
+  },
+  "content_bn": {
+    "sections": [
+      {
+        "heading": "৬.৩.১ রাসায়নিক সমীকরণের সমতাকরণ",
+        "paragraphs": [
+          "ভরের নিত্যতা সূত্র অনুযায়ী রাসায়নিক সমীকরণের বিক্রিয়ক ও উৎপাদ—উভয় পাশে প্রতিটি মৌলের পরমাণু সংখ্যা সমান থাকতে হবে। প্রথমে পদার্থগুলোর সঠিক রাসায়নিক সংকেত লিখতে হয়। এরপর সংকেতের আগে উপযুক্ত পূর্ণসংখ্যার সহগ বসিয়ে পরমাণু সংখ্যা সমান করতে হয়। সমতাকরণের সময় শুধু সহগ পরিবর্তন করা যায়; রাসায়নিক সংকেতের ভেতরের অধোলিখিত সংখ্যা পরিবর্তন করা যায় না। সমতাকরণ শেষে উভয় পাশের প্রতিটি মৌলের পরমাণু সংখ্যা গুনে সমীকরণটি যাচাই করতে হয়।",
+          "সমীকরণ সমতাকরণের একটি কার্যকর পদ্ধতি হলো প্রথমে সব বিক্রিয়ক ও উৎপাদের সঠিক রাসায়নিক সংকেত লেখা। এরপর উপযুক্ত পূর্ণসংখ্যার সহগ বসিয়ে উভয় পাশে প্রতিটি মৌলের পরমাণু সংখ্যা সমান করতে হয়। যৌগিক পদার্থের অণুতে থাকা মৌলগুলোর পরমাণু আগে সমতাকরণ করে পরে মৌলিক অবস্থায় থাকা মৌলগুলোর পরমাণু সমান করা যায়। সবশেষে উভয় পাশে প্রতিটি মৌলের পরমাণু সংখ্যা যাচাই করতে হয়।",
+          "সমীকরণ সমতাকরণ সম্পন্ন হলে পাঠ্যবইয়ের উদাহরণের মতো সমান চিহ্ন (=) দিয়েও লেখা যায়। বিক্রিয়ার দিক—বিক্রিয়ক থেকে উৎপাদের দিকে—বোঝাতে বিক্রিয়া তীরচিহ্ন (→) ব্যবহার করা হয়।"
+        ],
+        "worked_problems": [
+          {
+            "problem": "সমীকরণসমূহ সমতাকরণ কর: (ক) Mg + HCl → MgCl₂ + H₂  (খ) Na₂CO₃ + HCl → NaCl + H₂O + CO₂  (গ) Al₂O₃ + HCl → AlCl₃ + H₂O",
+            "given": "অসমতাকৃত রাসায়নিক সমীকরণসমূহ",
+            "formula": "বিক্রিয়কের মোট পরমাণু সংখ্যা = উৎপাদের মোট পরমাণু সংখ্যা",
+            "steps": [
+              "(ক) H ও Cl পরমাণু সমান করতে HCl-এর আগে 2 সহগ বসাই: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)। যাচাই: উভয় পাশে Mg = 1, H = 2 এবং Cl = 2টি পরমাণু।",
+              "(খ) Na সমান করতে NaCl-এর আগে 2 এবং Cl ও H সমান করতে HCl-এর আগে 2 সহগ বসাই: Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g)। যাচাই: উভয় পাশে Na = 2, C = 1, O = 3, H = 2 এবং Cl = 2টি পরমাণু।",
+              "(গ) Al সমান করতে AlCl₃-এর আগে 2, O সমান করতে H₂O-এর আগে 3 এবং H ও Cl সমান করতে HCl-এর আগে 6 সহগ বসাই: Al₂O₃(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂O(l)। যাচাই: উভয় পাশে Al = 2, O = 3, H = 6 এবং Cl = 6টি পরমাণু।"
+            ],
+            "answer": "(ক) Mg + 2HCl → MgCl₂ + H₂; (খ) Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂; (গ) Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O",
+            "explanation": "সমীকরণের সহগ বিক্রিয়ায় অংশগ্রহণকারী কণা বা মোলের আপেক্ষিক অনুপাত প্রকাশ করে। সমতাকরণের সময় শুধু সহগ পরিবর্তন করা যায়; সংকেতের অধোলিখিত সংখ্যা পরিবর্তন করলে পদার্থটির পরিচয় বদলে যায়।"
+          }
+        ],
+        "id": "balancing-chemical-equations"
+      }
+    ],
+    "definition": "ভরের নিত্যতা সূত্র অনুযায়ী রাসায়নিক সমীকরণের বিক্রিয়ক ও উৎপাদ—উভয় পাশে প্রতিটি মৌলের পরমাণু সংখ্যা সমান থাকতে হবে। প্রথমে পদার্থগুলোর সঠিক রাসায়নিক সংকেত লিখতে হয়। এরপর সংকেতের আগে উপযুক্ত পূর্ণসংখ্যার সহগ বসিয়ে পরমাণু সংখ্যা সমান করতে হয়। সমতাকরণের সময় শুধু সহগ পরিবর্তন করা যায়; রাসায়নিক সংকেতের ভেতরের অধোলিখিত সংখ্যা পরিবর্তন করা যায় না। সমতাকরণ শেষে উভয় পাশের প্রতিটি মৌলের পরমাণু সংখ্যা গুনে সমীকরণটি যাচাই করতে হয়।",
+    "explanation": [
+      "ভরের নিত্যতা সূত্র অনুযায়ী রাসায়নিক সমীকরণের বিক্রিয়ক ও উৎপাদ—উভয় পাশে প্রতিটি মৌলের পরমাণু সংখ্যা সমান থাকতে হবে। প্রথমে পদার্থগুলোর সঠিক রাসায়নিক সংকেত লিখতে হয়। এরপর সংকেতের আগে উপযুক্ত পূর্ণসংখ্যার সহগ বসিয়ে পরমাণু সংখ্যা সমান করতে হয়। সমতাকরণের সময় শুধু সহগ পরিবর্তন করা যায়; রাসায়নিক সংকেতের ভেতরের অধোলিখিত সংখ্যা পরিবর্তন করা যায় না। সমতাকরণ শেষে উভয় পাশের প্রতিটি মৌলের পরমাণু সংখ্যা গুনে সমীকরণটি যাচাই করতে হয়।",
+      "সমীকরণ সমতাকরণের একটি কার্যকর পদ্ধতি হলো প্রথমে সব বিক্রিয়ক ও উৎপাদের সঠিক রাসায়নিক সংকেত লেখা। এরপর উপযুক্ত পূর্ণসংখ্যার সহগ বসিয়ে উভয় পাশে প্রতিটি মৌলের পরমাণু সংখ্যা সমান করতে হয়। যৌগিক পদার্থের অণুতে থাকা মৌলগুলোর পরমাণু আগে সমতাকরণ করে পরে মৌলিক অবস্থায় থাকা মৌলগুলোর পরমাণু সমান করা যায়। সবশেষে উভয় পাশে প্রতিটি মৌলের পরমাণু সংখ্যা যাচাই করতে হয়।",
+      "সমীকরণ সমতাকরণ সম্পন্ন হলে পাঠ্যবইয়ের উদাহরণের মতো সমান চিহ্ন (=) দিয়েও লেখা যায়। বিক্রিয়ার দিক—বিক্রিয়ক থেকে উৎপাদের দিকে—বোঝাতে বিক্রিয়া তীরচিহ্ন (→) ব্যবহার করা হয়।"
+    ],
+    "examples": [
+      {
+        "example": "সমীকরণসমূহ সমতাকরণ কর: (ক) Mg + HCl → MgCl₂ + H₂  (খ) Na₂CO₃ + HCl → NaCl + H₂O + CO₂  (গ) Al₂O₃ + HCl → AlCl₃ + H₂O",
+        "explanation": "সমীকরণের সহগ বিক্রিয়ায় অংশগ্রহণকারী কণা বা মোলের আপেক্ষিক অনুপাত প্রকাশ করে। সমতাকরণের সময় শুধু সহগ পরিবর্তন করা যায়; সংকেতের অধোলিখিত সংখ্যা পরিবর্তন করলে পদার্থটির পরিচয় বদলে যায়।"
+      }
+    ],
+    "summary": "ভরের নিত্যতা সূত্র অনুযায়ী রাসায়নিক সমীকরণের বিক্রিয়ক ও উৎপাদ—উভয় পাশে প্রতিটি মৌলের পরমাণু সংখ্যা সমান থাকতে হবে। প্রথমে পদার্থগুলোর সঠিক রাসায়নিক সংকেত লিখতে হয়। এরপর সংকেতের আগে উপযুক্ত পূর্ণসংখ্যার সহগ বসিয়ে পরমাণু সংখ্যা সমান করতে হয়। সমতাকরণের সময় শুধু সহগ পরিবর্তন করা যায়; রাসায়নিক সংকেতের ভেতরের অধোলিখিত সংখ্যা পরিবর্তন করা যায় না। সমতাকরণ শেষে উভয় পাশের প্রতিটি মৌলের পরমাণু সংখ্যা গুনে সমীকরণটি যাচাই করতে হয়।"
+  },
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    }
+  ]
+}

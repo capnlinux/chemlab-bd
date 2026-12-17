@@ -1,0 +1,213 @@
+{
+  "content_id": "content-mole-6-1-1-molar-volume-001",
+  "title_en": "6.1.1 Molar Volume of Gas",
+  "title_bn": "৬.১.১ গ্যাসের মোলার আয়তন",
+  "content_en": {
+    "sections": [
+      {
+        "heading": "6.1.1 Molar Volume of Gas & Standard Condition (STP)",
+        "paragraphs": [
+          "The volume occupied by one mole of a gaseous substance at a specified temperature and pressure is called its molar volume. In this textbook, standard temperature and pressure (STP) means 0°C (273 K) and 1 atmosphere (1 atm) pressure.",
+          "At STP, one mole of an ideal gas occupies approximately 22.4 L. Therefore, 1 mol CO₂ (44 g), 1 mol H₂ (2 g) and 1 mol O₂ (32 g) each occupy approximately 22.4 L under these conditions. The related mole relationships are n = w/M = V/22.4 = N/N_A, where V is measured in litres at STP and N_A = 6.023 × 10²³ mol⁻¹."
+        ],
+        "worked_problems": [
+          {
+            "problem": "Example: How many CO₂ molecules are present in 1 L of CO₂ gas at STP?",
+            "given": "V = 1 L; molar volume at STP = 22.4 L/mol; N_A = 6.023 × 10²³ mol⁻¹",
+            "formula": "N = (V / 22.4) × N_A",
+            "steps": [
+              "Number of moles = 1 / 22.4 mol.",
+              "Number of molecules = (1 / 22.4) × 6.023 × 10²³ = 2.689 × 10²² molecules."
+            ],
+            "answer": "2.689 × 10²² CO₂ molecules",
+            "explanation": "At STP, convert gas volume into moles using 22.4 L per mole, then multiply by Avogadro's number."
+          },
+          {
+            "problem": "Individual Task: How many hydrogen atoms are present in 5 L of CH₄ gas at STP?",
+            "given": "V = 5 L; molar volume at STP = 22.4 L/mol; N_A = 6.023 × 10²³ mol⁻¹; each CH₄ molecule contains 4 H atoms.",
+            "formula": "Number of H atoms = (V / 22.4) × N_A × 4",
+            "steps": [
+              "Number of CH₄ molecules = (5 / 22.4) × 6.023 × 10²³ = 1.344 × 10²³ molecules.",
+              "Number of H atoms = 4 × 1.344 × 10²³ = 5.378 × 10²³ atoms."
+            ],
+            "answer": "5.378 × 10²³ hydrogen atoms (approximately)",
+            "explanation": "Calculate the number of methane molecules first. Each methane molecule contains four hydrogen atoms."
+          },
+          {
+            "problem": "Example: What volume is occupied by 5 moles of CO₂ gas at STP?",
+            "given": "n = 5 mol; molar volume at STP = 22.4 L/mol",
+            "formula": "V = n × 22.4",
+            "steps": [
+              "V = 5 × 22.4 = 112 L."
+            ],
+            "answer": "112 L",
+            "explanation": "Multiply the number of moles by the molar volume at STP."
+          },
+          {
+            "problem": "Individual Task: What volume is occupied by 5 molecules of CO₂ gas at STP?",
+            "given": "N = 5 molecules; 1 mol = 6.023 × 10²³ molecules; molar volume at STP = 22.4 L/mol",
+            "formula": "V = (N / N_A) × 22.4",
+            "steps": [
+              "V = (5 / 6.023 × 10²³) × 22.4.",
+              "V = 1.859 × 10⁻²² L (approximately)."
+            ],
+            "answer": "1.859 × 10⁻²² L (approximately)",
+            "explanation": "Convert the number of molecules into moles, then use the molar volume at STP."
+          },
+          {
+            "problem": "Example: What volume is occupied by 10 g of H₂ gas at STP?",
+            "given": "w = 10 g; M(H₂) = 2 g/mol; molar volume at STP = 22.4 L/mol",
+            "formula": "V = (w / M) × 22.4",
+            "steps": [
+              "Number of moles of H₂ = 10 / 2 = 5 mol.",
+              "V = 5 × 22.4 = 112 L."
+            ],
+            "answer": "112 L",
+            "explanation": "Convert the given mass into moles, then multiply by 22.4 L/mol."
+          }
+        ],
+        "id": "molar-volume-of-gas"
+      }
+    ],
+    "definition": "The volume occupied by one mole of a gaseous substance at a specified temperature and pressure is called its molar volume. In this textbook, standard temperature and pressure (STP) means 0°C (273 K) and 1 atmosphere (1 atm) pressure.",
+    "explanation": [
+      "The volume occupied by one mole of a gaseous substance at a specified temperature and pressure is called its molar volume. In this textbook, standard temperature and pressure (STP) means 0°C (273 K) and 1 atmosphere (1 atm) pressure.",
+      "At STP, one mole of an ideal gas occupies approximately 22.4 L. Therefore, 1 mol CO₂ (44 g), 1 mol H₂ (2 g) and 1 mol O₂ (32 g) each occupy approximately 22.4 L under these conditions. The related mole relationships are n = w/M = V/22.4 = N/N_A, where V is measured in litres at STP and N_A = 6.023 × 10²³ mol⁻¹."
+    ],
+    "examples": [
+      {
+        "example": "Example: How many CO₂ molecules are present in 1 L of CO₂ gas at STP?",
+        "explanation": "At STP, convert gas volume into moles using 22.4 L per mole, then multiply by Avogadro's number."
+      },
+      {
+        "example": "Individual Task: How many hydrogen atoms are present in 5 L of CH₄ gas at STP?",
+        "explanation": "Calculate the number of methane molecules first. Each methane molecule contains four hydrogen atoms."
+      },
+      {
+        "example": "Example: What volume is occupied by 5 moles of CO₂ gas at STP?",
+        "explanation": "Multiply the number of moles by the molar volume at STP."
+      },
+      {
+        "example": "Individual Task: What volume is occupied by 5 molecules of CO₂ gas at STP?",
+        "explanation": "Convert the number of molecules into moles, then use the molar volume at STP."
+      },
+      {
+        "example": "Example: What volume is occupied by 10 g of H₂ gas at STP?",
+        "explanation": "Convert the given mass into moles, then multiply by 22.4 L/mol."
+      }
+    ],
+    "summary": "At STP, one mole of an ideal gas occupies approximately 22.4 L. Therefore, 1 mol CO₂ (44 g), 1 mol H₂ (2 g) and 1 mol O₂ (32 g) each occupy approximately 22.4 L under these conditions. The related mole relationships are n = w/M = V/22.4 = N/N_A, where V is measured in litres at STP and N_A = 6.023 × 10²³ mol⁻¹."
+  },
+  "content_bn": {
+    "sections": [
+      {
+        "heading": "৬.১.১ গ্যাসের মোলার আয়তন ও প্রমাণ অবস্থা (STP)",
+        "paragraphs": [
+          "নির্দিষ্ট তাপমাত্রা ও চাপে এক মোল গ্যাস যে আয়তন দখল করে তাকে গ্যাসের মোলার আয়তন বলে। এই পাঠ্যবইয়ে প্রমাণ তাপমাত্রা ও চাপ (STP) বলতে 0°C (273 K) তাপমাত্রা এবং 1 atm চাপ বোঝানো হয়েছে।",
+          "STP-তে এক মোল আদর্শ গ্যাসের আয়তন প্রায় 22.4 L। তাই এই অবস্থায় ১ মোল CO₂ (44 g), ১ মোল H₂ (2 g) এবং ১ মোল O₂ (32 g)—প্রতিটির আয়তন প্রায় 22.4 L। সংশ্লিষ্ট মোলের সম্পর্ক হলো n = w/M = V/22.4 = N/N_A; এখানে STP-তে V লিটারে প্রকাশ করতে হবে এবং N_A = 6.023 × 10²³ mol⁻¹।"
+        ],
+        "worked_problems": [
+          {
+            "problem": "উদাহরণ: STP-তে 1 L CO₂ গ্যাসে কতটি CO₂ অণু আছে?",
+            "given": "V = 1 L; STP-তে মোলার আয়তন = 22.4 L/mol; N_A = 6.023 × 10²³ mol⁻¹",
+            "formula": "N = (V / 22.4) × N_A",
+            "steps": [
+              "মোলের সংখ্যা = 1 / 22.4 mol।",
+              "অণুর সংখ্যা = (1 / 22.4) × 6.023 × 10²³ = 2.689 × 10²² টি অণু।"
+            ],
+            "answer": "2.689 × 10²² টি CO₂ অণু",
+            "explanation": "STP-তে গ্যাসের আয়তনকে 22.4 L/mol দিয়ে ভাগ করে মোলের পরিমাণ বের করতে হয়। এরপর অ্যাভোগাড্রো সংখ্যা দিয়ে গুণ করতে হয়।"
+          },
+          {
+            "problem": "একক কাজ: STP-তে 5 L CH₄ গ্যাসে কতটি হাইড্রোজেন পরমাণু আছে?",
+            "given": "V = 5 L; STP-তে মোলার আয়তন = 22.4 L/mol; N_A = 6.023 × 10²³ mol⁻¹; প্রতিটি CH₄ অণুতে ৪টি H পরমাণু আছে।",
+            "formula": "H পরমাণুর সংখ্যা = (V / 22.4) × N_A × 4",
+            "steps": [
+              "CH₄ অণুর সংখ্যা = (5 / 22.4) × 6.023 × 10²³ = 1.344 × 10²³ টি অণু।",
+              "H পরমাণুর সংখ্যা = 4 × 1.344 × 10²³ = 5.378 × 10²³ টি পরমাণু।"
+            ],
+            "answer": "প্রায় 5.378 × 10²³ টি হাইড্রোজেন পরমাণু",
+            "explanation": "প্রথমে মিথেনের অণুর সংখ্যা নির্ণয় করতে হয়। প্রতিটি মিথেন অণুতে চারটি হাইড্রোজেন পরমাণু থাকে।"
+          },
+          {
+            "problem": "উদাহরণ: STP-তে 5 মোল CO₂ গ্যাসের আয়তন কত?",
+            "given": "n = 5 mol; STP-তে মোলার আয়তন = 22.4 L/mol",
+            "formula": "V = n × 22.4",
+            "steps": [
+              "V = 5 × 22.4 = 112 L।"
+            ],
+            "answer": "112 L",
+            "explanation": "মোলের সংখ্যা ও STP-তে মোলার আয়তন গুণ করতে হয়।"
+          },
+          {
+            "problem": "একক কাজ: STP-তে 5টি CO₂ অণুর আয়তন কত?",
+            "given": "N = 5 টি অণু; ১ মোল = 6.023 × 10²³ টি অণু; STP-তে মোলার আয়তন = 22.4 L/mol",
+            "formula": "V = (N / N_A) × 22.4",
+            "steps": [
+              "V = (5 / 6.023 × 10²³) × 22.4।",
+              "V = প্রায় 1.859 × 10⁻²² L।"
+            ],
+            "answer": "প্রায় 1.859 × 10⁻²² L",
+            "explanation": "প্রথমে অণুর সংখ্যাকে মোলের পরিমাণে রূপান্তর করে পরে STP-তে মোলার আয়তন ব্যবহার করতে হয়।"
+          },
+          {
+            "problem": "উদাহরণ: STP-তে 10 g H₂ গ্যাসের আয়তন কত?",
+            "given": "w = 10 g; M(H₂) = 2 g/mol; STP-তে মোলার আয়তন = 22.4 L/mol",
+            "formula": "V = (w / M) × 22.4",
+            "steps": [
+              "H₂-এর মোলের সংখ্যা = 10 / 2 = 5 mol।",
+              "V = 5 × 22.4 = 112 L।"
+            ],
+            "answer": "112 L",
+            "explanation": "প্রদত্ত ভর থেকে প্রথমে মোলের পরিমাণ বের করে পরে 22.4 L/mol দিয়ে গুণ করতে হয়।"
+          }
+        ],
+        "id": "molar-volume-of-gas"
+      }
+    ],
+    "definition": "নির্দিষ্ট তাপমাত্রা ও চাপে এক মোল গ্যাস যে আয়তন দখল করে তাকে গ্যাসের মোলার আয়তন বলে। এই পাঠ্যবইয়ে প্রমাণ তাপমাত্রা ও চাপ (STP) বলতে 0°C (273 K) তাপমাত্রা এবং 1 atm চাপ বোঝানো হয়েছে।",
+    "explanation": [
+      "নির্দিষ্ট তাপমাত্রা ও চাপে এক মোল গ্যাস যে আয়তন দখল করে তাকে গ্যাসের মোলার আয়তন বলে। এই পাঠ্যবইয়ে প্রমাণ তাপমাত্রা ও চাপ (STP) বলতে 0°C (273 K) তাপমাত্রা এবং 1 atm চাপ বোঝানো হয়েছে।",
+      "STP-তে এক মোল আদর্শ গ্যাসের আয়তন প্রায় 22.4 L। তাই এই অবস্থায় ১ মোল CO₂ (44 g), ১ মোল H₂ (2 g) এবং ১ মোল O₂ (32 g)—প্রতিটির আয়তন প্রায় 22.4 L। সংশ্লিষ্ট মোলের সম্পর্ক হলো n = w/M = V/22.4 = N/N_A; এখানে STP-তে V লিটারে প্রকাশ করতে হবে এবং N_A = 6.023 × 10²³ mol⁻¹।"
+    ],
+    "examples": [
+      {
+        "example": "উদাহরণ: STP-তে 1 L CO₂ গ্যাসে কতটি CO₂ অণু আছে?",
+        "explanation": "STP-তে গ্যাসের আয়তনকে 22.4 L/mol দিয়ে ভাগ করে মোলের পরিমাণ বের করতে হয়। এরপর অ্যাভোগাড্রো সংখ্যা দিয়ে গুণ করতে হয়।"
+      },
+      {
+        "example": "একক কাজ: STP-তে 5 L CH₄ গ্যাসে কতটি হাইড্রোজেন পরমাণু আছে?",
+        "explanation": "প্রথমে মিথেনের অণুর সংখ্যা নির্ণয় করতে হয়। প্রতিটি মিথেন অণুতে চারটি হাইড্রোজেন পরমাণু থাকে।"
+      },
+      {
+        "example": "উদাহরণ: STP-তে 5 মোল CO₂ গ্যাসের আয়তন কত?",
+        "explanation": "মোলের সংখ্যা ও STP-তে মোলার আয়তন গুণ করতে হয়।"
+      },
+      {
+        "example": "একক কাজ: STP-তে 5টি CO₂ অণুর আয়তন কত?",
+        "explanation": "প্রথমে অণুর সংখ্যাকে মোলের পরিমাণে রূপান্তর করে পরে STP-তে মোলার আয়তন ব্যবহার করতে হয়।"
+      },
+      {
+        "example": "উদাহরণ: STP-তে 10 g H₂ গ্যাসের আয়তন কত?",
+        "explanation": "প্রদত্ত ভর থেকে প্রথমে মোলের পরিমাণ বের করে পরে 22.4 L/mol দিয়ে গুণ করতে হয়।"
+      }
+    ],
+    "summary": "STP-তে এক মোল আদর্শ গ্যাসের আয়তন প্রায় 22.4 L। তাই এই অবস্থায় ১ মোল CO₂ (44 g), ১ মোল H₂ (2 g) এবং ১ মোল O₂ (32 g)—প্রতিটির আয়তন প্রায় 22.4 L। সংশ্লিষ্ট মোলের সম্পর্ক হলো n = w/M = V/22.4 = N/N_A; এখানে STP-তে V লিটারে প্রকাশ করতে হবে এবং N_A = 6.023 × 10²³ mol⁻¹।"
+  },
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    }
+  ]
+}
