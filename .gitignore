@@ -48,3 +48,4 @@ chemistry-data/.backups/
 *.backup-*
 *.backup-*
 *.chapter3-backup
+frontend/dist/

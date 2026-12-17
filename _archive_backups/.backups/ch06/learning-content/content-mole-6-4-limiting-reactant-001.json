@@ -1,0 +1,127 @@
+{
+  "content_id": "content-mole-6-4-limiting-reactant-001",
+  "title_en": "6.4 Limiting Reactant",
+  "title_bn": "৬.৪ লিমিটিং বিক্রিয়ক",
+  "content_en": {
+    "sections": [
+      {
+        "heading": "6.4 Limiting Reactant",
+        "paragraphs": [
+          "6.4 Limiting Reactant: Among multiple reactants in a chemical reaction, the reactant whose amount is less than the required stoichiometric amount—and therefore gets completely consumed first—is called the limiting reactant. Identifying the limiting reactant tells us how much of the other reactant will react, how much excess residue will remain, and how much product will be formed.",
+          "To identify the limiting reactant, use the balanced chemical equation to calculate how much of each reactant is required. Compare those requirements with the available amounts. The reactant that cannot satisfy its required amount and is consumed first is the limiting reactant; the other reactant may remain in excess."
+        ],
+        "worked_problems": [
+          {
+            "problem": "2. Limiting Reactant: (a) 4 O₂ molecules are mixed with 4 Mg atoms—which is limiting? (b) What if 30 O₂ molecules are mixed with 70 Mg atoms? (c) 75 g Cl₂ is mixed with 5 g H₂—which is limiting and how much H₂ is left over?",
+            "given": "2Mg + O₂ → 2MgO;  H₂ (2 g) + Cl₂ (71 g) → 2HCl (73 g)",
+            "formula": "Compare supplied amount vs. stoichiometric requirement",
+            "steps": [
+              "(a) 2 Mg atoms need 1 O₂ molecule → 4 Mg atoms need 2 O₂ molecules. Since 4 O₂ are given, 2 O₂ remain left over and Mg is the limiting reactant.",
+              "(b) 70 Mg atoms require 70 / 2 = 35 O₂ molecules, but only 30 O₂ are given → O₂ is the limiting reactant.",
+              "(c) 2 g H₂ needs 71 g Cl₂ → 5 g H₂ needs (71 × 5)/2 = 177.5 g Cl₂, but only 75 g Cl₂ is supplied → Cl₂ is limiting. 75 g Cl₂ reacts with (2 × 75)/71 = 2.11 g H₂, leaving 5 − 2.11 = 2.89 g (1.44 mol) H₂ excess."
+            ],
+            "answer": "(a) Mg limiting (2 O₂ left); (b) O₂ limiting; (c) Cl₂ limiting (2.89 g or 1.44 mol H₂ left)",
+            "explanation": "Always check which reactant runs out first before calculating product or leftover amounts."
+          },
+          {
+            "problem": "Practice: Find how much H₂ remains when 75 g Cl₂ reacts with 5 g H₂.",
+            "given": "H₂ (2 g) + Cl₂ (71 g) → 2HCl (73 g)",
+            "formula": "Compare the supplied amounts using the stoichiometric mass ratio.",
+            "steps": [
+              "71 g Cl₂ reacts with 2 g H₂.",
+              "75 g Cl₂ reacts with (2 × 75) / 71 = 2.11 g H₂.",
+              "Excess H₂ = 5 − 2.11 = 2.89 g (approximately 1.44 mol)."
+            ],
+            "answer": "2.89 g (approximately 1.44 mol) H₂ remains.",
+            "explanation": "The limiting reactant is consumed first; the other reactant remains in excess."
+          }
+        ]
+      }
+    ],
+    "definition": "The limiting reactant is the reactant that is completely consumed first because its available amount is insufficient relative to the other reactants and the mole ratios in the balanced chemical equation.",
+    "explanation": [
+      "6.4 Limiting Reactant: Among multiple reactants in a chemical reaction, the reactant whose amount is less than the required stoichiometric amount—and therefore gets completely consumed first—is called the limiting reactant. Identifying the limiting reactant tells us how much of the other reactant will react, how much excess residue will remain, and how much product will be formed.",
+      "To identify the limiting reactant, use the balanced chemical equation to calculate how much of each reactant is required. Compare those requirements with the available amounts. The reactant that cannot satisfy its required amount and is consumed first is the limiting reactant; the other reactant may remain in excess."
+    ],
+    "examples": [
+      {
+        "example": "2. Limiting Reactant: (a) 4 O₂ molecules are mixed with 4 Mg atoms—which is limiting? (b) What if 30 O₂ molecules are mixed with 70 Mg atoms? (c) 75 g Cl₂ is mixed with 5 g H₂—which is limiting and how much H₂ is left over?",
+        "explanation": "Always check which reactant runs out first before calculating product or leftover amounts."
+      },
+      {
+        "example": "Practice: Find how much H₂ remains when 75 g Cl₂ reacts with 5 g H₂.",
+        "explanation": "The limiting reactant is consumed first; the other reactant remains in excess."
+      }
+    ],
+    "summary": "6.4 Limiting Reactant: Among multiple reactants in a chemical reaction, the reactant whose amount is less than the required stoichiometric amount—and therefore gets completely consumed first—is called the limiting reactant. Identifying the limiting reactant tells us how much of the other reactant will react, how much excess residue will remain, and how much product will be formed."
+  },
+  "content_bn": {
+    "sections": [
+      {
+        "heading": "৬.৪ লিমিটিং বিক্রিয়ক",
+        "paragraphs": [
+          "৬.৪ লিমিটিং বিক্রিয়ক: একাধিক বিক্রিয়কের মধ্যে যে বিক্রিয়কটি স্টয়কিওমেট্রিক পরিমাণের চেয়ে কম থাকে এবং বিক্রিয়ায় প্রথমেই সম্পূর্ণরূপে নিঃশেষ হয়ে যায় তাকে লিমিটিং বিক্রিয়ক বলে। লিমিটিং বিক্রিয়কের পরিমাণ থেকেই কতটুকু উৎপাদ তৈরি হবে এবং অন্য বিক্রিয়কের কতটুকু অবশিষ্ট থাকবে তা নির্ণয় করা যায়।",
+          "লিমিটিং বিক্রিয়ক নির্ণয়ের জন্য প্রথমে সমতাকৃত রাসায়নিক সমীকরণ থেকে প্রতিটি বিক্রিয়কের প্রয়োজনীয় পরিমাণ হিসাব করতে হয়। এরপর প্রয়োজনীয় পরিমাণের সঙ্গে সরবরাহকৃত পরিমাণ তুলনা করতে হয়। যে বিক্রিয়কটি প্রয়োজনীয় অনুপাতে পর্যাপ্ত নেই এবং প্রথমে নিঃশেষ হয়, সেটিই লিমিটিং বিক্রিয়ক; অন্য বিক্রিয়ক অতিরিক্ত হিসেবে অবশিষ্ট থাকতে পারে।"
+        ],
+        "worked_problems": [
+          {
+            "problem": "২. লিমিটিং বিক্রিয়ক সমস্যা: (ক) 4টি O₂ অণু ও 4টি Mg পরমাণু; (খ) 30টি O₂ অণু ও 70টি Mg পরমাণু; (গ) 75 g Cl₂ ও 5 g H₂ মিশ্রিত করলে লিমিটিং বিক্রিয়ক ও অবশিষ্ট পরিমাণ নির্ণয় কর।",
+            "given": "2Mg + O₂ → 2MgO; H₂ (2 g) + Cl₂ (71 g) → 2HCl (73 g)",
+            "formula": "প্রয়োজনীয় ও সরবরাহকৃত পরিমাণের তুলনা",
+            "steps": [
+              "(ক) 4টি Mg পরমাণুর জন্য 2টি O₂ অণু লাগে; আছে 4টি O₂। তাই Mg লিমিটিং বিক্রিয়ক ও 2টি O₂ অবশিষ্ট থাকে।",
+              "(খ) 70টি Mg পরমাণুর জন্য 35টি O₂ লাগে, কিন্তু আছে 30টি O₂; তাই O₂ লিমিটিং বিক্রিয়ক।",
+              "(গ) 2 g H₂-এর সঙ্গে 71 g Cl₂ বিক্রিয়া করে। তাই 5 g H₂ সম্পূর্ণ বিক্রিয়া করতে (71 × 5) / 2 = 177.5 g Cl₂ প্রয়োজন। কিন্তু আছে মাত্র 75 g Cl₂। তাই Cl₂ লিমিটিং বিক্রিয়ক। 75 g Cl₂-এর সঙ্গে (2 × 75) / 71 = 2.11 g H₂ বিক্রিয়া করে। অবশিষ্ট H₂ = 5 − 2.11 = 2.89 g (প্রায় 1.44 mol)।"
+            ],
+            "answer": "(ক) Mg লিমিটিং; (খ) O₂ লিমিটিং; (গ) Cl₂ লিমিটিং (2.89 g বা 1.44 mol H₂ অবশিষ্ট)",
+            "explanation": "যে বিক্রিয়কটি প্রথমে নিঃশেষ হয় সেটিই লিমিটিং বিক্রিয়ক।"
+          },
+          {
+            "problem": "নিজে কর: 75 g Cl₂ ও 5 g H₂ বিক্রিয়া করলে কতটুকু H₂ অবশিষ্ট থাকবে?",
+            "given": "H₂ (2 g) + Cl₂ (71 g) → 2HCl (73 g)",
+            "formula": "স্টয়কিওমেট্রিক ভরের অনুপাত ব্যবহার করে সরবরাহকৃত পরিমাণের তুলনা।",
+            "steps": [
+              "71 g Cl₂-এর সঙ্গে 2 g H₂ বিক্রিয়া করে।",
+              "75 g Cl₂-এর সঙ্গে (2 × 75) / 71 = 2.11 g H₂ বিক্রিয়া করে।",
+              "অবশিষ্ট H₂ = 5 − 2.11 = 2.89 g (প্রায় 1.44 mol)।"
+            ],
+            "answer": "2.89 g (প্রায় 1.44 mol) H₂ অবশিষ্ট থাকবে।",
+            "explanation": "লিমিটিং বিক্রিয়ক প্রথমে নিঃশেষ হয়; অন্য বিক্রিয়ক অতিরিক্ত হিসেবে অবশিষ্ট থাকে।"
+          }
+        ]
+      }
+    ],
+    "definition": "সমতাকৃত রাসায়নিক সমীকরণের মোল অনুপাত অনুযায়ী অন্য বিক্রিয়কগুলোর সঙ্গে তুলনা করলে যে বিক্রিয়কের সরবরাহকৃত পরিমাণ অপর্যাপ্ত হওয়ায় সেটি প্রথমে সম্পূর্ণ নিঃশেষ হয়ে যায়, তাকে লিমিটিং বিক্রিয়ক বলে।",
+    "explanation": [
+      "৬.৪ লিমিটিং বিক্রিয়ক: একাধিক বিক্রিয়কের মধ্যে যে বিক্রিয়কটি স্টয়কিওমেট্রিক পরিমাণের চেয়ে কম থাকে এবং বিক্রিয়ায় প্রথমেই সম্পূর্ণরূপে নিঃশেষ হয়ে যায় তাকে লিমিটিং বিক্রিয়ক বলে। লিমিটিং বিক্রিয়কের পরিমাণ থেকেই কতটুকু উৎপাদ তৈরি হবে এবং অন্য বিক্রিয়কের কতটুকু অবশিষ্ট থাকবে তা নির্ণয় করা যায়।",
+      "লিমিটিং বিক্রিয়ক নির্ণয়ের জন্য প্রথমে সমতাকৃত রাসায়নিক সমীকরণ থেকে প্রতিটি বিক্রিয়কের প্রয়োজনীয় পরিমাণ হিসাব করতে হয়। এরপর প্রয়োজনীয় পরিমাণের সঙ্গে সরবরাহকৃত পরিমাণ তুলনা করতে হয়। যে বিক্রিয়কটি প্রয়োজনীয় অনুপাতে পর্যাপ্ত নেই এবং প্রথমে নিঃশেষ হয়, সেটিই লিমিটিং বিক্রিয়ক; অন্য বিক্রিয়ক অতিরিক্ত হিসেবে অবশিষ্ট থাকতে পারে।"
+    ],
+    "examples": [
+      {
+        "example": "২. লিমিটিং বিক্রিয়ক সমস্যা: (ক) 4টি O₂ অণু ও 4টি Mg পরমাণু; (খ) 30টি O₂ অণু ও 70টি Mg পরমাণু; (গ) 75 g Cl₂ ও 5 g H₂ মিশ্রিত করলে লিমিটিং বিক্রিয়ক ও অবশিষ্ট পরিমাণ নির্ণয় কর।",
+        "explanation": "যে বিক্রিয়কটি প্রথমে নিঃশেষ হয় সেটিই লিমিটিং বিক্রিয়ক।"
+      },
+      {
+        "example": "নিজে কর: 75 g Cl₂ ও 5 g H₂ বিক্রিয়া করলে কতটুকু H₂ অবশিষ্ট থাকবে?",
+        "explanation": "লিমিটিং বিক্রিয়ক প্রথমে নিঃশেষ হয়; অন্য বিক্রিয়ক অতিরিক্ত হিসেবে অবশিষ্ট থাকে।"
+      }
+    ],
+    "summary": "৬.৪ লিমিটিং বিক্রিয়ক: একাধিক বিক্রিয়কের মধ্যে যে বিক্রিয়কটি স্টয়কিওমেট্রিক পরিমাণের চেয়ে কম থাকে এবং বিক্রিয়ায় প্রথমেই সম্পূর্ণরূপে নিঃশেষ হয়ে যায় তাকে লিমিটিং বিক্রিয়ক বলে। লিমিটিং বিক্রিয়কের পরিমাণ থেকেই কতটুকু উৎপাদ তৈরি হবে এবং অন্য বিক্রিয়কের কতটুকু অবশিষ্ট থাকবে তা নির্ণয় করা যায়।"
+  },
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    }
+  ]
+}

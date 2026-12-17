@@ -1,0 +1,187 @@
+{
+  "content_id": "content-mole-6-1-mole-001",
+  "title_en": "6.1 Mole",
+  "title_bn": "৬.১ মোল",
+  "content_en": {
+    "sections": [
+      {
+        "heading": "6.1 Mole & Molecular Mass",
+        "paragraphs": [
+          "In everyday life, we use counting units such as a pair (2) or a dozen (12). Atoms, molecules and ions are extremely small, so chemists use a special counting unit called the mole. One mole of a substance contains 6.023 × 10²³ specified particles (atoms, molecules or ions). This number is called the Avogadro number.",
+          "The mass of one mole, expressed in grams, is numerically equal to the relative atomic mass of an element or the relative molecular mass of a molecular compound. For example: 1 mol C = 12 g; 1 mol H₂O = 18 g; and 1 mol H₂SO₄ = 98 g. Each amount contains 6.023 × 10²³ of the corresponding particles.",
+          "To calculate relative molecular mass, multiply the relative atomic mass of each element by the number of its atoms in the formula, then add the results. Examples: Cl₂ = 35.5 × 2 = 71; NaCl = 23 + 35.5 = 58.5; H₂SO₄ = (1 × 2) + 32 + (16 × 4) = 98; CuSO₄·5H₂O = 63.5 + 32 + 64 + (5 × 18) = 249.5."
+        ],
+        "worked_problems": [
+          {
+            "problem": "Example 1: How many H₂SO₄ molecules are present in 1 g of H₂SO₄?",
+            "given": "w = 1 g; M(H₂SO₄) = 98 g/mol; N_A = 6.023 × 10²³ mol⁻¹",
+            "formula": "N = (w / M) × N_A",
+            "steps": [
+              "Number of moles = 1 / 98 mol.",
+              "Number of molecules = (1 / 98) × 6.023 × 10²³ = 6.146 × 10²¹ molecules."
+            ],
+            "answer": "6.146 × 10²¹ H₂SO₄ molecules",
+            "explanation": "First calculate the amount in moles, then multiply by Avogadro's number."
+          },
+          {
+            "problem": "Example 2: How many moles are present in 5 g of H₂O?",
+            "given": "w = 5 g; M(H₂O) = 18 g/mol",
+            "formula": "n = w / M",
+            "steps": [
+              "n = 5 / 18 = 0.278 mol (approximately)."
+            ],
+            "answer": "0.278 mol H₂O",
+            "explanation": "Divide the given mass by the molar mass of water."
+          },
+          {
+            "problem": "Example 3: What is the mass of one H₂O molecule?",
+            "given": "1 mol H₂O = 18 g = 6.023 × 10²³ molecules",
+            "formula": "Mass of one molecule = M / N_A",
+            "steps": [
+              "Mass = 18 / (6.023 × 10²³) = 2.99 × 10⁻²³ g."
+            ],
+            "answer": "2.99 × 10⁻²³ g",
+            "explanation": "Divide the mass of one mole of water by the number of molecules in one mole."
+          },
+          {
+            "problem": "Individual Task: Determine the number of H, S and O atoms in 1 g of H₂SO₄.",
+            "given": "M(H₂SO₄) = 98 g/mol; N_A = 6.023 × 10²³ mol⁻¹; one H₂SO₄ molecule contains 2 H, 1 S and 4 O atoms.",
+            "formula": "Number of atoms of an element = (w / M) × N_A × its subscript",
+            "steps": [
+              "Number of H₂SO₄ molecules = (1 / 98) × 6.023 × 10²³ = 6.146 × 10²¹.",
+              "H atoms = 2 × 6.146 × 10²¹ = 1.229 × 10²².",
+              "S atoms = 1 × 6.146 × 10²¹ = 6.146 × 10²¹.",
+              "O atoms = 4 × 6.146 × 10²¹ = 2.458 × 10²²."
+            ],
+            "answer": "H = 1.229 × 10²²; S = 6.146 × 10²¹; O = 2.458 × 10²² atoms.",
+            "explanation": "Calculate the number of molecules first, then multiply by the number of each type of atom in one molecule."
+          }
+        ]
+      }
+    ],
+    "definition": "In everyday life, we use counting units such as a pair (2) or a dozen (12). Atoms, molecules and ions are extremely small, so chemists use a special counting unit called the mole. One mole of a substance contains 6.023 × 10²³ specified particles (atoms, molecules or ions). This number is called the Avogadro number.",
+    "explanation": [
+      "In everyday life, we use counting units such as a pair (2) or a dozen (12). Atoms, molecules and ions are extremely small, so chemists use a special counting unit called the mole. One mole of a substance contains 6.023 × 10²³ specified particles (atoms, molecules or ions). This number is called the Avogadro number.",
+      "The mass of one mole, expressed in grams, is numerically equal to the relative atomic mass of an element or the relative molecular mass of a molecular compound. For example: 1 mol C = 12 g; 1 mol H₂O = 18 g; and 1 mol H₂SO₄ = 98 g. Each amount contains 6.023 × 10²³ of the corresponding particles.",
+      "To calculate relative molecular mass, multiply the relative atomic mass of each element by the number of its atoms in the formula, then add the results. Examples: Cl₂ = 35.5 × 2 = 71; NaCl = 23 + 35.5 = 58.5; H₂SO₄ = (1 × 2) + 32 + (16 × 4) = 98; CuSO₄·5H₂O = 63.5 + 32 + 64 + (5 × 18) = 249.5."
+    ],
+    "examples": [
+      {
+        "example": "Example 1: How many H₂SO₄ molecules are present in 1 g of H₂SO₄?",
+        "explanation": "First calculate the amount in moles, then multiply by Avogadro's number."
+      },
+      {
+        "example": "Example 2: How many moles are present in 5 g of H₂O?",
+        "explanation": "Divide the given mass by the molar mass of water."
+      },
+      {
+        "example": "Example 3: What is the mass of one H₂O molecule?",
+        "explanation": "Divide the mass of one mole of water by the number of molecules in one mole."
+      },
+      {
+        "example": "Individual Task: Determine the number of H, S and O atoms in 1 g of H₂SO₄.",
+        "explanation": "Calculate the number of molecules first, then multiply by the number of each type of atom in one molecule."
+      }
+    ],
+    "summary": "To calculate relative molecular mass, multiply the relative atomic mass of each element by the number of its atoms in the formula, then add the results. Examples: Cl₂ = 35.5 × 2 = 71; NaCl = 23 + 35.5 = 58.5; H₂SO₄ = (1 × 2) + 32 + (16 × 4) = 98; CuSO₄·5H₂O = 63.5 + 32 + 64 + (5 × 18) = 249.5."
+  },
+  "content_bn": {
+    "sections": [
+      {
+        "heading": "৬.১ মোল ও আণবিক ভর নির্ণয়",
+        "paragraphs": [
+          "দৈনন্দিন জীবনে আমরা গণনার জন্য জোড়া (২টি) বা ডজন (১২টি) একক ব্যবহার করি। পরমাণু, অণু ও আয়ন অত্যন্ত ক্ষুদ্র হওয়ায় রসায়নে এদের গণনার জন্য মোল নামে একটি বিশেষ একক ব্যবহার করা হয়। কোনো পদার্থের ১ মোলে 6.023 × 10²³ টি নির্দিষ্ট কণা (পরমাণু, অণু বা আয়ন) থাকে। এই সংখ্যাকে অ্যাভোগাড্রো সংখ্যা বলে।",
+          "কোনো মৌলের আপেক্ষিক পারমাণবিক ভর বা আণবিক যৌগের আপেক্ষিক আণবিক ভরকে গ্রামে প্রকাশ করলে সংখ্যাগতভাবে তা ঐ পদার্থের এক মোলের ভরের সমান হয়। যেমন: ১ মোল C = ১২ g; ১ মোল H₂O = ১৮ g; এবং ১ মোল H₂SO₄ = ৯৮ g। প্রতিটি পরিমাণে সংশ্লিষ্ট 6.023 × 10²³ টি কণা থাকে।",
+          "আণবিক ভর নির্ণয়ের জন্য সংকেতে প্রতিটি মৌলের আপেক্ষিক পারমাণবিক ভরকে তার পরমাণুর সংখ্যা দিয়ে গুণ করে সবগুলো যোগ করতে হয়। যেমন: Cl₂ = 35.5 × 2 = 71; NaCl = 23 + 35.5 = 58.5; H₂SO₄ = (1 × 2) + 32 + (16 × 4) = 98; CuSO₄·5H₂O = 63.5 + 32 + 64 + (5 × 18) = 249.5।"
+        ],
+        "worked_problems": [
+          {
+            "problem": "উদাহরণ ১: 1 g H₂SO₄-এ কতটি H₂SO₄ অণু আছে?",
+            "given": "w = 1 g; M(H₂SO₄) = 98 g/mol; N_A = 6.023 × 10²³ mol⁻¹",
+            "formula": "N = (w / M) × N_A",
+            "steps": [
+              "মোলের সংখ্যা = 1 / 98 mol।",
+              "অণুর সংখ্যা = (1 / 98) × 6.023 × 10²³ = 6.146 × 10²¹ টি অণু।"
+            ],
+            "answer": "6.146 × 10²¹ টি H₂SO₄ অণু",
+            "explanation": "প্রথমে মোলের পরিমাণ নির্ণয় করে পরে অ্যাভোগাড্রো সংখ্যা দিয়ে গুণ করতে হয়।"
+          },
+          {
+            "problem": "উদাহরণ ২: 5 g H₂O-তে কত মোল H₂O আছে?",
+            "given": "w = 5 g; M(H₂O) = 18 g/mol",
+            "formula": "n = w / M",
+            "steps": [
+              "n = 5 / 18 = 0.278 mol (প্রায়)।"
+            ],
+            "answer": "0.278 mol H₂O",
+            "explanation": "প্রদত্ত ভরকে পানির মোলার ভর দিয়ে ভাগ করতে হয়।"
+          },
+          {
+            "problem": "উদাহরণ ৩: H₂O-এর একটি অণুর ভর কত?",
+            "given": "১ মোল H₂O = ১৮ g = 6.023 × 10²³ টি অণু",
+            "formula": "একটি অণুর ভর = M / N_A",
+            "steps": [
+              "ভর = 18 / (6.023 × 10²³) = 2.99 × 10⁻²³ g।"
+            ],
+            "answer": "2.99 × 10⁻²³ g",
+            "explanation": "এক মোল পানির ভরকে এক মোলের অণু সংখ্যা দিয়ে ভাগ করতে হয়।"
+          },
+          {
+            "problem": "একক কাজ: 1 g H₂SO₄-এ H, S ও O পরমাণুর সংখ্যা নির্ণয় কর।",
+            "given": "M(H₂SO₄) = 98 g/mol; N_A = 6.023 × 10²³ mol⁻¹; একটি H₂SO₄ অণুতে ২টি H, ১টি S ও ৪টি O পরমাণু আছে।",
+            "formula": "কোনো মৌলের পরমাণু সংখ্যা = (w / M) × N_A × সংকেতে ঐ মৌলের পরমাণু সংখ্যা",
+            "steps": [
+              "H₂SO₄ অণুর সংখ্যা = (1 / 98) × 6.023 × 10²³ = 6.146 × 10²¹ টি।",
+              "H পরমাণু = 2 × 6.146 × 10²¹ = 1.229 × 10²² টি।",
+              "S পরমাণু = 1 × 6.146 × 10²¹ = 6.146 × 10²¹ টি।",
+              "O পরমাণু = 4 × 6.146 × 10²¹ = 2.458 × 10²² টি।"
+            ],
+            "answer": "H = 1.229 × 10²²; S = 6.146 × 10²¹; O = 2.458 × 10²² টি পরমাণু।",
+            "explanation": "প্রথমে অণুর সংখ্যা বের করতে হয়। এরপর একটি অণুতে সংশ্লিষ্ট মৌলের যতটি পরমাণু আছে, সেই সংখ্যা দিয়ে গুণ করতে হয়।"
+          }
+        ]
+      }
+    ],
+    "definition": "দৈনন্দিন জীবনে আমরা গণনার জন্য জোড়া (২টি) বা ডজন (১২টি) একক ব্যবহার করি। পরমাণু, অণু ও আয়ন অত্যন্ত ক্ষুদ্র হওয়ায় রসায়নে এদের গণনার জন্য মোল নামে একটি বিশেষ একক ব্যবহার করা হয়। কোনো পদার্থের ১ মোলে 6.023 × 10²³ টি নির্দিষ্ট কণা (পরমাণু, অণু বা আয়ন) থাকে। এই সংখ্যাকে অ্যাভোগাড্রো সংখ্যা বলে।",
+    "explanation": [
+      "দৈনন্দিন জীবনে আমরা গণনার জন্য জোড়া (২টি) বা ডজন (১২টি) একক ব্যবহার করি। পরমাণু, অণু ও আয়ন অত্যন্ত ক্ষুদ্র হওয়ায় রসায়নে এদের গণনার জন্য মোল নামে একটি বিশেষ একক ব্যবহার করা হয়। কোনো পদার্থের ১ মোলে 6.023 × 10²³ টি নির্দিষ্ট কণা (পরমাণু, অণু বা আয়ন) থাকে। এই সংখ্যাকে অ্যাভোগাড্রো সংখ্যা বলে।",
+      "কোনো মৌলের আপেক্ষিক পারমাণবিক ভর বা আণবিক যৌগের আপেক্ষিক আণবিক ভরকে গ্রামে প্রকাশ করলে সংখ্যাগতভাবে তা ঐ পদার্থের এক মোলের ভরের সমান হয়। যেমন: ১ মোল C = ১২ g; ১ মোল H₂O = ১৮ g; এবং ১ মোল H₂SO₄ = ৯৮ g। প্রতিটি পরিমাণে সংশ্লিষ্ট 6.023 × 10²³ টি কণা থাকে।",
+      "আণবিক ভর নির্ণয়ের জন্য সংকেতে প্রতিটি মৌলের আপেক্ষিক পারমাণবিক ভরকে তার পরমাণুর সংখ্যা দিয়ে গুণ করে সবগুলো যোগ করতে হয়। যেমন: Cl₂ = 35.5 × 2 = 71; NaCl = 23 + 35.5 = 58.5; H₂SO₄ = (1 × 2) + 32 + (16 × 4) = 98; CuSO₄·5H₂O = 63.5 + 32 + 64 + (5 × 18) = 249.5।"
+    ],
+    "examples": [
+      {
+        "example": "উদাহরণ ১: 1 g H₂SO₄-এ কতটি H₂SO₄ অণু আছে?",
+        "explanation": "প্রথমে মোলের পরিমাণ নির্ণয় করে পরে অ্যাভোগাড্রো সংখ্যা দিয়ে গুণ করতে হয়।"
+      },
+      {
+        "example": "উদাহরণ ২: 5 g H₂O-তে কত মোল H₂O আছে?",
+        "explanation": "প্রদত্ত ভরকে পানির মোলার ভর দিয়ে ভাগ করতে হয়।"
+      },
+      {
+        "example": "উদাহরণ ৩: H₂O-এর একটি অণুর ভর কত?",
+        "explanation": "এক মোল পানির ভরকে এক মোলের অণু সংখ্যা দিয়ে ভাগ করতে হয়।"
+      },
+      {
+        "example": "একক কাজ: 1 g H₂SO₄-এ H, S ও O পরমাণুর সংখ্যা নির্ণয় কর।",
+        "explanation": "প্রথমে অণুর সংখ্যা বের করতে হয়। এরপর একটি অণুতে সংশ্লিষ্ট মৌলের যতটি পরমাণু আছে, সেই সংখ্যা দিয়ে গুণ করতে হয়।"
+      }
+    ],
+    "summary": "আণবিক ভর নির্ণয়ের জন্য সংকেতে প্রতিটি মৌলের আপেক্ষিক পারমাণবিক ভরকে তার পরমাণুর সংখ্যা দিয়ে গুণ করে সবগুলো যোগ করতে হয়। যেমন: Cl₂ = 35.5 × 2 = 71; NaCl = 23 + 35.5 = 58.5; H₂SO₄ = (1 × 2) + 32 + (16 × 4) = 98; CuSO₄·5H₂O = 63.5 + 32 + 64 + (5 × 18) = 249.5।"
+  },
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    }
+  ]
+}

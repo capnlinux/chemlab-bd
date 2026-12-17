@@ -1,0 +1,129 @@
+{
+  "content_id": "content-mole-6-5-percentage-yield-001",
+  "title_en": "6.5 Calculation of the Percentage of Yield",
+  "title_bn": "৬.৫ উৎপাদের শতকরা পরিমাণ নির্ণয়",
+  "content_en": {
+    "sections": [
+      {
+        "heading": "6.5 Calculation of the Percentage of Yield",
+        "paragraphs": [
+          "6.5 Calculation of the Percentage of Yield: In a chemical reaction, the actual amount of product obtained may be lower than the theoretical amount calculated from the balanced equation. Impurities in reactants, side reactions, and product loss can reduce the actual yield. The textbook describes Analar-grade reagents as 99% pure; this figure should be understood as the textbook's stated description, not a universal specification for every reagent. Percentage yield = (Actual amount of product obtained / Theoretical amount of product) × 100%.",
+          "Theoretical yield is the maximum amount of product calculated from the balanced chemical equation, assuming the limiting reactant reacts completely. Actual yield is the amount of product actually obtained. Percentage yield compares these two quantities."
+        ],
+        "worked_problems": [
+          {
+            "type": "worked_example",
+            "problem": "Calculate the percentage yield when 2 g of Mg produces 3.25 g of MgO.",
+            "given": "2Mg (48 g) → 2MgO (80 g); actual MgO obtained = 3.25 g.",
+            "formula": "Percentage yield = (Actual product / Theoretical product) × 100%",
+            "steps": [
+              "Theoretical MgO from 2 g Mg = (80 × 2) / 48 = 3.33 g.",
+              "Percentage yield = (3.25 / 3.33) × 100% = 97.6%."
+            ],
+            "answer": "97.6%",
+            "explanation": "The actual yield is compared with the theoretical yield calculated from the balanced equation. The textbook rounds the theoretical yield to 3.33 g, giving 97.6%. Using the unrounded value (3.333... g) gives approximately 97.5%; the difference is due to rounding."
+          },
+          {
+            "type": "practice",
+            "problem": "Practice: 80 g of CaCO₃ decomposes and produces 39 g of CaO. Calculate the percentage yield.",
+            "given": "CaCO₃ (100 g) → CaO (56 g) + CO₂ (44 g); actual CaO obtained = 39 g.",
+            "formula": "Percentage yield = (Actual product / Theoretical product) × 100%",
+            "steps": [
+              "Theoretical CaO from 80 g CaCO₃ = (56 × 80) / 100 = 44.8 g.",
+              "Percentage yield = (Actual CaO / Theoretical CaO) × 100%.",
+              "Percentage yield = (39 / 44.8) × 100% = 87.05% (approximately)."
+            ],
+            "answer": "87.05% (approximately)",
+            "explanation": "The theoretical yield is calculated from the balanced equation. The actual yield of 39 g is then compared with the theoretical yield of 44.8 g."
+          }
+        ]
+      }
+    ],
+    "definition": "Percentage yield is the actual amount of product obtained divided by the theoretical amount of product, multiplied by 100%.",
+    "explanation": [
+      "6.5 Calculation of the Percentage of Yield: In a chemical reaction, the actual amount of product obtained may be lower than the theoretical amount calculated from the balanced equation. Impurities in reactants, side reactions, and product loss can reduce the actual yield. The textbook describes Analar-grade reagents as 99% pure; this figure should be understood as the textbook's stated description, not a universal specification for every reagent. Percentage yield = (Actual amount of product obtained / Theoretical amount of product) × 100%.",
+      "Theoretical yield is the maximum amount of product calculated from the balanced chemical equation, assuming the limiting reactant reacts completely. Actual yield is the amount of product actually obtained. Percentage yield compares these two quantities."
+    ],
+    "examples": [
+      {
+        "example": "Calculate the percentage yield when 2 g of Mg produces 3.25 g of MgO.",
+        "explanation": "The actual yield is compared with the theoretical yield calculated from the balanced equation."
+      },
+      {
+        "example": "Practice: 80 g of CaCO₃ decomposes and produces 39 g of CaO. Calculate the percentage yield.",
+        "explanation": "The theoretical yield is calculated from the balanced equation. The actual yield of 39 g is then compared with the theoretical yield of 44.8 g."
+      }
+    ],
+    "summary": "6.5 Calculation of the Percentage of Yield: In a chemical reaction, the actual amount of product obtained may be lower than the theoretical amount calculated from the balanced equation. Impurities in reactants, side reactions, and product loss can reduce the actual yield. The textbook describes Analar-grade reagents as 99% pure; this figure should be understood as the textbook's stated description, not a universal specification for every reagent. Percentage yield = (Actual amount of product obtained / Theoretical amount of product) × 100%."
+  },
+  "content_bn": {
+    "sections": [
+      {
+        "heading": "৬.৫ উৎপাদের শতকরা পরিমাণ নির্ণয়",
+        "paragraphs": [
+          "৬.৫ উৎপাদের শতকরা পরিমাণ নির্ণয়: রাসায়নিক বিক্রিয়ায় সুষম সমীকরণ থেকে হিসাব করা তাত্ত্বিক উৎপাদের তুলনায় বাস্তবে প্রাপ্ত উৎপাদের পরিমাণ কম হতে পারে। বিক্রিয়কের অপদ্রব্য, পার্শ্ব-বিক্রিয়া এবং উৎপাদ সংগ্রহের সময় ক্ষতির কারণে প্রকৃত উৎপাদ কমে যেতে পারে। পাঠ্যবইয়ে অ্যানালার (Analar) গ্রেডের বিকারককে ৯৯% বিশুদ্ধ বলা হয়েছে; এই মানটি পাঠ্যবইয়ের বর্ণনা, সব বিকারকের জন্য সর্বজনীন বিশুদ্ধতার মান নয়। শতকরা উৎপাদ = (বাস্তবে প্রাপ্ত উৎপাদের পরিমাণ / তাত্ত্বিক উৎপাদের পরিমাণ) × ১০০%।",
+          "তাত্ত্বিক উৎপাদ হলো সুষম রাসায়নিক সমীকরণ থেকে হিসাব করা উৎপাদের সর্বোচ্চ পরিমাণ, যেখানে ধরা হয় যে সীমাবদ্ধ বিক্রিয়ক সম্পূর্ণ বিক্রিয়া করেছে। প্রকৃত উৎপাদ হলো বাস্তবে পাওয়া উৎপাদের পরিমাণ। শতকরা উৎপাদ নির্ণয়ে এই দুটি পরিমাণের তুলনা করা হয়।"
+        ],
+        "worked_problems": [
+          {
+            "type": "worked_example",
+            "problem": "2 g Mg থেকে 3.25 g MgO উৎপন্ন হলে শতকরা উৎপাদ নির্ণয় কর।",
+            "given": "2Mg (48 g) → 2MgO (80 g); বাস্তবে প্রাপ্ত MgO = 3.25 g।",
+            "formula": "শতকরা উৎপাদ = (বাস্তবে প্রাপ্ত উৎপাদ / তাত্ত্বিক উৎপাদ) × ১০০%",
+            "steps": [
+              "2 g Mg থেকে তাত্ত্বিক MgO = (80 × 2) / 48 = 3.33 g।",
+              "শতকরা উৎপাদ = (3.25 / 3.33) × ১০০% = 97.6%।"
+            ],
+            "answer": "97.6%",
+            "explanation": "সুষম রাসায়নিক সমীকরণ থেকে হিসাব করা তাত্ত্বিক উৎপাদের সঙ্গে বাস্তবে প্রাপ্ত উৎপাদের তুলনা করা হয়। পাঠ্যবইয়ে তাত্ত্বিক উৎপাদ 3.33 g-এ সীমিত করে হিসাব করায় ফল 97.6%। অপূর্ণাঙ্গ দশমিক মান 3.333... g ব্যবহার করলে ফল প্রায় 97.5% হয়; এই পার্থক্যটি রাউন্ডিংয়ের কারণে।"
+          },
+          {
+            "type": "practice",
+            "problem": "অনুশীলন: 80 g CaCO₃ বিয়োজিত হয়ে 39 g CaO উৎপন্ন হলে শতকরা উৎপাদ নির্ণয় কর।",
+            "given": "CaCO₃ (100 g) → CaO (56 g) + CO₂ (44 g); বাস্তবে প্রাপ্ত CaO = 39 g।",
+            "formula": "শতকরা উৎপাদ = (বাস্তবে প্রাপ্ত উৎপাদ / তাত্ত্বিক উৎপাদ) × ১০০%",
+            "steps": [
+              "80 g CaCO₃ থেকে তাত্ত্বিক CaO = (56 × 80) / 100 = 44.8 g।",
+              "শতকরা উৎপাদ = (প্রকৃত CaO উৎপাদ / তাত্ত্বিক CaO উৎপাদ) × ১০০%।",
+              "শতকরা উৎপাদ = (39 / 44.8) × ১০০% = প্রায় 87.05%।"
+            ],
+            "answer": "প্রায় 87.05%",
+            "explanation": "সুষম সমীকরণ থেকে তাত্ত্বিক উৎপাদ 44.8 g হিসাব করা হয়। এরপর বাস্তবে প্রাপ্ত 39 g CaO-এর সঙ্গে তাত্ত্বিক উৎপাদের তুলনা করা হয়।"
+          }
+        ]
+      }
+    ],
+    "definition": "প্রকৃত উৎপাদের পরিমাণকে তাত্ত্বিক উৎপাদের পরিমাণ দিয়ে ভাগ করে ১০০% দিয়ে গুণ করলে শতকরা উৎপাদ পাওয়া যায়।",
+    "explanation": [
+      "৬.৫ উৎপাদের শতকরা পরিমাণ নির্ণয়: রাসায়নিক বিক্রিয়ায় সুষম সমীকরণ থেকে হিসাব করা তাত্ত্বিক উৎপাদের তুলনায় বাস্তবে প্রাপ্ত উৎপাদের পরিমাণ কম হতে পারে। বিক্রিয়কের অপদ্রব্য, পার্শ্ব-বিক্রিয়া এবং উৎপাদ সংগ্রহের সময় ক্ষতির কারণে প্রকৃত উৎপাদ কমে যেতে পারে। পাঠ্যবইয়ে অ্যানালার (Analar) গ্রেডের বিকারককে ৯৯% বিশুদ্ধ বলা হয়েছে; এই মানটি পাঠ্যবইয়ের বর্ণনা, সব বিকারকের জন্য সর্বজনীন বিশুদ্ধতার মান নয়। শতকরা উৎপাদ = (বাস্তবে প্রাপ্ত উৎপাদের পরিমাণ / তাত্ত্বিক উৎপাদের পরিমাণ) × ১০০%।",
+      "তাত্ত্বিক উৎপাদ হলো সুষম রাসায়নিক সমীকরণ থেকে হিসাব করা উৎপাদের সর্বোচ্চ পরিমাণ, যেখানে ধরা হয় যে সীমাবদ্ধ বিক্রিয়ক সম্পূর্ণ বিক্রিয়া করেছে। প্রকৃত উৎপাদ হলো বাস্তবে পাওয়া উৎপাদের পরিমাণ। শতকরা উৎপাদ নির্ণয়ে এই দুটি পরিমাণের তুলনা করা হয়।"
+    ],
+    "examples": [
+      {
+        "example": "2 g Mg থেকে 3.25 g MgO উৎপন্ন হলে শতকরা উৎপাদ নির্ণয় কর।",
+        "explanation": "সুষম রাসায়নিক সমীকরণ থেকে হিসাব করা তাত্ত্বিক উৎপাদের সঙ্গে বাস্তবে প্রাপ্ত উৎপাদের তুলনা করা হয়।"
+      },
+      {
+        "example": "অনুশীলন: 80 g CaCO₃ বিয়োজিত হয়ে 39 g CaO উৎপন্ন হলে শতকরা উৎপাদ নির্ণয় কর।",
+        "explanation": "সুষম সমীকরণ থেকে তাত্ত্বিক উৎপাদ 44.8 g হিসাব করা হয়। এরপর বাস্তবে প্রাপ্ত 39 g CaO-এর সঙ্গে তাত্ত্বিক উৎপাদের তুলনা করা হয়।"
+      }
+    ],
+    "summary": "৬.৫ উৎপাদের শতকরা পরিমাণ নির্ণয়: রাসায়নিক বিক্রিয়ায় সুষম সমীকরণ থেকে হিসাব করা তাত্ত্বিক উৎপাদের তুলনায় বাস্তবে প্রাপ্ত উৎপাদের পরিমাণ কম হতে পারে। বিক্রিয়কের অপদ্রব্য, পার্শ্ব-বিক্রিয়া এবং উৎপাদ সংগ্রহের সময় ক্ষতির কারণে প্রকৃত উৎপাদ কমে যেতে পারে। পাঠ্যবইয়ে অ্যানালার (Analar) গ্রেডের বিকারককে ৯৯% বিশুদ্ধ বলা হয়েছে; এই মানটি পাঠ্যবইয়ের বর্ণনা, সব বিকারকের জন্য সর্বজনীন বিশুদ্ধতার মান নয়। শতকরা উৎপাদ = (বাস্তবে প্রাপ্ত উৎপাদের পরিমাণ / তাত্ত্বিক উৎপাদের পরিমাণ) × ১০০%।"
+  },
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    }
+  ]
+}

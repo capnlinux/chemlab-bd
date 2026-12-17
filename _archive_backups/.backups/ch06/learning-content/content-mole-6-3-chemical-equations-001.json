@@ -1,0 +1,101 @@
+{
+  "content_id": "content-mole-6-3-chemical-equations-001",
+  "title_en": "6.3 Chemical Reactions and Chemical Equations",
+  "title_bn": "৬.৩ রাসায়নিক বিক্রিয়া ও রাসায়নিক সমীকরণ",
+  "content_en": {
+    "sections": [
+      {
+        "heading": "6.3 Chemical Reactions and Chemical Equations",
+        "paragraphs": [
+          "A chemical change occurs when a substance loses its characteristic properties and forms one or more substances with new properties. The process by which this change occurs is called a chemical reaction. A chemical equation represents a reaction briefly using chemical symbols, formulae and signs. The starting substances are called reactants, and the substances formed are called products.",
+          "The purpose of a chemical equation is to show which substances take part in a reaction and which products are formed. Reactants are written on the left and products on the right, separated from each other by a reaction arrow (→). A plus sign (+) separates multiple reactants or multiple products.",
+          "Six points for writing and interpreting chemical equations: (1) Write reactants on the left and products on the right, with an equal sign (=) or reaction arrow (→) between them. (2) Represent substances using their correct chemical symbols and formulae; use plus signs when there are multiple reactants or products. (3) The number of atoms of each element must be equal on both sides of a balanced equation. This is called balancing. (4) An unbalanced preliminary equation may be shown with a reaction arrow; it must be balanced before it is used for quantitative calculations. (5) Physical states may be shown in parentheses: (s) solid, (l) liquid, (g) gas and (aq) aqueous solution. For example: 2H₂(g) + O₂(g) → 2H₂O(l). (6) When heat is supplied, the symbol Δ is written above the reaction arrow; the equation should also show the physical states of the reactants and products.",
+          "Examples of reaction representation include carbon reacting with oxygen to form carbon dioxide: C(s) + O₂(g) → CO₂(g). Calcium carbonate reacts with aqueous hydrochloric acid to form calcium chloride, carbon dioxide and water. Its preliminary equation is CaCO₃(s) + HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l); the balanced equation is CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l). When heated, magnesium nitrate decomposes: 2Mg(NO₃)₂(s) —Δ→ 2MgO(s) + 4NO₂(g) + O₂(g)."
+        ],
+        "worked_problems": []
+      }
+    ],
+    "definition": "A chemical equation represents a chemical reaction briefly using symbols, chemical formulae and signs.",
+    "explanation": [
+      "A chemical change occurs when a substance loses its characteristic properties and forms one or more substances with new properties. The process by which this change occurs is called a chemical reaction. A chemical equation represents a reaction briefly using chemical symbols, formulae and signs. The starting substances are called reactants, and the substances formed are called products.",
+      "The purpose of a chemical equation is to show which substances take part in a reaction and which products are formed. Reactants are written on the left and products on the right, separated from each other by a reaction arrow (→). A plus sign (+) separates multiple reactants or multiple products.",
+      "Six points for writing and interpreting chemical equations: (1) Write reactants on the left and products on the right, with an equal sign (=) or reaction arrow (→) between them. (2) Represent substances using their correct chemical symbols and formulae; use plus signs when there are multiple reactants or products. (3) The number of atoms of each element must be equal on both sides of a balanced equation. This is called balancing. (4) An unbalanced preliminary equation may be shown with a reaction arrow; it must be balanced before it is used for quantitative calculations. (5) Physical states may be shown in parentheses: (s) solid, (l) liquid, (g) gas and (aq) aqueous solution. For example: 2H₂(g) + O₂(g) → 2H₂O(l). (6) When heat is supplied, the symbol Δ is written above the reaction arrow; the equation should also show the physical states of the reactants and products.",
+      "Examples of reaction representation include carbon reacting with oxygen to form carbon dioxide: C(s) + O₂(g) → CO₂(g). Calcium carbonate reacts with aqueous hydrochloric acid to form calcium chloride, carbon dioxide and water. Its preliminary equation is CaCO₃(s) + HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l); the balanced equation is CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l). When heated, magnesium nitrate decomposes: 2Mg(NO₃)₂(s) —Δ→ 2MgO(s) + 4NO₂(g) + O₂(g)."
+    ],
+    "examples": [
+      {
+        "example": "2H₂(g) + O₂(g) → 2H₂O(l)",
+        "explanation": "Hydrogen reacts with oxygen to form water. The equation is balanced."
+      },
+      {
+        "example": "C(s) + O₂(g) → CO₂(g)",
+        "explanation": "Carbon reacts with oxygen to form carbon dioxide."
+      },
+      {
+        "example": "CaCO₃(s) + HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l)",
+        "explanation": "Preliminary unbalanced representation. The balanced equation is CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l)."
+      },
+      {
+        "example": "2Mg(NO₃)₂(s) —Δ→ 2MgO(s) + 4NO₂(g) + O₂(g)",
+        "explanation": "Magnesium nitrate decomposes when heat is supplied."
+      }
+    ],
+    "summary": "A chemical equation briefly represents a chemical reaction. Reactants are written on the left and products on the right; plus signs separate multiple substances. A balanced equation has the same number of atoms of each element on both sides. Physical states are shown using (s), (l), (g) and (aq). The symbol Δ above the reaction arrow indicates that heat is supplied. Always use correct chemical formulae and balance an equation before using it for quantitative calculations."
+  },
+  "content_bn": {
+    "sections": [
+      {
+        "heading": "৬.৩ রাসায়নিক বিক্রিয়া ও রাসায়নিক সমীকরণ",
+        "paragraphs": [
+          "যে পরিবর্তনের ফলে কোনো পদার্থ তার বৈশিষ্ট্যপূর্ণ ধর্ম হারিয়ে নতুন ধর্মবিশিষ্ট এক বা একাধিক পদার্থে পরিণত হয়, তাকে রাসায়নিক পরিবর্তন বলে। যে প্রক্রিয়ায় এ পরিবর্তন ঘটে, তাকে রাসায়নিক বিক্রিয়া বলে। প্রতীক, রাসায়নিক সংকেত ও চিহ্নের সাহায্যে রাসায়নিক বিক্রিয়াকে সংক্ষেপে প্রকাশ করাকে রাসায়নিক সমীকরণ বলে। বিক্রিয়ার শুরুতে অংশগ্রহণকারী পদার্থগুলোকে বিক্রিয়ক এবং বিক্রিয়ার ফলে উৎপন্ন পদার্থগুলোকে উৎপাদ বলে।",
+          "রাসায়নিক সমীকরণের উদ্দেশ্য হলো কোন কোন পদার্থ বিক্রিয়ায় অংশগ্রহণ করে এবং কী কী উৎপাদ তৈরি হয় তা প্রকাশ করা। বিক্রিয়ক বাম পাশে এবং উৎপাদ ডান পাশে লেখা হয়; তাদের মাঝখানে বিক্রিয়া নির্দেশক তীর (→) বসে। একাধিক বিক্রিয়ক বা উৎপাদের মধ্যে যোগ (+) চিহ্ন ব্যবহার করা হয়।",
+          "রাসায়নিক সমীকরণ লেখা ও বোঝার ছয়টি বিষয়: (১) বাম পাশে বিক্রিয়ক এবং ডান পাশে উৎপাদ লিখে মাঝখানে সমান (=) অথবা বিক্রিয়া নির্দেশক তীর (→) ব্যবহার করা হয়। (২) পদার্থের সঠিক রাসায়নিক প্রতীক ও সংকেত লিখতে হয়; একাধিক বিক্রিয়ক বা উৎপাদ থাকলে তাদের মধ্যে যোগ চিহ্ন বসে। (৩) সমতাকৃত সমীকরণে উভয় পাশে প্রতিটি মৌলের পরমাণু সংখ্যা সমান থাকতে হয়। একে সমীকরণের সমতাকরণ বলে। (৪) প্রাথমিকভাবে অসমতাকৃত সমীকরণ তীর চিহ্ন দিয়ে দেখানো যেতে পারে; পরিমাণগত হিসাবের আগে সমীকরণটি সমতাকৃত করতে হয়। (৫) পদার্থের ভৌত অবস্থা বন্ধনীর মধ্যে লেখা যায়: কঠিন (s), তরল (l), গ্যাসীয় (g) এবং জলীয় দ্রবণ (aq)। যেমন: 2H₂(g) + O₂(g) → 2H₂O(l)। (৬) বিক্রিয়ায় তাপ প্রয়োগ করা হলে বিক্রিয়া নির্দেশক তীরের ওপরে Δ চিহ্ন লেখা হয়; বিক্রিয়ক ও উৎপাদের ভৌত অবস্থাও উল্লেখ করতে হয়।",
+          "রাসায়নিক বিক্রিয়ার উদাহরণ: কার্বন অক্সিজেনের সঙ্গে বিক্রিয়া করে কার্বন ডাই-অক্সাইড তৈরি করে: C(s) + O₂(g) → CO₂(g)। ক্যালসিয়াম কার্বনেট হাইড্রোক্লোরিক অ্যাসিডের জলীয় দ্রবণের সঙ্গে বিক্রিয়া করে ক্যালসিয়াম ক্লোরাইড, কার্বন ডাই-অক্সাইড ও পানি তৈরি করে। এর প্রাথমিক অসমতাকৃত সমীকরণ CaCO₃(s) + HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l); সমতাকৃত সমীকরণ CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l)। তাপ প্রয়োগে ম্যাগনেসিয়াম নাইট্রেট বিয়োজিত হয়: 2Mg(NO₃)₂(s) —Δ→ 2MgO(s) + 4NO₂(g) + O₂(g)।"
+        ],
+        "worked_problems": []
+      }
+    ],
+    "definition": "প্রতীক, রাসায়নিক সংকেত ও চিহ্নের সাহায্যে কোনো রাসায়নিক বিক্রিয়াকে সংক্ষেপে প্রকাশ করাকে রাসায়নিক সমীকরণ বলে।",
+    "explanation": [
+      "যে পরিবর্তনের ফলে কোনো পদার্থ তার বৈশিষ্ট্যপূর্ণ ধর্ম হারিয়ে নতুন ধর্মবিশিষ্ট এক বা একাধিক পদার্থে পরিণত হয়, তাকে রাসায়নিক পরিবর্তন বলে। যে প্রক্রিয়ায় এ পরিবর্তন ঘটে, তাকে রাসায়নিক বিক্রিয়া বলে। প্রতীক, রাসায়নিক সংকেত ও চিহ্নের সাহায্যে রাসায়নিক বিক্রিয়াকে সংক্ষেপে প্রকাশ করাকে রাসায়নিক সমীকরণ বলে। বিক্রিয়ার শুরুতে অংশগ্রহণকারী পদার্থগুলোকে বিক্রিয়ক এবং বিক্রিয়ার ফলে উৎপন্ন পদার্থগুলোকে উৎপাদ বলে।",
+      "রাসায়নিক সমীকরণের উদ্দেশ্য হলো কোন কোন পদার্থ বিক্রিয়ায় অংশগ্রহণ করে এবং কী কী উৎপাদ তৈরি হয় তা প্রকাশ করা। বিক্রিয়ক বাম পাশে এবং উৎপাদ ডান পাশে লেখা হয়; তাদের মাঝখানে বিক্রিয়া নির্দেশক তীর (→) বসে। একাধিক বিক্রিয়ক বা উৎপাদের মধ্যে যোগ (+) চিহ্ন ব্যবহার করা হয়।",
+      "রাসায়নিক সমীকরণ লেখা ও বোঝার ছয়টি বিষয়: (১) বাম পাশে বিক্রিয়ক এবং ডান পাশে উৎপাদ লিখে মাঝখানে সমান (=) অথবা বিক্রিয়া নির্দেশক তীর (→) ব্যবহার করা হয়। (২) পদার্থের সঠিক রাসায়নিক প্রতীক ও সংকেত লিখতে হয়; একাধিক বিক্রিয়ক বা উৎপাদ থাকলে তাদের মধ্যে যোগ চিহ্ন বসে। (৩) সমতাকৃত সমীকরণে উভয় পাশে প্রতিটি মৌলের পরমাণু সংখ্যা সমান থাকতে হয়। একে সমীকরণের সমতাকরণ বলে। (৪) প্রাথমিকভাবে অসমতাকৃত সমীকরণ তীর চিহ্ন দিয়ে দেখানো যেতে পারে; পরিমাণগত হিসাবের আগে সমীকরণটি সমতাকৃত করতে হয়। (৫) পদার্থের ভৌত অবস্থা বন্ধনীর মধ্যে লেখা যায়: কঠিন (s), তরল (l), গ্যাসীয় (g) এবং জলীয় দ্রবণ (aq)। যেমন: 2H₂(g) + O₂(g) → 2H₂O(l)। (৬) বিক্রিয়ায় তাপ প্রয়োগ করা হলে বিক্রিয়া নির্দেশক তীরের ওপরে Δ চিহ্ন লেখা হয়; বিক্রিয়ক ও উৎপাদের ভৌত অবস্থাও উল্লেখ করতে হয়।",
+      "রাসায়নিক বিক্রিয়ার উদাহরণ: কার্বন অক্সিজেনের সঙ্গে বিক্রিয়া করে কার্বন ডাই-অক্সাইড তৈরি করে: C(s) + O₂(g) → CO₂(g)। ক্যালসিয়াম কার্বনেট হাইড্রোক্লোরিক অ্যাসিডের জলীয় দ্রবণের সঙ্গে বিক্রিয়া করে ক্যালসিয়াম ক্লোরাইড, কার্বন ডাই-অক্সাইড ও পানি তৈরি করে। এর প্রাথমিক অসমতাকৃত সমীকরণ CaCO₃(s) + HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l); সমতাকৃত সমীকরণ CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l)। তাপ প্রয়োগে ম্যাগনেসিয়াম নাইট্রেট বিয়োজিত হয়: 2Mg(NO₃)₂(s) —Δ→ 2MgO(s) + 4NO₂(g) + O₂(g)।"
+    ],
+    "examples": [
+      {
+        "example": "2H₂(g) + O₂(g) → 2H₂O(l)",
+        "explanation": "হাইড্রোজেন ও অক্সিজেনের বিক্রিয়ায় পানি উৎপন্ন হয়। সমীকরণটি সমতাকৃত।"
+      },
+      {
+        "example": "C(s) + O₂(g) → CO₂(g)",
+        "explanation": "কার্বন অক্সিজেনের সঙ্গে বিক্রিয়া করে কার্বন ডাই-অক্সাইড তৈরি করে।"
+      },
+      {
+        "example": "CaCO₃(s) + HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l)",
+        "explanation": "প্রাথমিক অসমতাকৃত রূপ। সমতাকৃত সমীকরণ হলো CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l)।"
+      },
+      {
+        "example": "2Mg(NO₃)₂(s) —Δ→ 2MgO(s) + 4NO₂(g) + O₂(g)",
+        "explanation": "তাপ প্রয়োগে ম্যাগনেসিয়াম নাইট্রেট বিয়োজিত হয়।"
+      }
+    ],
+    "summary": "রাসায়নিক সমীকরণ কোনো রাসায়নিক বিক্রিয়াকে সংক্ষেপে প্রকাশ করে। বাম পাশে বিক্রিয়ক এবং ডান পাশে উৎপাদ লেখা হয়; একাধিক পদার্থের মধ্যে যোগ চিহ্ন বসে। সমতাকৃত সমীকরণে উভয় পাশে প্রতিটি মৌলের পরমাণু সংখ্যা সমান থাকে। ভৌত অবস্থা বোঝাতে (s), (l), (g) ও (aq) ব্যবহার করা হয়। বিক্রিয়া নির্দেশক তীরের ওপরে Δ থাকলে তাপ প্রয়োগ বোঝায়। সঠিক রাসায়নিক সংকেত ব্যবহার করতে হবে এবং পরিমাণগত হিসাবের আগে সমীকরণ সমতাকৃত করতে হবে।"
+  },
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    }
+  ]
+}

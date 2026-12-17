@@ -1,0 +1,219 @@
+{
+  "content_id": "content-mole-6-2-percentage-composition-001",
+  "title_en": "6.2 The Percentage Composition of Elements in Compounds",
+  "title_bn": "৬.২ যৌগে মৌলের শতকরা সংযুতি",
+  "content_en": {
+    "sections": [
+      {
+        "heading": "6.2 The Percentage Composition of Elements in Compounds",
+        "paragraphs": [
+          "The mass in grams of an element present in 100 g of a compound is its percentage composition. The chemical formula of a compound tells us the number of atoms of each element, so we can use it to calculate the percentage composition.",
+          "Percentage composition of an element = (relative atomic mass × number of atoms of that element in the formula × 100) / relative molecular mass or relative formula mass of the compound. For molecular substances such as HCl, H₂O and H₂SO₄, use relative molecular mass. For ionic compounds such as NaCl and Al₂(SO₄)₃, use relative formula mass. The numerical calculation follows the same method."
+        ],
+        "worked_problems": [
+          {
+            "problem": "Example: Determine the percentage composition of H and Cl in HCl.",
+            "given": "Relative molecular mass of HCl = 1 + 35.5 = 36.5.",
+            "formula": "% composition = (atomic mass × number of atoms × 100) / molecular mass",
+            "steps": [
+              "Percentage of H = (1 × 100) / 36.5 = 2.74%.",
+              "Percentage of Cl = (35.5 × 100) / 36.5 = 97.26%."
+            ],
+            "answer": "H = 2.74%, Cl = 97.26%.",
+            "explanation": "The English textbook on page 121 incorrectly labels the 97.26% result as H in HCl. It is the percentage composition of Cl. The Bengali edition labels it correctly."
+          },
+          {
+            "problem": "Example 1: Find out the percent composition of H and O in H₂O.",
+            "given": "Molecular mass of H₂O = 1×2 + 16 = 18 g",
+            "formula": "% of element = (atomic mass × number of atoms × 100) / molecular mass",
+            "steps": [
+              "In 18 g H₂O, mass of H = 2 g → in 100 g H₂O, H = (2 × 100) / 18 = 11.11%.",
+              "Percent composition of O = 100 − 11.11 = 88.89%."
+            ],
+            "answer": "H = 11.11%, O = 88.89%",
+            "explanation": "The percentages of H and O sum to 100%."
+          },
+          {
+            "problem": "Example 2: Determine the percent composition of H, S and O in H₂SO₄.",
+            "given": "Molecular mass of H₂SO₄ = 1×2 + 32×1 + 16×4 = 98",
+            "formula": "% = (atomic mass × number of atoms × 100) / 98",
+            "steps": [
+              "% of H = (1 × 2 × 100) / 98 = 2.04%.",
+              "% of S = (32 × 1 × 100) / 98 = 32.65%.",
+              "% of O = (16 × 4 × 100) / 98 = 65.3%."
+            ],
+            "answer": "H = 2.04%, S = 32.65%, O = 65.3%",
+            "explanation": "Direct application of the percentage composition formula."
+          },
+          {
+            "problem": "Example 3: Find out the percent composition of aluminium, sulfur and oxygen in Al₂(SO₄)₃.",
+            "given": "Relative formula mass of Al₂(SO₄)₃ = 27×2 + (32×1 + 16×4)×3 = 342.",
+            "formula": "% = (atomic mass × number of atoms × 100) / 342",
+            "steps": [
+              "% of Al = (27 × 2 × 100) / 342 = 15.78% as reported in the textbook.",
+              "% of S = (32 × 3 × 100) / 342 = 28.07%.",
+              "% of O = (16 × 12 × 100) / 342 = 56.14%.",
+              "Rounding note: the unrounded Al result is 15.789...%, which rounds to 15.79% to two decimal places. The textbook reports 15.78%, so that source value is retained here."
+            ],
+            "answer": "Al = 15.78%, S = 28.07%, O = 56.14%",
+            "explanation": "The formula unit Al₂(SO₄)₃ contains 2 Al, 3 S and 12 O atoms. The textbook reports Al as 15.78%; conventional rounding of the unrounded value to two decimal places gives 15.79%."
+          },
+          {
+            "problem": "Do it Yourself: Find out the percent composition of Na and Cl in NaCl.",
+            "given": "Relative atomic masses: Na = 23, Cl = 35.5; relative formula mass of NaCl = 23 + 35.5 = 58.5.",
+            "formula": "% of element = (relative atomic mass × number of that element in the formula × 100) / relative formula mass",
+            "steps": [
+              "% of Na = (23 × 100) / 58.5 = 39.32%.",
+              "% of Cl = (35.5 × 100) / 58.5 = 60.68%."
+            ],
+            "answer": "Na = 39.32%, Cl = 60.68%",
+            "explanation": "NaCl is an ionic compound, so 58.5 is its relative formula mass, not molecular mass. The two percentages add to 100.00%."
+          }
+        ]
+      }
+    ],
+    "definition": "The mass in grams of an element present in 100 g of a compound is its percentage composition. The chemical formula of a compound tells us the number of atoms of each element, so we can use it to calculate the percentage composition.",
+    "explanation": [
+      "The mass in grams of an element present in 100 g of a compound is its percentage composition. The chemical formula of a compound tells us the number of atoms of each element, so we can use it to calculate the percentage composition.",
+      "Percentage composition of an element = (relative atomic mass × number of atoms of that element in the formula × 100) / relative molecular mass or relative formula mass of the compound. For molecular substances such as HCl, H₂O and H₂SO₄, use relative molecular mass. For ionic compounds such as NaCl and Al₂(SO₄)₃, use relative formula mass. The numerical calculation follows the same method."
+    ],
+    "examples": [
+      {
+        "example": "Example: Determine the percentage composition of H and Cl in HCl.",
+        "explanation": "The English textbook on page 121 incorrectly labels the 97.26% result as H in HCl. It is the percentage composition of Cl. The Bengali edition labels it correctly."
+      },
+      {
+        "example": "Example 1: Find out the percent composition of H and O in H₂O.",
+        "explanation": "The percentages of H and O sum to 100%."
+      },
+      {
+        "example": "Example 2: Determine the percent composition of H, S and O in H₂SO₄.",
+        "explanation": "Direct application of the percentage composition formula."
+      },
+      {
+        "example": "Example 3: Find out the percent composition of aluminium, sulfur and oxygen in Al₂(SO₄)₃.",
+        "explanation": "The formula unit Al₂(SO₄)₃ contains 2 Al, 3 S and 12 O atoms. The textbook reports Al as 15.78%; conventional rounding of the unrounded value to two decimal places gives 15.79%."
+      },
+      {
+        "example": "Do it Yourself: Find out the percent composition of Na and Cl in NaCl.",
+        "explanation": "NaCl is an ionic compound, so 58.5 is its relative formula mass, not molecular mass. The two percentages add to 100.00%."
+      }
+    ],
+    "summary": "Percentage composition of an element = (relative atomic mass × number of atoms of that element in the formula × 100) / relative molecular mass or relative formula mass of the compound. For molecular substances such as HCl, H₂O and H₂SO₄, use relative molecular mass. For ionic compounds such as NaCl and Al₂(SO₄)₃, use relative formula mass. The numerical calculation follows the same method."
+  },
+  "content_bn": {
+    "sections": [
+      {
+        "heading": "৬.২ যৌগে মৌলের শতকরা সংযুতি",
+        "paragraphs": [
+          "কোনো যৌগের ১০০ গ্রাম ভরের মধ্যে কোনো নির্দিষ্ট মৌলের যত গ্রাম থাকে, সেই মানই ঐ যৌগে মৌলটির শতকরা সংযুতি। যৌগের রাসায়নিক সংকেত থেকে প্রতিটি মৌলের পরমাণুর সংখ্যা জানা যায়; তাই সংকেত ব্যবহার করে মৌলগুলোর শতকরা সংযুতি নির্ণয় করা যায়।",
+          "মৌলের শতকরা সংযুতি = (মৌলের আপেক্ষিক পারমাণবিক ভর × সংকেতে ঐ মৌলের পরমাণুর সংখ্যা × ১০০) / যৌগের আপেক্ষিক আণবিক ভর বা আপেক্ষিক সংকেত ভর। HCl, H₂O ও H₂SO₄-এর মতো আণবিক পদার্থের ক্ষেত্রে আপেক্ষিক আণবিক ভর এবং NaCl ও Al₂(SO₄)₃-এর মতো আয়নিক যৌগের ক্ষেত্রে আপেক্ষিক সংকেত ভর ব্যবহার করা হয়। উভয় ক্ষেত্রেই শতকরা সংযুতি নির্ণয়ের গণনা-পদ্ধতি একই।"
+        ],
+        "worked_problems": [
+          {
+            "problem": "উদাহরণ: HCl-এ H ও Cl-এর শতকরা সংযুতি নির্ণয় কর।",
+            "given": "HCl-এর আপেক্ষিক আণবিক ভর = 1 + 35.5 = 36.5।",
+            "formula": "শতকরা সংযুতি = (পারমাণবিক ভর × পরমাণুর সংখ্যা × 100) / আণবিক ভর",
+            "steps": [
+              "H-এর শতকরা সংযুতি = (1 × 100) / 36.5 = 2.74%।",
+              "Cl-এর শতকরা সংযুতি = (35.5 × 100) / 36.5 = 97.26%।"
+            ],
+            "answer": "H = 2.74%, Cl = 97.26%।",
+            "explanation": "ইংরেজি পাঠ্যবইয়ের ১২১ পৃষ্ঠায় ৯৭.২৬% ফলাফলকে ভুলভাবে H-এর শতকরা সংযুতি বলা হয়েছে। সঠিকভাবে এটি Cl-এর শতকরা সংযুতি। বাংলা সংস্করণে ফলাফলটি সঠিকভাবে চিহ্নিত করা হয়েছে।"
+          },
+          {
+            "problem": "উদাহরণ ১: H₂O-তে H ও O-এর শতকরা সংযুতি নির্ণয় কর।",
+            "given": "H₂O-এর আণবিক ভর = 2 + 16 = 18 g",
+            "formula": "শতকরা সংযুতি = (পারমাণবিক ভর × পরমাণুর সংখ্যা × 100) / আণবিক ভর",
+            "steps": [
+              "18 g H₂O-তে H আছে 2 g → 100 g H₂O-তে H = (2 × 100)/18 = 11.11%।",
+              "O-এর শতকরা সংযুতি = 100 − 11.11 = 88.89%।"
+            ],
+            "answer": "H = 11.11%, O = 88.89%",
+            "explanation": "H ও O-এর শতকরা সংযুতির যোগফল 100%।"
+          },
+          {
+            "problem": "উদাহরণ ২: H₂SO₄-এ H, S ও O-এর শতকরা সংযুতি নির্ণয় কর।",
+            "given": "H₂SO₄-এর আণবিক ভর = 1×2 + 32×1 + 16×4 = 98",
+            "formula": "শতকরা সংযুতি = (পারমাণবিক ভর × পরমাণুর সংখ্যা × 100) / 98",
+            "steps": [
+              "H = (1 × 2 × 100)/98 = 2.04%।",
+              "S = (32 × 1 × 100)/98 = 32.65%।",
+              "O = (16 × 4 × 100)/98 = 65.3%।"
+            ],
+            "answer": "H = 2.04%, S = 32.65%, O = 65.3%",
+            "explanation": "সূত্রে মান বসিয়ে সরাসরি শতকরা সংযুতি নির্ণয় করা হয়েছে।"
+          },
+          {
+            "problem": "উদাহরণ ৩: Al₂(SO₄)₃ যৌগে অ্যালুমিনিয়াম, সালফার ও অক্সিজেনের শতকরা সংযুতি নির্ণয় কর।",
+            "given": "Al₂(SO₄)₃-এর আপেক্ষিক সংকেত ভর = 27×2 + (32 + 16×4)×3 = 342।",
+            "formula": "শতকরা সংযুতি = (পারমাণবিক ভর × পরমাণুর সংখ্যা × 100) / 342",
+            "steps": [
+              "Al-এর শতকরা সংযুতি = (27 × 2 × 100)/342 = 15.78% (পাঠ্যবইয়ে প্রদত্ত মান)।",
+              "S-এর শতকরা সংযুতি = (32 × 3 × 100)/342 = 28.07%।",
+              "O-এর শতকরা সংযুতি = (16 × 12 × 100)/342 = 56.14%।",
+              "রাউন্ডিং-সংক্রান্ত নোট: Al-এর অরাউন্ডেড মান 15.789...%; দুই দশমিক স্থানে প্রচলিত নিয়মে রাউন্ড করলে 15.79% হয়। পাঠ্যবইয়ে 15.78% দেওয়া হয়েছে, তাই এখানে পাঠ্যবইয়ের মানটি আলাদাভাবে উল্লেখ করা হলো।"
+            ],
+            "answer": "Al = 15.78%, S = 28.07%, O = 56.14%",
+            "explanation": "Al₂(SO₄)₃-এর একটি সংকেত এককে 2টি Al, 3টি S এবং 12টি O পরমাণু আছে। পাঠ্যবইয়ে Al-এর শতকরা সংযুতি 15.78% দেওয়া হয়েছে; অরাউন্ডেড মানকে দুই দশমিক স্থানে প্রচলিত নিয়মে রাউন্ড করলে 15.79% হয়।"
+          },
+          {
+            "problem": "নিজে কর: NaCl-এ Na ও Cl-এর শতকরা সংযুতি নির্ণয় কর।",
+            "given": "আপেক্ষিক পারমাণবিক ভর: Na = 23, Cl = 35.5; NaCl-এর আপেক্ষিক সংকেত ভর = 23 + 35.5 = 58.5।",
+            "formula": "শতকরা সংযুতি = (আপেক্ষিক পারমাণবিক ভর × সংকেতে ঐ মৌলের পরমাণুর সংখ্যা × 100) / আপেক্ষিক সংকেত ভর",
+            "steps": [
+              "Na = (23 × 100)/58.5 = 39.32%।",
+              "Cl = (35.5 × 100)/58.5 = 60.68%।"
+            ],
+            "answer": "Na = 39.32%, Cl = 60.68%",
+            "explanation": "NaCl একটি আয়নিক যৌগ; তাই 58.5 হলো এর আপেক্ষিক সংকেত ভর, আণবিক ভর নয়। দুটি শতকরা সংযুতির যোগফল 100.00%।"
+          }
+        ]
+      }
+    ],
+    "definition": "কোনো যৌগের ১০০ গ্রাম ভরের মধ্যে কোনো নির্দিষ্ট মৌলের যত গ্রাম থাকে, সেই মানই ঐ যৌগে মৌলটির শতকরা সংযুতি। যৌগের রাসায়নিক সংকেত থেকে প্রতিটি মৌলের পরমাণুর সংখ্যা জানা যায়; তাই সংকেত ব্যবহার করে মৌলগুলোর শতকরা সংযুতি নির্ণয় করা যায়।",
+    "explanation": [
+      "কোনো যৌগের ১০০ গ্রাম ভরের মধ্যে কোনো নির্দিষ্ট মৌলের যত গ্রাম থাকে, সেই মানই ঐ যৌগে মৌলটির শতকরা সংযুতি। যৌগের রাসায়নিক সংকেত থেকে প্রতিটি মৌলের পরমাণুর সংখ্যা জানা যায়; তাই সংকেত ব্যবহার করে মৌলগুলোর শতকরা সংযুতি নির্ণয় করা যায়।",
+      "মৌলের শতকরা সংযুতি = (মৌলের আপেক্ষিক পারমাণবিক ভর × সংকেতে ঐ মৌলের পরমাণুর সংখ্যা × ১০০) / যৌগের আপেক্ষিক আণবিক ভর বা আপেক্ষিক সংকেত ভর। HCl, H₂O ও H₂SO₄-এর মতো আণবিক পদার্থের ক্ষেত্রে আপেক্ষিক আণবিক ভর এবং NaCl ও Al₂(SO₄)₃-এর মতো আয়নিক যৌগের ক্ষেত্রে আপেক্ষিক সংকেত ভর ব্যবহার করা হয়। উভয় ক্ষেত্রেই শতকরা সংযুতি নির্ণয়ের গণনা-পদ্ধতি একই।"
+    ],
+    "examples": [
+      {
+        "example": "উদাহরণ: HCl-এ H ও Cl-এর শতকরা সংযুতি নির্ণয় কর।",
+        "explanation": "ইংরেজি পাঠ্যবইয়ের ১২১ পৃষ্ঠায় ৯৭.২৬% ফলাফলকে ভুলভাবে H-এর শতকরা সংযুতি বলা হয়েছে। সঠিকভাবে এটি Cl-এর শতকরা সংযুতি। বাংলা সংস্করণে ফলাফলটি সঠিকভাবে চিহ্নিত করা হয়েছে।"
+      },
+      {
+        "example": "উদাহরণ ১: H₂O-তে H ও O-এর শতকরা সংযুতি নির্ণয় কর।",
+        "explanation": "H ও O-এর শতকরা সংযুতির যোগফল 100%।"
+      },
+      {
+        "example": "উদাহরণ ২: H₂SO₄-এ H, S ও O-এর শতকরা সংযুতি নির্ণয় কর।",
+        "explanation": "সূত্রে মান বসিয়ে সরাসরি শতকরা সংযুতি নির্ণয় করা হয়েছে।"
+      },
+      {
+        "example": "উদাহরণ ৩: Al₂(SO₄)₃ যৌগে অ্যালুমিনিয়াম, সালফার ও অক্সিজেনের শতকরা সংযুতি নির্ণয় কর।",
+        "explanation": "Al₂(SO₄)₃-এর একটি সংকেত এককে 2টি Al, 3টি S এবং 12টি O পরমাণু আছে। পাঠ্যবইয়ে Al-এর শতকরা সংযুতি 15.78% দেওয়া হয়েছে; অরাউন্ডেড মানকে দুই দশমিক স্থানে প্রচলিত নিয়মে রাউন্ড করলে 15.79% হয়।"
+      },
+      {
+        "example": "নিজে কর: NaCl-এ Na ও Cl-এর শতকরা সংযুতি নির্ণয় কর।",
+        "explanation": "NaCl একটি আয়নিক যৌগ; তাই 58.5 হলো এর আপেক্ষিক সংকেত ভর, আণবিক ভর নয়। দুটি শতকরা সংযুতির যোগফল 100.00%।"
+      }
+    ],
+    "summary": "মৌলের শতকরা সংযুতি = (মৌলের আপেক্ষিক পারমাণবিক ভর × সংকেতে ঐ মৌলের পরমাণুর সংখ্যা × ১০০) / যৌগের আপেক্ষিক আণবিক ভর বা আপেক্ষিক সংকেত ভর। HCl, H₂O ও H₂SO₄-এর মতো আণবিক পদার্থের ক্ষেত্রে আপেক্ষিক আণবিক ভর এবং NaCl ও Al₂(SO₄)₃-এর মতো আয়নিক যৌগের ক্ষেত্রে আপেক্ষিক সংকেত ভর ব্যবহার করা হয়। উভয় ক্ষেত্রেই শতকরা সংযুতি নির্ণয়ের গণনা-পদ্ধতি একই।"
+  },
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 English Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026 Bengali Version, Chapter 6. Curriculum source; lesson wording is independently written."
+    }
+  ]
+}
