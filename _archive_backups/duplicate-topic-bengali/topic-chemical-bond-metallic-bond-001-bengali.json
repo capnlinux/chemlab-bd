@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-chemical-bond-metallic-bond-001-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-005",
+  "concept_id": "concept-chemical-bond-metallic-bond-001",
+  "title_en": "Metallic Bond",
+  "title_bn": "ধাতব বন্ধন",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "ধাতব বন্ধনের মৌলিক মডেল বর্ণনা করতে পারা।",
+    "বিস্তৃতভাবে চলাচলকারী ইলেকট্রনের ভূমিকা ব্যাখ্যা করতে পারা।",
+    "ধাতব বন্ধনের সঙ্গে ধাতুর তড়িৎ ও তাপ পরিবাহিতার সম্পর্ক ব্যাখ্যা করতে পারা।"
+  ],
+  "prerequisites": [],
+  "content_status": "indexed",
+  "learning_content_ids": [
+    "content-chemical-bond-metallic-bond-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, section 13 of 13."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

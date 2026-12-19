@@ -60,7 +60,12 @@
             "example": "Rusting iron",
             "explanation": "Iron reacts with oxygen in the presence of moisture and forms rust, which has a different chemical composition. This is a chemical change."
           }
-        ]
+        ],
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch01/p006_img1.png",
+          "caption": ""
+        }
       },
       {
         "id": "scopes-of-chemistry",
@@ -472,7 +477,12 @@
             "example": "লোহায় মরিচা পড়া",
             "explanation": "আর্দ্রতার উপস্থিতিতে লোহা অক্সিজেনের সঙ্গে বিক্রিয়া করে মরিচা তৈরি করে। মরিচার রাসায়নিক গঠন লোহা থেকে ভিন্ন। এটি রাসায়নিক পরিবর্তন।"
           }
-        ]
+        ],
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch01/p006_img1.png",
+          "caption": ""
+        }
       },
       {
         "id": "scopes-of-chemistry",

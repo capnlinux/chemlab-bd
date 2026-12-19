@@ -66,7 +66,11 @@
             "explanation": "Convert the given mass into moles, then multiply by 22.4 L/mol."
           }
         ],
-        "id": "molar-volume-of-gas"
+        "id": "molar-volume-of-gas",
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsA"
+        }
       }
     ],
     "definition": "The volume occupied by one mole of a gaseous substance at a specified temperature and pressure is called its molar volume. In this textbook, standard temperature and pressure (STP) means 0°C (273 K) and 1 atmosphere (1 atm) pressure.",
@@ -162,7 +166,11 @@
             "explanation": "প্রদত্ত ভর থেকে প্রথমে মোলের পরিমাণ বের করে পরে 22.4 L/mol দিয়ে গুণ করতে হয়।"
           }
         ],
-        "id": "molar-volume-of-gas"
+        "id": "molar-volume-of-gas",
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsA"
+        }
       }
     ],
     "definition": "নির্দিষ্ট তাপমাত্রা ও চাপে এক মোল গ্যাস যে আয়তন দখল করে তাকে গ্যাসের মোলার আয়তন বলে। এই পাঠ্যবইয়ে প্রমাণ তাপমাত্রা ও চাপ (STP) বলতে 0°C (273 K) তাপমাত্রা এবং 1 atm চাপ বোঝানো হয়েছে।",

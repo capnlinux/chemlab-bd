@@ -77,7 +77,11 @@
           "1 mole of any entity (atom, molecule, or ion) always contains 6.023 × 10²³ units.",
           "STP means 0°C temperature and 1 atm pressure, where 1 mole of any gas occupies 22.4 L.",
           "Molarity (S) is moles of solute per 1 L solution (0.5 M = semi-molar, 0.1 M = decimolar)."
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsA"
+        }
       },
       {
         "id": "molar-volume-formula-solution",
@@ -129,7 +133,11 @@
           "১ মোল পরমাণু, অণু বা আয়নে সর্বদা ৬.০২৩ × ১০²³ টি কণা থাকে।",
           "প্রমাণ অবস্থা (০°C ও ১ atm)-এ যেকোনো গ্যাসের ১ মোলের আয়তন ২২.৪ লিটার।",
           "মোলারিটি হলো প্রতি লিটার দ্রবণে দ্রবীভূত দ্রবের মোল সংখ্যা (০.৫ M = সেমিমোলার, ০.১ M = ডেসিমোলার)।"
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsA"
+        }
       },
       {
         "id": "molar-volume-formula-solution-bn",

@@ -86,7 +86,11 @@
             "example": "Methane, CH₄",
             "explanation": "The molecular formula gives one carbon atom and four hydrogen atoms. The structural formula shows four C–H connections."
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [
@@ -177,7 +181,11 @@
             "example": "মিথেন, CH₄",
             "explanation": "আণবিক সংকেত থেকে একটি কার্বন ও চারটি হাইড্রোজেন পরমাণু বোঝা যায়। গাঠনিক সংকেতে চারটি C–H সংযোগ দেখানো হয়।"
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [

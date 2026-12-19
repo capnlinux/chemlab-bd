@@ -63,7 +63,12 @@
             "explanation": "Heating blue CuSO₄·5H₂O drives off 5 molecules of water of crystallization, turning it into white anhydrous CuSO₄."
           }
         ],
-        "heading": "6.5 Percentage of Yield & Laboratory Experiments"
+        "heading": "6.5 Percentage of Yield & Laboratory Experiments",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ]
   },
@@ -126,7 +131,12 @@
             "explanation": "নীল বর্ণের তুঁতেকে উত্তপ্ত করলে ৫ অণু কেলাস পানি অপসারিত হয়ে সাদা অনার্দ্র CuSO₄ উৎপন্ন হয়।"
           }
         ],
-        "heading": "৬.৫ উৎপাদের শতকরা পরিমাণ ও ব্যবহারিক পরীক্ষণ"
+        "heading": "৬.৫ উৎপাদের শতকরা পরিমাণ ও ব্যবহারিক পরীক্ষণ",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ]
   },

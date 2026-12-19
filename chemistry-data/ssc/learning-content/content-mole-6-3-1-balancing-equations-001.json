@@ -25,7 +25,11 @@
             "explanation": "The coefficients give the relative numbers of particles or moles in the reaction. Only coefficients may be changed during balancing; changing a formula subscript would represent a different substance."
           }
         ],
-        "id": "balancing-chemical-equations"
+        "id": "balancing-chemical-equations",
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsC"
+        }
       }
     ],
     "definition": "Chemical equations are balanced according to the law of conservation of mass. Therefore, the number of atoms of each element must be equal on the reactant and product sides. First, write the correct chemical formulae. Then place suitable whole-number coefficients before the formulae to balance the atoms. Change coefficients only; never change the subscripts within a chemical formula. After balancing, count the atoms of every element on both sides to verify the equation.",
@@ -65,7 +69,11 @@
             "explanation": "সমীকরণের সহগ বিক্রিয়ায় অংশগ্রহণকারী কণা বা মোলের আপেক্ষিক অনুপাত প্রকাশ করে। সমতাকরণের সময় শুধু সহগ পরিবর্তন করা যায়; সংকেতের অধোলিখিত সংখ্যা পরিবর্তন করলে পদার্থটির পরিচয় বদলে যায়।"
           }
         ],
-        "id": "balancing-chemical-equations"
+        "id": "balancing-chemical-equations",
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsC"
+        }
       }
     ],
     "definition": "ভরের নিত্যতা সূত্র অনুযায়ী রাসায়নিক সমীকরণের বিক্রিয়ক ও উৎপাদ—উভয় পাশে প্রতিটি মৌলের পরমাণু সংখ্যা সমান থাকতে হবে। প্রথমে পদার্থগুলোর সঠিক রাসায়নিক সংকেত লিখতে হয়। এরপর সংকেতের আগে উপযুক্ত পূর্ণসংখ্যার সহগ বসিয়ে পরমাণু সংখ্যা সমান করতে হয়। সমতাকরণের সময় শুধু সহগ পরিবর্তন করা যায়; রাসায়নিক সংকেতের ভেতরের অধোলিখিত সংখ্যা পরিবর্তন করা যায় না। সমতাকরণ শেষে উভয় পাশের প্রতিটি মৌলের পরমাণু সংখ্যা গুনে সমীকরণটি যাচাই করতে হয়।",

@@ -50,7 +50,11 @@
           "Chemical bond: The attractive force that binds two atoms together in a molecule (such as H–H in H₂ or H–Cl in HCl).",
           "Driving cause: Except for Group-18 inert gases, atoms lack a completely filled duet or octet in their outermost shell and are therefore unstable.",
           "Mechanism: When two atoms of the same or different elements approach each other, they donate, accept, or share outermost electrons to achieve the stable electronic configuration of the nearest inert gas."
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [
@@ -106,7 +110,11 @@
           "রাসায়নিক বন্ধন: অণুতে যে আকর্ষণ শক্তির মাধ্যমে পরমাণুসমূহ একে অপরের সাথে যুক্ত থাকে তাকে রাসায়নিক বন্ধন বলে (যেমন— H₂ অণুতে H–H এবং HCl অণুতে H–Cl আকর্ষণ বল)।",
           "বন্ধন গঠনের মূল কারণ: ১৮ নং গ্রুপের নিষ্ক্রিয় গ্যাস ছাড়া অন্যান্য মৌলের সর্বশেষ শক্তিস্তরে স্থিতিশীল দ্বিত্ব বা অষ্টক পূর্ণ না থাকায় তারা অস্থিতিশীল থাকে।",
           "পদ্ধতি: একই বা ভিন্ন মৌলের দুটি পরমাণু কাছাকাছি এলে সর্বশেষ শক্তিস্তরের ইলেকট্রন গ্রহণ, বর্জন বা ভাগাভাগির মাধ্যমে নিকটবর্তী নিষ্ক্রিয় গ্যাসের স্থিতিশীল ইলেকট্রন বিন্যাস অর্জন করে।"
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [

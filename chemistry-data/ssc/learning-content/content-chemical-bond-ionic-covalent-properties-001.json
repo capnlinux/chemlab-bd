@@ -82,7 +82,11 @@
             ]
           }
         ],
-        "examples": []
+        "examples": [],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       },
       {
         "id": "solubility-and-polarity",
@@ -189,7 +193,11 @@
             ]
           }
         ],
-        "examples": []
+        "examples": [],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       },
       {
         "id": "solubility-and-polarity",

@@ -1,0 +1,34 @@
+{
+  "topic_id": "topic-states-of-matter-001-bengali",
+  "concept_id": "concept-states-of-matter-001",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-002",
+  "title_en": "States of Matter",
+  "title_bn": "পদার্থের অবস্থা",
+  "topic_type": "theory",
+  "learning_objectives": [
+    "কণাতত্ত্বের সাহায্যে কঠিন, তরল ও গ্যাসীয় পদার্থের ভৌত ধর্ম বর্ণনা করা।",
+    "কণার গতিতত্ত্ব এবং আন্তঃআণবিক আকর্ষণের ভূমিকা ব্যাখ্যা করা।",
+    "ব্যাপন সংজ্ঞায়িত করা এবং কঠিন, তরল ও গ্যাসে ব্যাপন হারের তুলনা করা।",
+    "ব্যাপন হারের ওপর তাপমাত্রা ও কণার ভরের প্রভাব ব্যাখ্যা করা।",
+    "ব্যাপন ও নিঃসরণের পার্থক্য এবং নিঃসরণের উদাহরণ শনাক্ত করা।",
+    "জ্বলন্ত মোমের মাধ্যমে পদার্থের তিনটি ভৌত অবস্থা কীভাবে দেখা যায় তা ব্যাখ্যা করা।",
+    "গলন, গলনাঙ্ক, স্ফুটন ও স্ফুটনাঙ্ক সংজ্ঞায়িত করা।",
+    "উত্তাপন ও শীতলীকরণ লেখচিত্র ব্যাখ্যা করে অবস্থান্তরের সমতল অংশ শনাক্ত করা।",
+    "বাষ্পীভবন, ঘনীভবন, পাতন ও ঊর্ধ্বপাতন ব্যাখ্যা করা।",
+    "অধ্যায়ের সাতটি পরীক্ষণের বৈজ্ঞানিক উদ্দেশ্য ও পর্যবেক্ষণ বর্ণনা করা।"
+  ],
+  "prerequisites": [],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-states-of-matter-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 2, printed pages 17–34."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft"
+}

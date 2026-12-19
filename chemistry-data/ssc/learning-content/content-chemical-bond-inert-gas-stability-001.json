@@ -109,7 +109,11 @@
             "example": "Argon (Ar), atomic number 18",
             "explanation": "Its shell arrangement is 2, 8, 8, with eight electrons in the outermost shell."
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [
@@ -224,7 +228,11 @@
             "example": "আর্গন (Ar), পারমাণবিক সংখ্যা ১৮",
             "explanation": "এর কক্ষ বিন্যাস ২, ৮, ৮; সর্ববহিঃস্থ কক্ষে আটটি ইলেকট্রন রয়েছে।"
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [

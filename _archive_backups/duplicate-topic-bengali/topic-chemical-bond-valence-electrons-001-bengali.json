@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-chemical-bond-valence-electrons-001-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-005",
+  "concept_id": "concept-chemical-bond-valence-electrons-001",
+  "title_en": "Valence Electrons",
+  "title_bn": "যোজ্যতা ইলেকট্রন",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "যোজ্যতা ইলেকট্রনের সংজ্ঞা দিতে পারা।",
+    "মৌলের খোলক বিন্যাস থেকে যোজ্যতা ইলেকট্রন শনাক্ত করতে পারা।",
+    "পাঠ্যবইয়ের উদাহরণে যোজ্যতা ইলেকট্রনের সংখ্যা নির্ণয় করতে পারা।"
+  ],
+  "prerequisites": [],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-chemical-bond-valence-electrons-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, section 1 of 13."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

@@ -1,0 +1,32 @@
+{
+  "topic_id": "topic-mole-percentage-composition-empirical-molecular-001-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-006",
+  "concept_id": "concept-mole-percentage-composition-empirical-molecular-001",
+  "title_en": "Percentage Composition, Empirical and Molecular Formulae",
+  "title_bn": "শতকরা সংযুতি, স্থূল সংকেত ও আণবিক সংকেত",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "যৌগের ১০০ গ্রামে প্রতিটি মৌলের ভরকে শতকরা সংযুতি বলে, যা থেকে স্থূল ও আণবিক সংকেত নির্ণয় করা যায়।"
+  ],
+  "prerequisites": [],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-mole-percentage-composition-empirical-molecular-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 109–141."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 109–141."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

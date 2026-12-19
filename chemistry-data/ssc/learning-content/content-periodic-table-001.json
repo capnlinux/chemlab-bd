@@ -56,7 +56,11 @@
           "1865 — Newlands: the Law of Octaves, based on repeating properties in an increasing atomic-mass arrangement.",
           "1869 — Mendeleev: a table based mainly on atomic mass and chemical properties, with gaps and predictions for undiscovered elements.",
           "1913 — Moseley: atomic number established as the correct basis for the modern periodic table."
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "PeriodicTrendsDiagram"
+        }
       },
       {
         "id": "structure-and-characteristics-of-periodic-table",
@@ -801,7 +805,11 @@
           "১৮৬৫ — নিউল্যান্ডস: পারমাণবিক ভরের ক্রমে সাজানো মৌলের ধর্মের পুনরাবৃত্তির ভিত্তিতে অষ্টক সূত্র।",
           "১৮৬৯ — মেন্ডেলিফ: প্রধানত পারমাণবিক ভর ও রাসায়নিক ধর্মের ভিত্তিতে সারণি; অনাবিষ্কৃত মৌলের জন্য ফাঁকা স্থান ও ধর্মের পূর্বাভাস।",
           "১৯১৩ — মোসলে: আধুনিক পর্যায় সারণিতে মৌল সাজানোর সঠিক ভিত্তি হিসেবে পারমাণবিক সংখ্যার প্রতিষ্ঠা।"
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "PeriodicTrendsDiagram"
+        }
       },
       {
         "id": "structure-and-characteristics-of-periodic-table",

@@ -314,7 +314,11 @@
             "example": "Chromium (Cr), atomic number 24",
             "explanation": "Its shell distribution is 2, 8, 13, 1. The subshell explanation for this arrangement is taught separately."
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
       },
       {
         "id": "subshells-orbitals-and-capacity",
@@ -1150,7 +1154,11 @@
             "example": "ক্রোমিয়াম (Cr), পারমাণবিক সংখ্যা ২৪",
             "explanation": "এর শেলভিত্তিক বিন্যাস ২, ৮, ১৩, ১। উপশক্তিস্তরের সাহায্যে এই বিন্যাসের ব্যাখ্যা আলাদা অংশে দেওয়া হয়েছে।"
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
       },
       {
         "id": "subshells-orbitals-and-capacity",

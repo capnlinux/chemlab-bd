@@ -95,7 +95,11 @@
             "example": "Hydrogen-1, hydrogen-2 and hydrogen-3",
             "explanation": "Each has one proton. Their neutron numbers are respectively zero, one and two."
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
       },
       {
         "id": "relative-atomic-mass-and-isotope-abundance-calculations",
@@ -256,7 +260,11 @@
             "example": "হাইড্রোজেন-১, হাইড্রোজেন-২ ও হাইড্রোজেন-৩",
             "explanation": "প্রতিটির একটি করে প্রোটন রয়েছে। এদের নিউট্রন সংখ্যা যথাক্রমে শূন্য, একটি ও দুটি।"
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
       },
       {
         "id": "relative-atomic-mass-and-isotope-abundance-calculations",

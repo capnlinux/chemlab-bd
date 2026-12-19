@@ -384,7 +384,11 @@
             "example": "Na",
             "explanation": "Na represents sodium. Its symbol comes from the Latin name natrium."
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
       },
       {
         "id": "chemical-formulae-and-formula-interpretation",
@@ -936,7 +940,11 @@
             "example": "Na",
             "explanation": "Na হলো সোডিয়ামের প্রতীক। এটি ল্যাটিন নাম natrium থেকে এসেছে।"
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
       },
       {
         "id": "chemical-formulae-and-formula-interpretation",

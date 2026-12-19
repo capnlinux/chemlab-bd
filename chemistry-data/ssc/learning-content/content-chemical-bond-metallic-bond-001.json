@@ -51,7 +51,11 @@
           "Electrical conductivity (Figure 5.15): When a battery is connected across a metal piece, delocalized electrons flow from the negative (−) terminal toward the positive (+) terminal, producing an electric current.",
           "Thermal conductivity & mechanical properties: When one end of a metal plate is heated, delocalized electrons gain kinetic energy and move rapidly toward the cooler end, transferring heat. Delocalized electrons also explain metallic luster, malleability, and ductility.",
           "Individual Task — Identifying local ionic and covalent compounds: Stir table salt (NaCl), camphor, naphthalene, and washing soda separately in water. Those that dissolve (table salt, washing soda) are ionic compounds, while those that do not dissolve (camphor, naphthalene) are covalent compounds."
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [
@@ -107,7 +111,11 @@
           "ধাতুর বিদ্যুৎ পরিবাহিতা (চিত্র ৫.১৫): ধাতব খণ্ডের দুই প্রান্তে ব্যাটারির ধনাত্মক (+) ও ঋণাত্মক (−) প্রান্ত যুক্ত করলে সঞ্চরণশীল ইলেকট্রনগুলো ঋণাত্মক প্রান্ত থেকে ধনাত্মক প্রান্তের দিকে প্রবাহিত হয়ে বিদ্যুৎ প্রবাহ সৃষ্টি করে।",
           "ধাতুর তাপ পরিবাহিতা ও অন্যান্য ধর্ম: ধাতব পাতের এক প্রান্ত উত্তপ্ত করলে সঞ্চরণশীল ইলেকট্রনগুলো তাপশক্তি গ্রহণ করে দ্রুত শীতল প্রান্তের দিকে স্থানান্তরিত হয়। সঞ্চরণশীল ইলেকট্রনের কারণেই ধাতুর নমনীয়তা, ঘাতসহতা ও ধাতব ঔজ্জ্বল্য দেখা যায়।",
           "একক কাজ — স্থানীয়ভাবে সহজপ্রাপ্য দ্রব্যে আয়নিক ও সমযোজী যৌগ শনাক্তকরণ: খাদ্য লবণ, কর্পূর, ন্যাপথালিন ও কাপড় কাচা সোডা আলাদাভাবে পানিতে মেশালে খাদ্য লবণ ও কাপড় কাচা সোডা পানিতে দ্রবীভূত হয় (আয়নিক যৌগ), কিন্তু কর্পূর ও ন্যাপথালিন দ্রবীভূত হয় না (সমযোজী যৌগ)।"
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [

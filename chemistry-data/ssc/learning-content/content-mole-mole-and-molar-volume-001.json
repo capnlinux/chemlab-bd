@@ -171,7 +171,12 @@
             "explanation": "Direct application of molar volume (22.4 L) and Avogadro's number at STP."
           }
         ],
-        "heading": "6.1 Mole & 6.1.1 Molar Volume of Gas"
+        "heading": "6.1 Mole & 6.1.1 Molar Volume of Gas",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ]
   },
@@ -341,7 +346,12 @@
             "explanation": "প্রমাণ অবস্থায় মোলার আয়তন 22.4 L ব্যবহার করে নির্ণীত।"
           }
         ],
-        "heading": "৬.১ মোল ও ৬.১.১ গ্যাসের মোলার আয়তন"
+        "heading": "৬.১ মোল ও ৬.১.১ গ্যাসের মোলার আয়তন",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ]
   },

@@ -109,7 +109,11 @@
             "example": "Boron trifluoride (BF₃)",
             "explanation": "In the simplified textbook model, the central boron atom has six electrons around it, illustrating an incomplete octet."
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [
@@ -224,7 +228,11 @@
             "example": "বোরন ট্রাইফ্লোরাইড (BF₃)",
             "explanation": "পাঠ্যবইয়ের সরল মডেলে কেন্দ্রীয় বোরন পরমাণুর চারপাশে ছয়টি ইলেকট্রন থাকে; এটি অসম্পূর্ণ অষ্টকের উদাহরণ।"
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [

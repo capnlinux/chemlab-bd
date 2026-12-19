@@ -60,7 +60,11 @@
             "explanation": "You can find the empirical formula directly from element masses in grams without converting to % first."
           }
         ],
-        "id": "empirical-formula"
+        "id": "empirical-formula",
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsB"
+        }
       }
     ],
     "definition": "The empirical formula of a compound shows the simplest whole-number ratio of the numbers of atoms of its different elements. For example, hydrogen peroxide (H₂O₂) has 2 H atoms and 2 O atoms, giving an atomic ratio of 1 : 1. Therefore, its empirical formula is HO.",
@@ -145,7 +149,11 @@
             "explanation": "গ্রাম ভর থেকে সরাসরি মোল অনুপাত বের করে স্থূল সংকেত নির্ণয় করা যায়।"
           }
         ],
-        "id": "empirical-formula"
+        "id": "empirical-formula",
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsB"
+        }
       }
     ],
     "definition": "কোনো যৌগে উপস্থিত বিভিন্ন মৌলের পরমাণুর সংখ্যার ক্ষুদ্রতম পূর্ণসংখ্যার অনুপাত যে সংকেতের মাধ্যমে প্রকাশ করা হয়, তাকে স্থূল সংকেত বলে। যেমন, হাইড্রোজেন পারঅক্সাইড (H₂O₂)-এ ২টি H ও ২টি O পরমাণু আছে। তাই H : O অনুপাত ১ : ১ এবং এর স্থূল সংকেত HO।",

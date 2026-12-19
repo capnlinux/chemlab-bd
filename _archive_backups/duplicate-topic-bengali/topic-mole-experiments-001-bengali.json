@@ -1,0 +1,31 @@
+{
+  "topic_id": "topic-mole-experiments-001-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-006",
+  "concept_id": "concept-mole-experiments-001",
+  "title_en": "Experiments: Standard Solution & Lattice Water",
+  "title_bn": "ব্যবহারিক পরীক্ষণ: প্রমাণ দ্রবণ ও কেলাস পানি",
+  "topic_type": "practical",
+  "learning_objectives": [
+    "Experiments: Standard Solution & Lattice Water",
+    "ব্যবহারিক পরীক্ষণ: প্রমাণ দ্রবণ ও কেলাস পানি"
+  ],
+  "prerequisites": [],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-mole-experiments-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [
+    "experiment-mole-001",
+    "experiment-mole-002"
+  ],
+  "question_ids": []
+}

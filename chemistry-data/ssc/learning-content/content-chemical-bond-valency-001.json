@@ -267,7 +267,11 @@
             ]
           }
         ],
-        "examples": []
+        "examples": [],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [
@@ -539,7 +543,11 @@
             ]
           }
         ],
-        "examples": []
+        "examples": [],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [

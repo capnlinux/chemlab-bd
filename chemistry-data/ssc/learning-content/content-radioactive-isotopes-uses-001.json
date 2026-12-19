@@ -88,7 +88,11 @@
             "example": "A doctor requests a nuclear medicine scan using a Tc-99m radiopharmaceutical.",
             "explanation": "The radionuclide helps produce diagnostic information. This is a diagnostic application, not the same as radiotherapy."
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
       },
       {
         "id": "agricultural-applications-of-radioisotopes",
@@ -335,7 +339,11 @@
             "example": "একজন চিকিৎসক Tc-99m রেডিওফার্মাসিউটিক্যাল ব্যবহার করে রোগ নির্ণয়ের স্ক্যান করতে বললেন।",
             "explanation": "নিউক্লাইডটি রোগ নির্ণয়ের জন্য তথ্য বা চিত্র পেতে সাহায্য করে। এটি রেডিওথেরাপির মতো নয়।"
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
       },
       {
         "id": "agricultural-applications-of-radioisotopes",

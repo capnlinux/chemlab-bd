@@ -24,7 +24,11 @@
             "explanation": "Multiplying every subscript in CH by n = 6 gives C₆H₆."
           }
         ],
-        "id": "molecular-formula-from-percentage"
+        "id": "molecular-formula-from-percentage",
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsB"
+        }
       }
     ],
     "definition": "To determine the molecular formula from percent composition, first determine the empirical formula. If the empirical formula mass equals the molecular mass, the empirical and molecular formulae are identical. Otherwise: Molecular Formula = (Empirical Formula)ₙ, where n = (Molecular Mass of Compound) / (Empirical Formula Mass). The value of n must be a positive whole number.",
@@ -62,7 +66,11 @@
             "explanation": "স্থূল সংকেত CH-কে n = 6 দ্বারা গুণ করলে আণবিক সংকেত C₆H₆ পাওয়া যায়।"
           }
         ],
-        "id": "molecular-formula-from-percentage"
+        "id": "molecular-formula-from-percentage",
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsB"
+        }
       }
     ],
     "definition": "শতকরা সংযুতি থেকে আণবিক সংকেত নির্ণয়ের জন্য প্রথমে স্থূল সংকেত নির্ণয় করতে হয়। যদি স্থূল সংকেত ভর ও আণবিক ভর সমান হয়, তবে স্থূল সংকেতই আণবিক সংকেত। অন্যথায়: আণবিক সংকেত = (স্থূল সংকেত)ₙ, যেখানে n = যৌগের আণবিক ভর / স্থূল সংকেত ভর। এখানে n একটি ধনাত্মক পূর্ণসংখ্যা হবে।",

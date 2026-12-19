@@ -80,7 +80,12 @@
             "explanation": "Only stoichiometric coefficients in front of formulae may be changed—never alter subscripts inside a chemical formula."
           }
         ],
-        "heading": "6.3 Chemical Reactions and Chemical Equations & 6.3.1 Balancing"
+        "heading": "6.3 Chemical Reactions and Chemical Equations & 6.3.1 Balancing",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ]
   },
@@ -160,7 +165,12 @@
             "explanation": "সমতাকরণের সময় সংকেতের সামনে সহগ বসাতে হয়, সংকেতের ভেতরের অণুসংখ্যা পরিবর্তন করা যায় না।"
           }
         ],
-        "heading": "৬.৩ রাসায়নিক বিক্রিয়া ও সমীকরণ এবং ৬.৩.১ সমতাকরণ"
+        "heading": "৬.৩ রাসায়নিক বিক্রিয়া ও সমীকরণ এবং ৬.৩.১ সমতাকরণ",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ]
   },

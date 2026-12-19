@@ -32,7 +32,11 @@
         ],
         "tables": [],
         "examples": [],
-        "bullet_points": []
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsB"
+        }
       },
       {
         "id": "empirical-and-molecular-formula",
@@ -75,7 +79,11 @@
         ],
         "tables": [],
         "examples": [],
-        "bullet_points": []
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsB"
+        }
       },
       {
         "id": "empirical-and-molecular-formula-bn",

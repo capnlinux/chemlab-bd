@@ -1,0 +1,46 @@
+{
+  "topic_id": "topic-periodic-table-001-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-004",
+  "title_en": "Periodic Table",
+  "title_bn": "পর্যায় সারণি",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "পর্যায় সারণির ঐতিহাসিক বিকাশ বর্ণনা করতে পারা।",
+    "আধুনিক পর্যায় সারণির পর্যায় ও গ্রুপের বিন্যাস ব্যাখ্যা করতে পারা।",
+    "ইলেকট্রন বিন্যাস থেকে কোনো মৌলের পর্যায় ও গ্রুপ নির্ণয় করতে পারা।",
+    "ইলেকট্রন বিন্যাসের সঙ্গে পর্যায় সারণির সংগঠনের সম্পর্ক ব্যাখ্যা করতে পারা।",
+    "হাইড্রোজেন ও হিলিয়ামের বিশেষ অবস্থান ব্যাখ্যা করতে পারা।",
+    "পর্যায়বৃত্ত ধর্ম ও সেগুলোর সাধারণ প্রবণতা বর্ণনা করতে পারা।",
+    "বিভিন্ন গুরুত্বপূর্ণ মৌল-গ্রুপের বিশেষ নাম শনাক্ত করতে পারা।",
+    "পর্যায় সারণির সুবিধাগুলো ব্যাখ্যা করতে পারা।",
+    "একই গ্রুপের মৌলগুলোর বহিঃস্থ ইলেকট্রন বিন্যাসের সঙ্গে রাসায়নিক ধর্মের সাদৃশ্যের সম্পর্ক ব্যাখ্যা করতে পারা।"
+  ],
+  "prerequisites": [
+    "topic-chemistry-fundamentals-005-bengali"
+  ],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-periodic-table-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 4, printed pages 59–81."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "concept_id": "concept-periodic-table-001",
+  "experiment_ids": [
+    "experiment-periodic-table-carbon-dioxide-001"
+  ],
+  "question_ids": [
+    "ch04-practice-mcq-moseley-atomic-number",
+    "ch04-practice-mcq-mendeleev-predictions",
+    "ch04-practice-mcq-group-two-family",
+    "ch04-practice-mcq-group-seventeen-family",
+    "ch04-practice-short-answer-similar-group-properties",
+    "ch04-practice-short-answer-periodic-radius-trend"
+  ]
+}

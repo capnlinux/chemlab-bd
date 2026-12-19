@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-chemical-bond-cations-anions-001-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-005",
+  "concept_id": "concept-chemical-bond-cations-anions-001",
+  "title_en": "Formation of Cations and Anions",
+  "title_bn": "ক্যাটায়ন ও অ্যানায়ন",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "ক্যাটায়ন ও অ্যানায়নের সংজ্ঞা দিতে পারা।",
+    "ইলেকট্রন ত্যাগ বা গ্রহণের মাধ্যমে আয়ন গঠন ব্যাখ্যা করতে পারা।",
+    "লিথিয়াম, সোডিয়াম ও ক্লোরিন আয়নের পাঠ্যবইয়ের উদাহরণ ব্যাখ্যা করতে পারা।"
+  ],
+  "prerequisites": [],
+  "content_status": "indexed",
+  "learning_content_ids": [
+    "content-chemical-bond-cations-anions-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, section 9 of 13."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

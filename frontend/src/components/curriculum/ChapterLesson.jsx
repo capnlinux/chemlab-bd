@@ -705,4 +705,16 @@ function ChapterLesson({
     </section>
   )
 }
+
+const VISUAL_MAP = { MoleCalculationDiagram, ChemicalBondDiagram, StatesOfMatterDiagram, AtomicAndPeriodicDiagram, PeriodicTrendsDiagram }
+function LessonVisual({ visual, language }) {
+  if (!visual) return null
+  if (visual.type === 'component') {
+    const C = VISUAL_MAP[visual.name]
+    return C ? <div className="lesson-visual"><C language={language} /></div> : null
+  }
+  if (visual.type === 'image') return <figure className="lesson-figure"><img src={visual.src} alt={visual.alt||''} loading="lazy" />{visual.caption && <figcaption>{visual.caption}</figcaption>}</figure>
+  return null
+}
+
 export default ChapterLesson

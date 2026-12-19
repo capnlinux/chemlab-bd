@@ -115,7 +115,12 @@
             "explanation": "All three Do it Yourself tasks from Sections 6.3.2 and 6.4."
           }
         ],
-        "heading": "6.3.2 Mole and Chemical Equation & 6.4 Limiting Reactant"
+        "heading": "6.3.2 Mole and Chemical Equation & 6.4 Limiting Reactant",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ]
   },
@@ -230,7 +235,12 @@
             "explanation": "৬.৩.২ ও ৬.৪ অনুচ্ছেদের সকল 'নিজে কর' সমস্যার সমাধান।"
           }
         ],
-        "heading": "৬.৩.২ মোল ও রাসায়নিক সমীকরণ এবং ৬.৪ লিমিটিং বিক্রিয়ক"
+        "heading": "৬.৩.২ মোল ও রাসায়নিক সমীকরণ এবং ৬.৪ লিমিটিং বিক্রিয়ক",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ]
   },

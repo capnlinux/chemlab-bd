@@ -1,0 +1,57 @@
+{
+  "title_en": "Radioactive Isotopes and Their Uses",
+  "title_bn": "তেজস্ক্রিয় আইসোটোপ ও এর ব্যবহার",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "নির্বাচিত তেজস্ক্রিয় আইসোটোপের গুরুত্বপূর্ণ চিকিৎসাগত ব্যবহার শনাক্ত করতে পারা।",
+    "কৃষি গবেষণায় ট্রেসার হিসেবে P-32-এর ব্যবহার ব্যাখ্যা করতে পারা।",
+    "ট্রেসার গবেষণা, মিউটেশন প্রজনন ও স্টেরাইল ইনসেক্ট টেকনিকের পার্থক্য বুঝতে পারা।",
+    "পারমাণবিক বিদ্যুৎকেন্দ্রে শক্তির রূপান্তরের মৌলিক প্রক্রিয়া বর্ণনা করতে পারা।",
+    "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের অবস্থান ও নকশাগত ক্ষমতা উল্লেখ করতে পারা।",
+    "আয়নকারী বিকিরণের উপকারিতা ও সম্ভাব্য ঝুঁকি ব্যাখ্যা করতে পারা।"
+  ],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-radioactive-isotopes-uses-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 3, Section 3.10."
+    },
+    {
+      "source_id": "src-iaea-applications-research-reactors-2014",
+      "reference_role": "supporting_source",
+      "notes": "Medical applications of radioisotopes."
+    },
+    {
+      "source_id": "src-iaea-isotope-radiation-agriculture-2001",
+      "reference_role": "supporting_source",
+      "notes": "Phosphorus-32 tracer and agricultural applications."
+    },
+    {
+      "source_id": "src-fao-iaea-nuclear-techniques-agriculture",
+      "reference_role": "supporting_source",
+      "notes": "Crop improvement and insect pest control."
+    },
+    {
+      "source_id": "src-iaea-bangladesh-nuclear-safety-report-2022",
+      "reference_role": "supporting_source",
+      "notes": "Rooppur Nuclear Power Plant and electricity generation."
+    },
+    {
+      "source_id": "src-who-ionizing-radiation-health-effects-2023",
+      "reference_role": "supporting_source",
+      "notes": "Health effects and radiation protection context."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "concept_id": "concept-radioactive-isotopes-uses-001",
+  "topic_id": "topic-chemistry-fundamentals-007-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-003",
+  "prerequisites": [
+    "topic-chemistry-fundamentals-006-bengali"
+  ]
+}

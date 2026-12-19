@@ -27,7 +27,11 @@
         ],
         "tables": [],
         "examples": [],
-        "bullet_points": []
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "MoleCalculationDiagram"
+        }
       }
     ]
   },
@@ -54,7 +58,11 @@
         ],
         "tables": [],
         "examples": [],
-        "bullet_points": []
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "MoleCalculationDiagram"
+        }
       }
     ]
   },

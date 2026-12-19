@@ -65,7 +65,12 @@
             "explanation": "The third answer gives the theoretical solute mass only; practical acid preparation is outside this virtual learning activity."
           }
         ],
-        "heading": "Sample Questions (MCQs 1–6, Creative Questions 1–2 & Short Answer 1–3)"
+        "heading": "Sample Questions (MCQs 1–6, Creative Questions 1–2 & Short Answer 1–3)",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ],
     "definition": "This section provides worked solutions to the sample multiple-choice, creative and short-answer questions at the end of Chapter Six.",
@@ -155,7 +160,12 @@
             "explanation": "তৃতীয় উত্তরে কেবল তাত্ত্বিক দ্রবের ভর নির্ণয় করা হয়েছে; এই ভার্চুয়াল শিক্ষণ কার্যক্রমে বাস্তবে অ্যাসিডের দ্রবণ প্রস্তুত করা অন্তর্ভুক্ত নয়।"
           }
         ],
-        "heading": "নমুনা প্রশ্ন (বহুনির্বাচনি ১–৬, সৃজনশীল ১–২ ও সংক্ষিপ্ত উত্তর ১–৩)"
+        "heading": "নমুনা প্রশ্ন (বহুনির্বাচনি ১–৬, সৃজনশীল ১–২ ও সংক্ষিপ্ত উত্তর ১–৩)",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ],
     "definition": "এই অংশে ষষ্ঠ অধ্যায়ের শেষের নমুনা বহুনির্বাচনি, সৃজনশীল ও সংক্ষিপ্ত উত্তর প্রশ্নগুলোর সমাধান দেওয়া হয়েছে।",

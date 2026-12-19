@@ -66,7 +66,11 @@
             "explanation": "The gas-volume relationship applies when gases are compared at the same temperature and pressure."
           }
         ],
-        "id": "stoichiometry"
+        "id": "stoichiometry",
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsC"
+        }
       }
     ],
     "definition": "Stoichiometry is the branch of chemistry concerned with calculating the amounts of reactants and products using a balanced chemical equation. For example, in 2Mg(s) + O₂(g) → 2MgO(s), 2 moles of Mg atoms react with 1 mole of O₂ molecules to produce 2 moles of MgO. This corresponds to 48 g Mg + 32 g O₂ → 80 g MgO. In terms of particles, 2 × 6.023 × 10²³ Mg atoms react with 6.023 × 10²³ O₂ molecules to form 2 × 6.023 × 10²³ MgO formula units. When gaseous reactants and products are measured under the standard conditions used in this textbook, 1 mole of gas occupies 22.4 L.",
@@ -161,7 +165,11 @@
             "explanation": "গ্যাসের আয়তনের অনুপাত একই তাপমাত্রা ও চাপে প্রযোজ্য।"
           }
         ],
-        "id": "stoichiometry"
+        "id": "stoichiometry",
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsC"
+        }
       }
     ],
     "definition": "স্টয়কিওমিতি হলো রসায়নের সেই শাখা, যেখানে সমতাকৃত রাসায়নিক সমীকরণের সাহায্যে বিক্রিয়ক ও উৎপাদের পরিমাণের হিসাব করা হয়। যেমন, 2Mg(s) + O₂(g) → 2MgO(s) সমীকরণ অনুযায়ী 2 মোল Mg পরমাণু 1 মোল O₂ অণুর সঙ্গে বিক্রিয়া করে 2 মোল MgO উৎপন্ন করে। ভরের হিসাবে, 48 g Mg + 32 g O₂ → 80 g MgO। কণার হিসাবে, 2 × 6.023 × 10²³টি Mg পরমাণু 6.023 × 10²³টি O₂ অণুর সঙ্গে বিক্রিয়া করে 2 × 6.023 × 10²³টি MgO সংকেত একক উৎপন্ন করে। এই পাঠ্যবইয়ে ব্যবহৃত প্রমাণ অবস্থায় 1 মোল গ্যাসের আয়তন 22.4 L।",

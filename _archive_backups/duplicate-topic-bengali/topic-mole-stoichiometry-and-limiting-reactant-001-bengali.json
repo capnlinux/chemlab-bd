@@ -1,0 +1,32 @@
+{
+  "topic_id": "topic-mole-stoichiometry-and-limiting-reactant-001-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-006",
+  "concept_id": "concept-mole-stoichiometry-and-limiting-reactant-001",
+  "title_en": "Stoichiometry and Limiting Reactant",
+  "title_bn": "স্টয়কিওমিতি ও লিমিটিং বিক্রিয়ক",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "স্টয়কিওমিতি বিক্রিয়ক ও উৎপাদের পরিমাণগত হিসাব দেয় এবং লিমিটিং বিক্রিয়ক আগে শেষ হয়ে উৎপাদের পরিমাণ নির্ধারণ করে।"
+  ],
+  "prerequisites": [],
+  "content_status": "in_development",
+  "learning_content_ids": [
+    "content-mole-stoichiometry-and-limiting-reactant-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 109–141."
+    },
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 6, pp. 109–141."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

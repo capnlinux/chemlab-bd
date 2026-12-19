@@ -92,7 +92,12 @@
             "answer": "Na = 39.32%, Cl = 60.68%",
             "explanation": "39.32% + 60.68% = 100.00%."
           }
-        ]
+        ],
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       },
       {
         "heading": "6.2.1 Percent Composition and Empirical Formula",
@@ -262,7 +267,12 @@
             "answer": "Na = 39.32%, Cl = 60.68%",
             "explanation": "39.32% + 60.68% = 100.00%।"
           }
-        ]
+        ],
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       },
       {
         "heading": "৬.২.১ শতকরা সংযুতি ও স্থূল সংকেত",

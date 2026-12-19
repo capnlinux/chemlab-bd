@@ -1,0 +1,29 @@
+{
+  "topic_id": "topic-chemical-bond-octet-duet-rules-001-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-bengali-005",
+  "concept_id": "concept-chemical-bond-octet-duet-rules-001",
+  "title_en": "Octet and Duet Rules",
+  "title_bn": "অষ্টক ও দুই-এর নিয়ম",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "অষ্টক ও দুই-এর নিয়ম বর্ণনা করতে পারা।",
+    "পাঠ্যবইয়ের উদাহরণে ইলেকট্রন বিন্যাস দিয়ে নিয়ম দুটি ব্যাখ্যা করতে পারা।",
+    "নিয়মগুলোকে সর্বজনীন সূত্র নয়, বরং ব্যাখ্যামূলক মডেল হিসেবে বুঝতে পারা।"
+  ],
+  "prerequisites": [],
+  "content_status": "indexed",
+  "learning_content_ids": [
+    "content-chemical-bond-octet-duet-rules-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-bengali",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Bengali Version, Chapter 5, section 6 of 13."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

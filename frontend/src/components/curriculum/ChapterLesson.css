@@ -849,3 +849,196 @@
     padding: 13px;
   }
 }
+
+/* ============================================================
+   CLEAN LAYOUT OVERRIDES (appended to win cascade)
+   Fixes messy spacing, width, tables, Bangla line-height
+   ============================================================ */
+
+.chapter-lesson {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 20px 60px;
+}
+
+.chapter-lesson-content {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.chapter-lesson-hero {
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e3ece7;
+}
+
+.chapter-learning-objectives,
+.chapter-lesson-intro,
+.chapter-lesson-content > section,
+.lesson-research-process,
+.lesson-safety-panel,
+.lesson-scientists,
+.lesson-tables,
+.lesson-table-card {
+  margin-bottom: 22px;
+}
+
+/* Paragraph rhythm */
+.chapter-lesson-content p {
+  line-height: 1.75;
+  margin-bottom: 12px;
+  color: #33473f;
+}
+
+.chapter-lesson-content li {
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+
+/* Bangla readability */
+.chapter-lesson-content:lang(bn) p,
+.chapter-lesson-content:lang(bn) li,
+body.bn .chapter-lesson-content p {
+  line-height: 1.9;
+}
+
+/* Table cards */
+.lesson-tables {
+  display: grid;
+  gap: 18px;
+}
+
+.lesson-table-card {
+  background: #fff;
+  border: 1px solid #e3ece7;
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+
+.lesson-table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.lesson-table-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 420px;
+}
+
+.lesson-table-scroll th,
+.lesson-table-scroll td {
+  border: 1px solid #dce7e1;
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.lesson-table-scroll th {
+  background: #f1f7f4;
+  color: #1f5e4a;
+}
+
+/* Hazard & equipment grids */
+.lesson-equipment-grid,
+.lesson-hazard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin: 14px 0 20px;
+}
+
+.lesson-equipment-card,
+.lesson-hazard-card,
+.lesson-scientist-card {
+  background: #fff;
+  border: 1px solid #e3ece7;
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.lesson-scientist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+/* Research process steps */
+.lesson-research-process ol {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.lesson-research-process li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  background: #f6fbf8;
+  border: 1px solid #d7ebe0;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.research-step-number {
+  flex: 0 0 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #2e9e6b;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Topic cards grid */
+.chapter-topic-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .chapter-lesson {
+    padding: 16px 12px 40px;
+  }
+  .chapter-lesson-content {
+    max-width: 100%;
+  }
+  .lesson-table-card {
+    padding: 12px;
+  }
+  .chapter-learning-objectives,
+  .chapter-lesson-intro,
+  .lesson-research-process,
+  .lesson-safety-panel,
+  .lesson-scientists,
+  .lesson-tables {
+    margin-bottom: 16px;
+  }
+}
+.lesson-figure {
+  margin: 16px 0;
+  text-align: center;
+}
+.lesson-figure img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #e3ece7;
+  border-radius: 10px;
+  background: #fff;
+}
+.lesson-figure figcaption {
+  font-size: 13px;
+  color: #64756e;
+  margin-top: 6px;
+}
+.lesson-visual {
+  margin: 16px 0;
+  overflow-x: auto;
+}

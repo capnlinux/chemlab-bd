@@ -127,7 +127,11 @@
           "Potassium K(19) has shell arrangement 2, 8, 8, 1, so it has 1 valence electron (Figure 5.01a).",
           "Oxygen O(8) has shell arrangement 2, 6, so it has 6 valence electrons (Figure 5.01b).",
           "Individual Task — Find the number of valence electrons of F, P, Cl and Ca: Fluorine F(9) has 7, Phosphorus P(15) has 5, Chlorine Cl(17) has 7, and Calcium Ca(20) has 2."
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [
@@ -259,7 +263,11 @@
           "পটাশিয়াম K(19)-এর ইলেকট্রন বিন্যাস 2, 8, 8, 1; তাই এর যোজ্যতা ইলেকট্রন 1টি (চিত্র ৫.০১a)।",
           "অক্সিজেন O(8)-এর ইলেকট্রন বিন্যাস 2, 6; তাই এর যোজ্যতা ইলেকট্রন 6টি (চিত্র ৫.০১b)।",
           "একক কাজ — F, P, Cl এবং Ca-এর যোজ্যতা ইলেকট্রনের সংখ্যা নির্ণয়: ফ্লোরিন F(9)-এর 7টি, ফসফরাস P(15)-এর 5টি, ক্লোরিন Cl(17)-এর 7টি এবং ক্যালসিয়াম Ca(20)-এর 2টি।"
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [

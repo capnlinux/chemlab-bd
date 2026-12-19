@@ -86,7 +86,11 @@
               ]
             ]
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "StatesOfMatterDiagram"
+        }
       },
       {
         "id": "kinetic-theory",
@@ -560,7 +564,11 @@
               ]
             ]
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "StatesOfMatterDiagram"
+        }
       },
       {
         "id": "kinetic-theory",

@@ -106,7 +106,11 @@
           "Dot and cross notation: Covalent bonds are represented by a dash (–) for each shared pair of electrons, and electrons are shown as dots (•) or crosses (×).",
           "Why Oxygen forms both ionic and covalent bonds while Sodium forms only ionic bonds: Oxygen (2, 6) can gain 2 electrons from a metal (forming O²⁻ in MgO) or share 2 electrons with non-metals (forming H₂O, O₂). Sodium (2, 8, 1) only donates 1 valence electron to form Na⁺ and never shares electrons.",
           "Van der Waals attraction force: The weak intermolecular attraction acting between closely spaced covalent molecules; because it is weak, covalent substances have low melting and boiling points."
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [
@@ -217,7 +221,11 @@
           "ডট ও ক্রস প্রতীক: প্রতিটি সমযোজী বন্ধনকে একটি রেখা (–) এবং ইলেকট্রনসমূহকে ডট (•) বা ক্রস (×) চিহ্ন দ্বারা প্রকাশ করা হয়।",
           "O উভয় বন্ধন গঠন করলেও Na শুধু আয়নিক বন্ধন গঠন করে কেন: অক্সিজেন (2, 6) ২টি ইলেকট্রন গ্রহণ করে আয়নিক (MgO) এবং ২টি ইলেকট্রন শেয়ার করে সমযোজী (H₂O) উভয় যৌগ গঠন করে; কিন্তু সোডিয়াম (2, 8, 1) সর্বদা ১টি ইলেকট্রন ত্যাগ করে শুধু আয়নিক যৌগ গঠন করে।",
           "ভ্যান্ডারওয়ালস আকর্ষণ বল: দুটি সমযোজী অণু খুব কাছাকাছি এলে তাদের মধ্যে যে দুর্বল আকর্ষণ বল কাজ করে তাকে ভ্যান্ডারওয়ালস আকর্ষণ বল বলে।"
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [

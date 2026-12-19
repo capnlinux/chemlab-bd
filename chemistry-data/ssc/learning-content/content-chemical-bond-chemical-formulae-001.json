@@ -126,7 +126,11 @@
             "example": "Aluminium sulfate, Al₂(SO₄)₃",
             "explanation": "Aluminium has valency 3 and sulfate has valency 2. Brackets show that three complete sulfate groups are present in the formula unit."
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [
@@ -258,7 +262,11 @@
             "example": "অ্যালুমিনিয়াম সালফেট, Al₂(SO₄)₃",
             "explanation": "অ্যালুমিনিয়ামের যোজনী ৩ এবং সালফেটের যোজনী ২। বন্ধনী দ্বারা তিনটি সম্পূর্ণ সালফেট যৌগমূলক বোঝানো হয়েছে।"
           }
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [

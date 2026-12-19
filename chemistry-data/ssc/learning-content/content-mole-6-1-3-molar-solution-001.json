@@ -99,7 +99,11 @@
             "explanation": "These are individual practice calculations using the molarity relationship. They are separate from the six textbook worked examples."
           }
         ],
-        "heading": "6.1.3 Molar Solution & Preparation of Solutions with Different Molarities"
+        "heading": "6.1.3 Molar Solution & Preparation of Solutions with Different Molarities",
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsA"
+        }
       }
     ],
     "definition": "To understand solutions clearly, try a simple everyday activity: take half a glass of water, add some edible table salt, and stir with a spoon. After a few moments, the salt crystals disappear into the water, forming a clear, uniform mixture called a solution. The substance that dissolves (salt) is the solute, and the liquid that dissolves it (water) is the solvent: Solution = Solute + Solvent. Whenever water is the solvent, the solution is called an aqueous solution.",
@@ -217,7 +221,11 @@
             "explanation": "এগুলো মোলারিটির সূত্র ব্যবহার করে করা একক অনুশীলন। ছয়টি পাঠ্যবইয়ের সমাধান করা উদাহরণ থেকে এগুলো আলাদা রাখা হয়েছে।"
           }
         ],
-        "heading": "৬.১.৩ মোলার দ্রবণ ও বিভিন্ন মোলারিটির দ্রবণ প্রস্তুতি"
+        "heading": "৬.১.৩ মোলার দ্রবণ ও বিভিন্ন মোলারিটির দ্রবণ প্রস্তুতি",
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsA"
+        }
       }
     ],
     "definition": "দ্রবণ সহজে বোঝার জন্য আধা গ্লাস পানিতে কিছু খাবার লবণ নিয়ে চামচ দিয়ে নাড়ো। কিছুক্ষণ পর লবণ পানিতে সম্পূর্ণ মিশে অদৃশ্য হয়ে যাবে। এই সমসত্ত্ব মিশ্রণকেই দ্রবণ বলে। যে পদার্থ দ্রবীভূত হয় (লবণ) তাকে দ্রব এবং যে তরলে দ্রবীভূত হয় (পানি) তাকে দ্রাবক বলে: দ্রবণ = দ্রব + দ্রাবক। দ্রাবক পানি হলে তাকে জলীয় দ্রবণ বলে।",

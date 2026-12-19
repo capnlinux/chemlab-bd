@@ -96,7 +96,11 @@
             "explanation": "A molecular formula communicates the constituent elements and their atomic ratio. Combined with relative atomic masses and the mole concept, it also gives molar mass, mass composition and particle counts."
           }
         ],
-        "heading": "6.1.2 Mole and Molecular Formula"
+        "heading": "6.1.2 Mole and Molecular Formula",
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsA"
+        }
       }
     ]
   },
@@ -192,7 +196,11 @@
             "explanation": "আণবিক সংকেত থেকে পদার্থের উপাদান মৌল ও পরমাণুর অনুপাত জানা যায়। আপেক্ষিক পারমাণবিক ভর ও মোলের ধারণা ব্যবহার করে মোলার ভর, ভরের গঠন এবং কণার সংখ্যাও নির্ণয় করা যায়।"
           }
         ],
-        "heading": "৬.১.২ মোল ও আণবিক সংকেত"
+        "heading": "৬.১.২ মোল ও আণবিক সংকেত",
+        "visual": {
+          "type": "component",
+          "name": "MoleConceptDiagramsA"
+        }
       }
     ]
   },

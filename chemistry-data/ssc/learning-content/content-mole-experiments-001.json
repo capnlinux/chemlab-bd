@@ -21,7 +21,12 @@
             "answer": "(a) 2.65 g Na₂CO₃; (b) % H₂O = [(b − c)/(b − a)] × 100% (36.07% theoretical)",
             "explanation": "Heating blue CuSO₄·5H₂O drives off 5 molecules of water of crystallization, turning it into white anhydrous CuSO₄."
           }
-        ]
+        ],
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ],
     "definition": "The percentage of water of crystallization expresses the mass of water in a hydrated salt as a percentage of the hydrate's total mass.",
@@ -55,7 +60,12 @@
             "answer": "(ক) 2.65 g Na₂CO₃; (খ) % পানি = [(b − c)/(b − a)] × 100%",
             "explanation": "নীল বর্ণের তুঁতেকে উত্তপ্ত করলে ৫ অণু কেলাস পানি অপসারিত হয়ে সাদা অনার্দ্র CuSO₄ উৎপন্ন হয়।"
           }
-        ]
+        ],
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ],
     "definition": "কেলাস পানির শতকরা পরিমাণ হলো হাইড্রেটেড লবণের মোট ভরের তুলনায় এতে থাকা কেলাস পানির ভরের শতকরা অনুপাত।",

@@ -75,7 +75,12 @@
             "explanation": "Always add acid slowly to water when preparing dilute H₂SO₄ solutions."
           }
         ],
-        "heading": "Sample Questions (MCQs 1–6, Creative Questions 1–2 & Short Answer 1–3)"
+        "heading": "Sample Questions (MCQs 1–6, Creative Questions 1–2 & Short Answer 1–3)",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ],
     "explanation": [
@@ -153,7 +158,12 @@
             "explanation": "অ্যাসিড লঘুকরণে সর্বদা পানিতে ধীরে ধীরে অ্যাসিড যোগ করতে হয়।"
           }
         ],
-        "heading": "নমুনা প্রশ্ন (বহুনির্বাচনি ১–৬, সৃজনশীল ১–২ ও সংক্ষিপ্ত উত্তর ১–৩)"
+        "heading": "নমুনা প্রশ্ন (বহুনির্বাচনি ১–৬, সৃজনশীল ১–২ ও সংক্ষিপ্ত উত্তর ১–৩)",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ],
     "explanation": [

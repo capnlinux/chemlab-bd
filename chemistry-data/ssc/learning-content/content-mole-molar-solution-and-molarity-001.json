@@ -124,7 +124,12 @@
             "explanation": "Equal masses (4 g) of NaOH and HCl in 100 mL give different molarities because their molar masses differ."
           }
         ],
-        "heading": "6.1.3 Molar Solution & Preparation of Solutions with Different Molarities"
+        "heading": "6.1.3 Molar Solution & Preparation of Solutions with Different Molarities",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ]
   },
@@ -248,7 +253,12 @@
             "explanation": "আণবিক ভর ভিন্ন হওয়ায় সমান ভরের (4 g) NaOH ও HCl ভিন্ন মোলারিটির দ্রবণ তৈরি করে।"
           }
         ],
-        "heading": "৬.১.৩ মোলার দ্রবণ ও বিভিন্ন মোলারিটির দ্রবণ প্রস্তুতি"
+        "heading": "৬.১.৩ মোলার দ্রবণ ও বিভিন্ন মোলারিটির দ্রবণ প্রস্তুতি",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ]
   },

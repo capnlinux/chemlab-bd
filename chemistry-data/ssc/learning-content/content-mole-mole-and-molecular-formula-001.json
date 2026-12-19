@@ -94,7 +94,12 @@
             "explanation": "A chemical formula simultaneously expresses atomic ratios, molar mass, particle counts, and gas volume at STP."
           }
         ],
-        "heading": "6.1.2 Mole and Molecular Formula"
+        "heading": "6.1.2 Mole and Molecular Formula",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ]
   },
@@ -188,7 +193,12 @@
             "explanation": "আণবিক সংকেত থেকে পরমাণুর অনুপাত, মোলার ভর, কণার সংখ্যা ও STP-তে আয়তন জানা যায়।"
           }
         ],
-        "heading": "৬.১.২ মোল ও আণবিক সংকেত"
+        "heading": "৬.১.২ মোল ও আণবিক সংকেত",
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ]
   },

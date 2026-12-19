@@ -94,7 +94,11 @@
         "bullet_points": [
           "Why metals form cations: Metals sit on the left of a period, have larger atomic radii, hold 1–3 valence electrons weakly, and have low ionization energy, so they easily lose electrons.",
           "Why non-metals form anions: Non-metals sit on the right of a period, have smaller atomic radii, hold 5–7 valence electrons strongly (high ionization energy), and have high electron affinity, so they gain 1–3 electrons to complete an octet."
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [
@@ -194,7 +198,11 @@
         "bullet_points": [
           "ধাতু কেন ক্যাটায়ন তৈরি করে: পর্যায় সারণির বামে অবস্থিত ধাতুর আকার বড় এবং সর্বশেষ স্তরে ১–৩টি ইলেকট্রন নিউক্লিয়াস থেকে দূরে থাকায় এদের আয়নীকরণ শক্তি অনেক কম; তাই সহজেই ইলেকট্রন ত্যাগ করে ক্যাটায়ন হয়।",
           "অধাতু কেন অ্যানায়ন তৈরি করে: পর্যায় সারণির ডানে অবস্থিত অধাতুর আকার ছোট হওয়ায় আয়নীকরণ শক্তি অনেক বেশি (ইলেকট্রন ত্যাগ করে না), কিন্তু ইলেকট্রন আসক্তি বেশি হওয়ায় ১–৩টি ইলেকট্রন গ্রহণ করে অ্যানায়ন তৈরি করে।"
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [

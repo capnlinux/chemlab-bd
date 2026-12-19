@@ -107,7 +107,11 @@
           "Ionic bond definition: The strong electrostatic (Coulomb) force of attraction that holds oppositely charged cations and anions together after electron transfer from a metal to a non-metal.",
           "Periodic table pattern & exception: Metals of Groups 1 and 2 typically form ionic bonds with non-metals of Groups 16 and 17. As an exception, Aluminium (Al) in Group 13 also forms ionic bonds.",
           "Because ionic bonds arise from strong electrostatic attraction between full positive and negative charges, ionic bonds are very strong."
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [
@@ -219,7 +223,11 @@
           "আয়নিক বন্ধন: ধাতব পরমাণু থেকে অধাতব পরমাণুতে ইলেকট্রন স্থানান্তরের মাধ্যমে সৃষ্ট ক্যাটায়ন ও অ্যানায়নের মধ্যকার স্থির বৈদ্যুতিক (কুলম্ব) আকর্ষণ বলকে আয়নিক বা তড়িৎযোজী বন্ধন বলে।",
           "পর্যায় সারণির অবস্থান ও ব্যতিক্রম: সাধারণত ১ ও ২ নং গ্রুপের ধাতু এবং ১৬ ও ১৭ নং গ্রুপের অধাতুসমূহ আয়নিক বন্ধন গঠন করে; তবে ব্যতিক্রম হিসেবে ১৩ নং গ্রুপের Al মৌলটিও আয়নিক বন্ধন তৈরি করে।",
           "স্থির বৈদ্যুতিক আকর্ষণের মাধ্যমে গঠিত হওয়ায় আয়নিক বন্ধন খুবই শক্তিশালী হয়।"
-        ]
+        ],
+        "visual": {
+          "type": "component",
+          "name": "ChemicalBondDiagram"
+        }
       }
     ],
     "learning_objectives": [

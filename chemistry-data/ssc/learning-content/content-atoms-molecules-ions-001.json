@@ -105,7 +105,12 @@
             "example": "Carbon dioxide molecule (CO₂)",
             "explanation": "It contains carbon and oxygen atoms chemically bonded together, so it is a molecule of a compound."
           }
-        ]
+        ],
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ],
     "learning_objectives": [
@@ -216,7 +221,12 @@
             "example": "কার্বন ডাই-অক্সাইড অণু (CO₂)",
             "explanation": "এতে কার্বন ও অক্সিজেনের পরমাণু রাসায়নিকভাবে যুক্ত থাকে। তাই এটি একটি যৌগের অণু।"
           }
-        ]
+        ],
+        "visual": {
+          "type": "image",
+          "src": "/figures/ch06/p120_img1.png",
+          "caption": ""
+        }
       }
     ],
     "learning_objectives": [
