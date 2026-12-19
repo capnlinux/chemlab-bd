@@ -1,0 +1,27 @@
+{
+  "topic_id": "topic-ch07-7-2-classification-of-chemical-reactions-001-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-007",
+  "concept_id": "concept-ch07-7-2-classification-of-chemical-reactions-001",
+  "title_en": "7.2 Classification of Chemical Reactions",
+  "title_bn": "7.2 Classification of Chemical Reactions",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "7.2 Classification of Chemical Reactions"
+  ],
+  "prerequisites": [],
+  "content_status": "content_complete",
+  "learning_content_ids": [
+    "content-ch07-7-2-classification-of-chemical-reactions-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 7, section 7.2."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

@@ -1,0 +1,56 @@
+{
+  "content_id": "content-ch07-7-4-2-ways-to-prevent-some-harmful-reactions-t-001",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "title_en": "7.4.2 Ways to Prevent Some Harmful Reactions that Occur in Real Life",
+  "title_bn": "7.4.2 Ways to Prevent Some Harmful Reactions that Occur in Real Life",
+  "content_en": {
+    "definition": "Many products around us are continuously being decayed or eroded due to some\nchemical reactions. We can make use of our knowledge of chemistry to prevent\nsuch decaying and save many of them.\n(i) To prevent corrosion of rust on iron, one can paint the outside of the iron\nproducts so that it does not come in contact with air. A coating of a comparatively\nless active metal on iron through electrolysis, which is called electroplating, can\nalso save iron from rusting. The process which lays a coating of zinc on other\nmetals is called galvanizing and the process of tin plating lays a tin coating. The\nprocess which lays a coating of a metal on other metals through electrolysis is\n‘¢ called electroplating. This way we can save metals from corrosion.\nS\nAQ\n\f160 Chemistry\n(i1) The roofs and yards of our houses become slippery during the rainy season.\nWe spread sand on those slippery spots. The slippery substance is alkaline.\nTherefore, it requires some acidic substance to be neutralized. Sand (SiO,) is\nacidic. This sand neutralizes the alkaline there.\n(iii) Sewing needles are kept in coconut oil. The reason is to prevent it from\ngetting rust due to the reaction between oxygen and water vapor.",
+    "explanation": [],
+    "sections": [
+      {
+        "id": "ch07-7.4.2",
+        "title": "7.4.2 Ways to Prevent Some Harmful Reactions that Occur in Real Life",
+        "paragraphs": [
+          "Many products around us are continuously being decayed or eroded due to some\nchemical reactions. We can make use of our knowledge of chemistry to prevent\nsuch decaying and save many of them.\n(i) To prevent corrosion of rust on iron, one can paint the outside of the iron\nproducts so that it does not come in contact with air. A coating of a comparatively\nless active metal on iron through electrolysis, which is called electroplating, can\nalso save iron from rusting. The process which lays a coating of zinc on other\nmetals is called galvanizing and the process of tin plating lays a tin coating. The\nprocess which lays a coating of a metal on other metals through electrolysis is\n‘¢ called electroplating. This way we can save metals from corrosion.\nS\nAQ\n\f160 Chemistry\n(i1) The roofs and yards of our houses become slippery during the rainy season.\nWe spread sand on those slippery spots. The slippery substance is alkaline.\nTherefore, it requires some acidic substance to be neutralized. Sand (SiO,) is\nacidic. This sand neutralizes the alkaline there.\n(iii) Sewing needles are kept in coconut oil. The reason is to prevent it from\ngetting rust due to the reaction between oxygen and water vapor."
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "Many products around us are continuously being decayed or eroded due to some\nchemical reactions. We can make use of our knowledge of chemistry to prevent\nsuch decaying and save many of them.\n(i) To prevent corrosion of rust on iron, one can paint the outside of the iron\nproducts so that it does not come in contact with air. A coating of a comparatively\nless active metal on iron through electrolysis, which is called electroplating, can\nalso save iron from rusting. The process which lays a coating of zinc on other\nmetals is called galvanizing and the process of tin plating lays a tin coating. The\nprocess which lays a coating of a metal on other metals through electrolysis is\n‘¢ called electroplating. This way we can save metals from corrosion.\nS\nAQ\n\f160 Chemistry\n(i1) The roofs and yards of our houses become slippery during the rainy season.\nWe spread sand on those slippery spots. The slippery substance is alkaline.\nTherefore, it requires some acidic substance to be neutralized. Sand (SiO,) is\nacidic. This sand neutralizes the alkaline there.\n(iii) Sewing needles are kept in coconut oil. The reason is to prevent it from\ngetting rust due to the reaction between oxygen and water vapor.",
+    "explanation": [],
+    "sections": [
+      {
+        "id": "ch07-7.4.2-bn",
+        "title": "7.4.2 Ways to Prevent Some Harmful Reactions that Occur in Real Life",
+        "paragraphs": [
+          "Many products around us are continuously being decayed or eroded due to some\nchemical reactions. We can make use of our knowledge of chemistry to prevent\nsuch decaying and save many of them.\n(i) To prevent corrosion of rust on iron, one can paint the outside of the iron\nproducts so that it does not come in contact with air. A coating of a comparatively\nless active metal on iron through electrolysis, which is called electroplating, can\nalso save iron from rusting. The process which lays a coating of zinc on other\nmetals is called galvanizing and the process of tin plating lays a tin coating. The\nprocess which lays a coating of a metal on other metals through electrolysis is\n‘¢ called electroplating. This way we can save metals from corrosion.\nS\nAQ\n\f160 Chemistry\n(i1) The roofs and yards of our houses become slippery during the rainy season.\nWe spread sand on those slippery spots. The slippery substance is alkaline.\nTherefore, it requires some acidic substance to be neutralized. Sand (SiO,) is\nacidic. This sand neutralizes the alkaline there.\n(iii) Sewing needles are kept in coconut oil. The reason is to prevent it from\ngetting rust due to the reaction between oxygen and water vapor."
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "publication_status": "draft",
+  "verification_status": "source_identified",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "OCR-extracted from NCTB Chemistry 2026, Chapter 7."
+    }
+  ]
+}

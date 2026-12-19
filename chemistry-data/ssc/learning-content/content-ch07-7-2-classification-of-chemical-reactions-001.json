@@ -1,0 +1,56 @@
+{
+  "content_id": "content-ch07-7-2-classification-of-chemical-reactions-001",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "title_en": "7.2 Classification of Chemical Reactions",
+  "title_bn": "7.2 Classification of Chemical Reactions",
+  "content_en": {
+    "definition": "We can classify the chemical reactions in the following ways:",
+    "explanation": [],
+    "sections": [
+      {
+        "id": "ch07-7.2",
+        "title": "7.2 Classification of Chemical Reactions",
+        "paragraphs": [
+          "We can classify the chemical reactions in the following ways:"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "We can classify the chemical reactions in the following ways:",
+    "explanation": [],
+    "sections": [
+      {
+        "id": "ch07-7.2-bn",
+        "title": "7.2 Classification of Chemical Reactions",
+        "paragraphs": [
+          "We can classify the chemical reactions in the following ways:"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "publication_status": "draft",
+  "verification_status": "source_identified",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "OCR-extracted from NCTB Chemistry 2026, Chapter 7."
+    }
+  ]
+}

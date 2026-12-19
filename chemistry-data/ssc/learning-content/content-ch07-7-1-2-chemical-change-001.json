@@ -1,0 +1,56 @@
+{
+  "content_id": "content-ch07-7-1-2-chemical-change-001",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "title_en": "7.1.2 Chemical Change",
+  "title_bn": "7.1.2 Chemical Change",
+  "content_en": {
+    "definition": "Sometimes, due to the change of external temperature or pressure and contact\nwith some other substance, some substances change into completely new\nsubstances. This kind of change is called a chemical change. That means, the\nkind of change that forms new substances with a new set of properties is called\na chemical change. The new substance formed through chemical change gets the\nsame molecules that were there in the original elements. Isolated ions or atoms\nare formed out of the dissociation in the bond of the previous element. These\nisolated ions or atoms later constitute new bonds among themselves and create\nnew molecules. As a result, chemical change also implies dissociation of old\nbonding and formation of new bonding too. The gas we use for cooking\nbasically consists of methane (CH). When methane gas is burnt in oxygen,\ncarbon dioxide, water vapor and heat energy are produced. This is a chemical ©\nchange. S\n\fChemical Reactions 145\nCH,(g) + 0,(g) ————_—_ CO,(g) + H,0(1)\nSimilarly, calcium carbonate reacts with hydrochloric acid and produces\ncalcium chloride, carbon dioxide and water. This is also a chemical change.\nCaCO;(s) + 2HCl (aq) ———— > CaCl, (aq) + CO, (g) + H,0 (1)",
+    "explanation": [],
+    "sections": [
+      {
+        "id": "ch07-7.1.2",
+        "title": "7.1.2 Chemical Change",
+        "paragraphs": [
+          "Sometimes, due to the change of external temperature or pressure and contact\nwith some other substance, some substances change into completely new\nsubstances. This kind of change is called a chemical change. That means, the\nkind of change that forms new substances with a new set of properties is called\na chemical change. The new substance formed through chemical change gets the\nsame molecules that were there in the original elements. Isolated ions or atoms\nare formed out of the dissociation in the bond of the previous element. These\nisolated ions or atoms later constitute new bonds among themselves and create\nnew molecules. As a result, chemical change also implies dissociation of old\nbonding and formation of new bonding too. The gas we use for cooking\nbasically consists of methane (CH). When methane gas is burnt in oxygen,\ncarbon dioxide, water vapor and heat energy are produced. This is a chemical ©\nchange. S\n\fChemical Reactions 145\nCH,(g) + 0,(g) ————_—_ CO,(g) + H,0(1)\nSimilarly, calcium carbonate reacts with hydrochloric acid and produces\ncalcium chloride, carbon dioxide and water. This is also a chemical change.\nCaCO;(s) + 2HCl (aq) ———— > CaCl, (aq) + CO, (g) + H,0 (1)"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "Sometimes, due to the change of external temperature or pressure and contact\nwith some other substance, some substances change into completely new\nsubstances. This kind of change is called a chemical change. That means, the\nkind of change that forms new substances with a new set of properties is called\na chemical change. The new substance formed through chemical change gets the\nsame molecules that were there in the original elements. Isolated ions or atoms\nare formed out of the dissociation in the bond of the previous element. These\nisolated ions or atoms later constitute new bonds among themselves and create\nnew molecules. As a result, chemical change also implies dissociation of old\nbonding and formation of new bonding too. The gas we use for cooking\nbasically consists of methane (CH). When methane gas is burnt in oxygen,\ncarbon dioxide, water vapor and heat energy are produced. This is a chemical ©\nchange. S\n\fChemical Reactions 145\nCH,(g) + 0,(g) ————_—_ CO,(g) + H,0(1)\nSimilarly, calcium carbonate reacts with hydrochloric acid and produces\ncalcium chloride, carbon dioxide and water. This is also a chemical change.\nCaCO;(s) + 2HCl (aq) ———— > CaCl, (aq) + CO, (g) + H,0 (1)",
+    "explanation": [],
+    "sections": [
+      {
+        "id": "ch07-7.1.2-bn",
+        "title": "7.1.2 Chemical Change",
+        "paragraphs": [
+          "Sometimes, due to the change of external temperature or pressure and contact\nwith some other substance, some substances change into completely new\nsubstances. This kind of change is called a chemical change. That means, the\nkind of change that forms new substances with a new set of properties is called\na chemical change. The new substance formed through chemical change gets the\nsame molecules that were there in the original elements. Isolated ions or atoms\nare formed out of the dissociation in the bond of the previous element. These\nisolated ions or atoms later constitute new bonds among themselves and create\nnew molecules. As a result, chemical change also implies dissociation of old\nbonding and formation of new bonding too. The gas we use for cooking\nbasically consists of methane (CH). When methane gas is burnt in oxygen,\ncarbon dioxide, water vapor and heat energy are produced. This is a chemical ©\nchange. S\n\fChemical Reactions 145\nCH,(g) + 0,(g) ————_—_ CO,(g) + H,0(1)\nSimilarly, calcium carbonate reacts with hydrochloric acid and produces\ncalcium chloride, carbon dioxide and water. This is also a chemical change.\nCaCO;(s) + 2HCl (aq) ———— > CaCl, (aq) + CO, (g) + H,0 (1)"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "publication_status": "draft",
+  "verification_status": "source_identified",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "OCR-extracted from NCTB Chemistry 2026, Chapter 7."
+    }
+  ]
+}

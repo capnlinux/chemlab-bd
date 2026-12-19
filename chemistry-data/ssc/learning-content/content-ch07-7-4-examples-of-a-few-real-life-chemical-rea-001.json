@@ -1,0 +1,52 @@
+{
+  "content_id": "content-ch07-7-4-examples-of-a-few-real-life-chemical-rea-001",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "title_en": "7.4 Examples of a Few Real Life Chemical Reactions",
+  "title_bn": "7.4 Examples of a Few Real Life Chemical Reactions",
+  "content_en": {
+    "definition": "",
+    "explanation": [],
+    "sections": [
+      {
+        "id": "ch07-7.4",
+        "title": "7.4 Examples of a Few Real Life Chemical Reactions",
+        "paragraphs": [],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "",
+    "explanation": [],
+    "sections": [
+      {
+        "id": "ch07-7.4-bn",
+        "title": "7.4 Examples of a Few Real Life Chemical Reactions",
+        "paragraphs": [],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "publication_status": "draft",
+  "verification_status": "source_identified",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "OCR-extracted from NCTB Chemistry 2026, Chapter 7."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "content_id": "content-ch07-7-2-2-heat-change-in-chemical-reactions-001",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "title_en": "7.2.2 Heat Change in Chemical Reactions",
+  "title_bn": "7.2.2 Heat Change in Chemical Reactions",
+  "content_en": {
+    "definition": "You have already learned that heat change is a factor in chemical reactions.\nBased on the absorption and generation of heat, reactions are classified into two\ncategories: exothermic reactions and endothermic reactions.\nExothermic Reactions\nA chemical reaction that produces heat is called an exothermic reaction. For\nexample, in the Heber process, 1 mole of nitrogen and 3 moles of hydrogen\nproduce 2 moles of ammonia and 92 kilojoules of heat are generated. The\nreaction is:\nFe\nN (g) + 3H, (g) —————_ 2NH (g) + 92K\n200-250 atm ©\nN\n450°C-550°C =\n\fChemical Reactions 147",
+    "explanation": [
+      "Here, ground Fe acts as the catalyst. According to the balanced equation, the",
+      "heat change during a reaction is called reaction heat. It is denoted by AH. If heat",
+      "is evolved during a reaction, its value is negative.",
+      "Fe\nN, (g) + 3H, (g) — 2NH; (g) ; AH =-92 kj\n200-250 atm\n450°C-550°C",
+      "When heat is absorbed at the time of producing the products from the reactants,"
+    ],
+    "sections": [
+      {
+        "id": "ch07-7.2.2",
+        "title": "7.2.2 Heat Change in Chemical Reactions",
+        "paragraphs": [
+          "You have already learned that heat change is a factor in chemical reactions.\nBased on the absorption and generation of heat, reactions are classified into two\ncategories: exothermic reactions and endothermic reactions.\nExothermic Reactions\nA chemical reaction that produces heat is called an exothermic reaction. For\nexample, in the Heber process, 1 mole of nitrogen and 3 moles of hydrogen\nproduce 2 moles of ammonia and 92 kilojoules of heat are generated. The\nreaction is:\nFe\nN (g) + 3H, (g) —————_ 2NH (g) + 92K\n200-250 atm ©\nN\n450°C-550°C =\n\fChemical Reactions 147",
+          "Here, ground Fe acts as the catalyst. According to the balanced equation, the",
+          "heat change during a reaction is called reaction heat. It is denoted by AH. If heat",
+          "is evolved during a reaction, its value is negative.",
+          "Fe\nN, (g) + 3H, (g) — 2NH; (g) ; AH =-92 kj\n200-250 atm\n450°C-550°C",
+          "When heat is absorbed at the time of producing the products from the reactants,",
+          "the reaction is called an endothermic reaction. 1 mole of nitrogen and 1 mole of",
+          "oxygen react and produce 2 moles of nitric oxide. When they do so, they absorb"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "You have already learned that heat change is a factor in chemical reactions.\nBased on the absorption and generation of heat, reactions are classified into two\ncategories: exothermic reactions and endothermic reactions.\nExothermic Reactions\nA chemical reaction that produces heat is called an exothermic reaction. For\nexample, in the Heber process, 1 mole of nitrogen and 3 moles of hydrogen\nproduce 2 moles of ammonia and 92 kilojoules of heat are generated. The\nreaction is:\nFe\nN (g) + 3H, (g) —————_ 2NH (g) + 92K\n200-250 atm ©\nN\n450°C-550°C =\n\fChemical Reactions 147",
+    "explanation": [
+      "Here, ground Fe acts as the catalyst. According to the balanced equation, the",
+      "heat change during a reaction is called reaction heat. It is denoted by AH. If heat",
+      "is evolved during a reaction, its value is negative.",
+      "Fe\nN, (g) + 3H, (g) — 2NH; (g) ; AH =-92 kj\n200-250 atm\n450°C-550°C",
+      "When heat is absorbed at the time of producing the products from the reactants,"
+    ],
+    "sections": [
+      {
+        "id": "ch07-7.2.2-bn",
+        "title": "7.2.2 Heat Change in Chemical Reactions",
+        "paragraphs": [
+          "You have already learned that heat change is a factor in chemical reactions.\nBased on the absorption and generation of heat, reactions are classified into two\ncategories: exothermic reactions and endothermic reactions.\nExothermic Reactions\nA chemical reaction that produces heat is called an exothermic reaction. For\nexample, in the Heber process, 1 mole of nitrogen and 3 moles of hydrogen\nproduce 2 moles of ammonia and 92 kilojoules of heat are generated. The\nreaction is:\nFe\nN (g) + 3H, (g) —————_ 2NH (g) + 92K\n200-250 atm ©\nN\n450°C-550°C =\n\fChemical Reactions 147",
+          "Here, ground Fe acts as the catalyst. According to the balanced equation, the",
+          "heat change during a reaction is called reaction heat. It is denoted by AH. If heat",
+          "is evolved during a reaction, its value is negative.",
+          "Fe\nN, (g) + 3H, (g) — 2NH; (g) ; AH =-92 kj\n200-250 atm\n450°C-550°C",
+          "When heat is absorbed at the time of producing the products from the reactants,",
+          "the reaction is called an endothermic reaction. 1 mole of nitrogen and 1 mole of",
+          "oxygen react and produce 2 moles of nitric oxide. When they do so, they absorb"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "publication_status": "draft",
+  "verification_status": "source_identified",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "OCR-extracted from NCTB Chemistry 2026, Chapter 7."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "content_id": "content-ch07-7-2-3-electron-transfer-001",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "title_en": "7.2.3 Electron Transfer",
+  "title_bn": "7.2.3 Electron Transfer",
+  "content_en": {
+    "definition": "Depending on electron transfer, reactions can be divided into two types: redox",
+    "explanation": [
+      "The term redox is formed by combining the initial part of reduction, ‘red’ and the",
+      "initial part of oxidation, ‘ox’. It means redox combine both reduction and",
+      "oxidation. In redox reactions, there occurs an electron transfer in the reaction. A",
+      "reactant donates an electron and the other reactant receives that electron. That",
+      "means, a redox reaction is divided in two parts. In one part, the donation of the"
+    ],
+    "sections": [
+      {
+        "id": "ch07-7.2.3",
+        "title": "7.2.3 Electron Transfer",
+        "paragraphs": [
+          "Depending on electron transfer, reactions can be divided into two types: redox",
+          "The term redox is formed by combining the initial part of reduction, ‘red’ and the",
+          "initial part of oxidation, ‘ox’. It means redox combine both reduction and",
+          "oxidation. In redox reactions, there occurs an electron transfer in the reaction. A",
+          "reactant donates an electron and the other reactant receives that electron. That",
+          "means, a redox reaction is divided in two parts. In one part, the donation of the",
+          "electron takes place which is called oxidation half reaction. In the other half, the\nother reactant accepts the donated electron, which is called the reduction half\n2 reaction. The reactant which donates the electron in such a reaction is called\nq . . :",
+          "reductant and the one which accepts the electron is called oxidant.\n\f148 Chemistry"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "Depending on electron transfer, reactions can be divided into two types: redox",
+    "explanation": [
+      "The term redox is formed by combining the initial part of reduction, ‘red’ and the",
+      "initial part of oxidation, ‘ox’. It means redox combine both reduction and",
+      "oxidation. In redox reactions, there occurs an electron transfer in the reaction. A",
+      "reactant donates an electron and the other reactant receives that electron. That",
+      "means, a redox reaction is divided in two parts. In one part, the donation of the"
+    ],
+    "sections": [
+      {
+        "id": "ch07-7.2.3-bn",
+        "title": "7.2.3 Electron Transfer",
+        "paragraphs": [
+          "Depending on electron transfer, reactions can be divided into two types: redox",
+          "The term redox is formed by combining the initial part of reduction, ‘red’ and the",
+          "initial part of oxidation, ‘ox’. It means redox combine both reduction and",
+          "oxidation. In redox reactions, there occurs an electron transfer in the reaction. A",
+          "reactant donates an electron and the other reactant receives that electron. That",
+          "means, a redox reaction is divided in two parts. In one part, the donation of the",
+          "electron takes place which is called oxidation half reaction. In the other half, the\nother reactant accepts the donated electron, which is called the reduction half\n2 reaction. The reactant which donates the electron in such a reaction is called\nq . . :",
+          "reductant and the one which accepts the electron is called oxidant.\n\f148 Chemistry"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "publication_status": "draft",
+  "verification_status": "source_identified",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "OCR-extracted from NCTB Chemistry 2026, Chapter 7."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "topic_id": "topic-ch07-7-2-1-direction-of-reaction-001-bengali",
+  "chapter_id": "chapter-nctb-ssc-chemistry-2026-007",
+  "concept_id": "concept-ch07-7-2-1-direction-of-reaction-001",
+  "title_en": "7.2.1 Direction of Reaction",
+  "title_bn": "7.2.1 Direction of Reaction",
+  "topic_type": "concept",
+  "learning_objectives": [
+    "7.2.1 Direction of Reaction"
+  ],
+  "prerequisites": [],
+  "content_status": "content_complete",
+  "learning_content_ids": [
+    "content-ch07-7-2-1-direction-of-reaction-001"
+  ],
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "NCTB SSC Chemistry 2026, Chapter 7, section 7.2.1."
+    }
+  ],
+  "verification_status": "source_identified",
+  "publication_status": "draft",
+  "experiment_ids": [],
+  "question_ids": []
+}

@@ -1,0 +1,62 @@
+{
+  "content_id": "content-ch07-7-1-1-physical-change-001",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "title_en": "7.1.1 Physical Change",
+  "title_bn": "7.1.1 Physical Change",
+  "content_en": {
+    "definition": "Every chemical substance consists of one or more elements. Sometimes, changes\noccur only in physical conditions of a substance leaving their chemical structure\nunchanged. This is called a physical change. For example, if a solid piece of ice, is\nkept at room temperature, it absorbs heat from the environment and gradually\nmelts into liquid water. Again, when liquid water is heated to 100°C, it turns\ninto water vapor . Here, the molecular formula of all three- water, ice and\nvapor is the same H,O. That means each molecule of them has the same two\nhydrogen and one oxygen atoms in them. Therefore, all three substances are the\nsame, only their physical states are different- ice is solid while water is liquid\nand vapor is gaseous. This kind of change is called a physical change.",
+    "explanation": [
+      "ice +heat water +heat\n(solid) ~ cold (liquid) cold “\n(-heat) (-heat)"
+    ],
+    "sections": [
+      {
+        "id": "ch07-7.1.1",
+        "title": "7.1.1 Physical Change",
+        "paragraphs": [
+          "Every chemical substance consists of one or more elements. Sometimes, changes\noccur only in physical conditions of a substance leaving their chemical structure\nunchanged. This is called a physical change. For example, if a solid piece of ice, is\nkept at room temperature, it absorbs heat from the environment and gradually\nmelts into liquid water. Again, when liquid water is heated to 100°C, it turns\ninto water vapor . Here, the molecular formula of all three- water, ice and\nvapor is the same H,O. That means each molecule of them has the same two\nhydrogen and one oxygen atoms in them. Therefore, all three substances are the\nsame, only their physical states are different- ice is solid while water is liquid\nand vapor is gaseous. This kind of change is called a physical change.",
+          "ice +heat water +heat\n(solid) ~ cold (liquid) cold “\n(-heat) (-heat)"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "Every chemical substance consists of one or more elements. Sometimes, changes\noccur only in physical conditions of a substance leaving their chemical structure\nunchanged. This is called a physical change. For example, if a solid piece of ice, is\nkept at room temperature, it absorbs heat from the environment and gradually\nmelts into liquid water. Again, when liquid water is heated to 100°C, it turns\ninto water vapor . Here, the molecular formula of all three- water, ice and\nvapor is the same H,O. That means each molecule of them has the same two\nhydrogen and one oxygen atoms in them. Therefore, all three substances are the\nsame, only their physical states are different- ice is solid while water is liquid\nand vapor is gaseous. This kind of change is called a physical change.",
+    "explanation": [
+      "ice +heat water +heat\n(solid) ~ cold (liquid) cold “\n(-heat) (-heat)"
+    ],
+    "sections": [
+      {
+        "id": "ch07-7.1.1-bn",
+        "title": "7.1.1 Physical Change",
+        "paragraphs": [
+          "Every chemical substance consists of one or more elements. Sometimes, changes\noccur only in physical conditions of a substance leaving their chemical structure\nunchanged. This is called a physical change. For example, if a solid piece of ice, is\nkept at room temperature, it absorbs heat from the environment and gradually\nmelts into liquid water. Again, when liquid water is heated to 100°C, it turns\ninto water vapor . Here, the molecular formula of all three- water, ice and\nvapor is the same H,O. That means each molecule of them has the same two\nhydrogen and one oxygen atoms in them. Therefore, all three substances are the\nsame, only their physical states are different- ice is solid while water is liquid\nand vapor is gaseous. This kind of change is called a physical change.",
+          "ice +heat water +heat\n(solid) ~ cold (liquid) cold “\n(-heat) (-heat)"
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "publication_status": "draft",
+  "verification_status": "source_identified",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "OCR-extracted from NCTB Chemistry 2026, Chapter 7."
+    }
+  ]
+}

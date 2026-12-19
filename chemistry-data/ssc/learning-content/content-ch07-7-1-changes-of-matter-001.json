@@ -1,0 +1,56 @@
+{
+  "content_id": "content-ch07-7-1-changes-of-matter-001",
+  "content_type": "theory",
+  "content_origin": "textbook_derived",
+  "title_en": "7.1 Changes of Matter",
+  "title_bn": "7.1 Changes of Matter",
+  "content_en": {
+    "definition": "The substances existing in nature undergo changes due to heat, pressure and\ncontact with other substances. There are two types of changes: physical change\nand chemical change.",
+    "explanation": [],
+    "sections": [
+      {
+        "id": "ch07-7.1",
+        "title": "7.1 Changes of Matter",
+        "paragraphs": [
+          "The substances existing in nature undergo changes due to heat, pressure and\ncontact with other substances. There are two types of changes: physical change\nand chemical change."
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "content_bn": {
+    "definition": "The substances existing in nature undergo changes due to heat, pressure and\ncontact with other substances. There are two types of changes: physical change\nand chemical change.",
+    "explanation": [],
+    "sections": [
+      {
+        "id": "ch07-7.1-bn",
+        "title": "7.1 Changes of Matter",
+        "paragraphs": [
+          "The substances existing in nature undergo changes due to heat, pressure and\ncontact with other substances. There are two types of changes: physical change\nand chemical change."
+        ],
+        "tables": [],
+        "examples": [],
+        "bullet_points": [],
+        "visual": {
+          "type": "component",
+          "name": "AtomicAndPeriodicDiagram"
+        }
+      }
+    ]
+  },
+  "publication_status": "draft",
+  "verification_status": "source_identified",
+  "source_references": [
+    {
+      "source_id": "src-nctb-ssc-chemistry-2026-english",
+      "reference_role": "primary_curriculum_source",
+      "notes": "OCR-extracted from NCTB Chemistry 2026, Chapter 7."
+    }
+  ]
+}
