@@ -49,3 +49,8 @@ chemistry-data/.backups/
 *.backup-*
 *.chapter3-backup
 frontend/dist/
+
+# Large raw book source files (keep locally, do not commit)
+books/raw/
+*.pdf
+books/raw/*.json
